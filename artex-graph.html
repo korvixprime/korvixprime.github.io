@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARTEX entity graph · Korvix Prime</title>
+  <meta name="description" content="An interactive graph of the ARTEX AI pentest framework: tools, actors, techniques, CVEs, events and reporting sources, each linked to the original reporting.">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="ARTEX entity graph · Korvix Prime">
+  <meta property="og:description" content="Interactive entity graph of ARTEX, with source links and confirmed, claimed or disputed labels.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="artex-graph/graph.css">
+</head>
+<body class="page-graph">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Korvix Prime home">
+        <img src="assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#cover">What we cover</a>
+        <a href="index.html#latest">Latest</a>
+        <a href="index.html#about">About</a>
+        <a href="usaid-files-graph.html">USAID Files</a>
+        <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="g-title">
+      <div class="wrap">
+        <div class="page-hero">
+          <span class="section-label">Research</span>
+          <h1 id="g-title">ARTEX: entity graph</h1>
+          <p class="page-note">A map of what public sources report about ARTEX, an AI penetration-testing framework now cited in government advisories and vendor reports. Click a node for the sourced detail. Every link is labeled confirmed, claimed or disputed, and cites the original reporting. A link shows what a source reports; it does not confirm attribution.</p>
+        </div>
+        <div class="graph-tools">
+          <label class="muted" for="q">Find</label>
+          <input id="q" type="search" placeholder="Search, e.g. Storm-0940, Zammad, 67,000" autocomplete="off">
+          <span id="legend" style="display:contents"></span>
+        </div>
+        <div class="graph-wrap">
+          <div class="graph-stage"><canvas id="g" role="img" aria-label="Interactive entity graph of ARTEX. Use the search box and the entity list panel for a text alternative."></canvas></div>
+          <aside class="graph-panel" id="panel" aria-live="polite"><p class="muted">Select an entity to read the sourced detail, see how it is linked, and open the original reporting.</p></aside>
+        </div>
+        <p class="key" aria-label="Link labels">
+          <span class="k-confirmed"><i></i>Confirmed: the source states this as its finding</span>
+          <span class="k-claimed"><i></i>Claimed: a claim, a “likely” finding, or a repeated figure</span>
+          <span class="k-disputed"><i></i>Disputed: sources disagree, or a later figure replaced an earlier one</span>
+        </p>
+        <p class="graph-note" id="stats"></p>
+        <p class="graph-note"><strong>How to read this.</strong> A link shows what a cited source reports. It does not confirm attribution, and it is not a finding of ours. Disputed console counts are shown as disputed: Check Point’s key points say more than 1,800 instances, while its body says 1,608 live and 2,557 in total; the FBI says over 1,600; BadByte counted 1,645. The figure of about 67,000 individuals originates with Zscaler and is repeated by the FBI; CrowdStrike does not state it. The 2,250 figure is attempted Microsoft 365 sign-ins, not confirmed breaches. Last updated Nov 28, 2026.</p>
+        <p class="graph-note">Our write-up: <a href="https://x.com/P7RIM3/status/2126750917412139190" rel="noopener noreferrer">ARTEX article on X</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="index.html">
+            <img src="assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="index.html#cover">What we cover</a>
+          <a href="index.html#latest">Latest</a>
+          <a href="index.html#about">About</a>
+          <a href="usaid-files-graph.html">USAID Files</a>
+          <a href="artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+          <!-- PENDING counsel/terms confirmation: include this Grok credit only if counsel confirms SpaceXSI/Grok terms apply to these portraits. Exact tool, prompt, and commercial-use terms are currently UNCONFIRMED. -->
+          <!-- <p class="footer-meta">Team portraits created with Grok. These images are AI-generated and are not photographs of real people.</p> -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+      </div>
+    </div>
+  </footer>
+  <script src="artex-graph/graph.js" defer></script>
+</body>
+</html>

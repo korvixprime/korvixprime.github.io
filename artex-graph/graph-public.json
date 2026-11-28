@@ -1,0 +1,2551 @@
+{
+ "generated": "2026-11-28",
+ "title": "ARTEX entity graph",
+ "types": {
+  "tool": "Tool / variant",
+  "actor": "Threat actor / cluster",
+  "claimed_owner": "Claimed owner",
+  "technique": "Technique / capability",
+  "cve": "CVE",
+  "product": "Product / platform",
+  "sector": "Sector",
+  "campaign": "Campaign",
+  "count": "Figure (read the label)",
+  "event": "Event",
+  "source": "Reporting source"
+ },
+ "nodes": [
+  {
+   "id": "artex",
+   "label": "ARTEX",
+   "type": "tool",
+   "detail": "AI penetration-testing framework. Microsoft describes a Go backend that coordinates multiple LLM agents, a web console and a PostgreSQL database. It does not ship its own model. Microsoft says it does not introduce new attack techniques; it runs existing tools such as nmap, curl and sqlmap, quickly. Check Point describes it as open source and built for authorized testing.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ],
+   "degree": 40,
+   "docs": 43
+  },
+  {
+   "id": "artex-pro",
+   "label": "ARTEX Pro",
+   "type": "tool",
+   "detail": "A commercial product Microsoft says ThreatBook began offering in November 2026 after claiming ownership of ARTEX. The FBI also notes a commercial version, ARTEX PRO, is in circulation. Ownership is a claim, not an independently settled fact.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 2,
+   "docs": 4
+  },
+  {
+   "id": "scopeweaver",
+   "label": "ScopeWeaver",
+   "type": "tool",
+   "detail": "A public English-language community fork of ARTEX. Dual-use. The original GitHub repository is gone; forks and archives kept the code in circulation.",
+   "sources": [
+    {
+     "t": "ScopeWeaver repository (community fork)",
+     "u": "https://github.com/cskwork/scopeweaver"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 4
+  },
+  {
+   "id": "docker-backdoor",
+   "label": "Backdoored ARTEX Docker image",
+   "type": "tool",
+   "detail": "After the original repository vanished, a copycat repo pointed its Docker image at a new account. A researcher found a hidden login field that runs commands as root before any password check. The public GitHub source matched upstream; the backdoor was in the image. BadByte counted 7,946 pulls by Nov 3 and 62 internet-facing consoles serving the backdoored build. Docker removed the images on Nov 5. No source identified who planted it.",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ],
+   "degree": 4,
+   "docs": 5
+  },
+  {
+   "id": "storm-0940",
+   "label": "Storm-0940",
+   "type": "actor",
+   "detail": "Microsoft says it has seen this actor integrating ARTEX into its tooling, and describes Storm-0940 techniques in the Nov 25 post. In multiple ARTEX-driven Storm-0940 intrusions, privileged access came in under three hours. One campaign produced more than 151,000 failed sign-ins, peaking at 2,900 a minute. Microsoft's Oct 21 post covers the ConnectWise Cloud Backup supply-chain case.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 5,
+   "docs": 8
+  },
+  {
+   "id": "storm-3358",
+   "label": "Storm-3358",
+   "type": "actor",
+   "detail": "Microsoft names Storm-3358 among the actors it has seen integrating ARTEX into their tooling. The Nov 25 post does not name the organizations those actors hit.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "onyx-sleet",
+   "label": "Onyx Sleet",
+   "type": "actor",
+   "detail": "Microsoft names Onyx Sleet among the actors it has seen integrating ARTEX into their tooling. The Nov 25 post does not name the organizations those actors hit.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "pearl-sleet",
+   "label": "Pearl Sleet",
+   "type": "actor",
+   "detail": "Microsoft names Pearl Sleet among the actors it has seen integrating ARTEX into their tooling. The Nov 25 post does not name the organizations those actors hit.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "crystal-typhoon",
+   "label": "Crystal Typhoon",
+   "type": "actor",
+   "detail": "Microsoft names Crystal Typhoon among the actors it has seen integrating ARTEX into their tooling. The Nov 25 post does not name the organizations those actors hit.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "salt-typhoon",
+   "label": "Salt Typhoon",
+   "type": "actor",
+   "detail": "Microsoft names Salt Typhoon among the actors it has seen integrating ARTEX into their tooling. The Nov 25 post does not name the organizations those actors hit.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "vapor-panda",
+   "label": "VAPOR PANDA",
+   "type": "actor",
+   "detail": "CrowdStrike's name for an actor it links to a single ARTEX controller whose activity it says began Oct 17, 2026 (published Oct 29). CrowdStrike says the controller targeted more than 200 organizations in at least 14 countries and confirmed post-exploitation at nine.",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ],
+   "degree": 3,
+   "docs": 4
+  },
+  {
+   "id": "sk-unattributed",
+   "label": "Unattributed actor, South Korea finance",
+   "type": "actor",
+   "detail": "CrowdStrike reported a financially motivated, Chinese-speaking actor using ARTEX against South Korean financial organizations, assessed at moderate confidence and not attributed to a named group. It said the number of affected organizations was unconfirmed. CrowdStrike published on Oct 7 after finding ARTEX configuration files on attacker-controlled infrastructure.",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    }
+   ],
+   "degree": 2,
+   "docs": 3
+  },
+  {
+   "id": "threatbook",
+   "label": "ThreatBook",
+   "type": "claimed_owner",
+   "detail": "Microsoft says that in November 2026 this China-based cybersecurity company claimed ownership of ARTEX and began offering commercial access to ARTEX Pro. That is a claim. No court ruling or independent primary source in the set used here settles ownership.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 2,
+   "docs": 3
+  },
+  {
+   "id": "llm-orch",
+   "label": "Multi-agent LLM orchestration",
+   "type": "technique",
+   "detail": "A Go backend coordinates agents through reconnaissance, exploitation, verification and reporting, with a web interface and PostgreSQL. Operators supply API keys for external models.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 1,
+   "docs": 3
+  },
+  {
+   "id": "old-tools",
+   "label": "Existing tools, not new exploits",
+   "type": "technique",
+   "detail": "Microsoft's central point: ARTEX does not introduce new attack techniques. It runs common tools such as nmap, curl and sqlmap, and does it fast. Dutch NCSC reached the same conclusion in lab tests.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "Dutch NCSC, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    },
+    {
+     "t": "Dutch NCSC CTI report, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/api/media/sites/default/files/%5BTLP-CLEAR%5D%20NCSC%20CTI-rapport%20-%20AI-gestuurde%20frameworks%20voor%20offensieve%20doeleinden.pdf"
+    }
+   ],
+   "degree": 2,
+   "docs": 5
+  },
+  {
+   "id": "speed-minutes",
+   "label": "Recon to privileged access in minutes",
+   "type": "technique",
+   "detail": "Microsoft says ARTEX can, depending on configuration and defenses, go from reconnaissance to privileged access in minutes.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "under-3h",
+   "label": "Privileged access in under three hours",
+   "type": "technique",
+   "detail": "In multiple ARTEX-driven Storm-0940 intrusions, Microsoft says privileged access came less than three hours after initial targeting. This is not a universal stopwatch for every job.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 2,
+   "docs": 5
+  },
+  {
+   "id": "keyvault-5min",
+   "label": "GitHub secrets to Azure Key Vault in five minutes",
+   "type": "technique",
+   "detail": "Microsoft describes one case in which an agent went from searching GitHub for client secrets to taking Azure Key Vault data in five minutes. The post does not name the organization.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 2,
+   "docs": 3
+  },
+  {
+   "id": "burst-signins",
+   "label": "151,000+ failed sign-ins, peak 2,900 a minute",
+   "type": "technique",
+   "detail": "Microsoft says one Storm-0940 campaign produced more than 151,000 failed sign-ins, peaking at 2,900 a minute.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "user-agents",
+   "label": "Default user agents artex-enrich and norma",
+   "type": "technique",
+   "detail": "Microsoft documents built-in strings artex-enrich on short title-grabbing requests and norma on the built-in web-fetch tool. Useful as enrichment, and brittle. Dutch NCSC showed that an operational-security instruction was enough to strip ARTEX from the user agent.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "Dutch NCSC, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    }
+   ],
+   "degree": 2,
+   "docs": 4
+  },
+  {
+   "id": "deepseek",
+   "label": "DeepSeek Flash / Chinese-origin models",
+   "type": "technique",
+   "detail": "The FBI, citing Check Point and Zscaler, says Chinese-origin models are the most common in attacker-controlled instances, with the DeepSeek Flash family dominant: cheap, capable, and with little observable guardrail when the prompt is framed as a pentest.",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    },
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    }
+   ],
+   "degree": 1,
+   "docs": 4
+  },
+  {
+   "id": "behavioral",
+   "label": "Machine-speed behavioral bursts",
+   "type": "technique",
+   "detail": "Microsoft calls machine-speed, multi-technique bursts the more durable detection signal, rather than default user-agent strings. ReversingLabs makes a similar point about hashes and blocklists going stale.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "ReversingLabs, detection strategies for ARTEX and forks",
+     "u": "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks"
+    }
+   ],
+   "degree": 1,
+   "docs": 4
+  },
+  {
+   "id": "cve-489",
+   "label": "CVE-2026-102489",
+   "type": "cve",
+   "detail": "One of two Zammad zero-days DIVD says were used in the Sept 21, 2026 breach of its ticketing system. DIVD says it was fixed in Zammad 7.2.",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ],
+   "degree": 2,
+   "docs": 5
+  },
+  {
+   "id": "cve-490",
+   "label": "CVE-2026-102490",
+   "type": "cve",
+   "detail": "The second Zammad zero-day DIVD says was used in the same breach. DIVD says it was fixed in Zammad 7.2.2.",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ],
+   "degree": 2,
+   "docs": 5
+  },
+  {
+   "id": "zammad",
+   "label": "Zammad ticketing",
+   "type": "product",
+   "detail": "DIVD says the Sept 21 breach began through its Zammad ticketing system, via two then-zero-day vulnerabilities later fixed in 7.2 and 7.2.2.",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ],
+   "degree": 3,
+   "docs": 6
+  },
+  {
+   "id": "keyvault",
+   "label": "Azure Key Vault",
+   "type": "product",
+   "detail": "Named in Microsoft's five-minute case: an ARTEX agent moved from GitHub client secrets to Azure Key Vault data.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "connectwise",
+   "label": "ConnectWise Cloud Backup",
+   "type": "product",
+   "detail": "Microsoft's Oct 21 report, which the FBI also cites, says Storm-0940 used ARTEX in a supply-chain attack involving ConnectWise Cloud Backup. Microsoft is explicit that a successful authentication does not necessarily mean customer data was accessed or exfiltrated.",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 1,
+   "docs": 4
+  },
+  {
+   "id": "m365",
+   "label": "Microsoft 365 tenants",
+   "type": "product",
+   "detail": "In the ConnectWise case, Microsoft reports attempted sign-ins to more than 2,250 downstream Microsoft 365 tenants. Attempted is the word that matters; this is not 2,250 confirmed breaches.",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 1,
+   "docs": 3
+  },
+  {
+   "id": "dockerhub",
+   "label": "Docker Hub",
+   "type": "product",
+   "detail": "The backdoored ARTEX image was distributed as a Docker image. Docker removed the images on Nov 5, 2026, according to BadByte.",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "finance",
+   "label": "Finance sector",
+   "type": "sector",
+   "detail": "Named in the South Korea campaign (CrowdStrike, Zscaler, FBI) and on the FBI's broader list of sectors where it says a variety of actors have used ARTEX since at least August 2026.",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    },
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 2,
+   "docs": 5
+  },
+  {
+   "id": "fbi-sectors",
+   "label": "Sectors named by the FBI",
+   "type": "sector",
+   "detail": "The FBI says ARTEX has been used since at least August 2026 across sectors including finance, government, technology, healthcare, energy, defense, semiconductor, manufacturing, telecom and legal.",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 2,
+   "docs": 3
+  },
+  {
+   "id": "sk-campaign",
+   "label": "South Korea finance campaign",
+   "type": "campaign",
+   "detail": "Late September to early October 2026. CrowdStrike published Oct 7 after finding ARTEX configuration files on attacker-controlled infrastructure, and did not attribute the campaign to a named group. Zscaler published Oct 14 and is the origin of the approximately 67,000 individuals personal-information figure that the FBI later repeats. CrowdStrike does not state 67,000 and says the number of affected organizations remains unconfirmed.",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    },
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 7,
+   "docs": 10
+  },
+  {
+   "id": "cw-campaign",
+   "label": "ConnectWise Cloud Backup campaign",
+   "type": "campaign",
+   "detail": "Microsoft's Oct 21 report describes Storm-0940 using ARTEX in a supply-chain attack that produced attempted sign-ins to more than 2,250 downstream Microsoft 365 tenants, not 2,250 confirmed breaches.",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "degree": 8,
+   "docs": 11
+  },
+  {
+   "id": "vapor-campaign",
+   "label": "VAPOR PANDA global campaign",
+   "type": "campaign",
+   "detail": "CrowdStrike says a single ARTEX controller, with activity beginning Oct 17, targeted more than 200 organizations in at least 14 countries and confirmed post-exploitation at nine. A headline of 200 organizations hacked overstates what CrowdStrike confirmed.",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ],
+   "degree": 4,
+   "docs": 5
+  },
+  {
+   "id": "crypto-campaign",
+   "label": "Check Point crypto campaign",
+   "type": "campaign",
+   "detail": "Check Point describes a campaign in which agents ran 292 objectives and produced 230 findings and 400,791 messages. No money reached the attacker's wallet, and some agents reported success from API replies that said success.",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ],
+   "degree": 3,
+   "docs": 4
+  },
+  {
+   "id": "exposed-count",
+   "label": "Exposed ARTEX consoles (counts disputed)",
+   "type": "count",
+   "detail": "No single count should be treated as settled. Check Point's key points say more than 1,800 instances; its body says 1,608 live and 2,557 in total. The FBI says over 1,600. BadByte counted 1,645 hosts serving the console on Nov 4. Censys counted 1,465 hosts as of Nov 4 (about 815 after collapsing two large identical-hosting blocks). ReversingLabs, using a favicon hash, confirmed 969 live. Check Point and the FBI both say many instances sit behind firewalls and cannot be counted.",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    },
+    {
+     "t": "Censys, ARTEX: Agentic Asbestos, Nov 5, 2026",
+     "u": "https://censys.com/blog/artex-agentic-asbestos/"
+    },
+    {
+     "t": "ReversingLabs, detection strategies for ARTEX and forks",
+     "u": "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks"
+    }
+   ],
+   "degree": 6,
+   "docs": 11
+  },
+  {
+   "id": "divd-counts",
+   "label": "DIVD script and timing figures (disputed)",
+   "type": "count",
+   "detail": "DIVD's Oct 31 post said more than 2,500 scripts and root in twelve minutes. Its final case page says 990 scripts recovered and 19 minutes from breach to root. The Merlon forensic report counts 990 custom scripts, 2,806 exfiltrated files, about 41,000 ticket titles and 4,121 personal email addresses.",
+   "sources": [
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ],
+   "degree": 1,
+   "docs": 4
+  },
+  {
+   "id": "cookie-13s",
+   "label": "1.3-second session claim (disputed)",
+   "type": "count",
+   "detail": "DIVD's summary said the agent took over an admin session within 1.3 seconds. The forensic report says the session cookie was captured 1.3 seconds after the admin logged in and was reused seven minutes later.",
+   "sources": [
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ],
+   "degree": 1,
+   "docs": 3
+  },
+  {
+   "id": "ppl-67000",
+   "label": "About 67,000 individuals (Zscaler figure)",
+   "type": "count",
+   "detail": "The FBI cites exfiltration of personal information from approximately 67,000 individuals in the South Korean cases. That figure originates with Zscaler ThreatLabz (Oct 14). CrowdStrike, which the FBI also footnotes, does not state 67,000 and says the number of affected organizations remains unconfirmed. The 67,000 counts people, not organizations, and is not independently verified here.",
+   "sources": [
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    }
+   ],
+   "degree": 4,
+   "docs": 7
+  },
+  {
+   "id": "attempts-2250",
+   "label": "2,250+ attempted tenant sign-ins",
+   "type": "count",
+   "detail": "Microsoft reports attempted sign-ins to more than 2,250 downstream Microsoft 365 tenants in the ConnectWise case. This is not 2,250 confirmed breaches. Microsoft says a successful authentication does not necessarily mean customer data was accessed or exfiltrated.",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 1,
+   "docs": 3
+  },
+  {
+   "id": "docker-7946",
+   "label": "7,946 pulls and 62 backdoored consoles",
+   "type": "count",
+   "detail": "BadByte counted 7,946 pulls of the backdoored Docker image by Nov 3, and 62 internet-facing consoles serving that build between Nov 2 and 4. Docker removed the images on Nov 5.",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "vapor-200",
+   "label": "200+ organizations targeted, 9 confirmed",
+   "type": "count",
+   "detail": "CrowdStrike says the VAPOR PANDA ARTEX controller targeted more than 200 organizations in at least 14 countries and confirmed post-exploitation at nine. A headline of 200 organizations hacked is not what the source confirmed.",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ],
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "evt-jul",
+   "label": "Published as open source, July 2026",
+   "type": "event",
+   "detail": "Microsoft and the FBI both say a GitHub user called Autumn-27 published ARTEX in July 2026. The handle is reported as a GitHub account name, not as an identified private individual.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "date": "2026-07",
+   "degree": 1,
+   "docs": 3
+  },
+  {
+   "id": "evt-aug",
+   "label": "Malicious use by August 2026",
+   "type": "event",
+   "detail": "The FBI says a variety of actors have used ARTEX since at least August 2026.",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "date": "2026-08",
+   "degree": 2,
+   "docs": 3
+  },
+  {
+   "id": "evt-divd",
+   "label": "DIVD breach, Sept 21-22, 2026",
+   "type": "event",
+   "detail": "DIVD says it was breached through Zammad at 19:27:58 UTC on Sept 21 and contained the incident at 23:24 UTC on Sept 22. After obtaining root, it says the attacker used AI agents. The forensic report by Merlon, with NVISO's contribution, says the attacker was likely using ARTEX and titles the section Possible Use of the ARTEX Framework. Evidence listed includes an account named artex.ops, an API token with artex in its name, script strings and a job-ID pattern. The report says no packet logging was in place and leaves attribution to law enforcement. The ARTEX link is therefore claimed, not confirmed.",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    },
+    {
+     "t": "DIVD, Full disclosure, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/"
+    }
+   ],
+   "date": "2026-09-21",
+   "degree": 8,
+   "docs": 12
+  },
+  {
+   "id": "evt-repo",
+   "label": "Original repository taken down, Oct 8, 2026",
+   "type": "event",
+   "detail": "The FBI, Microsoft and BadByte all say the original repository came down in October, and the FBI and BadByte date that to Oct 8. Check Point's introduction says closed source on Oct 8, while a later section says the project was deleted Sept 8. October 8 is the date used by the FBI, Microsoft and BadByte; the Check Point internal inconsistency is noted as a dispute.",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    },
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ],
+   "date": "2026-10-08",
+   "degree": 2,
+   "docs": 6
+  },
+  {
+   "id": "evt-vapor",
+   "label": "VAPOR PANDA controller activity begins, Oct 17",
+   "type": "event",
+   "detail": "CrowdStrike says a single ARTEX controller began activity on Oct 17 that it links to VAPOR PANDA infrastructure. It published on Oct 29.",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ],
+   "date": "2026-10-17",
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "evt-divd-name",
+   "label": "DIVD publicly names ARTEX, Oct 31",
+   "type": "event",
+   "detail": "DIVD's Oct 31 update publicly named ARTEX. Its later case-page summary is more cautious and says AI agents, while the forensic report says likely / possible use.",
+   "sources": [
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ],
+   "date": "2026-10-31",
+   "degree": 1,
+   "docs": 4
+  },
+  {
+   "id": "evt-docker",
+   "label": "Backdoored Docker image disclosed, Nov 4-5",
+   "type": "event",
+   "detail": "A researcher disclosed a backdoored ARTEX Docker image on Nov 4-5. Docker removed the images on Nov 5. Check Point published its operator-console analysis on Nov 5.",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    },
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ],
+   "date": "2026-11-05",
+   "degree": 1,
+   "docs": 3
+  },
+  {
+   "id": "evt-fbi",
+   "label": "FBI issues FLASH-20261113-001, Nov 13",
+   "type": "event",
+   "detail": "The FBI issued FLASH-20261113-001, a threat overview of the ARTEX autonomous penetration-testing framework.",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "date": "2026-11-13",
+   "degree": 1,
+   "docs": 2
+  },
+  {
+   "id": "evt-wave",
+   "label": "Reporting wave, Nov 24-27",
+   "type": "event",
+   "detail": "Swiss NCSC published Nov 24, Microsoft Nov 25, the DIVD and Merlon forensic report Nov 25, and Dutch NCSC Nov 27.",
+   "sources": [
+    {
+     "t": "Swiss NCSC (BACS), Nov 24, 2026",
+     "u": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    },
+    {
+     "t": "DIVD, Full disclosure, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/"
+    },
+    {
+     "t": "Dutch NCSC, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    }
+   ],
+   "date": "2026-11-25",
+   "degree": 4,
+   "docs": 9
+  },
+  {
+   "id": "src-cp",
+   "label": "Check Point Research",
+   "type": "source",
+   "detail": "Published Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns on Nov 5, 2026, including operator-console analysis and instance counts.",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ],
+   "degree": 5,
+   "docs": 6
+  },
+  {
+   "id": "src-ms",
+   "label": "Microsoft Threat Intelligence",
+   "type": "source",
+   "detail": "Published What defenders need to know about ARTEX on Nov 25, 2026, and the Storm-0940 / ConnectWise report on Oct 21.",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    }
+   ],
+   "degree": 3,
+   "docs": 5
+  },
+  {
+   "id": "src-fbi",
+   "label": "FBI / IC3 FLASH",
+   "type": "source",
+   "detail": "FLASH-20261113-001, Nov 13, 2026: threat overview of ARTEX. Cites industry reporting for some campaign figures, including the 67,000 figure and the ConnectWise sign-in count.",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "degree": 6,
+   "docs": 7
+  },
+  {
+   "id": "src-divd",
+   "label": "DIVD",
+   "type": "source",
+   "detail": "The Dutch Institute for Vulnerability Disclosure published a case page, updates, a full-disclosure post and, with Merlon, a forensic report on its own Sept 21 breach.",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD, Full disclosure, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ],
+   "degree": 3,
+   "docs": 7
+  },
+  {
+   "id": "src-merlon",
+   "label": "Merlon Security",
+   "type": "source",
+   "detail": "Lead author, with NVISO's contribution, of the Nov 25 forensic report on the DIVD breach.",
+   "sources": [
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    },
+    {
+     "t": "DIVD, Full disclosure, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/"
+    }
+   ],
+   "degree": 3,
+   "docs": 5
+  },
+  {
+   "id": "src-nviso",
+   "label": "NVISO",
+   "type": "source",
+   "detail": "DIVD's public statement says Merlon Security and NVISO Security reconstructed the attack together with DIVD.",
+   "sources": [
+    {
+     "t": "DIVD, Full disclosure, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ],
+   "degree": 1,
+   "docs": 3
+  },
+  {
+   "id": "src-ncsc",
+   "label": "Dutch NCSC",
+   "type": "source",
+   "detail": "Published a news item and CTI report on Nov 27, 2026, including lab tests of ARTEX v0.3.15 against DVWA and a two-month-old GitLab CE, and a finding that OPSEC instructions can strip ARTEX from the user agent.",
+   "sources": [
+    {
+     "t": "Dutch NCSC, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    },
+    {
+     "t": "Dutch NCSC CTI report, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/api/media/sites/default/files/%5BTLP-CLEAR%5D%20NCSC%20CTI-rapport%20-%20AI-gestuurde%20frameworks%20voor%20offensieve%20doeleinden.pdf"
+    }
+   ],
+   "degree": 4,
+   "docs": 6
+  },
+  {
+   "id": "src-swiss",
+   "label": "Swiss NCSC (BACS)",
+   "type": "source",
+   "detail": "Nov 24, 2026 notice on first confirmed cases of cyberattacks involving AI agents in Switzerland. It names ARTEX and CyberStrikeAI only as examples of internet-reachable agent tools that almost doubled since October 2026. It does not say which tool was used in the Swiss cases.",
+   "sources": [
+    {
+     "t": "Swiss NCSC (BACS), Nov 24, 2026",
+     "u": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+    }
+   ],
+   "degree": 2,
+   "docs": 3
+  },
+  {
+   "id": "src-cs",
+   "label": "CrowdStrike",
+   "type": "source",
+   "detail": "Oct 7 report on an unattributed ARTEX campaign against South Korean finance, and an Oct 29 report on VAPOR PANDA using ARTEX.",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    },
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ],
+   "degree": 4,
+   "docs": 6
+  },
+  {
+   "id": "src-zs",
+   "label": "Zscaler ThreatLabz",
+   "type": "source",
+   "detail": "Oct 14, 2026 report on a threat actor abusing an agentic AI pentesting framework against South Korean financial institutions. Origin of the approximately 67,000 individuals figure later repeated by the FBI.",
+   "sources": [
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    }
+   ],
+   "degree": 3,
+   "docs": 4
+  },
+  {
+   "id": "src-bb",
+   "label": "BadByte",
+   "type": "source",
+   "detail": "Nov 4, 2026 analysis (updated Nov 5) of a trojanized ARTEX Docker image, including pull and console counts, and a Nov 4 count of 1,645 hosts serving the ARTEX console.",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ],
+   "degree": 2,
+   "docs": 3
+  },
+  {
+   "id": "src-rl",
+   "label": "ReversingLabs",
+   "type": "source",
+   "detail": "Published detection strategies for ARTEX and related forks, including a favicon-hash count of 969 live consoles.",
+   "sources": [
+    {
+     "t": "ReversingLabs, detection strategies for ARTEX and forks",
+     "u": "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks"
+    }
+   ],
+   "degree": 2,
+   "docs": 3
+  },
+  {
+   "id": "src-cen",
+   "label": "Censys",
+   "type": "source",
+   "detail": "Nov 5, 2026 ARTEX: Agentic Asbestos post, including a Nov 4 host count of 1,465 (about 815 after collapsing two large identical-hosting blocks).",
+   "sources": [
+    {
+     "t": "Censys, ARTEX: Agentic Asbestos, Nov 5, 2026",
+     "u": "https://censys.com/blog/artex-agentic-asbestos/"
+    }
+   ],
+   "degree": 2,
+   "docs": 3
+  }
+ ],
+ "edges": [
+  {
+   "s": "artex",
+   "t": "llm-orch",
+   "label": "architecture described as",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "old-tools",
+   "label": "does not add new techniques; runs",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "Dutch NCSC, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "speed-minutes",
+   "label": "can achieve, depending on defenses",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "user-agents",
+   "label": "ships default strings",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "deepseek",
+   "label": "FBI, citing Check Point and Zscaler, says these models dominate attacker-controlled instances",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    },
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "behavioral",
+   "label": "durable detection signal",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "ReversingLabs, detection strategies for ARTEX and forks",
+     "u": "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "scopeweaver",
+   "label": "public community fork of",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "ScopeWeaver repository (community fork)",
+     "u": "https://github.com/cskwork/scopeweaver"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "artex-pro",
+   "label": "commercial version offered after a claim of ownership",
+   "confidence": "claimed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "threatbook",
+   "t": "artex",
+   "label": "claimed ownership of",
+   "confidence": "claimed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "threatbook",
+   "t": "artex-pro",
+   "label": "Microsoft says it began offering",
+   "confidence": "claimed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "docker-backdoor",
+   "label": "copycat image circulated after the original repo vanished",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ]
+  },
+  {
+   "s": "docker-backdoor",
+   "t": "dockerhub",
+   "label": "distributed on",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ]
+  },
+  {
+   "s": "docker-backdoor",
+   "t": "docker-7946",
+   "label": "pull and console counts from",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ]
+  },
+  {
+   "s": "docker-backdoor",
+   "t": "evt-docker",
+   "label": "disclosed and removed",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    },
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ]
+  },
+  {
+   "s": "storm-0940",
+   "t": "artex",
+   "label": "Microsoft reports integrating ARTEX into tooling",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "storm-3358",
+   "t": "artex",
+   "label": "Microsoft reports integrating ARTEX into tooling",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "onyx-sleet",
+   "t": "artex",
+   "label": "Microsoft reports integrating ARTEX into tooling",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "pearl-sleet",
+   "t": "artex",
+   "label": "Microsoft reports integrating ARTEX into tooling",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "crystal-typhoon",
+   "t": "artex",
+   "label": "Microsoft reports integrating ARTEX into tooling",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "salt-typhoon",
+   "t": "artex",
+   "label": "Microsoft reports integrating ARTEX into tooling",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "storm-0940",
+   "t": "under-3h",
+   "label": "multiple ARTEX-driven intrusions",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "storm-0940",
+   "t": "burst-signins",
+   "label": "one campaign produced",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "storm-0940",
+   "t": "keyvault-5min",
+   "label": "Microsoft describes this case in the same reporting",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "storm-0940",
+   "t": "cw-campaign",
+   "label": "Microsoft attributes this supply-chain case to",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "keyvault-5min",
+   "t": "keyvault",
+   "label": "reached",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "vapor-panda",
+   "t": "artex",
+   "label": "CrowdStrike reports use of",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ]
+  },
+  {
+   "s": "vapor-panda",
+   "t": "vapor-campaign",
+   "label": "CrowdStrike links the controller to",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ]
+  },
+  {
+   "s": "vapor-panda",
+   "t": "evt-vapor",
+   "label": "activity CrowdStrike dates to",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ]
+  },
+  {
+   "s": "vapor-campaign",
+   "t": "vapor-200",
+   "label": "CrowdStrike's targeting and confirmation figures",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ]
+  },
+  {
+   "s": "sk-unattributed",
+   "t": "artex",
+   "label": "CrowdStrike reports use of",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    }
+   ]
+  },
+  {
+   "s": "sk-unattributed",
+   "t": "sk-campaign",
+   "label": "CrowdStrike describes this actor in",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    }
+   ]
+  },
+  {
+   "s": "sk-campaign",
+   "t": "finance",
+   "label": "targeted, according to CrowdStrike and Zscaler",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    },
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    }
+   ]
+  },
+  {
+   "s": "sk-campaign",
+   "t": "ppl-67000",
+   "label": "FBI repeats a Zscaler figure for",
+   "confidence": "claimed",
+   "sources": [
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "ppl-67000",
+   "t": "src-zs",
+   "label": "originates with",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    }
+   ]
+  },
+  {
+   "s": "ppl-67000",
+   "t": "src-fbi",
+   "label": "repeats the Zscaler figure",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "ppl-67000",
+   "t": "src-cs",
+   "label": "CrowdStrike does not state 67,000 and leaves org counts unconfirmed",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "cw-campaign",
+   "t": "connectwise",
+   "label": "Microsoft describes a supply-chain attack involving",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "cw-campaign",
+   "t": "m365",
+   "label": "attempted sign-ins to downstream tenants",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "cw-campaign",
+   "t": "attempts-2250",
+   "label": "Microsoft's attempted-sign-in count, not confirmed breaches",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "crypto-campaign",
+   "t": "artex",
+   "label": "Check Point describes agents running this campaign in",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ]
+  },
+  {
+   "s": "crypto-campaign",
+   "t": "src-cp",
+   "label": "reported by",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ]
+  },
+  {
+   "s": "evt-divd",
+   "t": "zammad",
+   "label": "breach began through, according to DIVD",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ]
+  },
+  {
+   "s": "evt-divd",
+   "t": "cve-489",
+   "label": "DIVD says this zero-day was used",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ]
+  },
+  {
+   "s": "evt-divd",
+   "t": "cve-490",
+   "label": "DIVD says this zero-day was used",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ]
+  },
+  {
+   "s": "cve-489",
+   "t": "zammad",
+   "label": "vulnerability in",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    }
+   ]
+  },
+  {
+   "s": "cve-490",
+   "t": "zammad",
+   "label": "vulnerability in",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    }
+   ]
+  },
+  {
+   "s": "evt-divd",
+   "t": "artex",
+   "label": "forensic report says likely / possible use; not a confirmed attribution",
+   "confidence": "claimed",
+   "sources": [
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    }
+   ]
+  },
+  {
+   "s": "evt-divd",
+   "t": "divd-counts",
+   "label": "earlier public figures disagree with the final report",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ]
+  },
+  {
+   "s": "evt-divd",
+   "t": "cookie-13s",
+   "label": "summary wording disagrees with the forensic timeline",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ]
+  },
+  {
+   "s": "evt-divd",
+   "t": "src-divd",
+   "label": "DIVD's own case",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD, Full disclosure, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/"
+    }
+   ]
+  },
+  {
+   "s": "evt-divd",
+   "t": "src-merlon",
+   "label": "forensic report",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    },
+    {
+     "t": "DIVD, Full disclosure, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/"
+    }
+   ]
+  },
+  {
+   "s": "src-merlon",
+   "t": "src-nviso",
+   "label": "DIVD says they reconstructed the attack together",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD, Full disclosure, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ]
+  },
+  {
+   "s": "evt-divd-name",
+   "t": "artex",
+   "label": "Oct 31 update named ARTEX; later pages are more cautious",
+   "confidence": "claimed",
+   "sources": [
+    {
+     "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",
+     "u": "https://www.divd.nl/hacked/"
+    },
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ]
+  },
+  {
+   "s": "evt-jul",
+   "t": "artex",
+   "label": "Microsoft and the FBI date publication to",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "evt-aug",
+   "t": "artex",
+   "label": "FBI dates malicious use to at least",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "evt-aug",
+   "t": "fbi-sectors",
+   "label": "FBI lists sectors of use from this period",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "finance",
+   "t": "fbi-sectors",
+   "label": "finance is also on the FBI's sector list",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "evt-repo",
+   "t": "artex",
+   "label": "original repository taken down",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ]
+  },
+  {
+   "s": "evt-repo",
+   "t": "src-cp",
+   "label": "Check Point's own sections disagree (Oct 8 vs Sept 8)",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "user-agents",
+   "t": "src-ncsc",
+   "label": "lab test: OPSEC instructions stripped ARTEX from the user agent",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Dutch NCSC, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    }
+   ]
+  },
+  {
+   "s": "old-tools",
+   "t": "src-ncsc",
+   "label": "lab tests on DVWA and GitLab CE support the old techniques, new speed point",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Dutch NCSC, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    },
+    {
+     "t": "Dutch NCSC CTI report, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/api/media/sites/default/files/%5BTLP-CLEAR%5D%20NCSC%20CTI-rapport%20-%20AI-gestuurde%20frameworks%20voor%20offensieve%20doeleinden.pdf"
+    }
+   ]
+  },
+  {
+   "s": "exposed-count",
+   "t": "artex",
+   "label": "public console counts, methods and dates differ",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    },
+    {
+     "t": "Censys, ARTEX: Agentic Asbestos, Nov 5, 2026",
+     "u": "https://censys.com/blog/artex-agentic-asbestos/"
+    },
+    {
+     "t": "ReversingLabs, detection strategies for ARTEX and forks",
+     "u": "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks"
+    }
+   ]
+  },
+  {
+   "s": "exposed-count",
+   "t": "src-cp",
+   "label": "more than 1,800 in key points; 1,608 live and 2,557 total in the body",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ]
+  },
+  {
+   "s": "exposed-count",
+   "t": "src-fbi",
+   "label": "over 1,600",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "exposed-count",
+   "t": "src-bb",
+   "label": "1,645 hosts on Nov 4",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ]
+  },
+  {
+   "s": "exposed-count",
+   "t": "src-cen",
+   "label": "1,465 hosts on Nov 4; about 815 after collapsing identical hosting",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "Censys, ARTEX: Agentic Asbestos, Nov 5, 2026",
+     "u": "https://censys.com/blog/artex-agentic-asbestos/"
+    }
+   ]
+  },
+  {
+   "s": "exposed-count",
+   "t": "src-rl",
+   "label": "969 live, by favicon hash",
+   "confidence": "disputed",
+   "sources": [
+    {
+     "t": "ReversingLabs, detection strategies for ARTEX and forks",
+     "u": "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks"
+    }
+   ]
+  },
+  {
+   "s": "src-swiss",
+   "t": "artex",
+   "label": "named as an example of internet-reachable agent tools; the notice does not say which tool was used in the Swiss cases",
+   "confidence": "claimed",
+   "sources": [
+    {
+     "t": "Swiss NCSC (BACS), Nov 24, 2026",
+     "u": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+    }
+   ]
+  },
+  {
+   "s": "src-swiss",
+   "t": "evt-wave",
+   "label": "published during",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Swiss NCSC (BACS), Nov 24, 2026",
+     "u": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+    }
+   ]
+  },
+  {
+   "s": "src-ms",
+   "t": "evt-wave",
+   "label": "published during",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "src-divd",
+   "t": "evt-wave",
+   "label": "forensic report published during",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    },
+    {
+     "t": "DIVD, Full disclosure, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/"
+    }
+   ]
+  },
+  {
+   "s": "src-ncsc",
+   "t": "evt-wave",
+   "label": "published during",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Dutch NCSC, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    }
+   ]
+  },
+  {
+   "s": "src-fbi",
+   "t": "evt-fbi",
+   "label": "issued",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "src-cp",
+   "t": "crypto-campaign",
+   "label": "documented",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ]
+  },
+  {
+   "s": "src-cs",
+   "t": "sk-campaign",
+   "label": "documented, without naming a group",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    }
+   ]
+  },
+  {
+   "s": "src-cs",
+   "t": "vapor-campaign",
+   "label": "documented",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ]
+  },
+  {
+   "s": "src-zs",
+   "t": "sk-campaign",
+   "label": "documented",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    }
+   ]
+  },
+  {
+   "s": "src-ms",
+   "t": "cw-campaign",
+   "label": "documented",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "src-fbi",
+   "t": "cw-campaign",
+   "label": "cites Microsoft's attempted-sign-in figure",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    }
+   ]
+  },
+  {
+   "s": "src-fbi",
+   "t": "sk-campaign",
+   "label": "cites industry reporting, including the 67,000 figure",
+   "confidence": "claimed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    }
+   ]
+  },
+  {
+   "s": "src-cp",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Check Point Research, Nov 5, 2026",
+     "u": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+    }
+   ]
+  },
+  {
+   "s": "src-ms",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "s": "src-fbi",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "src-divd",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD CSIRT case DIVD-2026-00014",
+     "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    }
+   ]
+  },
+  {
+   "s": "src-ncsc",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Dutch NCSC, Nov 27, 2026",
+     "u": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+    }
+   ]
+  },
+  {
+   "s": "src-cs",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    }
+   ]
+  },
+  {
+   "s": "src-zs",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    }
+   ]
+  },
+  {
+   "s": "src-bb",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "BadByte, ARTEX backdoored Docker image, Nov 4-5, 2026",
+     "u": "https://badbyte.io/artex-backdoor-docker-image/"
+    }
+   ]
+  },
+  {
+   "s": "src-rl",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "ReversingLabs, detection strategies for ARTEX and forks",
+     "u": "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks"
+    }
+   ]
+  },
+  {
+   "s": "src-cen",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Censys, ARTEX: Agentic Asbestos, Nov 5, 2026",
+     "u": "https://censys.com/blog/artex-agentic-asbestos/"
+    }
+   ]
+  },
+  {
+   "s": "src-merlon",
+   "t": "artex",
+   "label": "published a report or advisory that names",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "DIVD and Merlon forensic report, Nov 25, 2026",
+     "u": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "sk-campaign",
+   "label": "CrowdStrike and Zscaler describe ARTEX use in",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, South Korean finance, Oct 7, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+    },
+    {
+     "t": "Zscaler ThreatLabz, Oct 14, 2026",
+     "u": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "cw-campaign",
+   "label": "Microsoft describes ARTEX use in",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    },
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "FBI FLASH-20261113-001, Nov 13, 2026",
+     "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ]
+  },
+  {
+   "s": "artex",
+   "t": "vapor-campaign",
+   "label": "CrowdStrike describes ARTEX use in",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "CrowdStrike, VAPOR PANDA, Oct 29, 2026",
+     "u": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+    }
+   ]
+  },
+  {
+   "s": "under-3h",
+   "t": "cw-campaign",
+   "label": "under-three-hour figure is from multiple Storm-0940 intrusions, including this reporting",
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "t": "Microsoft, Nov 25, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+     "t": "Microsoft, Storm-0940 / ConnectWise, Oct 21, 2026",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+    }
+   ]
+  }
+ ],
+ "confidence": {
+  "confirmed": "The cited source states this as its own finding or description.",
+  "claimed": "The cited source reports a claim, a likely or possible finding, or repeats another source.",
+  "disputed": "Cited sources disagree, or a later official figure replaced an earlier one."
+ }
+}
