@@ -9,7 +9,7 @@
   var DELAY_MS = 2500;
   var AVATAR = "assets/p7rim3-avatar.jpg";
   var PROFILE = "https://x.com/P7RIM3";
-  var FOLLOW = "https://x.com/intent/follow?screen_name=P7RIM3";
+  var FOLLOW = "https://x.com/P7RIM3";
 
   var css = [
     ".kp-follow{position:fixed;z-index:4000;right:16px;bottom:16px;bottom:max(16px,calc(12px + env(safe-area-inset-bottom,0px)));",
