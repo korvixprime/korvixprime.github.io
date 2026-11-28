@@ -288,6 +288,48 @@ main > section { padding: var(--section-pad) 0; position: relative; }
   background: rgba(255, 255, 255, 0.03); border: 1px solid var(--line);
 }
 
+
+/* ---------- Interactive research / data visuals ---------- */
+.visuals-section {
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(10, 17, 32, 0.55), transparent 80%);
+}
+.visuals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  gap: 1.5rem;
+}
+.visuals-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 2.25rem 2.25rem 2.5rem;
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--void-2), var(--void-1));
+  border: 1px solid var(--line);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+  --accent: var(--signal-orange);
+}
+.visuals-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), transparent 70%);
+}
+.visuals-card:hover { border-color: var(--line-strong); transform: translateY(-2px); }
+.visuals-card .desk-pill { margin: 0; }
+.visuals-card h3 {
+  margin: 0.75rem 0 0.75rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+.visuals-card > p { margin: 0 0 1.5rem; color: var(--text-muted); max-width: 38rem; }
+.visuals-card .btn { margin-top: auto; }
+
 /* ---------- Latest (markup owned by sync-latest.py, keep class names) ---------- */
 .latest-section { background: linear-gradient(180deg, transparent, rgba(10, 17, 32, 0.55) 20%, rgba(10, 17, 32, 0.55) 80%, transparent); }
 .latest-list {
@@ -462,8 +504,7 @@ h2.honorary-heading::before { content: ""; width: 18px; height: 1px; background:
 
 @media (max-width: 760px) {
   .site-header .wrap { flex-wrap: wrap; gap: 0.25rem 1rem; padding: 0.7rem 0 0.5rem; min-height: 0; }
-  .nav { width: calc(100% + 1.5rem); margin-left: -0.75rem; overflow-x: auto; position: static; scrollbar-width: none; flex-wrap: nowrap; }
-  .nav::-webkit-scrollbar { display: none; }
+  .nav { width: calc(100% + 1.5rem); margin-left: -0.75rem; overflow-x: visible; position: static; flex-wrap: wrap; }
   .nav a, .nav .nav-current { white-space: nowrap; font-size: 0.86rem; padding: 0.4rem 0.7rem; }
   .site-header .wrap { position: relative; }
   .nav a.nav-cta { position: absolute; right: 0; top: 0.75rem; margin: 0; padding: 0.45rem 0.9rem; }
@@ -482,6 +523,7 @@ h2.honorary-heading::before { content: ""; width: 18px; height: 1px; background:
   .horizon { bottom: -1230px; }
   .section-head-row { flex-direction: column; align-items: flex-start; }
   .cover-card { padding: 1.6rem 1.4rem 1.8rem; }
+  .visuals-card { padding: 1.6rem 1.4rem 1.8rem; }
   .latest-item { grid-template-columns: 1fr auto; grid-template-areas: "pill time" "body body"; gap: 0.6rem 0.75rem; padding: 1rem; }
   .latest-item .desk-pill { grid-area: pill; justify-self: start; min-width: 0; }
   .latest-item .latest-meta { grid-area: time; }
