@@ -1,0 +1,844 @@
+{
+ "fetched": "2026-11-29T15:50:02Z",
+ "source": {
+  "name": "USAspending.gov API",
+  "site": "https://www.usaspending.gov/",
+  "endpoints": [
+   "https://api.usaspending.gov/api/v2/search/spending_by_category/recipient/",
+   "https://api.usaspending.gov/api/v2/search/spending_over_time/",
+   "https://api.usaspending.gov/api/v2/search/spending_by_category/country/"
+  ],
+  "filters": {
+   "agencies": [
+    {
+     "type": "awarding",
+     "tier": "toptier",
+     "name": "Agency for International Development"
+    }
+   ],
+   "time_period": [
+    {
+     "start_date": "2019-10-01",
+     "end_date": "2024-09-30"
+    }
+   ]
+  },
+  "spending_level": "transactions",
+  "measure": "Net obligated amount on prime award transactions awarded by USAID (Agency for International Development), action dates Oct 1, 2019 to Sep 30, 2024 (FY2020 to FY2024). Deobligations count as negative amounts.",
+  "search_url": "https://www.usaspending.gov/search"
+ },
+ "not_sized_types": [
+  "usaid_unit",
+  "program",
+  "media"
+ ],
+ "nodes": {
+  "ngo:atlantic-council-dfrlab": {
+   "kind": "recipient",
+   "amount": 65017.0,
+   "by_fy": {
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 65017.0
+   },
+   "search": "Atlantic Council",
+   "recipients": [
+    {
+     "name": "ATLANTIC COUNCIL OF THE UNITED STATES, INC. (THE)",
+     "uei": "LQTJNBUD91Q3",
+     "url": "https://www.usaspending.gov/recipient/e325c0f9-c8d7-76f1-89fe-ad70ac606801-C/latest",
+     "amount": 65017.0
+    }
+   ]
+  },
+  "ngo:bbc-bbc-media-action": {
+   "kind": "recipient",
+   "amount": 6907325.0,
+   "by_fy": {
+    "2020": -15636.0,
+    "2021": 2022961.0,
+    "2022": 900000.0,
+    "2023": 1900000.0,
+    "2024": 2100000.0
+   },
+   "search": "BBC Media Action",
+   "recipients": [
+    {
+     "name": "BBC MEDIA ACTION",
+     "uei": "R4MCLXNCK5F4",
+     "url": "https://www.usaspending.gov/recipient/0e64816b-7be2-b7f1-85c0-6d3cecff0f1a-C/latest",
+     "amount": 6907325.0
+    }
+   ]
+  },
+  "ngo:cepps": {
+   "kind": "recipient",
+   "amount": 662290635.0,
+   "by_fy": {
+    "2020": 144993544.0,
+    "2021": 96810887.0,
+    "2022": 103230798.0,
+    "2023": 163338642.0,
+    "2024": 153916764.0
+   },
+   "search": "Consortium for Elections",
+   "recipients": [
+    {
+     "name": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+     "uei": "E3U6WMW4XSK7",
+     "url": "https://www.usaspending.gov/recipient/0da6ae9a-a0db-d507-0599-80b68f0dc8a0-C/latest",
+     "amount": 662290635.0
+    }
+   ]
+  },
+  "ngo:chemonics": {
+   "kind": "recipient",
+   "amount": 8499697334.35,
+   "by_fy": {
+    "2020": 2249606149.27,
+    "2021": 1662158944.68,
+    "2022": 1568252957.55,
+    "2023": 1430107891.51,
+    "2024": 1589571391.34
+   },
+   "search": "Chemonics",
+   "recipients": [
+    {
+     "name": "CHEMONICS INTERNATIONAL, INC.",
+     "uei": "DSUSFJFR9A33",
+     "url": "https://www.usaspending.gov/recipient/71710641-1c0a-d4c7-a593-1c039ee88fa2-C/latest",
+     "amount": 8499697334.35
+    }
+   ]
+  },
+  "ngo:fhi-360": {
+   "kind": "recipient",
+   "amount": 2567443041.32,
+   "by_fy": {
+    "2020": 503362000.67,
+    "2021": 519635633.13,
+    "2022": 600141413.58,
+    "2023": 435572061.61,
+    "2024": 508731932.33
+   },
+   "search": "Family Health International",
+   "recipients": [
+    {
+     "name": "FAMILY HEALTH INTERNATIONAL",
+     "uei": "VRAASTY11EA3",
+     "url": "https://www.usaspending.gov/recipient/ce3945f4-76a8-ff4b-68a5-6562e575fc0c-C/latest",
+     "amount": 2567443041.32
+    }
+   ]
+  },
+  "ngo:freedom-house": {
+   "kind": "recipient",
+   "amount": 203933265.0,
+   "by_fy": {
+    "2020": 53584203.0,
+    "2021": 54122468.0,
+    "2022": 36859348.0,
+    "2023": 30129298.0,
+    "2024": 29237948.0
+   },
+   "search": "Freedom House",
+   "recipients": [
+    {
+     "name": "FREEDOM HOUSE, INC.",
+     "uei": "LAMCXMJQUMG3",
+     "url": "https://www.usaspending.gov/recipient/824260e8-8ada-fc2b-7a7c-cb10bc101106-C/latest",
+     "amount": 203933265.0
+    }
+   ]
+  },
+  "ngo:icfj": {
+   "kind": "recipient",
+   "amount": 4766461.0,
+   "by_fy": {
+    "2020": 1100000.0,
+    "2021": 1718336.0,
+    "2022": 6000.0,
+    "2023": 1942125.0,
+    "2024": 0
+   },
+   "search": "International Center for Journalists",
+   "recipients": [
+    {
+     "name": "INTERNATIONAL CENTER FOR JOURNALISTS INC",
+     "uei": "TAJFSQ1SGGX6",
+     "url": "https://www.usaspending.gov/recipient/45c4bb06-575f-bc36-213c-084ed9fbdba2-C/latest",
+     "amount": 4766461.0
+    }
+   ]
+  },
+  "ngo:ifes": {
+   "kind": "recipient",
+   "amount": 11421741.0,
+   "by_fy": {
+    "2020": 4856778.0,
+    "2021": 1178000.0,
+    "2022": 1286787.0,
+    "2023": 4256267.0,
+    "2024": -156091.0
+   },
+   "search": "International Foundation for Electoral",
+   "recipients": [
+    {
+     "name": "INTERNATIONAL FOUNDATION FOR ELECTORAL SYSTEMS",
+     "uei": "WKADQBU65FC6",
+     "url": "https://www.usaspending.gov/recipient/3be4b6f0-38d0-e843-3af3-e605ad8541ad-C/latest",
+     "amount": 11421741.0
+    }
+   ]
+  },
+  "ngo:international-republican-institute-iri": {
+   "kind": "recipient",
+   "amount": 27179594.0,
+   "by_fy": {
+    "2020": 8114123.0,
+    "2021": 5192403.0,
+    "2022": 6143418.0,
+    "2023": 3875000.0,
+    "2024": 3854650.0
+   },
+   "search": "International Republican Institute",
+   "recipients": [
+    {
+     "name": "INTERNATIONAL REPUBLICAN INSTITUTE",
+     "uei": "V2DWM1KMJNK5",
+     "url": "https://www.usaspending.gov/recipient/b253b031-db8f-fd3d-115c-a65762886d54-C/latest",
+     "amount": 27179594.0
+    }
+   ]
+  },
+  "ngo:internews": {
+   "kind": "recipient",
+   "amount": 143565228.0,
+   "by_fy": {
+    "2020": 25912978.0,
+    "2021": 21744024.0,
+    "2022": 27765825.0,
+    "2023": 30698755.0,
+    "2024": 37443646.0
+   },
+   "search": "Internews",
+   "recipients": [
+    {
+     "name": "INTERNEWS NETWORK",
+     "uei": "MHD7RBNTAB45",
+     "url": "https://www.usaspending.gov/recipient/668979ff-9e8a-29fa-4bb5-f6dd13711184-C/latest",
+     "amount": 143565228.0
+    }
+   ]
+  },
+  "ngo:irex": {
+   "kind": "recipient",
+   "amount": 159345863.5,
+   "by_fy": {
+    "2020": 24623232.0,
+    "2021": 12546095.0,
+    "2022": 35139370.9,
+    "2023": 37372977.23,
+    "2024": 49664188.37
+   },
+   "search": "International Research and Exchanges",
+   "recipients": [
+    {
+     "name": "INTERNATIONAL RESEARCH AND EXCHANGES BOARD INC.",
+     "uei": "E7S6S8EQGTH9",
+     "url": "https://www.usaspending.gov/recipient/5f0d5fbd-9095-fdeb-37b0-b0ec79b7a1ee-C/latest",
+     "amount": 159345863.5
+    }
+   ]
+  },
+  "ngo:national-democratic-institute-ndi": {
+   "kind": "recipient",
+   "amount": 60974639.0,
+   "by_fy": {
+    "2020": 10701326.0,
+    "2021": 10358295.0,
+    "2022": 9081529.0,
+    "2023": 16749457.0,
+    "2024": 14084032.0
+   },
+   "search": "National Democratic Institute",
+   "recipients": [
+    {
+     "name": "NATIONAL DEMOCRATIC INSTITUTE FOR INTERNATIONAL AFFAIRS",
+     "uei": "GN36K2UPR245",
+     "url": "https://www.usaspending.gov/recipient/3070d1eb-3010-a02d-9a9f-e07e6be10044-C/latest",
+     "amount": 60974639.0
+    }
+   ]
+  },
+  "ngo:norc": {
+   "kind": "recipient",
+   "amount": 50326303.92,
+   "by_fy": {
+    "2020": 18380077.99,
+    "2021": 10925648.85,
+    "2022": 5456524.0,
+    "2023": 9264775.08,
+    "2024": 6299278.0
+   },
+   "search": "National Opinion Research",
+   "recipients": [
+    {
+     "name": "NATIONAL OPINION RESEARCH CENTER",
+     "uei": "MPYFY5UMSDP4",
+     "url": "https://www.usaspending.gov/recipient/5e7406f6-85c5-7077-5ebb-789745b75e2d-C/latest",
+     "amount": 50326303.92
+    }
+   ]
+  },
+  "university:harvard": {
+   "kind": "recipient",
+   "amount": 9024470.0,
+   "by_fy": {
+    "2020": 5189352.0,
+    "2021": 1382140.0,
+    "2022": 930178.0,
+    "2023": 0.0,
+    "2024": 1522800.0
+   },
+   "search": "Harvard",
+   "recipients": [
+    {
+     "name": "PRESIDENT AND FELLOWS OF HARVARD COLLEGE",
+     "uei": "LN53LCFJFL45",
+     "url": "https://www.usaspending.gov/recipient/3c727a6e-aeb7-b7bb-b622-36f566d604a5-C/latest",
+     "amount": 8942670.0
+    },
+    {
+     "name": "PRESIDENT AND FELLOWS OF HARVARD COLLEGE",
+     "uei": "MJJXCN1DELJ5",
+     "url": "https://www.usaspending.gov/recipient/2b9a6466-a3a1-fd6e-081c-fd8a5aa5b3ab-C/latest",
+     "amount": 81800.0
+    }
+   ]
+  },
+  "university:mit": {
+   "kind": "recipient",
+   "amount": 12081614.0,
+   "by_fy": {
+    "2020": 2787334.0,
+    "2021": 1376000.0,
+    "2022": 3062749.0,
+    "2023": 3902969.0,
+    "2024": 952562.0
+   },
+   "search": "Massachusetts Institute of Technology",
+   "recipients": [
+    {
+     "name": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+     "uei": "E2NYLCDML6V1",
+     "url": "https://www.usaspending.gov/recipient/959819d4-fcbb-189c-44a9-a2fc0644251a-C/latest",
+     "amount": 12081614.0
+    }
+   ]
+  },
+  "university:university-of-chicago": {
+   "kind": "recipient",
+   "amount": 3441984.0,
+   "by_fy": {
+    "2020": 988330.0,
+    "2021": 1007321.0,
+    "2022": 608429.0,
+    "2023": 0.0,
+    "2024": 837904.0
+   },
+   "search": "University of Chicago",
+   "recipients": [
+    {
+     "name": "THE UNIVERSITY OF CHICAGO",
+     "uei": "ZUE9HKT2CLC9",
+     "url": "https://www.usaspending.gov/recipient/d4bd68be-2bd0-4a42-0d20-0ad92720d93c-C/latest",
+     "amount": 3441984.0
+    }
+   ]
+  },
+  "vendor:apple": {
+   "kind": "recipient",
+   "amount": 141200.45,
+   "by_fy": {
+    "2020": 109188.0,
+    "2021": 14241.2,
+    "2022": 23057.45,
+    "2023": -3218.72,
+    "2024": -2067.48
+   },
+   "search": "Apple Inc",
+   "recipients": [
+    {
+     "name": "APPLE INC",
+     "uei": "HJAKCN4NEU95",
+     "url": "https://www.usaspending.gov/recipient/09c94e6e-003f-7a9a-a6a9-2305eb5b6025-C/latest",
+     "amount": 141200.45
+    }
+   ]
+  },
+  "vendor:meta": {
+   "kind": "recipient",
+   "amount": -3801.5,
+   "by_fy": {
+    "2020": 0.0,
+    "2021": 0.0,
+    "2022": -3801.5,
+    "2023": 0,
+    "2024": 0
+   },
+   "search": "Facebook",
+   "recipients": [
+    {
+     "name": "FACEBOOK GLOBAL HOLDINGS I, LLC",
+     "uei": "KY1AMFLK4UE5",
+     "url": "https://www.usaspending.gov/recipient/25e47321-bb32-5309-b330-26b56582adc7-C/latest",
+     "amount": -3801.5
+    }
+   ]
+  },
+  "vendor:microsoft": {
+   "kind": "recipient",
+   "amount": 4558881.68,
+   "by_fy": {
+    "2020": 2144793.0,
+    "2021": 572445.53,
+    "2022": 1136445.0,
+    "2023": -32123.36,
+    "2024": 737321.51
+   },
+   "search": "Microsoft",
+   "recipients": [
+    {
+     "name": "MICROSOFT CORPORATION",
+     "uei": "FMVPEWNJGLM1",
+     "url": "https://www.usaspending.gov/recipient/dd77b7c3-663e-cb91-229f-5766a50e9b7f-C/latest",
+     "amount": 4558881.68
+    }
+   ]
+  },
+  "gov:unicef": {
+   "kind": "recipient",
+   "amount": 2578354097.0,
+   "by_fy": {
+    "2020": 326306997.0,
+    "2021": 338505581.0,
+    "2022": 889725169.0,
+    "2023": 502703211.0,
+    "2024": 521113139.0
+   },
+   "search": "UNICEF",
+   "recipients": [
+    {
+     "name": "UNICEF",
+     "uei": "MRMSDA8LK7H5",
+     "url": "https://www.usaspending.gov/recipient/1874875d-2aac-43b4-7c02-3a4c6a45986a-C/latest",
+     "amount": 2578354097.0
+    }
+   ]
+  },
+  "gov:oecd": {
+   "kind": "recipient",
+   "amount": 2512000.0,
+   "by_fy": {
+    "2020": 500000.0,
+    "2021": 500000.0,
+    "2022": 1012000.0,
+    "2023": 0,
+    "2024": 500000.0
+   },
+   "search": "Organisation for Economic",
+   "recipients": [
+    {
+     "name": "ORGANISATION FOR ECONOMIC COOPERATION AND DEVELOPMENT",
+     "uei": "EEGWTBHFNYA4",
+     "url": "https://www.usaspending.gov/recipient/0243aabb-504b-32d1-8547-29026bb1cf37-C/latest",
+     "amount": 2512000.0
+    }
+   ]
+  },
+  "gov:osce": {
+   "kind": "recipient",
+   "amount": -56386.0,
+   "by_fy": {
+    "2020": 0,
+    "2021": -56386.0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0
+   },
+   "search": "Organization for Security",
+   "recipients": [
+    {
+     "name": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+     "uei": "EHYCCM5NV1A5",
+     "url": "https://www.usaspending.gov/recipient/c92701c5-7505-fea9-86b6-914cecf1ab18-C/latest",
+     "amount": -56386.0
+    }
+   ]
+  },
+  "ngo:access-now": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Access Now"
+  },
+  "ngo:alliance-for-securing-democracy": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Alliance for Securing Democracy / German Marshall Fund"
+  },
+  "ngo:article-19": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Article 19"
+  },
+  "ngo:carnegie-endowment": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Carnegie Endowment"
+  },
+  "ngo:first-draft": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "First Draft"
+  },
+  "ngo:global-disinformation-index-gdi": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Global Disinformation Index"
+  },
+  "ngo:global-network-initiative": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Global Network Initiative"
+  },
+  "ngo:poynter-ifcn": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Poynter"
+  },
+  "vendor:cloudflare": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Cloudflare"
+  },
+  "vendor:google": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Google"
+  },
+  "vendor:linkedin": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "LinkedIn"
+  },
+  "vendor:reddit": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Reddit"
+  },
+  "vendor:snap": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Snap Inc"
+  },
+  "vendor:telegram": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Telegram"
+  },
+  "vendor:tiktok": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "TikTok / ByteDance"
+  },
+  "vendor:twitter-x": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Twitter / X Corp"
+  },
+  "vendor:whatsapp": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "WhatsApp"
+  },
+  "vendor:youtube": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "YouTube"
+  },
+  "vendor:zoom": {
+   "kind": "recipient",
+   "amount": null,
+   "search": "Zoom Video"
+  },
+  "country:argentina": {
+   "kind": "country",
+   "amount": 0.0,
+   "usaspending_name": "ARGENTINA",
+   "code": "ARG",
+   "note": null
+  },
+  "country:bangladesh": {
+   "kind": "country",
+   "amount": 1972802811.75,
+   "usaspending_name": "BANGLADESH",
+   "code": "BGD",
+   "note": null
+  },
+  "country:belarus": {
+   "kind": "country",
+   "amount": 40990063.24,
+   "usaspending_name": "BELARUS",
+   "code": "BLR",
+   "note": null
+  },
+  "country:brazil": {
+   "kind": "country",
+   "amount": 111352573.31,
+   "usaspending_name": "BRAZIL",
+   "code": "BRA",
+   "note": null
+  },
+  "country:bulgaria": {
+   "kind": "country",
+   "amount": 1601220.0,
+   "usaspending_name": "BULGARIA",
+   "code": "BGR",
+   "note": null
+  },
+  "country:burma": {
+   "kind": "country",
+   "amount": 871713343.4,
+   "usaspending_name": "BURMA",
+   "code": "MMR",
+   "note": "Burma and Myanmar are separate names in the files but one country in USAspending (BURMA), so both show the same total."
+  },
+  "country:china": {
+   "kind": "country",
+   "amount": 44774479.13,
+   "usaspending_name": "CHINA",
+   "code": "CHN",
+   "note": null
+  },
+  "country:congo": {
+   "kind": "country",
+   "amount": 3774593727.83,
+   "usaspending_name": "CONGO (KINSHASA)",
+   "code": "COD",
+   "note": "The files’ mentions of Congo refer to the Democratic Republic of the Congo, so we use USAspending’s CONGO (KINSHASA)."
+  },
+  "country:costa-rica": {
+   "kind": "country",
+   "amount": 74933228.73,
+   "usaspending_name": "COSTA RICA",
+   "code": "CRI",
+   "note": null
+  },
+  "country:ecuador": {
+   "kind": "country",
+   "amount": 232424834.23,
+   "usaspending_name": "ECUADOR",
+   "code": "ECU",
+   "note": null
+  },
+  "country:el-salvador": {
+   "kind": "country",
+   "amount": 557957589.47,
+   "usaspending_name": "EL SALVADOR",
+   "code": "SLV",
+   "note": null
+  },
+  "country:ethiopia": {
+   "kind": "country",
+   "amount": 5275680504.64,
+   "usaspending_name": "ETHIOPIA",
+   "code": "ETH",
+   "note": null
+  },
+  "country:france": {
+   "kind": "country",
+   "amount": -6327255.0,
+   "usaspending_name": "FRANCE",
+   "code": "FRA",
+   "note": null
+  },
+  "country:georgia": {
+   "kind": "country",
+   "amount": 346647593.41,
+   "usaspending_name": "GEORGIA",
+   "code": "GEO",
+   "note": null
+  },
+  "country:germany": {
+   "kind": "country",
+   "amount": 30223327.89,
+   "usaspending_name": "GERMANY",
+   "code": "DEU",
+   "note": null
+  },
+  "country:guatemala": {
+   "kind": "country",
+   "amount": 880978433.76,
+   "usaspending_name": "GUATEMALA",
+   "code": "GTM",
+   "note": null
+  },
+  "country:honduras": {
+   "kind": "country",
+   "amount": 630698353.14,
+   "usaspending_name": "HONDURAS",
+   "code": "HND",
+   "note": null
+  },
+  "country:hungary": {
+   "kind": "country",
+   "amount": 6882715.73,
+   "usaspending_name": "HUNGARY",
+   "code": "HUN",
+   "note": null
+  },
+  "country:india": {
+   "kind": "country",
+   "amount": 608823948.02,
+   "usaspending_name": "INDIA",
+   "code": "IND",
+   "note": null
+  },
+  "country:indonesia": {
+   "kind": "country",
+   "amount": 519511738.61,
+   "usaspending_name": "INDONESIA",
+   "code": "IDN",
+   "note": null
+  },
+  "country:jordan": {
+   "kind": "country",
+   "amount": 1220302518.3,
+   "usaspending_name": "JORDAN",
+   "code": "JOR",
+   "note": null
+  },
+  "country:kenya": {
+   "kind": "country",
+   "amount": 4161328142.86,
+   "usaspending_name": "KENYA",
+   "code": "KEN",
+   "note": null
+  },
+  "country:libya": {
+   "kind": "country",
+   "amount": 203539803.35,
+   "usaspending_name": "LIBYA",
+   "code": "LBY",
+   "note": null
+  },
+  "country:macedonia": {
+   "kind": "country",
+   "amount": 60119390.16,
+   "usaspending_name": "MACEDONIA",
+   "code": "MKD",
+   "note": "USAspending lists North Macedonia as MACEDONIA."
+  },
+  "country:mexico": {
+   "kind": "country",
+   "amount": 248175653.75,
+   "usaspending_name": "MEXICO",
+   "code": "MEX",
+   "note": null
+  },
+  "country:moldova": {
+   "kind": "country",
+   "amount": 403311009.1,
+   "usaspending_name": "MOLDOVA",
+   "code": "MDA",
+   "note": null
+  },
+  "country:myanmar": {
+   "kind": "country",
+   "amount": 871713343.4,
+   "usaspending_name": "BURMA",
+   "code": "MMR",
+   "note": "Burma and Myanmar are separate names in the files but one country in USAspending (BURMA), so both show the same total."
+  },
+  "country:nicaragua": {
+   "kind": "country",
+   "amount": 105136499.37,
+   "usaspending_name": "NICARAGUA",
+   "code": "NIC",
+   "note": null
+  },
+  "country:peru": {
+   "kind": "country",
+   "amount": 506192539.22,
+   "usaspending_name": "PERU",
+   "code": "PER",
+   "note": null
+  },
+  "country:philippines": {
+   "kind": "country",
+   "amount": 583882554.13,
+   "usaspending_name": "PHILIPPINES",
+   "code": "PHL",
+   "note": null
+  },
+  "country:poland": {
+   "kind": "country",
+   "amount": 17579697.0,
+   "usaspending_name": "POLAND",
+   "code": "POL",
+   "note": null
+  },
+  "country:russia": {
+   "kind": "country",
+   "amount": 20139903.0,
+   "usaspending_name": "RUSSIA",
+   "code": "RUS",
+   "note": null
+  },
+  "country:serbia": {
+   "kind": "country",
+   "amount": 115411248.0,
+   "usaspending_name": "SERBIA",
+   "code": "SRB",
+   "note": null
+  },
+  "country:slovakia": {
+   "kind": "country",
+   "amount": 737737.0,
+   "usaspending_name": "SLOVAKIA",
+   "code": "SVK",
+   "note": null
+  },
+  "country:sri-lanka": {
+   "kind": "country",
+   "amount": 276989616.91,
+   "usaspending_name": "SRI LANKA",
+   "code": "LKA",
+   "note": null
+  },
+  "country:sudan": {
+   "kind": "country",
+   "amount": 2371141825.84,
+   "usaspending_name": "SUDAN",
+   "code": "SDN",
+   "note": null
+  },
+  "country:ukraine": {
+   "kind": "country",
+   "amount": 32956849206.79,
+   "usaspending_name": "UKRAINE",
+   "code": "UKR",
+   "note": null
+  },
+  "country:venezuela": {
+   "kind": "country",
+   "amount": 890960171.62,
+   "usaspending_name": "VENEZUELA",
+   "code": "VEN",
+   "note": null
+  }
+ }
+}

@@ -15,3 +15,13 @@
 .lnk{background:none;border:0;color:var(--ion-cyan-hi);padding:0;font:inherit;cursor:pointer;text-align:left}
 .muted{color:var(--text-muted)}
 .graph-note{margin-top:1.25rem;color:var(--text-muted);font-size:.9rem}
+.risk-section{margin-top:2.5rem}
+.risk-wrap{overflow-x:auto}
+.risk-table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:1rem}
+.risk-table th,.risk-table td{border-bottom:1px solid var(--line-strong);padding:.5rem .6rem;text-align:left;vertical-align:top}
+.risk-table th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);font-weight:600}
+.risk-table a,.risk-src a{color:var(--ion-cyan-hi)}
+.risk-h{margin:2rem 0 .4rem;font-size:1.1rem}
+.risk-src{padding-left:1.1rem;font-size:.9rem;color:var(--text-muted)}
+.risk-src code{font-family:var(--font-mono);font-size:.8rem}
+.size-note{font-size:.82rem}

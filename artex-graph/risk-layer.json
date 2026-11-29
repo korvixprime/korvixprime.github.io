@@ -1,0 +1,842 @@
+{
+ "built": "2026-11-29T15:48:05Z",
+ "sources": [
+  {
+   "name": "CISA Known Exploited Vulnerabilities catalog",
+   "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+   "version": "2026.11.27",
+   "released": "2026-11-27",
+   "count": 1808,
+   "fetched": "2026-11-29T15:43:12Z"
+  },
+  {
+   "name": "NVD CVE API 2.0",
+   "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+   "fetched": "2026-11-29T15:43:12Z"
+  },
+  {
+   "name": "FIRST EPSS API",
+   "url": "https://api.first.org/data/v1/epss?cve=CVE-2026-102489,CVE-2026-102490",
+   "scoreDate": "2026-11-29",
+   "fetched": "2026-11-29T15:43:26Z"
+  },
+  {
+   "name": "MITRE ATT&CK Enterprise (STIX 2.1)",
+   "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json",
+   "version": "20.1",
+   "modified": "2026-11-05",
+   "fetched": "2026-11-29T15:43:26Z"
+  }
+ ],
+ "reports": {
+  "FBI": {
+   "node": "src-fbi",
+   "label": "FBI FLASH-20261113-001 maps ARTEX activity to",
+   "t": "FBI FLASH-20261113-001, Nov 13, 2026 (ATT&CK table)",
+   "u": "https://www.ic3.gov/CSA/2026/261113.pdf"
+  },
+  "Microsoft": {
+   "node": "src-ms",
+   "label": "Microsoft maps observed ARTEX activity to",
+   "t": "Microsoft, Nov 25, 2026 (ATT&CK mapping table)",
+   "u": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+  },
+  "ReversingLabs": {
+   "node": "src-rl",
+   "label": "ReversingLabs tags ARTEX capability as",
+   "t": "ReversingLabs, detection strategies for ARTEX and forks",
+   "u": "https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks"
+  }
+ },
+ "cves": [
+  {
+   "cve": "CVE-2026-102489",
+   "node": "cve-489",
+   "kev": {
+    "dateAdded": "2026-10-02",
+    "dueDate": "2026-10-05",
+    "name": "Zammad GmbH Zammad Session Fixation Vulnerability",
+    "ransomware": "Unknown",
+    "cwes": [
+     "CWE-384"
+    ],
+    "short": "Zammad GmbH Zammad contains a session fixation vulnerability that can lead to remote code execution as the zammad user. This vulnerability can be chained with CVE-2026-102490."
+   },
+   "nvd": {
+    "published": "2026-09-30",
+    "lastModified": "2026-10-10",
+    "status": "Analyzed",
+    "cvss31": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "source": "nvd@nist.gov"
+    },
+    "cvss40": {
+     "score": 9.4,
+     "severity": "CRITICAL",
+     "source": "csirt@divd.nl"
+    },
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102489"
+   },
+   "epss": {
+    "score": 0.14523,
+    "percentile": 0.97293,
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "cve": "CVE-2026-102490",
+   "node": "cve-490",
+   "kev": {
+    "dateAdded": "2026-10-02",
+    "dueDate": "2026-10-05",
+    "name": "Zammad GmbH Zammad Improper Privilege Management Vulnerability",
+    "ransomware": "Unknown",
+    "cwes": [
+     "CWE-269"
+    ],
+    "short": "Zammad GmbH Zammad contains an improper privilege management vulnerability that can allow the local zammad user to escalate privileges to root. This vulnerability can be chained with CVE-2026-102489."
+   },
+   "nvd": {
+    "published": "2026-09-30",
+    "lastModified": "2026-10-09",
+    "status": "Analyzed",
+    "cvss31": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "source": "nvd@nist.gov"
+    },
+    "cvss40": {
+     "score": 9.4,
+     "severity": "CRITICAL",
+     "source": "csirt@divd.nl"
+    },
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102490"
+   },
+   "epss": {
+    "score": 0.06509,
+    "percentile": 0.94554,
+    "date": "2026-11-29"
+   }
+  }
+ ],
+ "attack": [
+  {
+   "id": "T1003.006",
+   "name": "OS Credential Dumping: DCSync",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1003/006/"
+  },
+  {
+   "id": "T1003.008",
+   "name": "OS Credential Dumping: /etc/passwd and /etc/shadow",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1003/008/"
+  },
+  {
+   "id": "T1005",
+   "name": "Data from Local System",
+   "tactics": [
+    "Collection"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1005/"
+  },
+  {
+   "id": "T1021",
+   "name": "Remote Services",
+   "tactics": [
+    "Lateral Movement"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1021/"
+  },
+  {
+   "id": "T1021.004",
+   "name": "Remote Services: SSH",
+   "tactics": [
+    "Lateral Movement"
+   ],
+   "cited_by": [
+    "ReversingLabs"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1021/004/"
+  },
+  {
+   "id": "T1021.006",
+   "name": "Remote Services: Windows Remote Management",
+   "tactics": [
+    "Lateral Movement"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1021/006/"
+  },
+  {
+   "id": "T1036",
+   "name": "Masquerading",
+   "tactics": [
+    "Stealth"
+   ],
+   "cited_by": [
+    "ReversingLabs"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1036/"
+  },
+  {
+   "id": "T1036.005",
+   "name": "Masquerading: Match Legitimate Resource Name or Location",
+   "tactics": [
+    "Stealth"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1036/005/"
+  },
+  {
+   "id": "T1046",
+   "name": "Network Service Discovery",
+   "tactics": [
+    "Discovery"
+   ],
+   "cited_by": [
+    "ReversingLabs"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1046/"
+  },
+  {
+   "id": "T1059",
+   "name": "Command and Scripting Interpreter",
+   "tactics": [
+    "Execution"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1059/"
+  },
+  {
+   "id": "T1059.001",
+   "name": "Command and Scripting Interpreter: PowerShell",
+   "tactics": [
+    "Execution"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1059/001/"
+  },
+  {
+   "id": "T1069.003",
+   "name": "Permission Groups Discovery: Cloud Groups",
+   "tactics": [
+    "Discovery"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1069/003/"
+  },
+  {
+   "id": "T1071.001",
+   "name": "Application Layer Protocol: Web Protocols",
+   "tactics": [
+    "Command and Control"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1071/001/"
+  },
+  {
+   "id": "T1074.001",
+   "name": "Data Staged: Local Data Staging",
+   "tactics": [
+    "Collection"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1074/001/"
+  },
+  {
+   "id": "T1074.002",
+   "name": "Data Staged: Remote Data Staging",
+   "tactics": [
+    "Collection"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1074/002/"
+  },
+  {
+   "id": "T1078",
+   "name": "Valid Accounts",
+   "tactics": [
+    "Stealth",
+    "Persistence",
+    "Privilege Escalation",
+    "Initial Access"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1078/"
+  },
+  {
+   "id": "T1078.004",
+   "name": "Valid Accounts: Cloud Accounts",
+   "tactics": [
+    "Stealth",
+    "Persistence",
+    "Privilege Escalation",
+    "Initial Access"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1078/004/"
+  },
+  {
+   "id": "T1087.002",
+   "name": "Account Discovery: Domain Account",
+   "tactics": [
+    "Discovery"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1087/002/"
+  },
+  {
+   "id": "T1087.004",
+   "name": "Account Discovery: Cloud Account",
+   "tactics": [
+    "Discovery"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1087/004/"
+  },
+  {
+   "id": "T1090",
+   "name": "Proxy",
+   "tactics": [
+    "Command and Control"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1090/"
+  },
+  {
+   "id": "T1090.003",
+   "name": "Proxy: Multi-hop Proxy",
+   "tactics": [
+    "Command and Control"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1090/003/"
+  },
+  {
+   "id": "T1098.001",
+   "name": "Account Manipulation: Additional Cloud Credentials",
+   "tactics": [
+    "Persistence",
+    "Privilege Escalation"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1098/001/"
+  },
+  {
+   "id": "T1098.003",
+   "name": "Account Manipulation: Additional Cloud Roles",
+   "tactics": [
+    "Persistence",
+    "Privilege Escalation"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1098/003/"
+  },
+  {
+   "id": "T1102.002",
+   "name": "Web Service: Bidirectional Communication",
+   "tactics": [
+    "Command and Control"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1102/002/"
+  },
+  {
+   "id": "T1105",
+   "name": "Ingress Tool Transfer",
+   "tactics": [
+    "Command and Control"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1105/"
+  },
+  {
+   "id": "T1110.001",
+   "name": "Brute Force: Password Guessing",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1110/001/"
+  },
+  {
+   "id": "T1110.003",
+   "name": "Brute Force: Password Spraying",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1110/003/"
+  },
+  {
+   "id": "T1114.002",
+   "name": "Email Collection: Remote Email Collection",
+   "tactics": [
+    "Collection"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1114/002/"
+  },
+  {
+   "id": "T1133",
+   "name": "External Remote Services",
+   "tactics": [
+    "Persistence",
+    "Initial Access"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1133/"
+  },
+  {
+   "id": "T1134.001",
+   "name": "Access Token Manipulation: Token Impersonation/Theft",
+   "tactics": [
+    "Stealth",
+    "Privilege Escalation"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1134/001/"
+  },
+  {
+   "id": "T1190",
+   "name": "Exploit Public-Facing Application",
+   "tactics": [
+    "Initial Access"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1190/"
+  },
+  {
+   "id": "T1195",
+   "name": "Supply Chain Compromise",
+   "tactics": [
+    "Initial Access"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1195/"
+  },
+  {
+   "id": "T1199",
+   "name": "Trusted Relationship",
+   "tactics": [
+    "Initial Access"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1199/"
+  },
+  {
+   "id": "T1213.006",
+   "name": "Data from Information Repositories: Databases",
+   "tactics": [
+    "Collection"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1213/006/"
+  },
+  {
+   "id": "T1505.003",
+   "name": "Server Software Component: Web Shell",
+   "tactics": [
+    "Persistence"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1505/003/"
+  },
+  {
+   "id": "T1518.001",
+   "name": "Software Discovery: Security Software Discovery",
+   "tactics": [
+    "Discovery"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1518/001/"
+  },
+  {
+   "id": "T1526",
+   "name": "Cloud Service Discovery",
+   "tactics": [
+    "Discovery"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1526/"
+  },
+  {
+   "id": "T1530",
+   "name": "Data from Cloud Storage",
+   "tactics": [
+    "Collection"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1530/"
+  },
+  {
+   "id": "T1550.002",
+   "name": "Use Alternate Authentication Material: Pass the Hash",
+   "tactics": [
+    "Lateral Movement"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1550/002/"
+  },
+  {
+   "id": "T1550.003",
+   "name": "Use Alternate Authentication Material: Pass the Ticket",
+   "tactics": [
+    "Lateral Movement"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1550/003/"
+  },
+  {
+   "id": "T1552.001",
+   "name": "Unsecured Credentials: Credentials In Files",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1552/001/"
+  },
+  {
+   "id": "T1552.005",
+   "name": "Unsecured Credentials: Cloud Instance Metadata API",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1552/005/"
+  },
+  {
+   "id": "T1552.006",
+   "name": "Unsecured Credentials: Group Policy Preferences",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1552/006/"
+  },
+  {
+   "id": "T1555",
+   "name": "Credentials from Password Stores",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1555/"
+  },
+  {
+   "id": "T1555.006",
+   "name": "Credentials from Password Stores: Cloud Secrets Management Stores",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1555/006/"
+  },
+  {
+   "id": "T1557.001",
+   "name": "Adversary-in-the-Middle: Name Resolution Poisoning and SMB Relay",
+   "tactics": [
+    "Credential Access",
+    "Collection"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1557/001/"
+  },
+  {
+   "id": "T1558.003",
+   "name": "Steal or Forge Kerberos Tickets: Kerberoasting",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1558/003/"
+  },
+  {
+   "id": "T1572",
+   "name": "Protocol Tunneling",
+   "tactics": [
+    "Command and Control"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1572/"
+  },
+  {
+   "id": "T1574.001",
+   "name": "Hijack Execution Flow: DLL",
+   "tactics": [
+    "Stealth",
+    "Execution"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1574/001/"
+  },
+  {
+   "id": "T1580",
+   "name": "Cloud Infrastructure Discovery",
+   "tactics": [
+    "Discovery"
+   ],
+   "cited_by": [
+    "FBI",
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1580/"
+  },
+  {
+   "id": "T1588.002",
+   "name": "Obtain Capabilities: Tool",
+   "tactics": [
+    "Resource Development"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1588/002/"
+  },
+  {
+   "id": "T1588.007",
+   "name": "Obtain Capabilities: Artificial Intelligence",
+   "tactics": [
+    "Resource Development"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1588/007/"
+  },
+  {
+   "id": "T1590.002",
+   "name": "Gather Victim Network Information: DNS",
+   "tactics": [
+    "Reconnaissance"
+   ],
+   "cited_by": [
+    "ReversingLabs"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1590/002/"
+  },
+  {
+   "id": "T1594",
+   "name": "Search Victim-Owned Websites",
+   "tactics": [
+    "Reconnaissance"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1594/"
+  },
+  {
+   "id": "T1595",
+   "name": "Active Scanning",
+   "tactics": [
+    "Reconnaissance"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1595/"
+  },
+  {
+   "id": "T1595.001",
+   "name": "Active Scanning: Scanning IP Blocks",
+   "tactics": [
+    "Reconnaissance"
+   ],
+   "cited_by": [
+    "Microsoft",
+    "ReversingLabs"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1595/001/"
+  },
+  {
+   "id": "T1595.002",
+   "name": "Active Scanning: Vulnerability Scanning",
+   "tactics": [
+    "Reconnaissance"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1595/002/"
+  },
+  {
+   "id": "T1595.003",
+   "name": "Active Scanning: Wordlist Scanning",
+   "tactics": [
+    "Reconnaissance"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1595/003/"
+  },
+  {
+   "id": "T1606",
+   "name": "Forge Web Credentials",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1606/"
+  },
+  {
+   "id": "T1606.002",
+   "name": "Forge Web Credentials: SAML Tokens",
+   "tactics": [
+    "Credential Access"
+   ],
+   "cited_by": [
+    "FBI"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1606/002/"
+  },
+  {
+   "id": "T1651",
+   "name": "Cloud Administration Command",
+   "tactics": [
+    "Execution"
+   ],
+   "cited_by": [
+    "Microsoft"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1651/"
+  },
+  {
+   "id": "T1656",
+   "name": "Impersonation",
+   "tactics": [
+    "Stealth"
+   ],
+   "cited_by": [
+    "ReversingLabs"
+   ],
+   "url": "https://attack.mitre.org/techniques/T1684/001/",
+   "revoked": true,
+   "replaced_by": "T1684.001",
+   "replaced_name": "Social Engineering: Impersonation"
+  }
+ ],
+ "notes": [
+  "The FBI FLASH table prints T11558.003 beside “Steal or Forge”; we read it as T1558.003 (Kerberoasting), which Microsoft also lists."
+ ]
+}

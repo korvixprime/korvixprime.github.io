@@ -395,11 +395,19 @@
    "id": "cve-489",
    "label": "CVE-2026-102489",
    "type": "cve",
-   "detail": "One of two Zammad zero-days DIVD says were used in the Sept 21, 2026 breach of its ticketing system. DIVD says it was fixed in Zammad 7.2.",
+   "detail": "One of two Zammad zero-days DIVD says were used in the Sept 21, 2026 breach of its ticketing system. DIVD found the flaw and published the CVE: a session hijack that leads to remote code execution as the zammad user. DIVD's CVE record lists Zammad 6.3.0 up to, but not including, 6.5.4 as affected, and NVD's own analysis lists 6.3.0 through 6.5.4. NVD's description adds that the bug is also present in 7.0.0 to 7.1.2 but is not exploitable there because of changes in the underlying framework.",
    "sources": [
     {
      "t": "DIVD CSIRT case DIVD-2026-00014",
      "u": "https://csirt.divd.nl/cases/DIVD-2026-00014/"
+    },
+    {
+     "t": "DIVD CSIRT, CVE-2026-102489",
+     "u": "https://csirt.divd.nl/cves/CVE-2026-102489/"
+    },
+    {
+     "t": "NVD, CVE-2026-102489",
+     "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-102489"
     },
     {
      "t": "DIVD, We got hacked, including Oct 31 and Nov 25 updates",

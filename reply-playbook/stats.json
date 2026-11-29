@@ -1,0 +1,236 @@
+{
+ "range": {
+  "first": "2026-10-19 11:31",
+  "last": "2026-11-23 14:37",
+  "label": "Oct 19 to Nov 23, 2026 (export ends Nov 23, 3:00 PM ET)"
+ },
+ "overall": {
+  "n": 367,
+  "median": 64,
+  "p100": 0.42,
+  "liked": 0.52,
+  "median_likes": 1,
+  "total_views": 222970,
+  "mean": 608,
+  "top10_share": 0.55
+ },
+ "dims": {
+  "size": {
+   "title": "Followers of the account we replied to",
+   "groups": [
+    {
+     "label": "Under 1K",
+     "n": 75,
+     "median": 21,
+     "p100": 0.173,
+     "liked": 0.44,
+     "median_likes": 0
+    },
+    {
+     "label": "1K to 10K",
+     "n": 38,
+     "median": 17.0,
+     "p100": 0.184,
+     "liked": 0.474,
+     "median_likes": 0.0
+    },
+    {
+     "label": "10K to 100K",
+     "n": 40,
+     "median": 50.5,
+     "p100": 0.375,
+     "liked": 0.45,
+     "median_likes": 0.0
+    },
+    {
+     "label": "100K to 1M",
+     "n": 69,
+     "median": 101,
+     "p100": 0.507,
+     "liked": 0.536,
+     "median_likes": 1
+    },
+    {
+     "label": "1M+",
+     "n": 145,
+     "median": 134,
+     "p100": 0.579,
+     "liked": 0.586,
+     "median_likes": 1
+    }
+   ]
+  },
+  "lag": {
+   "title": "Minutes between their post and our reply",
+   "groups": [
+    {
+     "label": "0 to 5 min",
+     "n": 78,
+     "median": 90.5,
+     "p100": 0.487,
+     "liked": 0.628,
+     "median_likes": 1.0
+    },
+    {
+     "label": "5 to 15 min",
+     "n": 86,
+     "median": 75.5,
+     "p100": 0.453,
+     "liked": 0.523,
+     "median_likes": 1.0
+    },
+    {
+     "label": "15 to 60 min",
+     "n": 76,
+     "median": 50.0,
+     "p100": 0.316,
+     "liked": 0.526,
+     "median_likes": 1.0
+    },
+    {
+     "label": "1 to 4 h",
+     "n": 44,
+     "median": 66.5,
+     "p100": 0.455,
+     "liked": 0.591,
+     "median_likes": 1.0
+    },
+    {
+     "label": "4 h+",
+     "n": 83,
+     "median": 54,
+     "p100": 0.398,
+     "liked": 0.373,
+     "median_likes": 0
+    }
+   ]
+  },
+  "length": {
+   "title": "Reply length (characters, without @mentions and links)",
+   "groups": [
+    {
+     "label": "Under 40",
+     "n": 64,
+     "median": 36.0,
+     "p100": 0.266,
+     "liked": 0.406,
+     "median_likes": 0.0
+    },
+    {
+     "label": "40 to 79",
+     "n": 92,
+     "median": 61.0,
+     "p100": 0.457,
+     "liked": 0.5,
+     "median_likes": 0.5
+    },
+    {
+     "label": "80 to 129",
+     "n": 135,
+     "median": 90,
+     "p100": 0.481,
+     "liked": 0.6,
+     "median_likes": 1
+    },
+    {
+     "label": "130 to 199",
+     "n": 46,
+     "median": 57.5,
+     "p100": 0.326,
+     "liked": 0.413,
+     "median_likes": 0.0
+    },
+    {
+     "label": "200+",
+     "n": 30,
+     "median": 95.0,
+     "p100": 0.5,
+     "liked": 0.633,
+     "median_likes": 1.0
+    }
+   ]
+  },
+  "hour": {
+   "title": "Time of day we replied (ET)",
+   "groups": [
+    {
+     "label": "Midnight to 6 AM",
+     "n": 29,
+     "median": 150,
+     "p100": 0.586,
+     "liked": 0.586,
+     "median_likes": 1
+    },
+    {
+     "label": "6 AM to noon",
+     "n": 93,
+     "median": 56,
+     "p100": 0.355,
+     "liked": 0.57,
+     "median_likes": 1
+    },
+    {
+     "label": "Noon to 6 PM",
+     "n": 108,
+     "median": 64.5,
+     "p100": 0.407,
+     "liked": 0.491,
+     "median_likes": 0.0
+    },
+    {
+     "label": "6 PM to midnight",
+     "n": 137,
+     "median": 68,
+     "p100": 0.438,
+     "liked": 0.496,
+     "median_likes": 0
+    }
+   ]
+  }
+ },
+ "cross": {
+  "title": "Target size by reply speed",
+  "rows": [
+   "100K+ followers",
+   "Under 100K"
+  ],
+  "cols": [
+   "Within 15 min",
+   "After 15 min"
+  ],
+  "cells": {
+   "100K+ followers|Within 15 min": {
+    "n": 127,
+    "median": 151,
+    "p100": 0.598,
+    "liked": 0.583,
+    "median_likes": 1
+   },
+   "100K+ followers|After 15 min": {
+    "n": 87,
+    "median": 97,
+    "p100": 0.494,
+    "liked": 0.552,
+    "median_likes": 1
+   },
+   "Under 100K|Within 15 min": {
+    "n": 37,
+    "median": 18,
+    "p100": 0.027,
+    "liked": 0.541,
+    "median_likes": 1
+   },
+   "Under 100K|After 15 min": {
+    "n": 116,
+    "median": 30.5,
+    "p100": 0.293,
+    "liked": 0.422,
+    "median_likes": 0.0
+   }
+  }
+ },
+ "too_small": {
+  "with_media": 12,
+  "with_link": 1
+ }
+}

@@ -55,12 +55,25 @@
           <input id="q" type="search" placeholder="Search entities, e.g. YouTube, Ukraine" autocomplete="off">
           <span id="legend" style="display:contents"></span>
         </div>
+        <div class="graph-tools" role="group" aria-label="Size dots by">
+          <span class="muted">Size dots by</span>
+          <button type="button" class="chip on" data-size="money" aria-pressed="true">USAID award dollars (USAspending.gov)</button>
+          <button type="button" class="chip" data-size="docs" aria-pressed="false">Number of files</button>
+          <span class="muted size-note">Hollow dot = no award total (not a recipient, or none found)</span>
+        </div>
         <div class="graph-wrap">
           <div class="graph-stage"><canvas id="g" role="img" aria-label="Interactive entity graph of the USAID Files documents. Use the search box and the entity list panel for a text alternative."></canvas></div>
           <aside class="graph-panel" id="panel" aria-live="polite"><p class="muted">Select an entity to see where it appears and what it is mentioned alongside.</p></aside>
         </div>
         <p class="graph-note" id="stats"></p>
         <p class="graph-note"><strong>How to read this.</strong> Links show that two names appear near each other in a file. They do not show a relationship, agreement or action by anyone, and the graph cannot say whether anything in the files is accurate or complete. Entities were found automatically (name matching plus text recognition on scanned pages), so errors are possible. Each entity lists its source files so you can read the originals. Individual staff names and email addresses are left out. Last updated Nov 28, 2026. Read 236 of the 248 listed files; the 3 videos and 9 PDFs were not available to the reader.</p>
+        <p class="graph-note"><strong>About the dollar sizes.</strong> Dot area shows net USAID prime award obligations from USAspending.gov for fiscal years 2020 to 2024 (Oct 1, 2019 to Sep 30, 2024). For organizations, it is money awarded to that organization; for countries, money with that country as the primary place of performance. The two measures overlap, so do not add them. Dollar size says nothing about what an organization did, and it is not tied to any specific file. Subawards are not included. Data fetched Nov 29, 2026.</p>
+        <section class="risk-section" aria-labelledby="money-title">
+          <span class="section-label">Money layer</span>
+          <h2 id="money-title">USAID award dollars for entities in the files</h2>
+          <p class="page-note">Federal award records for each organization and country in the graph, from USAspending.gov. A co-mention link in the graph is not a funding relationship, and these totals cover all of each recipient’s USAID prime awards in the period, not only work described in the files.</p>
+          <div class="risk-wrap" id="money"><p class="muted">Loading award data…</p></div>
+        </section>
       </div>
     </section>
   </main>

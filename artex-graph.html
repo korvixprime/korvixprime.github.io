@@ -54,6 +54,7 @@
           <label class="muted" for="q">Find</label>
           <input id="q" type="search" placeholder="Search, e.g. Storm-0940, Zammad, 67,000" autocomplete="off">
           <span id="legend" style="display:contents"></span>
+          <button type="button" id="risk-toggle" class="chip risk-chip on" aria-pressed="true"><i style="background:#FF5C7A"></i><span>Risk layer: on</span></button>
         </div>
         <div class="graph-wrap">
           <div class="graph-stage"><canvas id="g" role="img" aria-label="Interactive entity graph of ARTEX. Use the search box and the entity list panel for a text alternative."></canvas></div>
@@ -63,9 +64,16 @@
           <span class="k-confirmed"><i></i>Confirmed: the source states this as its finding</span>
           <span class="k-claimed"><i></i>Claimed: a claim, a “likely” finding, or a repeated figure</span>
           <span class="k-disputed"><i></i>Disputed: sources disagree, or a later figure replaced an earlier one</span>
+          <span class="k-kev"><b></b>Risk layer: red ring = in CISA’s Known Exploited Vulnerabilities catalog; pink dots = MITRE ATT&amp;CK techniques the FBI, Microsoft or ReversingLabs name</span>
         </p>
         <p class="graph-note" id="stats"></p>
         <p class="graph-note"><strong>How to read this.</strong> A link shows what a cited source reports. It does not confirm attribution, and it is not a finding of ours. Disputed console counts are shown as disputed: Check Point’s key points say more than 1,800 instances, while its body says 1,608 live and 2,557 in total; the FBI says over 1,600; BadByte counted 1,645. The figure of about 67,000 individuals originates with Zscaler and is repeated by the FBI; CrowdStrike does not state it. The 2,250 figure is attempted Microsoft 365 sign-ins, not confirmed breaches. Last updated Nov 28, 2026.</p>
+        <section class="risk-section" aria-labelledby="risk-title">
+          <span class="section-label">Risk layer</span>
+          <h2 id="risk-title">Exploitation status and ATT&amp;CK mapping</h2>
+          <p class="page-note">We added official risk data to the graph. For each CVE in the graph: whether CISA lists it as known exploited, NVD’s publish and last-modified dates and base score, and FIRST’s EPSS score, which estimates the chance of exploitation activity in the next 30 days. For techniques: the MITRE ATT&amp;CK IDs that the FBI, Microsoft and ReversingLabs print in their ARTEX reports. We did not assign any ATT&amp;CK IDs ourselves; MITRE’s data supplies only the names and tactics. Data fetched Nov 29, 2026.</p>
+          <div class="risk-wrap" id="risk"><p class="muted">Loading the risk layer…</p></div>
+        </section>
         <p class="graph-note">Our write-up: <a href="https://x.com/P7RIM3/status/2126750917412139190" rel="noopener noreferrer">ARTEX article on X</a>.</p>
       </div>
     </section>

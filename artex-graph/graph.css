@@ -24,3 +24,22 @@
 .key .k-confirmed i{border-color:#2CB4D6}
 .key .k-claimed i{border-color:#FFD166}
 .key .k-disputed i{border-color:#F55702;border-top-style:dashed}
+.risk-chip{border-color:rgba(255,92,122,.45)}.risk-chip.on{color:var(--text);border-color:#FF5C7A}
+.conf.kev{color:#FF8FA3;border-color:rgba(255,92,122,.6)}
+.risk-list{padding-left:1.1rem}
+.risk-section{margin-top:2.5rem}
+.risk-table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:1rem}
+.risk-table th,.risk-table td{border-bottom:1px solid var(--line-strong);padding:.55rem .6rem;text-align:left;vertical-align:top}
+.risk-table th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);font-weight:600}
+.risk-table a,.risk-src a,.tbar a{color:var(--ion-cyan-hi)}
+.risk-wrap{overflow-x:auto}
+.risk-h{margin:2rem 0 .4rem;font-size:1.1rem}
+.tactic-bars{display:grid;gap:.35rem;margin-top:.75rem}
+.tbar summary{display:grid;grid-template-columns:190px 1fr 2.5rem;align-items:center;gap:.6rem;cursor:pointer;list-style:none;font-size:.9rem}
+.tbar summary::-webkit-details-marker{display:none}
+.tfill{height:.7rem;border-radius:4px;background:linear-gradient(90deg,#FF5C7A,#F55702);min-width:4px}
+.tn{font-family:var(--font-mono);color:var(--text-muted);text-align:right}
+.tbar ul{margin:.4rem 0 .8rem 200px;padding-left:1rem;font-size:.88rem}
+@media(max-width:700px){.tbar summary{grid-template-columns:120px 1fr 2rem}.tbar ul{margin-left:0}}
+.risk-src{padding-left:1.1rem;font-size:.9rem;color:var(--text-muted)}
+.key .k-kev b{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;border:2px solid #FF5C7A;margin-right:.35rem;vertical-align:middle}
