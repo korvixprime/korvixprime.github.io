@@ -478,6 +478,8 @@ h2.honorary-heading::before { content: ""; width: 18px; height: 1px; background:
 .footer-brand span { color: var(--signal-orange); }
 .footer-tag { color: var(--text-muted); margin-top: 0.4rem !important; }
 .footer-meta { max-width: 28rem; }
+.footer-bottom .footer-privacy { flex-basis: 100%; letter-spacing: 0.04em; }
+
 .footer-bottom {
   display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
   padding-top: 1.5rem; border-top: 1px solid var(--line);
