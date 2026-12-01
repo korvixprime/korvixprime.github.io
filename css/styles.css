@@ -120,9 +120,28 @@ h1, h2, h3 { color: var(--white); font-family: var(--font-display); line-height:
 }
 .nav a:hover, .nav a:focus-visible { color: var(--white); background: rgba(255, 255, 255, 0.04); }
 .nav .nav-current { color: var(--white); background: rgba(44, 180, 214, 0.10); }
+.nav-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-left: 0.5rem;
+}
+.nav-actions .btn,
 .nav a.nav-cta {
-  margin-left: 0.5rem; color: var(--white);
+  margin-left: 0; color: var(--white);
   padding: 0.5rem 1rem; border-radius: 999px;
+}
+.nav a.nav-support {
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(245, 87, 2, 0.45);
+  text-decoration: none;
+}
+.nav a.nav-support:hover,
+.nav a.nav-support:focus-visible {
+  color: var(--white);
+  background: rgba(245, 87, 2, 0.14);
+  border-color: var(--signal-orange);
 }
 
 /* ---------- Buttons ---------- */
@@ -573,7 +592,10 @@ h2.honorary-heading::before { content: ""; width: 18px; height: 1px; background:
   .nav { width: calc(100% + 1.5rem); margin-left: -0.75rem; overflow-x: visible; position: static; flex-wrap: wrap; }
   .nav a, .nav .nav-current { white-space: nowrap; font-size: 0.86rem; padding: 0.4rem 0.7rem; }
   .site-header .wrap { position: relative; }
-  .nav a.nav-cta { position: absolute; right: 0; top: 0.75rem; margin: 0; padding: 0.45rem 0.9rem; }
+  .nav-actions { position: absolute; right: 0; top: 0.7rem; margin: 0; gap: 0.3rem; }
+  .nav-actions .btn,
+  .nav a.nav-cta,
+  .nav a.nav-support { margin: 0; padding: 0.35rem 0.65rem; font-size: 0.78rem; }
   html { scroll-padding-top: 116px; }
 }
 
