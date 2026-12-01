@@ -1,0 +1,442 @@
+oted to providing operational support to
+TIPOFF users and will ensure that all terrorist identity information contained within the TIPOFF
+database is fully integrated into the TTIC database. The functionality of the TIPOFF program,
+whereby consular officials receive near real-time feedback to hits to TIPOFF entries, will be
+maintained or improved upon. A senarate Annex tn this Memorandum will be promptly aereec
+to regarding the modalities of TIPOFF relocation to the ‘TIC, ana the specitic responsibilities of
+each rarty, (U)
+
+(29) Beginning with the standup of the Terrorist Screening Center, Federal departments and
+agencies will discontinue or transfer to the Terrorist Screening Center, to the extent permitted by
+law and with appropriate consultation with the Congress, those operations that are duplicative of
+the Terrorist Screening Center's mission to provide continuous operational support to users of
+the terrorist screening database, including but not limited to:
+
+(a) those components of the Department of State's TIPOFF counterterrorist program devoted to
+providing operational support to TIPOFF users (with the exception of a small element that will
+
+remain at the Department of State to facilitate intelligence support to the Bureau of Consular
+Affairs);
+
+(b) the FBI's Watchlist Unit; and
+(c) the Transportation Security Agency's No-Fly and Selectee list program. (U)
+
+(30) Consister:t with HSPD-6 and other presidential directives, this Memorandum does not alter
+existing authorities or responsibilities of the heads of Federal departments and agencies to carry
+out operational activities or provide or receive information, (U)
+
+(31) To the extent that existing notices are not sufficient, the Parties to this Memorandum, which
+will provide information to the TTIC, the FBI, and/or the Terrorist Screening Center under
+HSPD.-6 and this Memorandum, will publish in the Federal Register, prior to the standup of the
+Terrorist Screening Center, “routine use” notices under the Privacy Act sufficient to indicate that
+such information will be provided. (U)
+
+Page 7 of 8
+
+
+S:gnatures are consolidated from classified version of the original TSC MOU.
+
+Page 8 of 8
+
+€ xipuaddy
+
+
+THE SECRETARY OF STATE
+‘THE SECRETARY OF THE TREASURY
+THE SECRETARY OF DEFENSE
+THE ATTORNEY GENERAL
+THR SECRETARY OF HOMELAND SECURITY
+THE DIRECTOR OF NATIONAL INTELLIGENCE
+THE DIRECTOR OF THE CENTRAL INTELLIGENCE AGENCY
+THE DIRECTOR OF THE NATIONAL COUNTERTERRORISM CENTER
+THE DIRECTOR OF THE TERRORIST SCREENING CENTER
+
+ADDENDUM B
+
+p xipuoddy
+
+TO THE .
+MEMORANDUM OF UNDERSTANDING ON THE INTEGRATION AND USE OF
+SCREENING INFORMATION TO PROTECT AGAINST TERRORISM
+
+Background
+
+(1) This Addendum, (Addendum B*) supplements the Memorandum of Understanding on the
+Integration and Use of Screening Information to Protect Against Terrociam, dated September 16,
+2003, (“the TSC MOU") and supercedes Addendum A, effective August 2, 2004. To the extent
+that Addendum B is inconsistent with the TSC MOU, Addendam B superoedes the TSC MOU.
+In addition, Addendum B supercedes the TIPOFF-TERROR Memorandam of Understanding,
+dated June 4, 2002, becween the Department of Stats, the Defense Intelligence Agency, the
+National Security Agency, the Federal Bureau of Investigation, and the Central Intriligence
+Agency or any other interim agreement intended to address the nse of disseminated Terrorism
+Information.
+
+(2) Addendum B incorporates by reference all provisions of the Memorandom of Understanding
+between the Intelligence Community, Federal Law Enforcement Agencies, and the Department
+of Homeland Security Concerning information Sharing, dated March 4, 2003 (“the Information
+Sharing MOU”) and the TSC MOU, By their signatures on Addendam A, the Secretary of State,
+the Sceretary of the Treasury, and the Secretary of Defense became signatories of the
+Information Sharing MOU and the TSC MOU and ngree that all provisions of those MOUs apply
+to al! entities thar are, or become, wholly or in pert, part of, respectively, the Department of State,
+the Department of the Treasury and the Department of Defense. To the extent that the TSC
+MOU and Addendum B provide for greater information sharing than that mandated by the
+Information Sharing MOU, the provisions of the TSC MOU and Addendam B shall contro! the
+Parties’ actions. In all other respects, to the extent thet provisions of the TSC MOU and/or
+Addendum B are inconsistent with the Information Sharing MOU, the provisions of the
+Information Sharing MOU shall control the actions of the Parties to this Addendum.
+
+Purpose
+(3) The purposes of Addendum B are:
+
+(a) to ensure the full implementation of subparagraph (2) of Homeland Security Presidential
+Directive-6 (HSPD-6), dated Sepiember 16, 2003, entitled “Integration and Use of Screening
+Information to Protect Against Terrocism;" and
+
+
+(b) to memorialize the Parties’ agreement that they will, to the maxinmum extent permitted by
+law and consistent with the President's direction for the establishment of the Terrorist Threat
+Integration Center, now the National Counterterrorism Center (NCTC) and the Information
+Sharing MOU, provide to the NCTC on an ongoing basis all Terrorism Information (as defined in
+the Intelligence Reform and Terrorism Prevention Act (RTPA) of 2004, Section 1016(a)(4)) in
+their possession, custody, or control.
+
+Procedures
+
+p Xipuaddy
+
+(4) The Parties will, to the maximurn extent permitied by law and consistent with the
+extabGishment of the NCTC, the Information Sharing MOU, and in furtherance of the information
+sharing mandates in IRTPA, provide to the NCTC, on an ongoing basis, all Terrorism
+Information, in their possession, custody, or control, If additional procedures and mechanisms
+are needed beyond those directed in the Information Sharing MOU and IRTPA to accomplish
+this including, but not limited to, compartmented programs, the NCTC, in coordination with the
+Parties disseminating the Terrorism Information (“Originators”), shall establish procedures to
+guide the provision of such information, and the Parties shal] establish procedures and
+mechanisms to provide sach information.
+
+(S) A web-based version of the NCTC Identities Database, the Terrorist Identities Datamart
+Environment (TIDE-Online), 2s mandated in the TSC MOU, will be available to all individuals
+who have obtained an IC certificate for acocss to NCTC Online (NOL), formerly known as
+CTLINK, which is 1 Community of Interest on INTELINK. The NCTC will make available co
+the Parties upon request, the names and clearances of personnel with access to TIDE-Online. All
+users will be responsible for complying with the conditions se: for acoess to ‘TIDE-Onlinc.
+
+(6) When the Parties provide disseminated Terrocism Information to the NCTC, no specific
+notification will occur between the NCTC and the Originator identifying the fact that Terrorism
+Information contained in those communications were placed in TIDE.
+
+(7) The Parties authorize the NCTC (and the FB] for Purely Domestic Terrorism Information, as
+defined in the TSC MOU) to provide wo the TSC the following data (referred w as, “Terrorist
+Identifiers"), in accocdanoce with the provisions of paragraph (8) below, for inclusion in the
+TSC's comsolidated tecrorist screening database (TSDB):
+
+(a) Names and aliases;
+
+(>) Dates of birth;
+
+(c) Places of birth;
+(d) Unique identifying numbers such as alien registration numbers, visa numbers, social security
+account numbers;
+
+(e) Passport information, including passport numbers, countries of isspance, dates and locations
+of issuance, expiration dates, patsport photos, and other relevant data;
+
+(f) Countries of origin and nationalities;
+
+
+¢ xipuaddy
+
+(a) Physical identifiers, such as sex, rece, height, weight, eye color, bair color; scars, marks, or
+
+tatloas;
+(h) Known locations, ic, addresses;
+(3) Photographs or renderings of the individual;
+G) Fingerprints or other biometric data;
+(k) Employment data;
+@) License plate numbers;
+
+5 ay atten Recetas etneanatinn a Clapton eeneinatg ieiian Sergeants ts
+
+(8) Once provided to the NCTC (or the FBI for Purely Domestic Terrorism Information), the
+Parties agree that the NCTC (or the FBI for Purely Domestic Terrorism Information) wil] deem
+the Terrorist Identifiers listed in paragraph (7) For Official Use Only (FOUO) for the purposes of
+providing the data to the TSC for inclusion in TSDB. These Terrorist Identifiers passed to the
+TSC end retained in TSDB will be deemed FOUO.
+
+(9) The Originator may prohibit the NCTC from passing the Terrorist Identifier(s) identified in
+{a) — (m) above to the TSC as FOUO data for inchusion in TSDB if an appropriate official so
+authorizes, Each Originator shall identify its Terrorist Identifier(s) that are to be prohibited from
+being passed to the TSC for inclasion in TSDB by marking those items, “TIDE restricted.”
+Restrictions on use shall be imposed only to the extent strictly necessary to prevent the
+unauthorized disclosure of information that cleerly identifies, or would reasonably permit ready
+identification of, intelligence or sensitive law enforcement sources, methods, activities or
+cryptology that are particularly susceptible to countermeasures that would mullify or measurably
+rechice their effectiveness.
+
+(10) The Partics agree that subject to an Originator’s ability to prohibit specific Terrorist
+Identifiers from being included fn TSDB, all Terrorist Identifiers listed in (7) pasy be passed to
+the TSC, regardless of the date or classification af the disseminated Texrorism Information.
+
+C12) Nothing to Addendum 5 shall ehibtt or delay ta peovlsion of Terociem Tndhernstion to the
+
+(12) Absent prior approval by the Originator, information (incloding all information designated
+classified or FOUO in TIDE and information in TSDB) may not be used in any lege! or
+administrative proceeding or process, including any judicial or quasi-judicial process,
+presentation to grand or petit juries, submission as part of zn application far subpoenas, orders
+for electronic surveillance, search or arrest warrants, presentation as evidence, or any use that
+could result in publics disclosure. information from PISA collection, or derived therefrom may
+only be used in legal or administrative proceeding or process with the advance authorization of
+the Attorney General. Any recipient of information from TSDB interested in obtaining
+authorization to use that information in a legal or administrative proceeding or process must
+contact the TSC to obtain the approval of the Originator, If TSDB information is from FISA
+collection, or derived therefrom, the TSC through FBI Headquarters, will obtain the necessary
+
+3
+
+
+p Xipuaddy
+
+but not limited to, oral briefings) of sny information from TSDB must be accampanied by a
+statement of these restrictions. Nothing in this paragraph sha!l inhibit the sharing of 2 limited set
+of Terrorist Identifiers: name; date of birth; passport number; passport country of
+
+screening parposes, as permitted by law, regulation, or agreement of the Parties.
+
+(13) When an imdividual in TSDB has been positively identified during a screening encounter,
+the Parties will provide the NCTC with Terrorism Information collected during the encounter,
+Such as photographs, fingerprints, copies of pocket liner, copies of written data, any reparts of
+Tezrorism Information provided by that individual, or other items of potential interest, for
+inclusion in TIDE. The NCTC and/oc the TSC will, in partnership with departments and
+agencies which are not Parties to Addendum B, but which conduct screening using TSDB,
+establish procedures to ensure that, when an individual in TSDB bas been positively identified
+during @ screening encounter, those departments and agencies will provide the NCTC and aii
+Sppropriate agencies that have a coumterterrorises mission, with Terrorism Information as
+described above.
+
+(14) The Director of the TSC chall establish procedural tafoguards, including. but not limited to,
+implement technological safeguards, including, but not limited to, the use of firewalls and public
+key eacryption, 10 minimize the unauthorized disclosure of mformation, and to reduce the
+vulnerability of TSDB to unauthorized access or exploitation. The establishment of these
+sefeguards shall in no way inhibit or delay the provision of information to the NCTC or the TSC.
+
+(15) Addendum B amends Director of Central Intelligence Directive 2/4 (DCID 2/4) by
+replacing the term “terrorist threat-related inforroation,” wherever it appears in DCID 2/4, with
+the term Terrorism Information, as defined in the IRTPA.
+
+Implementation
+
+(16) Addendum 5B is effective from the date of signsture by al) Parties and applies to all
+disseminated Terrorism Information, regardless of the date of the document in which it is
+contained. Adécodum B may be signed in counterparts.
+
+(17) The NCTC, the TSC, and the Parties, in coordination with appropciate Originators, shall
+Teport to the Homeland Security Advisor from time to time as appropriate, on the progress made
+
+(18) Nothing in Addendum B alters, or impedes the ability or authority of federal departments
+and agencies to perfonn their respansibilities unde; law, consistent with applicable legal
+authorities and Presidential guidance. Specifically, nothing in Addendum B alters the
+
+Tevmstion sharing requirements of the Homeland Security Act or the requirements of the
+
+
+Secretary of State
+
+Secretary of the Treasury
+
+Secretary of Defense
+
+p xipuaddy
+
+
+mae tae ee ne mene me mene nee
+
+PPR. 3.2006 21m t—~—~—tS rN cet NO.136-P.6
+
+p xipuaddy
+
+ne Scosetaty of State Date
+
+ges fli lg 2007
+
+{
+
+
+P.2/2
+
+NO.821
+
+Appendix 4
+
+Secretary of State
+
+Secretary of Defense
+
+Secretary of Homeland Security
+
+J Am
+
+27
+
+
+Secretary of State Date
+Secretary of the Treasury Date
+Secretary of Defense Date
+Attorney General Date
+Secretary of Homeland Security Date
+
+p xipueddy
+
+
+P.@2
+
+R-18-2086 18:49
+
+PPR. 3.2006 1:86PM NO.135 PG
+Secretary of State - Ga
+eames =
+Secretary of Defense Den —
+aio! Dems
+
+5 ED
+Director of Natiozal Intelligeoce Date
+Men 3°, d006
+
+$ xipusddy
+
+
+¢ xipuaddy
+
+
+°
+
+DAC -Olle*-D3
+GNCLASSIZIED//FOR OFFICIAL USE ONLY
+
+THE DIRECTOR OF CENTRAL INTELLIGENCE
+WASHINGTON, D.C 30505
+
+DAC-91355-03
+. f “4 March 2005
+
+MEMORANDUM FOR: National Poreign Intelligence
+Progxam Principals
+
+SUBJECT: (U//FOUO) Homeland Security Information
+. Sharing Memorandum of Understanding
+
+1. {U//FOUO) The Actorney General, Secretary of
+Homeland Security, and I have just Signed che atcached
+Memorandum of Understanding on Information Sharirg (MOU)
+implementing information sharing requirererts of the
+Bomeland Security Act (Act). ic is effective immediately.
+AS you knew, che Depar=ment of Homeland Security
+
+corres mg intelligence suppor: function has also
+matured.
+
+2. (U//FOUO) As with euch recenc homeland security-
+=elated work, the crefting process on this high prioricy
+White House initiative moved quickly. Successive dra?cs
+were sent to each of your agencies, with ell] comments
+forwarded directly to the White House Grafcing team. The
+resulting MOU is a fair expression of whac the Act requires.
+= expect each of you to hold chose you supervise accountable
+for giving full effect to each of the MOU's provisions.
+Note that the MOU makes Associate Director of Central
+Tatelligence fo= Homeland Security, Winston P. Wiley my
+xepresentative for info=sation sharing under the MOU. Re
+bas my proxy and full supporc.
+
+3. (G//FOUC) Full and efficient implementation of the
+MOU will benefit not only the Department, bet also
+incelligence and law enforcement agencies. As with the
+Terrorist Threat Integration Center, we wili enbrace the
+opportunities anc challenges it presents.
+
+| Clogs ocak
+
+cc: ADCI/HS, Winston P. Wiley
+
+Attachment:
+MOU cr Information Sharing
+
+UNCLASSIFIED//FOR OFFITIAL USE ONLY
+
+¢ xipuaddy
+
+
+¢ xipuaddy
+
+This Agreement provides a framework and guidance to govern information sharing, use,
+and handling between: the Secretary of Homeland Security, on behalf of the Department of
+Homeland Security (DHS), including all entities that are or become, wholly or in part, elements
+of DHS; the Director of Central Intelligence (DCI), on behalf of all entities that are, or become,
+wholly or in part, elements of the United States Intelligence Community (IC), other than those
+that are to become part of DHS; and the Attorney General, on behalf of the Department of Justice
+(DOJ), including the Federal Bureau of Investigation, and all entities that are, or become, wholly
+or in part, elements of DOJ, and any other department, agency, or entity having federal law
+enforcement responsibilities, other than those that are to become part of DHS.
+
+lL. Scope of Application. This Agreement shall be binding on all such departments,
+agencies, and entities on whose behalf the Secretary of Homeland Security, the DCI, and the
+Attomey General agree herein. This Agreement is intended to mandate minimum requirements
+and procedures for information sharing, use, and handling, and for coordination and deconfliction
+of analytic judgments. Departments and agencies are encouraged to develop additional
+procedures and mechanisms to provide for greater information sharing and coordination than
+required herein, consistent with the DHS Legislation and other relevant statutory authorities,
+Presidential Directives, the President's announced policies for protecting against terrorist threats P
+to the homeland, and this Agreement, including, but not limited to: a
+
+(a) the Homeland Security Act of 2002;
+
+(b) the National Security Act of 1947, as amended;
+
+(c) the Uniting and Strengthening America by Providing Appropriate Tools Required
+to Intercept and Obstruct Terrorism Act of 2001;
+
+(d) __ the Foreign Intelligence Surveillance Act, as amended; .
+
+(ec) Executive Order 12333, as amended, and any subsequent Executive Orders on
+Intelligence Activities;
+
+(f) Executive Order 13231, as amended, and any subsequent Executive Orders on
+Homeland Security,
+
+(g) Guidelines Regarding Disclosure to the Director of Central Intelligence and
+Homeland Security Officials of Foreign Intelligence Acquired in the Course of a
+Criminal Investigation, dated September 23. 2002; and
+
+(h) Guidelines for Disclosure of Grand Jury and Electronic. Wire, and Oral
+Interception Information Identifying United States Persons, dated September 23,
+2002.
+
+To the extent that this Agreement provides for more expansive information shanng than
+other authorities or agreements, with the exception of statutes, or Presidential Directives
+including, but not limited to, Executive Orders, (“Presidential Directives”), the more expansive
+provisions of this Agreement shall be followed eS
+
+
+2. Definitions. For purposes of this Agreement:
+(a) “Analytic conclusion” means the product of analysis of one or more pieces
+
+ ” of information in which inferences are drawn from the information being analyzed to
+
+arrive at a determination about a fact ~ such as, for example, a potential threat — that is
+not explicit or apparent from the face of the original information itself. [t does not
+include, for example, a summary of the factual content of a piece of intelligence
+information, a report of an interview, or a report or other document that merely collects
+and summarizes information from multiple sources about the same or related topics, or
+other types of communication which do not include analytic conclusions as described
+above,
+
+(b) “Attomey General“ means the Attorney General of the United States or the
+Attomey General's designee, except as otherwise provided herein.
+
+(c) “Classified information" means information that has been determined pursuant
+to Exccutive Order No. 12958,.or any successor order, Executive Order No. |
+12951, or any successor order, or the Atomic Energy Act of 1954 (42 U.S.C.
+2011), to require protection against unauthorized disclosure.
+
+(d) “Covered entity” means; any department, agency, bureau, office or other
+entity that is, or becomes, wholly or in part, an element of the Department of Homeland
+Security (incl

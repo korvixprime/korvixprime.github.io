@@ -1,0 +1,306 @@
+ion.
+     C15.2.2. The terms "General Counsel"and "Inspector General" as used herein,
+refer, unless otherwise specified, to any General Counsel or Inspector General with
+responsibility for one or more DoD intelligence components. Unless otherwise
+indicated, the term "Inspector General" shall also include the ATSD(IO).
+
+C15.3. PROCEDURES .
+    C15.3.1. Identification
+           C15.3.1.1. Each employee shall report any questionable activity to the
+General Counsel or Inspector General for the DoD intelligence component concerned,
+or to the General Counsel, DoD, or ATSD(IO).
+           C 15.3.1.2. Inspectors General, as part of their inspection of DoD intelligence
+components, and General Counsels, as part of their oversight responsibilities shall seek
+to determine if such components are involved in any questionable activities. If such
+activities have been or are being undertaken, the matter shall be investigated under
+paragraph C15.3.2., below. If such activities have been undertaken, but were not
+reported, the Inspector General shall also ascertain the reason for such failure and
+recommend appropriate corrective action.
+
+
+                                                 62                                          CHAPTER 12
+
+
+                                                                           DoD 5240.1-R, December 1982
+
+
+          C15.3.1.3. Inspectors General, as part of their oversight responsibilities, shall,
+as appropriate, ascertain whether any organizations, staffs, or offices within their
+respective jurisdictions, but not otherwise specifically identified as DoD intelligence
+components, are being used for foreign intelligence or counterintelligence purposes to
+which Part 2 of E.O. 12333 (reference (a)), applies, and, if so, shall ensure the
+activities of such components are in compliance with this Regulation and applicable
+DoD policy.
+           CI5,3.1.4. Inspectors General, as part of their inspection of DoD intelligence
+components, shall ensure that procedures exist within such components for the
+reporting of questionable activities, and that employees of such components are aware
+of their responsibilities to report such activities.
+     C15.3.2. Investigation
+          C15.3.2.1. Each report of a questionable activity shall be investigated to the
+extent necessary to determine the facts and assess whether the activity is legal and is
+consistent with applicable policy.
+          C 15.3.2.2. When appropriate, questionable activities reported to a General
+Counsel shall be referred to the corresponding Inspector General for investigation, and
+if reported to an Inspector General, shall be referred to the corresponding General
+Counsel to determine whether the activity is legal and consistent with applicable
+policy. Reports made to the DoD General Counsel or the ATSD(IO) maybe referred,
+after consultation between these officials, to the appropriate Inspector General and
+General Counsel for investigation and evaluation.
+          C 15.3.2.3. Investigations shall be conducted expeditiously. The officials
+responsible for these investigations may, in accordance with established procedures,
+obtain assistance from within the component concerned, or from other DoD
+Components, when necessary, to complete such investigations in a timely manner.
+         C15.3.2.4. To complete such investigations, General Counsels and Inspectors
+General shall have access to all relevant information regardless of classification or
+compartmentation.
+    C15.3.3. Reports
+          C 15.3.3.1. Each General Counsel and Inspector General shall report
+immediately to the General Counsel, DoD, and the ATSD(IO) questionable activities of
+a serious nature.
+                                                 63                                       CHAPTER 10
+
+
+                                                                         DoD 5240.1-R, December 1982
+
+
+           CI5,3.3.2. Each General Counsel and Inspector General shall submit to the
+ATSD(IO) a quarterly report describing those activities that come to their attention
+during the quarter reasonably believed to be illegal or contrary to Executive order or
+Presidential directive, or applicable DoD policy; and actions taken with respect to such
+activities. The reports shall also include significant oversight activities undertaken
+during the quarter and any suggestions for improvements in the oversight system.
+Separate, joint, or consolidated reports may be submitted. These reports should be
+prepared in accordance with DoD Directive 5000.11 (reference (j)).
+         C15.3.3.3. All reports made pursuant to subparagraphs C15.3.3.1., and
+C15.3.3.2., above, which involve apossible violation of Federal criminal law shall be
+considered by the General Counsel concerned in accordance with the procedures
+adopted pursuant to section 1.7(a) of E.O. 12333 (reference (a)).
+           C 15.3.3.4. The General Counsel, DoD, and the ATSD(IO) may review the
+findings of other General Counsels and Inspectors General with respect to questionable
+activities.
+           C 15.3.3.5. The ATSD(IO) and the General Counsel, DoD, shall report in a
+timely manner to the White House Intelligence Oversight Board all activities that come
+to their attention that are reasonably believed to be illegal or contrary to Executive
+order or Presidential directive. They will also advise appropriate officials of the
+Office of the Secretary of Defense of such activities.
+          C 15.3.3.6. These reporting requirements are exempt from format approval and
+licensing in accordance with paragraph VII.G. of Enclosure 3 to DoD Directive 5000.19
+(reference (k)).
+
+
+                                               64                                       CHAPTER 10
+
+
+     SECRET//COMINTA
+
+                            NATIONAL SECURITY AGENCY
+                            CENTRAL SECURITY SERVICE
+                                NSA/CSS POLICY 1-23
+
+                                 Issue Date: 11 March 2004
+                                 Revised: 27 December 2007,
+                                 29 May 2009
+
+
+                (U) PROCEDURES GOVERNING NSA/CSS ACTIVITIES
+                          THAT AFFECT U.S. PERSONS
+
+                                 (U) PURPOSE AND SCOPE
+
+        (U) This Policy is issued to comply with DoD Directive 5240.01 (Reference a), which
+implements 50 U.S.C. 1801 et seq (the Foreign Intelligence Surveillance Act of 1978, as
+amended (Reference b)); Executive Order 12333, as amended (Reference c); and Executive
+Order 12863 (Reference d). It establishes procedures and assigns responsibilities to ensure that
+the signals intelligence and information assurance missions of NSA/CSS are conducted in a
+manner consistent with the privacy rights of U.S. persons and as required by law, executive
+orders, Department of Defense policies and instructions, and internal NSA/CSS policy.
+       (U) This Policy applies to all NSA/CSS elements.
+
+                                               //s//
+                                   MICHAEL V. HAYDEN
+                                   Lieutenant General, USAF
+                                   Director, NSA/Chief, CSS
+
+Endorsed by
+Associate Director for Policy
+Enel:
+ (U) Annex - Classified Annex to DoD Procedures under Executive Order 12333
+DISTRIBUTION:
+       DJP1
+       DJP2 (VR)
+       DJP2 (Archives)
+                                                                     Derived From: NSA/CSSM 1-52
+                                                                                   Dated: 20070108
+                                                                            DLLIjjjìO OHI 20391133
+      SECRET//COMINTA
+
+
+     SECRET//COMINT//
+Policy 1-23                                                         Dated: 11 March 2004
+
+(U) This Policy 1-23 supersedes Directive 10-30, dated 20 September 1990, and Change One
+thereto, dated June 1998. The Associate Director for Policy endorsed an administrative update,
+effective 27 December 2007 to make minor adjustments to the policy. This 29 May 2009
+administrative update includes changes due to the FISA Amendments Act of 2008 and in core
+training requirements.
+(U) OPI: Office of General Counsel (OGC), 963-3121s
+(U) No section of this document, regardless of classification, shall be released without approval
+from the Office of Policy and Records, DJP1.
+                                          (U) POLICY
+
+        1. (U) NSA/CSS shall collect, process, retain, and disseminate information about U.S.
+persons only as prescribed in DoD Directive 5240.1 (Reference a), DoD Regulation 5240.1-R
+(Reference e), orders issued by the Foreign intelligence Surveillance Court pursuant to reference
+b, and the Classified Annex to DoD Procedures under Executive Order 12333 (hereafter referred
+to as the Classified Annex; Reference f).
+                                      (U) PROCEDURES
+
+        2. (U) Signals Intelligence. The signals intelligence (SIGINT) mission of the NSA/CSS
+is to collect, process, analyze, produce, and disseminate SIGINT information and data for foreign
+intelligence and counterintelligence purposes to support national and departmental missions.
+NSA/CSS shall intentionally collect only foreign communications. NSA/CSS shall not
+intentionally collect U.S. person communications without proper legal authorization. The
+Director, NSA/Chief, CSS (DIRNSA/CHCSS) may authorize exceptions only pursuant to the
+procedures contained in DoD Regulation 5240.1-R (Reference e) and the Classified Annex
+thereto (Reference f).
+               a. (U) Electronic surveillance, as defined in the Foreign Intelligence Surveillance
+       Act of 1978, as amended (Reference b), requires a court order issued by a judge
+       appointed pursuant to the Act or a certification of the Attorney General of the United
+       States and the Director of National Intelligence issued pursuant to Section 105(b) of the
+       Act. The DIRNSA/CHCSS or Deputy Director, NSA (D/DIR) must approve applications
+       for a court order, which must be submitted through the DoD General Counsel to the
+       Attorney General. The DIRNSA/CHCSS or D/DIR may contact the Attorney General in
+       an emergency and the Attorney General may approve the surveillance pending
+       subsequent court proceedings.
+               b. (U) Electronic surveillance, as defined in Appendix A to DoD Regulation
+       5240.1-R (Reference e), directed against U.S. persons who are outside the U.S. requires
+       an order by the Foreign Intelligence Surveillance Act Court. In emergency situations
+       (e.g., U.S. hostages overseas), as described in Procedure 5, Part 2., of Reference e, the
+       DIRNSA/CHCSS, D/DIR or Senior Operations Officer at the National Security
+       Operations Center may authorize electronic surveillance, after consulting with the Office
+                                                  2
+
+
+      SECRET//COMINT/
+Policy 1-23                                                         Dated: 11 March 2004
+        of General Counsel (OGC). The Attorney General shall be notified promptly of any such
+        surveillance.
+        3. (U) Information Assurance. National Security Directive (NSD) 42 (Reference g) and
+Executive Order 12333 (Reference c) designated DIRNSA as the National Manager for National
+Security Systems (e.g. NSA's Information Assurance (IA) mission) as that term is defined by 44
+U.S. C. 3542(b)(2) (Reference h). In that capacity, and pursuant to those authorities as well as
+other applicable laws and policies, DIRNSA's responsibilities include examining national
+security systems and evaluating their vulnerability to foreign interception and exploitation. NSA,
+as an element of the Intelligence Community and pursuant to section 2.6(c) of Executive Order
+12333, as amended, may provide specialized equipment, technical knowledge, or assistance of
+expert personnel for use by any U.S. Government department or agency having a national
+security system or a non-national security system. The Executive Order directs that provision of
+assistance by expert personnel shall be approved in each case by the general counsel of the
+providing element or department. The Federal Information Security Management Act of 2002
+(Reference i) and implementing procedures agreed to by NSA/CSS and the National Institute of
+Standards and Technology also authorizes NSA/CSS to provide IA support for US government
+non-national security systems.
+              a. (U) Any IA activities undertaken by NSA/CSS, including those involving
+       monitoring of official communications, shall be conducted in strict compliance with law,
+       Executive Order and implementing procedures, and applicable Presidential directive.
+       Any monitoring undertaken for communications security purposes ("COMSEC
+       monitoring") shall be conducted in accordance with the provisions of National
+       Telecommunications and Information Systems Security Directive (NTISSD) No. 600
+       (Reference j) or other special procedures approved by the Attorney General.
+               b. (U) In addition to the responsibility to conduct COMSEC monitoring and to
+       examine national security systems for vulnerabilities to foreign exploitation, NSD 42
+       (Reference g) also requires NSA/CSS to disseminate information on threats to national
+       security systems, regardless of the source of the threat. Title II of the Homeland Security
+       Act of 2002 (Reference k) imposes similar requirements with respect to the protection of
+       the United States' critical infrastructure.
+                c. (U) Pursuant to NSA/CSS Policy 1-2, "(U) Mission and Functions Statements
+       with Service Level Agreements," (Reference 1) and IAD's Mission and Functions
+       Statement (Reference m), IAD performs all functions on behalf of the DIRNSA in
+       fulfilling his role as National Manager for National Security Systems. Accordingly, the
+       Information Assurance Director acts for DIRNSA/CHCSS in the issuance of written
+       approval to conduct the information assurance activities assigned to NSA/CSS, including
+       the conduct of activities that may result in the collection of U.S. person information as
+       defined in DoD Regulation 5240.1-R (Reference e) and other applicable guidance.
+
+
+     SECRET//COMINT/
+Policy 1-23                                                          Dated: 11 March 2004
+                                   (U) RESPONSIBILITIES
+
+       4. (U) The NSA General Counsel (GC) and Inspector General (IG) shall:
+               a. (U) Conduct appropriate oversight to identify and prevent violations of
+       Executive Order (E.O.) 12333, DoD Directive 5240.1 (References c and a), this Policy,
+       and any laws, orders, directives and regulations; and
+               b. (U) Forward to the Intelligence Oversight Board (IOB) of the President's
+       Intelligence Advisory Board (PIAB), through the Assistant to the Secretary of Defense
+       for Intelligence Oversight (ATSD(IO)), reports of activities that they have reason to
+       believe may be unlawful or contrary to Executive Order or Presidential Directive, and
+       other questionable intelligence activities or significant or highly sensitive matters, as well
+       as provide other reports or information that the IOB or ATSD(IO) requires.
+       5. (U) The NSA Inspector General shall:
+               a. (U) Conduct regular inspections of NSA/CSS activities for compliance with
+       the law, executive orders, and related directives;
+               b. (0//REL) Perform general oversight of the SIGINT activities of the
+      ^ ^ • B o r compliance with E.O. 12333 (Reference c) and related laws and
+       directives;
+               c. (U) Establish reporting procedures to be followed by the Directors, Associate
+       Directors and Principal Directors, Chiefs of NSA/CSS Field Activities, and NSA/CSS
+       Representatives regarding their activities and practices;
+               d. (U) Consult with the NSA General Counsel on matters involving
+       interpretation or possible violations of law, executive orders, or directives;
+               e. (U) Submit, semiannually, a comprehensive report to the DIRNSA/CHCSS
+       and D/DIR on the results of the IG's oversight activities; and
+               f. (U) Report, as required by E.O. 12333, E.O. 12863 (References c and d) and
+       other authorities, to the ATSD(IO) and the IOB.
+       6. (U) The NSA General Counsel shall:
+               a. (U) Provide legal advice and assistance to all NSA/CSS elements regarding
+       the activities covered by this Policy;
+               b. (U) Assist NSA/CSS activities as requested in developing such guidelines and
+       working aids as are necessary to ensure compliance with this Policy;
+
+      SECRET//COMINT/Y^^^|
+
+
+     SECRET//COMINT//
+Policy 1-23                                                        Dated: 11 March 2004
+            c. (U) Assist the NSA Inspector General in inspections and oversight of
+       NSA/CSS activities, as required;
+              d. (U) Review and assess for legal implications, as requested by any NSA
+       organization, all new major requirements and internally generated NSA/CSS activities;
+               e. (U) Advise appropriate NSA organizations of new legislation and case law
+       which may have an impact on NSA/CSS missions, functions, operations, activities, or
+       practices;
+               f. (U) Prepare and forward through DoD to the Attorney General any proposed
+       changes to existing procedures or new procedures required by E.O. 12333 (Reference c)
+       or FISA, as amended (Reference b);
+               g. (U) In conjunction with the OIG, report as required by E.O. 12333 and E.O.
+       12863 (References c and d) to the ATSD(IO) and the PIOB, and provide copies of such
+       reports to DIRNSA/CHCSS and affected NSA/CSS elements;
+               h. (U) Prepare and process applications for authority to conduct electronic
+       surveillance pursuant to law, Executive Order and policy; and
+                i. (U) Process requests from any DoD intelligence component, including
+       NSA/CSS, for authority to use signals as described in Procedure 5, Part 5, of DoD
+       Regulation 5240.1-R (Reference e), for periods in excess of 90 days in the development,
+       test, or calibration of electronic equipment that can intercept communications and other
+       electronic surveillance equipment. Forward processed requests to the Attorney General
+       for approval when required.
+       7. (U) The Directors, Associate Directors, the NSA/CSS Chief of Staff, and Extended
+Enterprise Commanders/Chiefs shall:
+               a. (U) Appoint an intelligence oversight coordinator or senior level official to
+       oversee intelligence oversight within each major element;
+               b. (U) Provide training to all employees (including contractors and integrees),
+       except contractor personnel excludedfrom core training requirements, in order to
+       maintain a high degree of sensitivity to, and understanding of, the laws and authorities
+       referenced in this Policy. Such training shall include both core and advanced intelligence
+       oversight training and refresher training with appropriate testing. All employees, except
+       contractor personnel excluded from core training requirements, shall receive core
+       training, and those with exposure to U.S. person information shall receive appropriate
+       advanced training. Training shall be required at least annually (or more often
+       commensurate with the level of exposure to U.S. person information by the employee).
+       Newly hired employees and reassignees, including contractor personnel not excluded
+       from core training requirements and integrees, must be trained upon assignment.
+                                                  5
+      SECRET//COMINT//I
+
+
+     SECRET//COMINT

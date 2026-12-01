@@ -1,0 +1,562 @@
+ information to the TSC.
+
+5.4.5 United States Coast Guard. The U.S. Coast Guard’s Coastwatch branch screens crew
+and passenger information on vessel manifests, which are required by regulation to be
+transmitted to the National Vessel Movement Center (NVMC) prior to a vessel's arrival
+in a U.S. port. Coastwatch communicates with the NTC-P and TSC regarding any
+KNOWN or SUSPECTED TERRORIST ENCOUNTERS during this process. The Coast Guard
+physically encounters few KNOWN or SUSPECTED TERRORISTS, and such ENCOUNTERS
+could occur from random and regular inspections of vessels and port facilities, ship
+boardings, investigations, or Coast Guard licensing activities. The type of information
+available for collection is dependent on the type of ENCOUNTER. The ENCOUNTER, and
+any corresponding information, is communicated to the TSC through Coast Guard
+Office of Intelligence and Criminal Investigations. Based on the encountering situation,
+intelligence reporting will be written to provide situational awareness to the IC.
+
+5.4.6 United States Secret Service. Although United States Secret Service (USSS) docs not
+encounter many KNOWN or SUSPECTED TERRORISTS, such ENCOUNTERS usually involve
+KNOWN or SUSPECTED TERRORISTS with a domestic nexus to TERRORISM. Such
+encounters can be the result of investigations or for event screening (e.g., National
+Security Special Events, political events, large scale sporting events). These
+
+* Consistent with section 428 of the Homeland Security Act and the Memorandum of Understanding between the
+Secretaries of State and Homeland Security Concerning Implementation of Section 428 of the Homeland Security Act of
+2002, the Secretary of Homeland Security may direct a consular officer to refuse or revoke a visa.
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 62
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+5.5
+
+5.6
+
+5.7
+
+ENCOUNTERS will be coordinated with the FBI, who will handle them as they do all other
+FBI KNOWN or SUSPECTED TERRORIST ENCOUNTERS.
+
+5.4.7 Department of Homeland Security Intelligence & Analysis. DHS l&A provides end
+products and analytical reports, which are generally available to the NCTC and the
+broader counterterrorism analytic community, including fusion centers. DHS 1&A
+works closely with DHS components to ensure non-traditional streams of information
+are fused with traditional sources of information from other members of the IC to give a
+complete picture of potential threats to the nation. DHS I&A “connects the dots” for
+intelligence reporting and ENCOUNTERS of the DHS components, and as such, has
+limited opportunity for ENCOUNTERS with KNOWN or SUSPECTED TERRORISTS.
+
+Department of State ENCOUNTERS. For DOS ENCOUNTERS with a person who is a POSITIVE
+MATCH to a KNOWN or SUSPECTED TERRORIST, the DOS unit at the TSC will do the following:
+
+5.5.1 Visa Applications. DOS/TSC will upload the electronic visa application from the CCD
+to the individual’s EMA record. DOS/TSC will coordinate with the overseas posts to
+scan in CCD all other available DOS documents associated with the individual. DOS
+information about whether a visa is issued is currently available in individual case
+records in the CCD; DOS is currently investigating upgrades to the CCD’s report
+function that will make the visa decision data more easily accessible to TSC and other
+users.
+
+5.5.2 Visa Revocations. DOS/TSC will upload the electronic visa application from the CCD
+to the individual’s EMA record.
+
+5.5.3 Passports. After encounters with KNOWN or SUSPECTED TERRORISTS possessing
+passports issued by the United States, the TSOC will upload the Passport Information
+Electronic Records System (PIERS) application forms from the CCD to the individual's
+EMA record. DOS/TSC will coordinate with the overseas posts to scan in CCD all other
+available DOS documents associated with the individual.
+
+United States Agency for International Development ENCOUNTERS. United States Agency
+for International Development (USAID) works in agriculture, democracy and governance,
+economic growth, the environment, education, health, global partnerships, and humanitarian
+assistance in more than 100 countries. When USAID receives an application secking financial
+assistance, prior to granting, these applications are subject to vetting by USAID intelligence
+analysts at the TSC. If USAID/TSC finds that an application relates to a person who is a
+POSITIVE MATCH to a KNOWN or SUSPECTED TERRORIST in the TSDB, USAID/TSC will provide
+any TERRORISM INFORMATION concerning the application and follow standard TSC procedures
+for processing TERRORISM INFORMATION, to include logging the ENCOUNTER in EMA.
+
+Foreign Partner ENCOUNTERS. After each ENCOUNTER by a foreign partner, DOS/TSC will
+ask the respective country for the subject’s photo, additional biographic data and any
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 63
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+TERRORISM INFORMATION on the ENCOUNTER Information List gathered during the
+ENCOUNTER. Provision of any material collected by the foreign partner depends on the
+arrangement with, and legal authorities of, the particular foreign partner involved. Therefore,
+gathering and sharing this TERRORISM INFORMATION will be done on a case-by-case, country-
+by-country basis.
+
+5.8 Federal Bureau of Investigation/Law Enforcement ENCOUNTERS. These ENCOUNTERS can
+be subdivided into three categories:
+
+5.8.1 Name-Based Queries. Name-based transaction queries by law enforcement personnel
+(e.g., traffic stops) made to the FBI’s National Crime Information Center at the Criminal
+Justice Information Services (CJIS) Division that match a name in the KSTF (a sub-file
+of NCIC) are deemed to be POTENTIAL MATCHES. They are routed electronically to TSC
+for confirmation and subsequent processing as an ENCOUNTER.
+
+5.8.2 Fingerprint-Based Queries. Fingerprint-based queries submitted for criminal
+identification purposes (e.g., an arresUbooking) or for civil identification purposes (e.z.,
+an employment background check) are made to the Integrated Automatic Fingerprint
+Identification System (IAFIS). For POSITIVE MATCHES to records flagged as KNOWN or
+SUSPECTED TERRORIST records, the CJIS Division’s Special Identities Unit notifies the
+TSC and the FBI case agent (or the Agency that identified the subject as a possible
+TERRORIST). In similar fashion, CJIS Division’s Global Initiatives Unit coordinates
+positive fingerprint hits from its foreign submissions with the Legal Attaché. It should
+be noted that [AFIS and NCIC are separate systems that are not fully synchronized at the
+present time.
+
+5.8.3 National Instant Criminal Background Check System. All background checks
+resulting from attempts to buy firearms or to obtain explosive permits submitted to the
+National Instant Criminal Background Check System (NICS) at CJIS are run against the
+KSTF. The TSC is immediately notified of all KSTF “hits.” NICS consults with TSC
+to confirm the POSITIVE MATCHES and the FBI case agent to determine whether there is
+available information about the prospective purchaser to disqualify him or her from
+possessing a firearm or explosive as a matter of law. Regardless of whether the
+purchase is denied or permitted to proceed, all available information is obtained and
+provided to the TSC and, in turn, CTD, as TERRORISM INFORMATION and processed as an
+ENCOUNTER.
+
+5.9 Department of Defense ENCOUNTERS. The Department of Defense (DoD) has force
+protection, operational capture/apprehend, and intelligence responsibilities and on occasion
+encounters KNOWN or SUSPECTED TERRORISTS. To the extent DoD knowingly encounters a
+KNOWN or SUSPECTED TERRORIST, DoD will report the ENCOUNTER in intelligence channels or
+to the FBI in cases described in the MOU between the FBI and DoD Governing Information
+Sharing, Operational Coordination and Investigative Responsibilities signed August 2, 2011
+where the FBI is the lead. In cases where the FBI is not the lead for the ENCOUNTER, the
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 64
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Defense Intelligence Agency (DIA) will be responsible for providing extracted information
+from the ENCOUNTER to NCTC via standard DIA national TERRORIST watchlisting procedures,
+which utilize community accepted standards. DoD law enforcement ENCOUNTERS will be
+handled in accordance with established law enforcement standards that provide notification to
+the FBI.
+
+5.10 All other Departments or Agencies. Any other Department or Agency that has TERRORISM
+INFORMATION from an ENCOUNTER will contact the TSC/TSOC at 866 to arrange a
+mutually acceptable transmission method.
+
+Il. CATEGORIES OF TERRORISM INFORMATION FROM ENCOUNTERS
+WITH POSITIVELY IDENTIFIED KNOWN OR SUSPECTED
+TERRORISTS OF POTENTIAL INTEREST
+
+5.11 ENCOUNTER Information List. The following ENCOUNTER Information List identifies
+categories of TERRORISM INFORMATION from ENCOUNTERS with positively identified KNOWN
+or SUSPECTED TERRORISTS that are of potential interest to NOMINATORS, other counterterrorism
+analysts, or the watchlisting community. The items identified are not intended to be an
+exclusive or exhaustive list of what constitutes TERRORISM INFORMATION.
+
+5.11.1 ENCOUNTER information identified for collection in Addendum B to the TSC MOU
+when there is a POSITIVE MATCH to a KNOWN or SUSPECTED TERRORIST:
+
+1. Photographs
+2. Fingerprints
+3. Pocket litter
+4. Written data
+5. Reports of TERRORISM INFORMATION
+
+5.11.2 Additional items of potential interest when lawfully collected during an ENCOUNTER
+with a KNOWN or SUSPECTED TERRORIST:
+
+1.  Contemporaneous reports including the impressions or observations recorded by an
+official involved in the ENCOUNTER:
+
+a) Reason/circumstances of ENCOUNTER
+
+b) ICE Intel Reports
+
+c) FBI Reports of Investigations
+
+d) CBP Incident Reports
+
+e) CBP Secondary Exam Report
+
+f) USCIS applications or petitions
+
+g) Non-Immigrant Visa (NIV) Applications (including CCD notes)
+
+™ See Appendix 3, TSC MOU.
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 65
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+h) State, Local, Tribal, Territorial Police Report
+
+i) TSA OIA No Fly and Selectee Reports
+
+j) TSA OIA ENCOUNTER Reports (Vetting Match Reports) on transportation workers
+and other populations vetted by TSA against the TSDB
+
+k) Spot Reports
+
+1) Suspicious Activity Reports
+
+m) Impounded vehicle inventory
+
+n) Any inventory record
+
+0) Any pictures, video or recording of or from the actual ENCOUNTER
+
+p) Biometric or biographic identifiers of traveling associates
+
+2. Surveillance-related documents:
+a) Maps
+b) Pictures
+c) Visitor or site information
+d) Plans or diagrams (e.g., architectural drawings, blueprints, schemas)
+
+3. Context regarding areas of potential interest or possible targets of KNOWN or
+SUSPECTED TERRORIST interest:
+
+a) Information regarding any high profile events taking place in geographic area of
+ENCOUNTER
+
+b) Any critical infrastructure sites near the geographic area of ENCOUNTER
+
+c) Unique characteristics or facts about your domain/area of responsibility/geographic
+area of ENCOUNTER
+
+d) Event tickets (e.g., sporting events, concerts, designated National Security Special
+events)
+
+e) Building access passes, electronic cards, fobs, keys
+
+4. Mode of transportation used by the person who is a POSITIVE MATCH to a KNOWN or
+SUSPECTED TERRORIST, along with identifying information:
+
+a) Vehicle information (e.g., Vehicle registration, Vehicle identification number
+(VIN), Title, Driver's license, Car insurance cards or information)
+
+b) Pilot medical license
+
+c) Pilot certificates
+
+d) Aircraft registration
+
+ec) Marine registration
+
+f) EZ Pass or electronic vehicle payment system
+
+5.  Travel-related information:
+
+a) Passport exit/entry stamps indicating places of travel
+b) Any visa application or denial information from other countries
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 66
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+c) Travel itineraries
+
+d) Tickets (e.g., plane, train, boat)
+
+e) Hotels (e.g., reservation confirmation, receipts)
+
+f) Rental cars (e.g., reservation confirmation, agreement, receipts)
+
+8) Reservation method (e.g., via travel agency or travel website)
+
+h) PNR data
+
+i) Travel manifests
+
+j) Luggage or baggage tags (e.g., airport check-in tags, identification tags,
+lost bag bar code tags)
+
+k) Claim checks
+
+1) Storage locker keys
+
+m) Shipping documents and receipts
+
+n) Automated Identification System (AIS) information for maritime shipping
+
+0) Foreign airport security check stickers or labels
+
+p) Conference/seminar materials (e.g., invitation, brochure, schedule)
+
+6. Information about gold and jewelry worn by person at time of ENCOUNTER (e.g.,
+receipts)
+
+7. General items information:
+
+a) Business cards
+
+b) Phone numbers
+
+c) Address books
+
+d) Email addresses
+
+e) Any cards with an electronic strip on it (hotel cards, grocery cards, gift cards,
+frequent flyer cards)
+
+f) Pre-paid phone cards
+
+g) Insurance cards
+
+h) Medical/Health insurance information
+
+i) Prescription information (e.g., doctor, pharmacy information)
+
+j) Sales receipts
+
+k) Any additional biographic or biometric identifiers to enhance
+identity matching of associates or family members with a person who is a POSITIVE
+MATCH to a KNOWN Or SUSPECTED TERRORIST (as well as associates or family
+members referenced in interviews or documents carried by a person who is a
+POSITIVE MATCH to &@ KNOWN or SUSPECTED TERRORIST)
+
+!) Copies of identification documents obtained during the ENCOUNTER with a person
+who is @ POSITIVE MATCH to @ KNOWN or SUSPECTED TERRORIST (e.g., passports,
+Seaman’s Papers, Airman Certificates, driver's licenses, state identification cards,
+and similar government identification documents)
+
+m) Any computer, uniform resource locator (URL), or Internet protocol (IP) address
+information
+
+n) Calendars/schedulers
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 67
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INF ORMATION
+
+8. Licenses, permits, membership cards, and application information:
+
+a)
+b)
+
+c)
+d)
+
+Membership cards (including library cards)
+
+Gun show applications, firearms license, concealed weapons permit, shooting club
+memberships
+
+HAZMAT license
+
+Explosives permit
+
+9. Tools or equipment information:
+
+a)
+b)
+c)
+d)
+e)
+f)
+8)
+
+Scuba gear
+
+Multiple cell phones
+
+Binoculars
+
+Peroxide
+
+Ammunition
+
+Camping fuel tabs
+
+Any dual use material that could be used for TERRORIST ACTIVITY
+
+10. Financial information:
+
+a)
+b)
+
+c)
+
+d)
+¢)
+f)
+8)
+h)
+i)
+dD
+k)
+
+Uy)
+
+m)
+
+Check book/individual or loose checks, including cashier’s checks
+
+Bank account numbers
+
+Credit cards, especially those issued by U.S. banks and carried by non- U.S.
+PERSONS
+
+Tax records
+
+Business financial records
+
+Bank statements
+
+Credit card or billing statements
+
+Utility bills
+
+Anything with an account number
+
+Wire transfer information, including receipts from Money Service Businesses
+Denominations of money being carried (i.e., what country(ies) currency(ies) are
+they carrying), including, if possible, the serial numbers of currency carried
+Automated teller machine (ATM) receipts
+
+Ledgers
+
+Il. Electronic media/devices observed or copied:
+
+a)
+b)
+c)
+d)
+e)
+f)
+a)
+h)
+i)
+j)
+
+Cell phone list and speed dial numbers
+Laptop images
+
+GPS
+
+Thumb drives
+
+Disks
+
+iPod or MP3
+
+PDAs (e.g., Palm Pilots, Trios)
+Kindle or iPad (electronic books)
+Cameras
+
+Video and/or voice recorders
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 68
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+k) Pagers
+1) Any electronic storage media
+
+12. Employment information:
+a) Pay stubs
+b) Employment applications
+c) Want ads
+d) Employer correspondence
+e) Access cards, badges
+
+13. Professional papers/Academic information:
+a) Resumes
+b) Academic transcripts
+
+14. Legal document information:
+a) Birth certificates
+b) Immigration and naturalization documents
+c) Marriage licenses
+d) Divorce decrees
+e) Adoption papers
+f) Living Wills
+g) Last Will and Testament
+h) Parking tickets
+i) Speeding tickets
+j) Property records (deeds)
+k) Summons
+1) Criminal documents or civil lawsuit information
+
+15. Miscellaneous item information:
+a) Long term storage facilities (e.g., access keys, codes)
+b) Social networking accounts (e.g., Facebook, Twitter, MySpace, LinkedIn, ICQ)
+¢) Titles of books, DVD/CD, brochures being carried and their condition (e.g., new,
+dog-eared, annotated, unopened, professional journals)
+d) Letters, envelopes
+e) Letters of Introduction
+f) Animal information (e.g., vet or chip information)
+
+IV. ENCOUNTER MANAGEMENT ACTIONS
+
+5.12 Handling of ENCOUNTER PACKAGES. This section outlines the processes for handling and
+sharing ENCOUNTER PACKAGES by SCREENERS, the TSC and NCTC.
+
+5.13 FBI/Law Enforcement ENCOUNTERS. TSOU coordinates the U.S. Government’s response to
+an ENCOUNTER with a KNOWN or SUSPECTED TERRORIST. All collection of TERRORISM
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 69
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+5.14
+
+INFORMATION during law enforcement ENCOUNTERS (e.g., traffic violations, investigations,
+arrests) are coordinated between the NOMINATING AGENCY and the ENCOUNTERING AGENCY via
+TSOU.
+
+5.13.1 For domestic and international ENCOUNTERS with a person who is a POSITIVE MATCH
+to a KNOWN or SUSPECTED TERRORIST, TSOU will do the following: After receiving
+notification of an ENCOUNTER from the TSC, TSOU will disseminate and coordinate
+information to FBI operational entities and federal, state, and local law enforcement
+Agencies. TSOU simultaneously coordinates with the appropriate FBI Field Division(s)
+and Case Agent(s); Joint Terrorist Task Forces (JTTFs); Airport Liaison Agents and
+Attaches (ALAs); ;Legal Attachés (LEGATs); U.S. Embassies and/or other appropriate
+law enforcement officials, including ICE and CBP (specifically, NTC-P and NTC-C as
+appropriate); and appropriate members of the IC. For outbound ENCOUNTERS, or
+ENCOUNTERS involving subjects who have certain DEROGATORY INFORMATION, ‘TSOU
+contacts (via phone and electronic notification) the appropriate counterterrorism
+element(s). Especially sensitive ENCOUNTERS often require coordination and situational
+updates with the White House, Northern Command (NORTHCOM), and FBI's
+Counterterrorism- Watch.
+
+TSC Actions. TSC will update existing KNOWN or SUSPECTED TERRORIST records with new
+TERRORIST IDENTIFIERS and TERRORISM INFORMATION and will provide the broader
+counterterrorism analytic community with as much new information as possible stemming
+from an ENCOUNTER with a KNOWN or SUSPECTED TERRORIST. TSC’s primary methods for
+sharing TERRORISM INFORMATION with the broader counterterrorism analytic community will
+be through its EMA application and the use of Intelligence Information Reports (IIRs), as
+described further in Section V, infra. TSC will also coordinate with Fusion Centers on law
+enforcement and other ENCOUNTERS impacting their Area of Responsibility. This
+coordination will include a request for record enhancing information from the Fusion Center,
+which if received, will be added to the subject’s KNOWN or SUSPECTED TERRORIST record.
+
+5.14.1 Any new TERRORISM INFORMATION recorded in, or attached to an EMA record by
+TSC will be provided to NCTC via an automated ingest process." Such daily ingests of
+EMA records update NCTC’s TIDE to reflect the fact of the ENCOUNTER, any new
+identifiers used to confirm the KNOWN or SUSPECTED TERRORIST POSITIVE MATCHES, or
+those identified in an IIR. Once TIDE has been updated, an automated ingest from
+TIDE to TSDB is used to update the various TSDB subsets (e.g., No Fly or Selectee
+Lists). At this point, the process is complete and the watchli

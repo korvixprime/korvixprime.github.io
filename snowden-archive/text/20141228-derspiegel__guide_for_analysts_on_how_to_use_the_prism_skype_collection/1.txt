@@ -1,0 +1,85 @@
+(although it's not universally true). CES only "holds-up" collection for a
+           certain period of time before they give-up trying to figure-out how to map an
+           unknown SkypeCredCRC to a SkypeUser (12 hours would be too long... that
+           would build-in a 12-hour delay into all Skype collection before you got to see
+           it). If you r u r n n t ^ ^ S k v p e C r e d C R ^ a n ^ a n n o t figure out who it is, just send
+           an email to                                                    and someone (either in PE, or
+           SSO) can try and figure-out if we (or the FBI) has learned the correlation
+           after-the-fact. It is not possible for you to see the correlation in the raw data.
+           Encryption is used to mask the correlation.
+
+
+f.   How does Skype        work?
+
+
+       f.i. Skype is a true "peer to peer" service... communications are not routed
+            between central servers - they are only routed between Skype users (i.e.
+            "peers"). NSA receives Skype collection via PRISM when one of the peers is
+            a FAA/702 tasked target.
+
+         There are 3 collection scenarios:
+
+         A) target --> other_person
+
+         B) other_person - > target
+
+         C) target - > same_target
+
+
+         Scenario A and B occur when a target is communicating with another
+          individual. This communication may not be very interesting (i.e. it might not
+          be an IM, Voice, or Video... it may just be a request to retrieve that
+          individual's Avatar to display)... but there was *some* type communication
+          between these two users, and the target is a party to that communication.
+
+
+                          TOP SECRET//COMINT//NOFORN
+
+
+                            TOP SECRET//COMINT//NOFORN
+
+
+             Scenario C is an interesting case -- it implies that the target is talking to
+              himself. In fact, he is... This scenario occurs when the target uses 2 different
+              devices (i.e. laptop and mobile phone, or laptop & desktop, etc.), and is
+              logged in from both devices at the same time.
+
+             These 2 devices will automatically "synch" with each other, and transmit
+              information between them (including past communications that the target
+              was a party to).
+
+
+             Now - when it comes to multi-parti communications (conference calls, multi-
+              person IMs, etc.), Skype is still a peer-to-peer protocol (1-to-l). Skype
+              creates a mesh-network, where users are connected together through
+              multiple peer-to-peer links. Instant Messages sent to this group of meshed
+              participants can be routed ^through* any participant. For example, if A, B,
+              and C are chatting together in a conference chat, the peer-to-peer network
+              may look like this: A <--> B <--> C. In this scenario, IM's from A to B and C
+              will all be routed through B. If B is our target, we will see these IM's... but B is
+              a party to these IMs - because they're multi-party IMs (not private IMs
+              between A and C).
+
+
+5. (TS//SI//NF) Other Useful Resources:
+     a. Instructional Videos on KapShare Learning Portal
+          a.i. Go to this link:
+
+
+               and type in "Skype" in the Search box. You will see a list of short videos
+               which describe different aspects of Skype exploitation. As of Nov 2011, the
+               list includes a primer on how Skype works, how to analyze Skype metadata,
+               Skype in XKeyscore and other topics.
+
+
+     b. Email the PRISM technical help team with any Skype question:
+        DL BL_PRISM_HELP.
+
+
+     c. Visit the PRISMFAAweb site and search the FAQ section for Skype answers and
+        tips.
+
+
+                            TOP SECRET//COMINT//NOFORN
+
+

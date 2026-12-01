@@ -1,0 +1,333 @@
+ng United States persons only in accordance with procedures established by the head
+      of the Intelligence Community element concerned or by the head of a Department containing such element and
+      approved by the Attorney General, consistent with the authorities provided by part 1 of this Order after consultation
+      with the Director." See Executive Order 12333, Paragraph 2.3, as amended by Executive Order 13618 (July 6, 2012).
+
+
+           UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                  Page I 45
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+               3.15.1.2 Requires review of the watchlist nomination decision and concurrence by the
+                     TSC that REASONABLE SUSPICION exists for watchlisting;
+               3.15.1.3 Ensures there is interagency awareness of all U.S. PERSON nominations (FBI
+                     or otherwise); and,
+               3.15.1.4 Ensures there is U.S. Government coordination in the investigation and/or
+                     intelligence gathering on these individuals, including strategies for engagement
+                     with foreign partners if required.
+
+         3.15.2 NCTC should include in TIDE U.S. PERSONS who are under International TERRORISM
+               Preliminary Investigation by the FBI but who have not been deemed to meet the
+               REASONABLE SUSPICION standard and U.S. PERSONS with a nexus to TERRORISM, but for
+               whom there is insufficient DEROGATORY INFORMATION to support entry in TSDB. These
+               TIDE records on U.S. PERSONS will not be provided to TSC for export via the TSDB
+               unless approved of as an exception to the REASONABLE SUSPICION standard pursuant to
+               Section V in this Chapter of the Watchlisting Guidance, infra, or as part of a TBU
+               pursuant to Paragraph 1.59 of the Watchlisting Guidance.
+
+         3.15.3 For U.S. PERSONS nominated by other Government Agencies who are not under FBI
+               investigation, NCTC analysts receive, process, and export these subjects for inclusion in
+               the TSDB, as appropriate under current procedures. As part of the processing, NCTC
+               analysts identify and share these U.S. PERSON identifiers with the FBI's Foreign Terrorist
+               Tracking Task Force (FTTTF) for assessment, and notifying the FBI case agent of the
+               inclusion.
+
+3.16 Political Figures or Purposes. Heads of State or other Government officials should be
+     nominated when there is PARTICULARIZED DEROGATORY INFORMATION to support a
+     REASONABLE SUSPICION to believe the individual is engaging or has engaged in conduct
+     constituting, in preparation for, in aid of, or related to TERRORISM and/or TERRORIST
+     ACTIVITIES. Waivers or other appropriate action can be requested from U.S. Customs and
+     Border Protection (CBP) in coordination with DOS to facilitate the travel of a properly
+     watchlisted I lead of State or other government officials to the extent necessary.
+
+         3.16.1 Watchlisting an individual is prohibited based on political purposes, retaliation, or
+               any other reason unconnected to the REASONABLE SUSPICION standard.
+
+3.17 Identities of Deceased Individuals.
+
+         3.17.1     The TSDB will not include identity information of KNOWN or SUSPECTED
+                                                     6
+         TERRORISTS that are confirmed dead ' unless:
+
+hl
+     Subjects are considered "confirmed dead" under the following circumstances:
+       a. The subject's death became a high profile case in the public sphere (e.g., media footage confirming suicide
+           bombers' deaths, 9/11 hijackers, death of Abu Musaq al Zarqawi); or,
+       b. Reporting on the subject's death has been corroborated by at least two credible sources (e.g., United States or
+           " f r i e n d l y " foreign government, fully-vetted asset).
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 46
+
+
+        UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                    3.1 7.1.1 PARTICULARIZED DEROGATORY INFORMATION supports a REASONABLE
+                          SUSPICION that an existing KNOWN or SUSPECTED TERRORIST is using that identity
+                          information; or,
+
+                    3.17.1.2 A recognized terrorist organization08 collects KNOWN or SUSPECTED TERRORIST
+                          identity information for use by its members in preparing for or committing
+                          TERRORIST acts and identity or travel documents (e.g., related to a deceased KNOWN
+                          or SUSPECTED TERRORIST of that organization) have not been recovered. "Trusted
+                          travel documents" include all documents used for border crossings.
+
+             3.17.2 NOMINATING AGENCIES will share information regarding a watchlisted or nominated
+                   individual's deceased status under Addendum B of the TSCMOU, section (7)(m) ("Any
+                   other TERRORISM INFORMATION that ORIGINATORS specifically provide for passage to the
+                   TSC"). NCTC will export deceased status to the TSC, and the TSC will export deceased
+                   status to end user screening systems. NOMINATING AGENCIES will mark deceased status
+                   information "TIDE Restricted" in cases where the status, because of sensitive sourcing,
+                   should not be forwarded to the I SC. TIDE restricted information will not be exported to
+                   the TSC. When a nomination is made on a deceased person in accordance with this
+                   paragraph, the status indicator within TIDE that is exported to the TSC will be marked
+                   to reflect that the person is deceased.
+
+VII.        EXAMPLES OF TERRORISM AND/OR TERRORIST ACTIVITIES
+
+       3.18 Examples of TERRORISM and/or TERRORIST ACTIVITIES may generally include conduct
+            intended to intimidate, coerce, influence, or affcct civilian populations or government policy
+            consisting of:
+
+             3.18.1 destruction of aircraft or aircraft facilities (18 U.S.C. 32);
+             3.18.2 violence at international airports (18 U.S.C. 37);
+             3.18.3 biological weapons (18 U.S.C. 175 or 175b);
+             3.18.4 variola virus (18 U.S.C. 175c);
+             3.18.5 chemical weapons (18 U.S.C. 229);
+             3.18.6 assassination and kidnapping of Congressional Members, Cabinet Officials, and
+                   Supreme Court Justices(l 8 U.S.C. 351 (a)(b)(c) or (d));
+             3.18.7 nuclear materials (18 U.S.C. 831);
+             3.18.8 participation in nuclear and weapons of mass destruction threats to the United States
+                   (18 U.S.C. 832);
+             3.18.9 plastic explosives (18 U.S.C. 842(m) or (n) footnote L);
+             3.18.10 arson and bombing of Government property risking or causing death (18 U.S.C.
+                   844(f)(2) or (3));
+             3.18.11 arson and bombing of property used in interstate commerce (18 U.S.C. 844(i));
+
+       68
+         A classified list of recognized terrorist organizations that are known to reuse TERRORIST identity information is
+       available on the Watchlisting Community of Interest portal on N C T C Current.
+
+
+        UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                      Page I 47
+
+
+UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+     3.18.12 killing or attempted killing during an attack on a Federal facility with a dangerous
+           weapon (18 U.S.C. 930(c));
+     3.18.13 conspiracy to murder, kidnap, or maim persons abroad (18 U.S.C. 956(a)(1));
+     3.18.14 damaging a protected computer used in interstate or foreign commerce or that is used
+           exclusively by a financial institution or the United States Government (18 U.S.C.
+           1030(a)(1); 18 U.S.C. 1030(a)(5)(A)(i) resulting in damage as defined in
+           1030(a)(5)(B)(ii) through (v));
+     3.18.15 killing or attempted killing of officers and employees of the United States (18 U.S.C.
+           1114);
+     3.18.16 murder or manslaughter of foreign officials, official guests, or internationally
+           protected persons (18 U.S.C. 1116);
+     3.18.17 hostage taking (18 U.S.C. 1203);
+     3.18.18 damage to Government property (18 U.S.C. 1361);
+     3.18.19 destruction of communication lines, stations, or systems (18 U.S.C. 1362);
+     3.18.20 injury to U.S. aircraft or vessels (18 U.S.C. 1363);
+     3.18.21 injury to U.S. diplomatic, consular, military, or other property (18 U.S.C. 1363);
+     3.18.22 destruction of an energy facility (18 U.S.C. 1366(a));
+     3.18.23 Presidential and Presidential Staff assassination and kidnapping (18 U.S.C. 1751(a),
+           (b), (c), or (d));
+     3.18.24 acts of violence against railroad carriers and against mass transportation systems on
+           land, on water, or through the air (18 U.S.C. 1992);
+     3.18.25 destruction of national defense materials, premises, or utilities (18 U.S.C. 2115; 18
+           U.S.C. 2156);
+     3.18.26 violence against maritime navigation (seizing a ship by force, destroying a ship or
+           damaging its navigation systems) (18 U.S.C. 2280);
+     3.18.27 violence against maritime fixed platforms (an artificial island, installation or
+           structure permanently attached to the sea-bed for the purpose of exploration or
+           exploitation of resources or for other economic purposes (18 U.S.C. 2281);
+     3.18.28 homicides and other violence against U.S. nationals occurring outside of the United
+           States (18 U.S.C. 2332);
+     3.18.29 the use of weapons of mass destruction (18 U.S.C. 2332a);
+     3.18.30 acts o f TERRORISM transcending national boundaries (18 U.S.C. 2332b);
+     3.18.31 bombing of public places and facilities (18 U.S.C. 2332f);
+     3.18.32 producing, transferring, or threatening to use missile systems designed to destroy
+           aircraft (18 U.S.C. 2332g);
+     3.18.33 producing, transferring, or threatening to use radiological dispersal devices (18
+           U.S.C. 2332h);
+     3.18.34 h a r b o r i n g TERRORISTS (18 U.S.C. 2339);
+     3.18.35 p r o v i d i n g material s u p p o r t t o TERRORISTS ( 1 8 U.S.C. 2339A);
+     3.18.36 providing material support to terrorist organizations (18 U.S.C. 2339B);
+     3.18.37 f i n a n c i n g TERRORISM ( 1 8 U.S.C. 2339C);
+     3.18.38 receiving military-type training from a FTO ( 18 U.S.C. 2339D);
+     3.18.39 torture (18 U.S.C. 2340A);
+     3.18.40 developing, transferring, possessing, or threatening to use atomic weapons (42
+           U.S.C. 2122);
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 48
+
+
+UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+   3.18.41 sabotage of nuclear facilities or fuel (42 U.S.C. 2284);
+   3.18.42 aircraft piracy (49 U.S.C. 46502);
+   3.18.43 assault on a flight crew with a dangerous weapon (49 U.S.C. 46504);
+   3.18.44 carrying a weapon or explosive aboard an aircraft (49 U.S.C. 46505(b) or (c); 49
+         U.S.C. 46506 if homicide or attempted homicide is involved);
+   3.18.45 damaging or destroying an interstate gas pipeline facility, an interstate hazardous
+         liquid pipeline facility, or either an intrastate gas pipeline facility or intrastate hazardous
+         liquid pipeline facility (49 U.S.C. 60123(b)); or
+   3.18.46 manufacturing, distributing, or possessing controlled substances intending to provide
+         anything of pecuniary value to a FTO, member, or group (Section I010A (iv) of the
+         Controlled Substances Import and Export Act).
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                              Page I 49
+
+
+       UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+           CHAPTER 4: NO FLY, SELECTEE AND EXPANDED SELECTEE LISTS
+                          IMPLEMENTATION GUIDANCE
+
+ I.         BACKGROUND
+
+      4.1    On October 21, 2004, the Deputies Committee established the criteria for the No Fly and
+             Selectee Lists. On January 10, 2005, the DHS released the No Fly and Selectee Lists
+             Implementation Guidance (Implementation Guidance) to provide direction on how to
+             implement the No Fly and Selectee List criteria. The Implementation Guidance was updated
+             and supplemented on July 25, 2006.
+
+      4.2    On February 8, 2008, the Deputies Committee approved the addition of a third and fourth
+             criterion to the No Fly List. The Terrorist Screening Center Policy Board Working Group' 9
+             revised the Implementation Guidance on March 5, 2008, to provide direction on how to
+             implement these new criteria.
+
+      4.3    Following the attempted TERRORIST attack on December 25, 2009, the President directed that
+             a review of the current No Fly and Selectee List criteria be conducted and recommendations
+             be made regarding whether any adjustments were needed. The Terrorist Screening Center
+             Policy Board Working Group, in conjunction with the Information Sharing Access IPC,
+             recommended certain changes in the lists' criteria and implementation guidance. Those
+             recommendations were approved by the Deputies Committee on July 16, 2010.
+
+11.         PRE-CONDITIONS FOR PLACEMENT ON THE NO FLY OR SELECTEE
+            LIST
+
+      4.4    Generally, in order to be included on cither the No Fly or Selectee List, two pre-conditions
+             must both be met:
+
+             4.4.1 Minimum Identifying Criteria. Absent a Special Situation as described below' 0 ,
+                   minimum identifying biographic criteria consisting of First Name, Last Name, Full Date
+                   of Birth are required; and,
+
+             4.4.2 Minimum Substantive Derogatory Criteria. The minimum substantive derogatory
+                   criteria for inclusion must be met.71
+
+
+      69
+         This Working Group included representatives from Department of State, Department o f Justice, Department of
+      Homeland Security, Federal Bureau of Investigation, Central Intelligence Agency, Transportation Security
+      Administration, National Countcrterrorism Center, Terrorist Screening Center, Department of Treasury, and U.S.
+      Customs and Border Protection.
+      70
+         See Chapter 4, Section IX, for additional information regarding the full date o f birth requirement and applicable
+      exceptions.
+      " See Paragraph 1.58 for expedited nominations procedures.
+
+
+           UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                      Page I 50
+
+
+        UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+III.         NO FLY LIST CRITERIA
+
+       4.5    Any person, regardless of citizenship, who represents:
+
+              4.5.1 a threat of committing an act of "international TERRORISM" (as defined in 18 U.S.C.
+                    2331(1)) or "domestic TERRORISM" (as defined in 18 U.S.C. 2331(5)) with respect to an
+                    aircraft (including a threat of air piracy, or a threat to airline, passenger, or civil aviation
+                    security); or,
+
+              4.5.2 a threat o f c o m m i t t i n g a n a c t o f " d o m e s t i c TERRORISM" ( a s d e f i n e d in 18 U.S.C.
+                    2331(5)) w i t h r e s p e c t t o t h e h o m e l a n d 7 2 ; or,
+
+              4.5.3 a threat of committing an act of "international TERRORISM" (as defined in 18 U.S.C.
+                    2331(1)) against any U.S. Government facility abroad and associated or supporting
+                    personnel, including U.S. embassies, consulates and missions, military installations (as
+                    defined by 10 U.S.C. 2801(c)(4)), U.S. ships, U.S. aircraft, or other auxiliary craft
+                    owned or leased by the U.S. Government; or,
+
+              4.5.4 a threat of engaging in or conducting a violent act of TERRORISM and who is
+                    OPERATIONALLY CAPABLE 7 3 of doing SO.
+
+
+       4.6    Detainees at the Naval Station, Guantanamo Bay, Cuba. Any individual who was a
+              "detainee" held at the Naval Station, Guantanamo Bay, Cuba, unless the President certifies in
+              writing to Congress that the detainee poses no threat to the United States, its citizcns, or its
+              allies. For purposes of this subparagraph, the term "detainee" means an individual in the
+              custody or under the physical control of the United States as a result of armed conflict. 74
+
+IV.          FURTHER CLARIFICATION OF THE NO FLY CRITERIA
+
+       4.7    Third No Fly List Criterion. Prior to the addition of the third No Fly List criterion (see
+              Paragraph 4.5.3), a concern over the breadth of the No Fly List arose when KNOWN or
+              SUSPECTED TERRORISTS who posed a threat to a U.S. military base overseas did not meet the
+              criteria for inclusion on the No Fly List. Despite national interests, the threat to the overseas
+              military base did not involve either civil aviation (as set forth in the first No Fly List criterion)
+              or an act of domestic TERRORISM to the homeland (as set forth in the second No Fly List
+              criterion). "Domestic Terrorism" requires that a subject's TERRORIST ACTIVITIES occur
+              primarily within the territorial jurisdiction of the United States. "Homeland" does not include
+              bases and embassies located abroad. Even in those instances when the IC had identified a
+              KNOWN or SUSPECTED TERRORIST'S Specific target, KNOWN or SUSPECTED TERRORISTS
+              maintained the advantage of operational flexibility. The third No Fly List criterion addresses
+
+       72
+          Domestic acts of TERRORISM are those that primarily occur "within the territorial jurisdiction of the United States."
+       See 18 U.S.C. 2331(5)(C).
+       73
+          See Paragraph 4.8.2, infra, that defines "OPERATIONALLY CAPABLE."
+       74
+          See 49 U.S.C. 44903(j)(2)(C)(v).
+
+
+        UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+       Page I 51
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+      this specific vulnerability and counters the ability of KNOWN or SUSPECTED TERRORISTS to
+      target U.S. Government facilities outside of the "homeland" (e.g., the October 12, 2000 attack
+      upon the U.S. Navy guided missile destroyer USS Cole while it was harbored in the Yemeni
+      port of Aden).
+
+4.8   Fourth No Fly List Criterion.
+
+      4.8.1 Enable Flexibility. The fourth No Fly List criterion (see Paragraph 4.5.4) is intended to
+            enable flexibility for nominations to the No Fly List of OPERATIONALLY CAPABLE
+            KNOWN or SUSPECTED TERRORISTS who pose a threat of committing an act of
+            international TERRORISM abroad, but who do not meet the first, second or third No Fly
+            List criterion because they do not pose a threat to civil aviation, a threat to the homeland,
+            or a threat to U.S. facilities and their associated or supporting personnel. Previously, the
+            No Fly List criteria did not prevent KNOWN or SUSPECTED TERRORISTS from traveling
+            aboard aircraft, even though they may have had the intent and OPERA TIONAL CAPABILITY
+   

@@ -1,0 +1,307 @@
+                      CHAPTER 10
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+
+                               C5. CHAPTER 5
+                   PROCEDURE 5. ELECTRONIC SURVEILLANCE
+
+C5.1. PART 1; ELECTRONIC SURVEILLANCE IN THE UNITED STATES FOR
+INTELLIGENCE PURPOSES
+     C5.1.1. Applicability. This part of Procedure 5 implements the Foreign
+Intelligence Surveillance Act of 1979 (reference (b)), and applies to electronic
+surveillance, as defined in that Act, conducted by DoD intelligence components within
+the United States to collect "foreign intelligence information," as defined in that Act.
+     C5.1.2. General Rules
+          C5.1.2.1. Electronic Surveillance Pursuant to the Foreign Intelligence
+Surveillance Act. A DoD intelligence component may conduct electronic surveillance
+within the United States for foreign intelligence and counterintelligence purposes only
+pursuant to an order issued by a judge of the court appointed pursuant to the Foreign
+Intelligence Surveillance Act of 1978 (reference (b)), or pursuant to a certification of
+the Attorney General issued under the authority of Section 102(a) of the Act.
+          C5.1.2.2. Authority to Request Electronic Surveillance. Authority to approve
+the submission of applications or requests for electronic surveillance under the Foreign
+Intelligence Surveillance Act of 1978 (reference (b)) shall be limited to the Secretary
+of Defense, the Deputy Secretary of Defense, the Secretary or Under Secretary of a
+Military Department, and the Director of the National Security Agency. Applications
+for court orders will be made through the Attorney General after prior clearance by the
+General Counsel, DoD. Requests for Attorney General certification shall be made only
+after prior clearance by the General Counsel, DoD.
+         C5.1.2.3. Electronic Surveillance In Emergency Situations
+              C5.1.2.3.1. ADoD intelligence component may conduct electronic
+surveillance within the United States in emergency situations under an approval from the
+Attorney General in accordance with Section 105(e) of reference (b).
+              C5.1.2.3.2. The head of a DoD intelligence component may request that
+the DoD General Counsel seek such authority directly from the Attorney General in an
+emergency, if it is not feasible to submit such request through an official designated in
+subparagraph C5.1.2.2., above, provided the appropriate official concerned shall be
+advised of such requests as soon as possible thereafter.
+
+                                               24                                         CHAPTER 10
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+
+C5.2. PART 2: ELECTRONIC SURVEILLANCE OUTSIDE THE UNTIED STATES FOR
+INTELLIGENCE PURPOSES
+     C5.2.1. Applicability. This part of Procedure 5 applies to electronic surveillance,
+as defined in the Definitions Section, for foreign intelligence and counterintelligence
+purposes directed against United States persons who are outside the United States, and
+who, under the circumstances, have a reasonable expectation of privacy. It is intended
+to be applied in conjunction with the regulation of electronic surveillance "within the
+United States" under Part 1 and the regulation of "signals intelligence activities" under
+Part 3 so that the intentional interception for foreign intelligence and
+counterintelligence purposes of all wire or radio communications of persons within the
+United States and against United States persons abroad where such persons enjoy a
+reasonable expectation of privacy is covered by one of the three parts. In addition, this
+part governs the use of electronic, mechanical, or other surveillance devices for foreign
+intelligence and counterintelligence purposes against a United States person abroad in
+circumstances where such person has a reasonable expectation of privacy. This part
+does not apply to the electronic surveillance of communications of other than United
+States persons abroad or the interception of the communications of United States
+persons abroad that do not constitute electronic surveillance.
+    C5.2.2. Explanation of Undefined Terms
+          C5.2.2.1. Electronic surveillance is "directed against a United States person"
+when the surveillance is intentionally targeted against or designed to intercept the
+communications of that person. Electronic surveillance directed against persons who
+are not United States persons that results in the incidental acquisition of the
+communications of a United States person does not thereby become electronic
+surveillance directed against a United States person.
+          C5.2.2.2. Electronic surveillance is "outside the United States" if the person
+against whom the electronic surveillance is directed is physically outside the United
+States, regardless of the location at which surveillance is conducted. For example, the
+interception of communications that originate and terminate outside the United States
+can be conducted from within the United States and still fall under this part rather than
+Part 1.
+     C5.2.3. Procedures. Except as provided in paragraph C5.2.5., below, DoD
+intelligence components may conduct electronic surveillance against a United States
+person who is outside the United States for foreign intelligence and counterintelligence
+purposes only if the surveillance is approved by the Attorney General. Requests for
+                                               25                                        CHAPTER 10
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+approval will be forwarded to the Attorney General by an official designated in
+subparagraph C5.2.5.1., below. Each request shall include:
+         C5.2.3.1. An identification or description of the target.
+         C5.2.3.2. Astatement of the facts supporting a finding that:
+               C5.2.3.2.1. There is probable cause to believe the target of the electronic
+surveillance is one of the following:
+                     C5.2.3.2.1.1. Aperson who, for or on behalf of a foreign power is
+engaged in clandestine intelligence activities (including covert activities intended to
+affect the political or governmental process), sabotage, or international terrorist
+activities, or activities in preparation for international terrorist activities; or who
+conspires with, or knowingly aids and abets aperson engaging in such activities;
+                   C5.2.3.2.1.2. Aperson who is an officer or employee of a foreign
+power;
+                    C5.2.3.2.1.3. Aperson unlawfully acting for, or pursuant to the
+direction of, a foreign power. The mere fact that a person's activities may benefit or
+further the aims of a foreign power is not enough to bring that person under this
+paragraph, absent evidence that the person is taking direction from, or acting in knowing
+concert with, the foreign power;
+                   C5.2.3.2.1.4. Acorporation or other entity that is owned or
+controlled directly or indirectly by a foreign power; or
+                   C5.2.3.2.1.5. Aperson in contact with, or acting in collaboration with,
+an intelligence or security service of a foreign power for the purpose of providing
+access to information or material classified by the United States to which such person
+has access.
+               C5.2.3.2.2. The electronic surveillance is necessary to obtain significant
+foreign intelligence or counterintelligence.
+              C5.2.3.2.3. The significant foreign intelligence or counterintelligence
+expected to be obtained from the electronic surveillance could not reasonably be
+obtained by other less intrusive collection techniques.
+         C5.2.3.3. Adescription of the significant foreign intelligence or
+counterintelligence expected to be obtained from the electronic surveillance.
+
+                                               26                                         CHAPTER 10
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+
+          C5.2.3.4. Adescription of the means by which the electronic surveillance will
+be effected.
+          C5.2.3.5. If physical trespass is required to effect the surveillance, a
+statement of facts supporting a finding that the means involve the least amount of
+intrusion that will accomplish the objective.
+         C5.2.3.6. Astatement of period of time, not to exceed 90 days, for which the
+electronic surveillance is required.
+          C5.2.3.7. Adescription of the expected dissemination of the product of the
+surveillance, including a description of the procedures that will govern the retention and
+dissemination of communications of or concerning United States persons other than
+those targeted, acquired incidental to such surveillance.
+     C5.2.4. Electronic Surveillance in Emergency Situations. Notwithstanding
+paragraph C5.2.3., above, a DoD intelligence component may conduct surveillance
+directed at a United States person who is outside the United States in emergency
+situations under the following limitations:
+          C5.2.4.1. Officials designated in paragraph C5.2.5., below, may authorize
+electronic surveillance directed at a United States person outside the United States in
+emergency situations, when securing the prior approval of the Attorney General is not
+practical because:
+               C5.2.4.1.1. The time required would cause failure or delay in obtaining
+significant foreign intelligence or counterintelligence and such failure or delay would
+result in substantial harm to the national security;
+               C5.2.4.1.2. Aperson's life or physical safety is reasonably believed to be
+in immediate danger; or
+               C5.2.4.1.3. The physical security of a defense installation or Government
+property is reasonably believed to be in immediate danger.
+          C5,2.4.2. Except for actions taken under subparagraph C5.2.4.1.2., above, any
+official authorizing such emergency surveillance shall find that one of the criteria
+contained in subparagraph C5.2.3.2.1., above, is met. Such officials shall notify the
+DoD General Counsel promptly of any such surveillance, the reason for authorizing such
+surveillance on an emergency basis, and the expected results.
+
+
+                                               27                                         CHAPTER 10
+
+
+                                                                         DoD 5240.1-R, December 1982
+
+
+         C5.2.4.3. The Attorney General shall be notified by the General Counsel,
+DoD, as soon as possible of the surveillance, the circumstances surrounding its
+authorization, and the results thereof, and such other information as may be required to
+authorize continuation of such surveillance.
+         C5.2.4.4. Electronic surveillance authorized pursuant to this section may not
+continue longer than the time required for a decision by the Attorney General and in no
+event longer than 72 hours.
+    C5.2.5. Officials Authorized to Request and Approve Electronic Surveillance
+Outside the United States
+          C5.2.5.1. The following officials may request approval of electronic
+surveillance outside the United States under paragraph C5.2.3., above, and approve
+emergency surveillance under paragraph C5.2.4., above:
+               C5.2.5.1.1. The Secretary and Deputy Secretary of Defense.
+               C5.2.5.1.2. The Secretaries and Under Secretaries of the Military
+Departments.
+             C5.2.5.1.3. The Director and Deputy Director of the National Security
+Agency/Chief, Central Security Service.
+          C5.2.5.2. Authorization for emergency electronic surveillance under paragraph
+C5.2.4., may also be granted by:
+               C5.2.5.2.1. Any general or flag officer at the overseas location in
+question, having responsibility for either the subject of the surveillance, or
+responsibility for the protection of the persons, installations, or property that is
+endangered, or
+               C5.2.5.2.2. The Deputy Director for Operations, National Security
+Agency.
+
+C5.3. PART 3: SIGNALS INTELLIGENCE ACTIVITIES
+    C5.3.1. Applicability and Scope
+          C5.3.1.1. This procedure governs the conduct by the United States Signals
+Intelligence System of signals intelligence activities that involve the collection,
+                                               28                                       CHAPTER 10
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+retention, and dissemination of foreign communications and military tactical
+communications. Such activities may incidentally involve the collection of information
+concerning United States persons without their consent, or may involve communications
+originated or intended for receipt in the United States, without the consent of a party
+thereto.
+          C5.3.1.2. This part of Procedure 5 shall be supplemented by a classified
+Annex promulgated by the Director, National Security Agency/Chief, Central Security
+Service, which shall also be approved by the Attorney General. That regulation shall
+provide that signals intelligence activities that constitute electronic surveillance, as
+defined in Parts 1, and 2 of this procedure, will be authorized in accordance with those
+parts. Any information collected incidentally about United States persons shall be
+subjected to minimization procedures approved by the Attorney General.
+     C5.3.2. Explanation of Undefined Terms
+          C5.3.2.1. Communications concerning a United States person are those in
+which the United States person is identified in the communication. AUnited States
+person is identified when the person's name, unique title, address or other personal
+identifier is revealed in the communication in the context of activities conducted by that
+person or activities conducted by others and related to that person. A reference to a
+product by brand name or manufacturer's name or the use of a naine in a descriptive
+sense, as, for example, "Monroe Doctrine," is not an identification of a United States
+person.
+           C5.3.2.2. Interception means the acquisition by the United States Signals
+Intelligence system through electronic means of a nonpublic communication to which it
+is not an intended party, and the processing of the contents of that communication into
+an intelligible form, but not including the display of signals on visual display devices
+intended to permit the examination of the technical characteristics of the signals
+without reference to the information content carried by the signals.
+          C5.3.2.3. Military tactical communications means United States and allied
+military exercise communications within the United States and abroad necessary for the
+production of simulated foreign intelligence and counterintelligence or to permit an
+analysis of communications security.
+           C5.3.2.4. United States Person. For purposes of signals intelligence
+activities only, the following guidelines will apply in determining whether a person is a
+United States person:
+
+
+                                               29                                        CHAPTER 10
+
+
+                                                                         DoD 5240.1-R, December 1982
+
+
+               C5.3.2.4.1. Aperson known to be currently in the United States will be
+treated as a United States person unless the nature of the person's communications or
+other available information concerning the person gives rise to a reasonable belief that
+such person is not a United States citizen or permanent resident alien.
+               C5.3.2.4.2. Aperson known to be currently outside the United States, or
+whose location is not known, will not be treated as a United States person unless the
+nature of the person's communications or other available information concerning the
+person give rise to a reasonable belief that such person is a United States citizen or
+permanent resident alien.
+               C5.3.2.4.3. Aperson known to be an alien admitted for permanent
+residence may be assumed to have lost status as a United States person if the person
+leaves the United States and it is known that the person is not in compliance with the
+administrative formalities provided by law that enable such persons to reenter the United
+States without regard to the provisions of law that would otherwise restrict an alien's
+entry into the United States. The failure to follow the statutory procedures provides a
+reasonable basis to conclude that such alien has abandoned any intention of maintaining
+status as a permanent resident alien.
+               C5.3.2.4.4. An unincorporated association whose headquarters are located
+outside the United States maybe presumed not to be a United States person unless the
+collecting agency has information indicating that a substantial number of members are
+citizens of the United States or aliens lawfully admitted for permanent residence.
+         C5.3.2.5. United States Signals Intelligence System means the unified
+organization for signals intelligence activities under the direction of the Director,
+National Security Agency/Chief, Central Security Service, comprised of the National
+Security Agency, the Central Security Service, the components of the Military Services
+authorized to conduct signals intelligence and such other entities (other than the Federal
+Bureau of Investigation) as are authorized by the National Security Council or the
+Secretary of Defense to conduct signals intelligence. FBI activities are governed by
+procedures promulgated by the Attorney General.
+     C5.3.3. Procedures
+          C5.3.3.1. Foreign Communications. The United States Signals Intelligence
+System may collect, process, retain, and disseminate foreign communications that are
+also communications of or concerning United States persons, but only in accordance
+with the classified annex to this procedure.
+
+                                               30                                        CHAPTER 10
+
+
+                                                                        DoD 5240.1-R, December 1982
+
+
+          C5.3.3.2. Military Tactical Communications. The United States Signals
+Intelligence System may collect, process, retain, and disseminate military tactical
+communications that are also communications of or concerning United States persons
+but only in accordance with the classified annex to this procedure.
+               C5.3.3.2.1. Collection. Collection efforts will be conducted in the same
+manner as in the case of signals intelligence for foreign intelligence purposes and must
+be designed in such a manner as to avoid to the extent feasible the intercept of
+communications not related to military exercises.
+               C5.3.3.2.2. Retention and Processing. Military tactical communications
+maybe retained and processed without deletion of references to United States persons
+who are participants in, or are otherwise mentioned in exercise-related communications,
+provided that the communications of United States persons not participating in the
+exercise that are inadvertently intercepted during the exercise shall be destroyed as
+soon as feasible.
+             C5.3.3.2.3. Dissemination. Dissemination of military tactical
+communications and exercise reports or information files derived from such
+communications shall be limited to those authorities and persons participating in or
+conducting reviews and critiques of such exercise.
+
+C5.4. PART4: TECHNICAL SURVEILLANCE COUNTERMEASURES
+     C5.4.1. Applicability and Scope. This part of Procedure 5 applies to the use of
+electronic equipment to determine the existence and capability of electronic
+surveillance equipment being used by persons not authorized to conduct electronic
+surveillance. It implements Section 105(f)(2) of the Foreign Intelligence Surveillance
+Act (reference (b)).
+     C5.4.2. Explanation of Undef

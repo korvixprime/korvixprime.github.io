@@ -1,0 +1,434 @@
+                                                                  TOP SECRET II COMINT
+        Communications Security   Centre de la sécurité
+1 * 1   Establishment Canada      des télécommunications Canada
+
+
+                                        CSEC SIGINT Cyber Discovery:
+                                         Summary of the current effort
+
+
+                                          Communications Security Establishment Canada
+                                                    Covert Network Threats
+                                                   Cyber-Counterintelligence
+
+
+                                                          Discovery Conference
+                                                         GCHQ - November 2010
+                      Safeguarding Canada's security through information superiority
+                      Préserver la sécurité du Canada par la supériorité de l'information   Canada
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                                         Outline
+
+        CSEC SIGINT Cyber
+         - KOG (CCNE)
+         - GA4 (GND)
+         - CNT1 (CCI)
+        CSEC SIGINT Cyber - Operational Discovery
+         - Network Based Anomaly Detection
+         - Host Based Anomaly Detection
+        Contacts
+
+
+  Safeguarding Canada's security through information superiority                                    m / ^ n
+  Préserver la sécurité du Canada par la supériorité de l'information                     v y d l    Idvld.
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+             CSEC Cyber Counterintelligence
+
+                                                                                              ttribute
+                                                                                                      ersona
+        Target development
+                                                                                                        haracterize
+         Active collection                                                                           rack
+                                                                                                   Collection
+                                                                                          Signatures
+
+
+  Safeguarding Canada's security through information
+  Préserver la sécurité du Canada par la supériorité de
+                                                               superiority
+                                                               l'information                                  Canadá
+
+
+                                                                 TOP SECRET II COMINT
+       Communications Security   Centre de la sécurité
+ 4*1   Establishment Canada      des télécommunications Canada
+
+
+                                  Counter CNE (KOG)
+
+• Part of CSEC CNE operations (KO)
+• Recently formed matrix team
+• Analysts and operators from CNE Operations, Cyber-
+  Counterintelligence and Global Network Detection
+•      Mandate:
+       - Provide situational awareness to CNE operators
+       - Discover unknown actors on existing CNE targets
+       - Detect known actors on covert infrastructure
+       - Pursue known actors through CNE
+       - Review OPSEC of CNE operations
+
+Safeguarding Canada's security through information superiority
+Préserver la sécurité du Canada par la supériorité de l'information                     Canadá
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+              Global Network Detection (GND)
+
+  •     Develop capabilities to improve the
+        ability of the SIGI NT collection system
+        to detect Computer Network Exploitation
+        and Computer Network Attack
+
+
+  •     Help enable CSEC's CNE program through timely identification of
+        vulnerable computer systems and foreign CNE
+        methodologies/activities
+
+
+  •     Act as technical liaison between IT Security and SIGINT for CNO
+        issues
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canada par la supériorité de l'information                     Canadá
+                                                                                               5
+
+
+                                                                 TOP SECRET II COMINT
+       Communications Security   Centre de la sécurité
+ 6*1   Establishment Canada      des télécommunications Canada
+
+
+           Cyber Counterintelligence (CNT1)
+
+• Covert Network Threats (New Directorate within CSEC)
+       - C N T l (Cyber Counterintelligence)
+       - CNT2 (Traditional Counterintelligence)
+• C N T l Mission
+       - To produce intelligence on the capabilities, intentions and
+         activities of Hostile Intelligence Services to support
+         Counterintelligence activities at home and abroad.
+• Fusion of Cyber Analytic Skills with Traditional
+  Counterintelligence Analytic Skills
+       -     All Cyber-Counterintelligence Investigations should lead to Traditional
+             Counterintelligence investigations.
+
+
+Safeguarding Canada's security through information superiority
+Préserver la sécurité du Canada par la supériorité de l'information                     Canadá
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+                                                                                                          V
+
+
+                     CSEC SIGINT CCI Discovery
+
+                                                                         Attribute
+                                        Character!                                        Report
+                         Active Pursuit                                                     Passive Pursuit
+
+
+  Safeguarding Canada's security through information
+  Préserver la sécurité du Canada par la supériorité de
+                                                               superiority
+                                                               l'information                             Canadá
+
+
+                                                                 TOP SECRET II COMINT
+       Communications Security   Centre de la sécurité
+ 8*1   Establishment Canada      des télécommunications Canada
+
+
+           CSEC CNE (K) - WARRIORPRIDE
+
+•      WARRIORPRIDE (WP):
+       -     Scalable, Flexible, Portable CNE platform
+       -     Unified framework within CSEC and across the 5 eyes
+       -     WARRIORPRIDE@CSE/etc. == DAREDEVIL@GCHQ
+       -     xml command output to operators
+•      Several plugins used for machine recon / OPSEC assessment
+       Several WP plugins are useful for CCNE:
+       -     Slipstream : machine reconnaissance
+       -     ImplantDetector: implant detection
+       -     RootkitDetector: rootkit detection
+       -     Chordflier/U ftp : file identification / retrieval
+       -     NameDropper: DNS
+       -     WormWood : network sniffing and characterization
+
+
+Safeguarding Canada's security through information superiority
+Préserver la sécurité du Canada par la supériorité de l'information                     Canadá
+
+
+                                                                 TOP SECRET II COMINT
+       Communications Security   Centre de la sécurité
+ 9*1   Establishment Canada      des télécommunications Canada
+
+
+                                 KOG - ReplicantFarm
+
+• Created to leverage the WP XML output in a
+  meaningful way
+• Module based parser/alert system running on real-time
+  CNE operational data
+• Custom/module based analysis:
+       - Actors
+       - Implant technology
+       - Host based signatures
+       - Network based signatures
+
+
+Safeguarding Canada's security through information superiority
+Préserver la sécurité du Canada par la supériorité de l'information                     Canadá
+
+
+                                                                 TOP SECRET II COMINT
+      Communications Security   Centre de la sécurité
+      Establishment Canada      des télécommunications Canada
+
+
+      REPLICANTFARM generic modules
+• Cloaked                                                                •      Kernel cloaking
+• Recycler                                                               •      Schedule at
+• Rar password                                                           •      Ntuninstall execution
+• Tmp executable                                                         •      hidden
+  Packed
+  Peb modification
+  Privileges
+  MS pretender
+  System32 "variables"                                                    Other ideas
+  Strange DLL
+  extensions
+
+Safeguarding Canada's security through information
+Préserver la sécurité du Canada par la supériorité de
+                                                                superiority
+                                                                l'information                           Canada
+
+
+                                                                  TOP SECRET II COMINT
+  J     Communications Security   Centre de la sécurité
+        Establishment Canada      des télécommunications Canada
+
+
+                      Generic modules : example
+ my @runningProcs = xml_isProcessRunning( $xml, 'svchost.{l,3}\\.exe',
+                             'winlogon.{l,3}\\.exe\
+                             'services.il.SJW.exe',
+                             'Isass-ll^jWexe',
+                             'spoolsv.{l,3}\\.exe',
+                             ,
+                               autochk.{l,3}\\.exe\
+                             'logon.-fl^Wscr',
+                             'rundll32.il,3}\\.exe\
+                             ,
+                               chkdsk.{lI3}\\.exe',
+                             'chkntfs.{l,3}\\.exe' ,
+                             'logonui.-fl^JW.exe',
+                             'ntoskrnl.{l,3}\\.exe',
+                             ,
+                               ntvdm.{lI3}\\.exe'l
+                             'rdpclip.il.SJW.exe',
+                             'taskmgr.{l,3}\\.exe',
+                             'userinit.{l,3}\\.exe',
+                             'wscntfy.{l,3}\\.exe',
+                             'tcpmon.{l,3}\\.dir );
+
+      foreach my $runningProc (@runningProcs)
+      {
+        SalertText .= "Suspicious process detected, legitimate exe named appended with string: ".
+       $runningProc . "An";
+Safeguarding Canada's security through information superiority
+Préserver la sécurité du Canada par la supériorité de l'information                          v y d l   ldvld.
+                                                                                                           11
+
+
+                                                                                              TOP SECRET II COMINT
+
+    ¡CCNE/Opsec WPID Alerts - Mozilla Firefox
+
+File    Edit View History Bookmarks Tools                 Help
+
+
+    Most Visited p Getting Started            Latest Headlines J . LTT < Operations < TW..,           3
+                                                                                                          Opsec - klsvn -Trac [ j CCNE/Opsec Systems ,_,
+
+•      CCNE/Opsec WPJD Alerts                        Exploits                                 httpttfobelix/                              CCNE/Opsec WPID Alerts                      CCNE/Opsec WPID Al eri s            *
+
+
+CCNE/Opsec WPID Alerts                                                                                                   REPLICANTFARM
+Note that the search is done with the fields as perl regular expressions..
+ Examples:
+       • Dotât) ars
+          ¿mde-
+         charactar
+         TCildtafda
+       * Dot-Star (. *) Current MadulssL            me i 1 lOOVOIinpl nit £ t niM 13_prct?arint i.pl m«i_2flO_SD_MI2fl _pl                74 ECp -r 1 r i l l a.pî m-xt 304 UVE TMNTA   ' CT.pj    mod 310 "JNK V.TDOWCEYjjirtic
+         maans any        mtx!_l C0i>j™_lmpliiiLFl
+                          modi                      tt\r;i_l l_cltKlaMi.pl
+                                   flO_MM_EHEPHEED.pl                                                       moiJW l_SD_ME5FTP_pl ftioi_2 ! jf.'.'il egea .pi       m nä_3 0 5 _UNK__IASEX p 1      tnoJ_m_Um_CIVE.TCAT.pl nie
+         msmb-r of                                  mod_1200_AP_ALOOFNESS|)I trn>£_ 17 _ t mp sx ic. p L ituxi_2 C _psbm ft-" i t Loa.pl
+                                                                                                                                    mo4_300_UNK_TCP5RV32 p 1       nMd_306jmCiv.TNUPDATE.iil       mod_ 5 _i u iprst -t pi  tti£
+         characters       fiinn_101_MM_CAEBOX.pl                               11
+                                                                                .C-L 1 S_pZ=E-^Drdflll StE.pl
+                                 } 02_MM_BEGBACKUP.pttioi_
+                                                     1 12_=ys [stn3 2 v h\ p L                              iuoi_21_s£hsdvlszl .pi  iuc<i_3C 1_UKK_BL AZEiGAKGEL .pimod_307JEJWEJJUTVERINGSQUAB pi moi_400_S5_WlKEEE.pl     mü
+       • EngleWPIEt mod_ 1 Q3_MM_DOGHOUSE .pituo d_ 13_r aïpas^n'oni. pi                                                            mcOffiJTINYWEB.pl                    0 S _UNK_\VIND 0 pi       nini_iC l_S5_SSLINST.pl  aie
+                                       1_WALKER. pi lBod_14_Eti anjjedlleil                                 m od_2 3 LLiLd-j L. pi  mnd_303_UN£_CYDLL.pl           mrf_309JiHiK_DIESELflATTLE.pt mod_402_SS_thaipE. pi      nie
+       • CbisC
+         WTID:
+          Sl'.S'.ll.
+       * înira^lnactTîr^:
+         "Jff-,.
+
+
+                                                                                                                                                                                                         Type:
+
+                           UTE)   SiEHj:                                                                             SloduliRsgeip: M M                                                                 Höstonc:   ^
+
+                                                                                                                                                                                                         Live:
+
+
+I Submit Query j
+
+
+ALERTS
+|\1TID:                  Module:                                       Date:                                Tas:      File uanie;. .•' daiastoic'àrchh^O10,'01/2l.'IS
+                         modi 0 3 M M D O GHOUSEpt                     2Q1Q-Q1-2 IT 15:36:39.968            MM        • T X I D 0 0 0 0 2 7 2 4 8 5 _ 18_Y201QMQ1D21 _H 15M2E S 59_MS64 2MU5 QONS Q_RXID05 Q _ Ü 0 0 _ 0
+
+ Details:
+ Possible MM DOGHOUSE driver file: C:\m7sT\SNtUninstallQ244598S.
+ Possible MM DOGHOUSE driver file: CrA\TKNT'.SNtUiiinsta]lQ:4459ES'afd.sys.
+ Possible MM DOGHOUSE driver file: C:^\TN>.T',SNtUnmsta]lQ24459ES'iietbt.sys.
+ Possible MM DOGHOUSE driver fie C:\WINim$NtUninstaIlQ24459Rt\tcpq) sys
+ Possible MM DOGHOUSE driver fie: C:^ INW'SNtUninsta]lQ24459SS' Iiotgxinf_
+                                                 i
+                                                                                  1
+
+
+    •==PULLEDPORK=-
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                                              EONBLUE
+        CSEC cyber threat detection platform
+        Over 8 years of development effort
+        Scales to backbone internet speeds
+        Over 200 sensors deployed across the globe
+
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canada par la supériorité de l'information
+                                                                                           Defence at
+                                                                                           the core of
+                                                                                          the Internet
+
+
+                                                                                                   Canada
+                                                                                                         i
+                                                                                                             13
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+  Safeguarding Canada's security through information
+  Préserver la sécurité du Canada par la supériorité de
+                                                               superiority
+                                                               l'information              Canadá
+
+
+                                                                TOP SECRET II COMINT
+      Communications Security   Centre de la sécurité
+      Establishment Canada      des télécommunications Canada
+
+
+                       Anomaly Detection Tools
+
+
+   • There are currently over 50 modules in Slipstream
+        -   RFC Validation
+        -   Heuristic Checks
+        -   Periodicity
+        -   Simple Encryption
+        -   Streaming Attack Detection
+        -   Analyst Utilities
+
+
+   • Not all of these tools are 'YES/NO', some will require some
+     work.
+
+
+Safeguarding Canada's security through information
+Préserver la sécurité du Canada par la supériorité de
+                                                            superiority
+                                                            l'information              Canada
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                       Heuristic Example
+
+
+        • QUANTUM
+          - It's no lie, quantum is cool.
+                • But its easy to find
+          - Analyze first content carrying packet
+                • Check for sequence number duplication, but different data size
+                • If content differs within the first 10% of the pkt payload, alert.
+
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canada par la supériorité de l'information                     Canadá
+                                                                                               16
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                               What's Next?
+
+
+        • Anomaly Discovery at scale
+          - Multi-10G anomaly detection
+        • Cross Agency communication of anomalies
+          - Sometimes signatures aren't enough
+        • DONUTS!
+          - Everyone likes them:
+
+          - 5-eyes accessible DONUTS
+                • Discovery of New Unidentified Threats
+                • C S E C / G C H Q right now
+
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canada par la supériorité de l'information  

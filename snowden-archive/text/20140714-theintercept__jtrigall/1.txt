@@ -1,0 +1,176 @@
+ o r u m s for t a r g e t p o s t i n g s / o n l i n e activity. A l s o a l l o w s   JTRIG Software
+FUSEWIRE
+             s t a g g e r e d p o s t i n g s to be m a d e .                                                                                                   Developers Is3
+
+             T e c h n i q u e of g e t t i n g a t a r g e t s IP a d d r e s s b y p r e t e n d i n g to be a s p a m m e r and r i n g i n g t h e m .       JTRIG Software            Fully
+GLASSBACK
+             T a r g e t d o e s not n e e d to a n s w e r .                                                                                                    Developers I O            operational.
+
+                                                                                                                                                                 [Tech Lead:               _ „
+                                                                                                                                                                                           Fully
+GODFATHER    Public d a t a collection from Facebook.
+                                                                                                                                                                                           operational.
+
+
+                                                                                                                                                                                           In D e v e l o p m e n t
+
+                                                                                                                                                                 [Tech Lead:               (Supports
+
+GOODFELLA    G e n e r i c f r a m e w o r k for public d a t a c o l l e c t i o n f r o m O n l i n e S o c i a l N e t w o r k s .                                                      R e n R e n and
+                                                                                                                                                                                           Xing).
+
+
+             is a port s c a n n i n g t o o l d e s i g n e d to s c a n an entire c o u n t r y or c i t y . It u s e s G E O F U S I O N to
+             identify IP l o c a t i o n s . B a n n e r s and c o n t e n t are pulled b a c k on c e r t a i n p o r t s . C o n t e n t is put into           NAC H A C I E N D A Fully
+HACIENDA
+             t h e E A R T H L I N G d a t a b a s e , and all other s c a n n e d d a t a is s e n t to G N E and is available t h r o u g h                    TaskersS                  operational.
+             G L O B A L S U R G E and F l e x i m a r t .
+
+                                                                                                                                                                 JTRIG Software
+ICE          is an a d v a n c e d IP harvesting t e c h n i q u e .
+                                                                                                                                                                 Developers H3
+                                                                                                                                                                 JTRIG Software            Fully
+INSPECTOR    Tool for m o n i t o r i n g d o m a i n i n f o r m a t i o n and site availability
+                                                                                                                                                                 Developers H3             Operational.
+
+                                                                                                                                                                                           Fully
+LANDING                                                                                                                                                          JTRIG Software            Operational.
+             Tool for a u d i t i n g d i s s e m i n a t i o n of V I K I N G P I L L A G E d a t a .
+PARTY                                                                                                                                                            Developers H3
+
+
+                                                                                                                                                                                                        Fully
+                                                                                                                                                                                                        operational, but
+MINIATURE   A c t i v e s k y p e c a p a b i l i t y . P r o v i s i o n of real t i m e call r e c o r d s ( S k y p e O u t a n d S k y p e t o S k y p e ) a n d         JTRIG Software            note     u s a g e
+
+HERO        bidirectional instant m e s s a g i n g . A l s o c o n t a c t lists.                                                                                           Developers O               restrictions.
+
+
+                                                                                                                                                                             JTRIG Software             Fully
+MOUTH       T o o l for c o l l e c t i o n for d o w n l o a d i n g a u s e r ' s f i l e s f r o m A r c h i v e . o r g .
+                                                                                                                                                                             D e v e l o p e r s H3     Operational.
+
+                                                                                                                                                                             (Tech      Lead:J^|
+                                                                                                                                                                                       ¡Expert          Fully
+MUSTANG     provides c o v e r t a c c e s s t o t h e l o c a t i o n s of G S M cell t o w e r s .
+                                                                                                                                                                             Us        ^ ^ ^ ^ ^ ^ ^ Operational.
+
+
+                                                                                                                                                                                                        Operational, but
+                                                                                                                                                                                                        usage
+PHOTON
+            A t e c h n i q u e t o a c t i v e l y grab t h e IP a d d r e s s of an M S N m e s s e n g e r u s e r .                                                                                 restrictions.
+TORPEDO
+
+
+                                                                                                                                                                                                        Fully
+                                                                                                                                                                             JTRIG Software             operational, but
+RESERVOIR   F a c e b o o k a p p l i c a t i o n a l l o w i n g c o l l e c t i o n of v a r i o u s i n f o r m a t i o n .
+                                                                                                                                                                             Developers I O             note operational
+                                                                                                                                                                                                        restrictions.
+
+                                                                                                                                                                             [Tech      Lead:H
+            A n ICTR d e v e l o p e d s y s t e m t o i d e n t i f y P 2 P file s h a r i n g a c t i v i t y of i n t e l l i g e n c e v a l u e . L o g s are                      B     Expert
+SEBACIUM
+            a c c e s s i b l e via D I R T Y R A T .                                                                                                                        User:
+
+
+SILVER                                                                                                                                                                       JTRIG Software
+            A l l o w s b a t c h N m a p s c a n n i n g over T O R                                                                                                                                    In D e v e l o p m e n t
+SPECTER                                                                                                                                                                      Developers E3
+
+            A t o o l for r e g u l a r l y d o w n l o a d i n g g m a i l m e s s a g e s a n d f o r w a r d i n g t h e m o n t o C E R B E R U S                        JTRIG Software             Fully
+SODAWATER
+            mailboxes                                                                                                                                                        Developers E3              Operational.
+
+                                                                                                                                                                             Tech Lead:
+SPRING
+            F i n d private p h o t o g r a p h s of t a r g e t s on F a c e b o o k .
+BISHOP
+
+
+                                                                                                                                                                             Tech Lead:
+SYLVESTER   F r a m e w o r k for a u t o m a t e d i n t e r a c t i o n / alias m a n a g e m e n t on online s o c i a l n e t w o r k s .                                                           In D e v e l o p m e n t .
+
+
+                                                                                                                                                                                                        Replaced by
+            A t e c h n i c a l p r o g r a m m e a l l o w i n g o p e r a t o r s t o log on t o a J T R I G w e b s i t e t o grab IP a d d r e s s e s of                                           HAVOK.
+TANNER                                                                                                                                                                       JTRIG       osona
+            Internet Cafe's.
+
+
+                                                                                                                                                                                                        In D e v e l o p m e n t .
+TRACER      A n Office D o c u m e n t t h a t g r a b s t h e t a r g e t s M a c h i n e info, f i l e s , l o g s , etc a n d p o s t s it b a c k t o
+                                                                                                                                                                                     •RACER
+FIRE        GCHQ.
+                                                                                                                                                                             F I R E J T R I G H3
+
+
+                                                                                                                                                                             [Tech Lead:
+                                                                                                                                                                                                       'Operational, but
+            A p r o g r a m m e t h a t (hopefully) provides a d v a n c e tip off of t h e k i d n a p p e r s IP a d d r e s s for H M G                                                   Expert
+VIEWER                                                                                                                                                                                                  a w a i t i n g field
+            personnel.
+                                                                                                                                                                                                       trial.
+
+
+                                                                                                                                                                             P I L L A G E JTRIG
+VIKING      D i s t r i b u t e d n e t w o r k for t h e a u t o m a t i c c o l l e c t i o n of e n c r y p t e d / c o m p r e s s e d d a t a f r o m r e m o t e l y
+                                                                                                                                                                             Software                   Operational
+PILLAGE     hosted JTRIG projects.
+                                                                                                                                                                             D e v e l o p e r s H3
+
+                                                                                                                                                                             [Tech Lead:
+            A v e r s i o n of t h e M U S T A N G a n d D A N C I N G B E A R t e c h n i q u e s t h a t a l l o w s us t o pull b a c k C e l l
+T O P HAT                                                                                                                                                                                              lln d e v e l o p m e n t .
+            Tower and W i F i locations targeted against particular areas.
+
+
+   [edit]         Effects Capability
+J T R I G develop t h e m a j o r i t y of e f f e c t s c a p a b i l i t y in G C H Q . A lot of t h i s c a p a b i l i t y is d e v e l o p e d on d e m a n d for s p e c i f i c o p e r a t i o n s a n d t h e n f u r t h e r
+d e v e l o p e d t o provide w e a p o n i s e d c a p a b i l i t y .
+
+D o n t t r e a t t h i s like a c a t a l o g u e . If y o u d o n t s e e it h e r e , it d o e s n t m e a n w e c a n t build it. If y o u involve t h e J T R I G o p e r a t i o n a l t e a m s at t h e s t a r t of y o u r
+o p e r a t i o n , y o u have m o r e of a c h a n c e t h a t w e w i l l build s o m e t h i n g for y o u .
+
+F o r e a c h of our t o o l s w e have i n d i c a t e d t h e s t a t e of t h e t o o l . W e o n l y a d v e r t i s e t o o l s here t h a t are e i t h e r r e a d y t o fire or v e r y c l o s e t o b e i n g r e a d y
+( o p e r a t i o n a l r e q u i r e m e n t s w o u l d r e - p r i o r i t i s e our d e v e l o p m e n t ) . O n c e a g a i n , involve t h e J T R I G o p e r a t i o n a l t e a m s e a r l y .
+
+ Tool                        Description                                                                                                                                                Status                       Contacts
+
+                                                                                                                                                                                                                     [Tech Lead:
+                                                                                                                                                                                        R e a d y t o fire ( b u t
+ANGRY
+                             is a t o o l t h a t w i l l p e r m a n e n t l y d i s a b l e a t a r g e t ' s a c c o u n t o n t h e i r c o m p u t e r .                           see target
+ PIRATE
+                                                                                                                                                                                        restrictions).
+
+
+                                                                                                                                                                                        R e a d y t o fire ( N o t
+                                                                                                                                                                                                                     [Tech Lead:
+                             is a t o o l t o t e s t t h e e f f e c t of c e r t a i n t y p e s of P D U S M S m e s s a g e s on p h o n e s / n e t w o r k . It a g a i n s t live
+ARSON           SAM
+                             a l s o i n c l u d e s P D U S M S D u m b F u z z t e s t i n g [§>.                                                                                    targets, this is a
+                                                                                                                                                                                                                     Expert User:]
+                                                                                                                                                                                        R & D Tool).
+
+                             is an a u t o m a t e d s y s t e m d e v e l o p e d b y J T R I G CITD t o s u p p o r t J T R I G B U M P E R C A R
+                             o p e r a t i o n s . B U M P E R C A R o p e r a t i o n s are u s e d t o d i s r u p t a n d d e n y I n t e r n e t - b a s e d t e r r o r                                         JTRIG Software
+ BUMPERCAR+                                                                                                                                                                             R e a d y t o fire.
+                            v i d e o s or o t h e r m a t e r i a l . T h e t e c h n i q u e e m p l o y s t h e s e r v i c e s provided b y u p l o a d providers                                                D e v e l o p e r s H3
+                            t o r e p o r t offensive m a t e r i a l s .
+
+
+ B O M B BAY                 is t h e c a p a b i l i t y t o i n c r e a s e w e b s i t e h i t s / r a n k i n g s .                                                                 In D e v e l o p m e n t .
+
+
+ BADGER                      m a s s d e l i v e r y of e m a i l m e s s a g i n g t o s u p p o r t an I n f o r m a t i o n O p e r a t i o n s c a m p a i g n                      R e a d y t o fire.          J T R I G O S O 113
+
+ BURLESQUE                   is t h e c a p a b i l i t y t o s e n d s p o o f e d S M S t e x t m e s s a g e s .                                                                     R e a d y t o fire.          J T R I G O S O 113
+
+ CANNONBALL                  is t h e c a p a b i l i t y t o s e n d r e p e a t e d t e x t m e s s a g e s t o a s i n g l e t a r g e t .                                           R e a d y t o fire.          JTRIG O S O H 3
+
+                                                                                                                                                                                                                     [Tech Lead:
+                                                                                                                                                                                        R e a d y t o fire
+ CLEAN
+    

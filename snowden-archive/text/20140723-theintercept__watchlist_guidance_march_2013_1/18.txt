@@ -1,0 +1,281 @@
+   (d)    Effective date of information sharing obligations. Notwithstanding
+provisions of this Agreement mandating further agreement on mechanisms, procedures,
+or other issues, the parties recognize that the obligation to promptly begin the full range
+of information sharing mandated by the DHS Legislation came into force on January 24,
+2003, and that obligations under this Agreement will be in force upon the signature of all
+parties.
+
+        (e)     Sharing Requirements Based on Substance Only. Consistent with the
+DHS Legislation and other relevant statutory authorities, Presidential Directives, the
+President's announced policies for protecting against terrorist threats to the homeland,
+and this Agreement, the parties agree that this Agreement requires that covered
+information, including, but not limited to, tenorism information, WMD information,
+infrastructure, and vulnerabilities information, be provided by any covered entity that
+collects or analyzes that information to any other covered entity that has a necd-to-know
+that information (or information relating to that subject matter), based on a broad
+interpretation of the mission of the other covered entity, regardless of:
+
+                (i) The type of communication in which the information is incorporated.
+       Covered information must be provided as required in this Agreement regardless of
+       the type of communication in which it is originally reported by the providing
+       agency. The fact that particular covered information may be contained originally
+       in a particular type of communication shall not, under any circumstances, be
+       grounds either to withhold or delay the sharing of any covered information. As
+       illustrative examples only, covered information must be provided by CIA, within
+       the time frames agreed to, whether such information is contained originally in
+       communications referred to as "TDs," "intel cables," "ops cables," or any other
+       type of communication. Likewise, covered information must be provided by the
+       FBI, within the time frames agreed to, whether such information is contained
+       originally in communications referred to as "302s," "ECs," "LHMs," or any other
+       type of communication;
+                                                •
+               (ii) The manner in which the information is or may be conveyed to the
+       intended agency or individual recipients. Covered entities shall continually
+       endeavor to improve technological means of access to afford maximum
+       flexibility, speed, and volume of information shared, consistent with the strictly
+       necessary protection of intelligence or sensitive law enforcement sources and
+       methods, and with section 3(a) and other relevant provisions of this Agreement.
+
+
+        (f)     Terrorist Threat Integration Center. The parties agree that, when fully
+operational, the Terrorist Threat Integration Center (TT1C) shall be the preferred, though
+not the exclusive, method for sharing covcred.information at the national level. TTIC
+information-sharing mechanisms and procedures shall be consistent with the DHS
+Legislation and other relevant statutory authorities, Presidential Directives, the
+President's announced policies for protecting against terrorist threats to the homeland,
+and this Agreement. As soon as practicable, the parties shall determine the extent to
+which provision of information to one or more covered entities via the TTIC may
+constitute the only required method for providing such information to such entities,
+provided however, that any.decision to share covered information among the parties
+solely by means of the TTIC shall be memorialized in a separate written agreement
+executed by the parties, including by designees of the officials signing this Agreement.
+Analytic conclusions contained in TTIC products shall not be altered by agencies prior to
+dissemination.
+
+       (g)      Policies for Sharing Particular Types ofInformation With DHS.
+Consistent with the DHS Legislation and other relevant statutory authorities, Presidential
+Directives, the President's announced policies for protecting against terrorist threats to
+the homeland, and this Agreement, the Secretary shall be provided access to all
+information necessary for him to carry out the mission of the Department. Except as
+otherwise directed by the President, the parties agree that the amount of information and
+depth of detail of information provided to the Secretary, which will vary by the type of
+information at issue, will be governed by the following policies:
+
+                (i)      Information Related to Threats of Terrorism Against the United
+        States. As required by the DHS Legislation, DHS shall be provided, without
+        request, all "reports (including information reports containing intelligence which
+        has not been fully evaluated), assessments, and analytical information." The
+        parties understand that, in this category, cxcept upon further request by DHS, and
+        agreement by the originating entity, provided information will not routinely
+        include information, collected through intelligence sources or methods, or
+        sensitive law enforcement sources or methods, which has not been processed in
+        any way to reduce the amount of substantive content or synthesize the material.
+        Thus, for example, a recording of a conversation intercepted under the Foreign
+        Intelligence Surveillance Act (F1SA) or an intelligence officer's or FBI agent's
+        hand-written notes of a discussion with a source would not be routinely provided
+        in Uiis category. By contrast, a report forwarding the substance of a FISA-
+        recorded conversation, or an FBI "Electronic Communication" (EC), including the
+        substance of a discussion with a source, even if these include verbatim quotes
+        from the underlying notes, would be provided. ECs containing substantive
+        information, along with "302s," "TDs," "lIRs," and all other similar documents
+        including substantive information, fall into the category of information to be
+        provided. The parties agree, as soon as practicable, to identity and/or put into
+        place necessary and reasonable mechanisms, including, when operational, the
+        TTIC, along with the Joint Terrorism Task Forces (JTTFs), and procedures, to
+        ensure that DHS receives all such information automatically, under the policies
+
+
+    and procedures agreed to in this Agreement, without further request.
+
+            (ii)    Vulnerabilities Information. As required by the DHS Legislation,
+J   DHS shall be provided, without request, all information of any kind concerning
+    "the vulnerability of the infrastructure of the United States, or other vulnerabilities
+    of the United States, to terrorism, whether or not such information has been
+    analyzed." The parties understand that, in this category, without further request
+    by DHS, provided information will routinely include information, collected
+    through intelligence sources or methods, or sensitive law enforcement sources or
+    methods, which has not been processed in any way to reduce the amount of
+    substantive content or synthesize the material. Provided information will include
+    all types of information, without regard to the distinctions drawn by way of. .
+    example in Section 3(gXi), except as further agreed to by the parties or their
+    designees. The parties agree, as soon as practicable, to identify and/or put into
+    place necessary and reasonable mechanisms, including, when operational, the
+    TTIC, along with the JTTFs, and procedures, to ensure that DHS receives all such
+    information, under the principles agreed to in this Agreement, without further
+    request.
+
+            (iii)    Information Relating to Significant and Credible Threats of
+    Terrorism. As required by the DHS Legislation, DHS shall be provided, without
+    request, all information of any kind concerning "significant and credible threats of
+    terrorism against the United States, whether or not such information has been
+    analyzed." The parties understand that, in this category, without further request
+    by DHS, provided information will routinely include information, collected
+    through intelligence sources or methods, or sensitive law enforcement sources or
+    methods, which has not been processed in any way to reduce the amount of
+    substantive content or synthesize the material. Provided information will include
+    all types of information, without regard to the distinctions drawn by way of
+    example in Section 3(gXi), except as further agreed to by the parties or their
+    designees. The parties agree, as soon as practicable, to identify and/or put into
+    place neccssary and reasonable mechanisms, including, when operational, the
+    TTIC, along with the JTTFs, and procedures, to ensure that DHS receives all such
+    information, under the principles agreed to in this Agreement, without further
+    request.
+
+            (iv) Other Information Requested hy the Secretary. The Secretary shall
+    be provided, upon request, with such other information relating to threats of
+    terrorism against the United States or to other areas of DHS' responsibility,
+    whether or not such information has been analyzed. The parties understand that
+    DHS will be provided information in this category upon request including, if so
+    requested, information which has not been processed in any way to reduce the
+    amount of substantive content or synthesize the material. If so requested,
+    provided infonnation will include all types of information, without regard to the
+    distinctions drawn by way of example in Section 3(g)(i), except as otherwise
+    directed by the President. The parties agree, as soon as practicable, to set up
+
+
+                                      7
+
+
+       necessary and reasonable mechanisms, including, when operational, theTTlC,
+       along with the JTTFs, and procedures, to ensure that DHS, when requested,
+       receives all such information, under the principles agreed to in this Agreement..
+
+         (h)     Timely Sharing of Information. Covered information must be provided to
+those with a need-to-know that information (or information relating to that subject
+matter), based on a broad interpretation of the mission of the other covered entity, as
+quickly as possible. Providing all timely and relevant covered information to those who
+have a need-to-know it in order to assist them in meeting their homeland security-related
+responsibilities is fundamental to the succcss of the Department and all other efforts to
+ensure the security of the homeland from terrorist attack. Delay in providing s.uch
+information risks frustrating efforts to meet these critical responsibilities and could result
+in preventable attacks against U.S. persons or interests failing to be preempted, prevented,
+or disrupted. Accordingly, except as otherwise directed by the President or agreed to by
+all parties, the parties agree that:
+
+                (i)     Information that a covered entity reasonably believes relates to a
+        potential terrorism or WMD threat, to the United States homeland, its
+        infrastructure, or to United States persons or interests, shall be provided
+        immediately to other covercd entities;
+
+               (ii)     Other covered information, including, but not limited to,
+        vulnerabilities information, but which a covered entity does not reasonably
+        believe relates to a potential terrorism or WMD threat to the United States
+        homeland, its infrastructure, or to United States persons or interests, shall be
+        provided as expeditiously as possible;
+
+                (iii)    Under no circumstances may covered information be withheld
+        from a covered entity with a need-to-know that information (or information
+        relating to that subject matter), based on a broad interpretation of the mission of
+        the other covercd entity, or may the sharing of such information be delayed
+        beyond the timeframesagreed to in this Agreement, except as consistent with the
+        Section 4(d), or other relevant provisions of this Agreement;
+
+               (iv)     When a question arises as to whether covered information must be
+        provided to the Department or any other covered entity pursuant to this;
+        Agreement, the parties will resolve the question pursuant to Section 4(d);
+                (v)      Covered entities agree to use, to the greatest extent possible, the
+        most rapid methods of information sharing, consistent with the strictly necessary
+        protection of intelligence or sensitive law enforcement sources and methods, and
+        with Section 3(a) and other relevant provisions of this Agreement; and
+
+               (vi) Consistent with Section 3, and other relevant provisions of this
+        Agreement, the parties agree that they shall work diligently to ensure that all
+        covered entities receive the same information within the same time frame.
+
+
+                                          8
+
+
+       Agreement, to withhold in its entirety a communication containing covered
+       information, such indication shall occur immediately.
+
+                (v)    The parties agree that the provisions of this section shall-not apply
+       to established source protection procedures utilized by CIA's Directorate of
+       Operations, or equivalent procedures developed and used by other covered
+       entities, provided that such procedures do not result in the failure to provide DHS
+       with substantive information as required under the DHS Legislation and this
+       Agreement, and that the Secretary may personally request revisions in such
+       procedures if he detennines that they restrict DHS' access to information in a way
+       that jeopardizes DHS' mission. For information described in Section 3{iX'0. such
+       procedures shall be revised, as soon as is practicable, and without request from the
+       Secretary, to ensure that those procedures'only remove such intelligence that
+       clearly identifies, or would reasonably permit ready identification of, intelligence
+       or sensitive law enforcement sources or methods that are particularly susceptible
+       to countermeasures that would nullify or measurably rcduce their effectiveness.
+
+        (j)    Requests for Additional Information. In addition to the participation of
+DHS in the "requirements" processes, as discussed further herein, the DHS Legislation
+provides for DHS to request additional or follow-up information upon receipt of
+individual items of information. As soon as practicable, the parties shall agree.to
+mechanisms and procedures, including the TTIC, JTTFs, and, if appropriate, focal points,
+for DHS to make, and covered entities to respond to, such requests. These mechanisms
+and procedures shall be designed to facilitate the greatest amount of additional
+information sharing consistent with strictly necessary protection of intelligence^
+sensitive law enforcement sources and methods, with Section 3(a) and other relevant
+provisions of this Agreement, and with the timeliest possible responses to requests for
+additional information.
+
+         (k)     Information Use Restrictions. In general, parties shall disclose covered
+information free of any originator controls or information use restrictions. Several
+categories of covered information that must be disclosed to covered entities pursuant to
+the DHS Legislation, this Agreement, and other authorities, remain subject to special
+labeling, handling, storage, use and access auditing requirements imposed by statute or, to
+the extent consistent with the DHS Legislation, Presidential Directives, the President's
+announced policies for protecting against terrorist threats lo the homeland, and this
+Agreement, pursuant to applicable regulations. The scope and duration of such
+restrictions, including caveats restricting use of the disclosed information to a particular
+level or element of a covered entity, will be tailored to address the particular situation or
+subjcct matter involved. When imposed, use restrictions shall be no more restrictive than
+strictly necessary to accomplish the desired effect.
+
+        (I)     Secondary Information Sharing. To the extent consistent with this
+Agreement, covered entities may share information provided by other covered entities
+with additional covcred entities. Such secondary sharing shall be carried out, to the
+greatest extent possible, in a manner that permits the originating agcncy to know to
+
+
+                                         10
+
+
+whom the information has been provided. The parties shall agree, as soon as is
+practicable, upon recommendations, if any, for changes to Executive Order 12958,
+Director of Centrai Intelligence Directive 6/6 (and complementary or successor directives
+dealing with Originator Controls, the so-called "third agency rule," and other policies or
+procedures governing the sharing of received information with additional recipients) in
+order to comply with the DHS Legislation, and to carry out the President's announced
+policies for protecting against terrorist threats to the homeland, and the provisions of this
+Agreement.
+
+        (m)     Other Obligations to Share Information. A covered entity's voluntary or
+obligatory provision of covered information to another covcrcd entity does not in itself
+discharge or diminish any other obligation the providing entity may have to provide that
+information, or any part of it, to any other department, agency or other public or private
+organization or individual under any statute, Presidential Directive, or other agreement.
+Although all covered entities will attempt to identify and call attention to information
+relevant to the mission of other covered entities, the responsibility to share information
+relevant to the mission or responsibilities of any covered entity in addition to DHS
+remains the responsibility of the originator or initial federal recipient of the information
+and does not shift to DHS by virtue of DHS' receipt of the information. The parties
+agree, however, that, to the greatest extent possible, other sharing obligations shall be
+harmonized and coordinated with those covered by this Agreement, including the agreed
+preference for using the TTIC and JTFFs as information-sharing mechanisms, in order to
+reduce duplication, facilitate dcconfliction, and increase efficiency.
+
+        (n)     PATRIOT Act Information. Law enforcement-related information related
+to DHS mission, permitted or required to be provided to intelligence agencies under the
+PATRIOT Act and its implementing guidelines shall also be considered covered
+information under this Agreement and shall, therefore, be provided to the Department and
+other covered entities, in accordance with the DHS Legislation and other relevant
+statutory provisions, and this Agreement.
+
+         (o)     Other Intelligence Information. Nothing in this Agreement shall be read
+to restrict the access of the Secretary or his designee to information the Secretary
+ordinarily would receive as a member of the Intelligence Community, including national
+security and foreign intelligence information.
+        (p)     Information Sharing Mechanisms. As soon as practicable, the parties shall
+agree upon specific mechanisms, consistent with Section 3 and other relevant provisions
+of this Agreement, for how different types of covered information will be shared,
+including technical and administrative arrangements, and, as appropriate, designation of
+focal points, to maximize the effectiveness and coordination for providing covered
+information. Subsequent arrangements for information sharing may he reached upon the
+approval of the parties or th

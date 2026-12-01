@@ -1,0 +1,111 @@
+SECRET STRAP1 COMINT
+The maximum classification allowed on GCWiki is TOP SECRET STRAP1 COMINT. Click to report
+inappropriate content.
+                         For GCWiki help contact: webteam            Support page
+
+
+STARGATE CNE Requirements
+From GCWiki
+(Redirected from OPCCNE Prototyping STARGATE CNE Requirements)
+Jump to: navigation, search
+OPCCNE Prototyping Team (team leader
+
+HOME . MAD . KITCHEN SINK . MARVAL ICE . IRONING BOARD . TIN REVERIE . SORCERER .
+FEDEX
+Agile . Admin . Andromeda . Data Characterisation . Desks . Discussion . Forensics . Index . Links . Notes
+. Storyboards . Team . Training . Planning . Priorities . Unification Workshop . Infrastructure .
+Development Process
+
+This page is for OPH-CNE staff to add requirements
+for STARGATE. You should start by reading the                        STARGATE
+Endpoint Initiative Requirements. Your requirement
+may have already been captured.                             User Guide
+                                                            Bugs & Feedback
+Some headings have been added to get you started....
+                                                            Deployments
+                                                            CNE Requirements
+                                                            Surgery
+Contents                                                    Support
+
+      1 How should the file system be rendered?                         Administration
+      2 How do you want to search the file system?
+      3 How do you want to get tasked by                    User Management tool
+      customers?                                            Plugins
+      4 What should appear on the summary pages?
+      What about summary pages for a Project or                       VORPAL SWORD
+      Implant?
+      5 Embedded Comments                                   User Guide
+      6 What would CNE need from Network                    Bugs & Feedback
+      diagrams?                                             Development
+      7 What input is most important                        Version history
+      (ipconfi g/netstat/dns/arps/....) ?
+      8 Scripts                                                          CLOTHO 2
+      9 Visualising non-DareDevil logs
+      10 Add a new section here!                            Interface from ROYAL MANTLE
+
+                                                                         Architecture
+[edit] How should the file system be
+                                                            Connectivity
+rendered?
+                                                            ERIDANUS
+                                                            CHEYENNE MOUNTAIN
+    • I would like to be able to use STARGATE to
+                                                            CHEYENNE MOUNTAIN2
+      view the files directly from the S drive. GCHQ
+
+
+      has a site wide license for OutsideIn                  AQUILA
+      (QuickView uses this behind the scenes). You           CNE on the BIG BUS
+      can convert around ~350 document formats
+      into HTML for viewing safely. This is not                             Iterations
+      meant to replace udaq but would be a convinent
+                                                             Iteration 7 Feedback
+      and safe halfway-house to view files quickly
+                                                             Iteration 6 Feedback
+      for tactical operational reasons.
+                                                             Iteration 5 Feedback
+      User:
+
+                                                                            Dev Team
+[ edit | How do you want to search the file
+system?
+
+[ edit | How do you want to get tasked by
+customers?
+
+[ edit | What should appear on the summary
+pages? What about summary pages for a
+Project or Implant?
+
+[ edit | Embedded Comments
+
+What form should they take? Do you want to be able to add attachments or hyperlinks. Do you want to be
+alerted when a comment is added to your project?
+
+fediti What would CNE need from Network diagrams?
+
+fediti What input is most important (ipconfig/netstat/dns/arps/....) ?
+
+fediti Scripts
+
+Incorporate scripts detailed in the TDE wiki into STARGATE, eg;
+
+   • Email project lead (or interested party) when a volume manager event occurs. User I
+
+   • Please add more ideas!
+
+
+fediti Visualising non-DareDevil logs
+
+      I need to be able to view logs from unix ops
+      I need to be able to view logs from masquerades (directory listings from FTP servers)
+      User
+      I need to be able to view logs from ops where i exploit on to the box and just use legspin
+      (THICKISH ALPHA) User:
+
+fediti Add a new section here!
+
+Retrieved from "https://B
+Categories: STARGATE | CNE Prototyping Team
+
+

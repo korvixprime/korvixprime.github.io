@@ -1,0 +1,700 @@
+             SECRET//COMINT/
+
+
+NSA Core Intelligence Oversight Training:
+   1. (U) Executive Order (E.O.) 12333, as amended United States Intelligence
+      Activities
+   2. (U//TOUO) Procedures 1 -4, 14, and 15 of DoD 5240.1 -R, "Procedures for
+      Department of Defense Intelligence Components That Affect US Persons"
+   3. (U/'/TOUO) Directive Type Memorandum (DTM-08-052), "DoD Guidance for
+      Reporting Questionable Intelligence Activities and Significant or Highly Sensitive
+      Matters"
+   4. (0//0I) NSA/CSS Policy 1-23, Procedures governing activities of NSA/CSS that
+      affect US Persons
+
+
+                                                       Derived From: NSA/CSSM 1-52
+                                                                      Dated: 20070108
+                                                              Declassify On: 20350901
+             SECRET//COMINTA
+
+
+             SECRET//COMINT/
+
+
+NSA Core Intelligence Oversight Training:
+   1. (U) Executive Order (E.O.) 12333, as amended United States Intelligence
+      Activities
+   2. (U//TOUO) Procedures 1-4, 14, and 15 of DoD 5240.1-R, "Procedures for
+      Department of Defense Intelligence Components That Affect US Persons"
+   3. (U//FOUO) Directive Type Memorandum (DTM-08-052), "DoD Guidance for
+      Reporting Questionable Intelligence Activities and Significant or Highly Sensitive
+      Matters"
+   4. (S//SI) NSA/CSS Policy 1-23, Procedures governing activities of NSA/CSS that
+      affect US Persons
+
+
+                                                       Derived From: NSA/CSSM 1-52
+                                                                     Dated: 20070108
+                                                                         >n: 20350901
+             SECRET//COMINT/
+
+
+                             EXECUTIVE ORDER
+                                  12333
+
+
+                 UNITED STATES INTELLIGENCE ACTIVITIES
+                            DECEMBER 4, 1981
+      (AS AMENDED BY EXECUTIVE ORDERS 13284 (2003), 13355 (2004)
+
+                             AND 13470 (2008))
+
+                                 PREAMBLE
+
+Timely, accurate, and insightful information about the
+
+activities, capabilities, plans, and intentions of foreign
+
+powers, organizations, and persons, and their agents, is
+
+essential to the national security of the United States.       All
+
+reasonable and lawful means must be used to ensure that the
+
+United States will receive the best intelligence possible. For
+
+that purpose, by virtue of the authority vested in me by the
+
+Constitution and the laws of the United States of America,
+
+including the National Security Act of 1947, as amended, (Act)
+
+and as President of the United States of America, in order to
+
+provide for the effective conduct of United States intelligence
+
+activities and the protection of constitutional rights, it is
+
+hereby ordered as follows:
+
+PART 1       Goals, Directions, Duties, and Responsibilities with
+
+Respect to United States Intelligence Efforts
+
+1.1    Goals.    The United States intelligence effort shall provide
+
+the President, the National Security Council, and the Homeland
+
+Security Council with the necessary information on which to base
+
+decisions concerning the development and conduct of foreign,
+
+defense, and economic policies, and the protection of
+
+United States national interests from foreign security threats.
+
+All departments and agencies shall cooperate fully to fulfill
+
+this goal,
+
+       (a)    All means, consistent with applicable Federal law and
+
+this order, and with full consideration of the rights of
+
+United States persons, shall be used to obtain reliable
+
+intelligence information to protect the United States and its
+
+
+interests.
+
+     (b)     The United States Government has a solemn obligation,
+
+and shall continue in the conduct of intelligence activities
+
+under this order, to protect fully the legal rights of all
+
+United States persons, including freedoms, civil liberties, and
+
+privacy rights guaranteed by Federal law.
+
+     (c)     Intelligence collection under this order should be
+
+guided by the need for information to respond to intelligence
+
+priorities set by the President.
+
+     (d)     Special emphasis should be given to detecting and
+
+countering:
+
+             (1)   Espionage and other threats and activities
+
+             directed by foreign powers or their intelligence
+
+             services against the United States and its interests;
+
+             (2)   Threats to the United States and its interests
+
+             from terrorism; and
+
+             (3)   Threats to the United States and its interests
+
+             from the development, possession, proliferation, or
+
+             use of weapons of mass destruction.
+
+     (e)     Special emphasis shall be given to the production .
+
+of timely, accurate, and insightful reports, responsive to
+
+decisionmakers in the executive branch, that draw on all
+
+appropriate sources of information, including open source
+
+information, meet rigorous analytic standards, consider
+
+diverse analytic viewpoints, and accurately represent
+
+appropriate alternative views.
+
+     (f)     State, local, and tribal governments are critical
+
+partners in securing and defending the United States from
+
+terrorism and other threats to the United States and its
+
+interests.     Our national intelligence effort should take into
+
+account the responsibilities and requirements of State, local,
+
+and tribal governments and, as appropriate, private sector
+
+
+                                    2
+
+
+entities, when undertaking the collection and dissemination of
+
+information and intelligence to protect the United States.
+
+      (g)   All departments and agencies have a responsibility
+
+to prepare and to provide intelligence in a manner that allows
+
+the full and free exchange of information, consistent with
+
+applicable law and presidential guidance.
+
+1.2   The National Security Council.
+
+      (a)   Purpose.   The National Security Council (NSC)
+
+shall act as the highest ranking executive branch entity that
+
+provides support to the President for review of, guidance
+
+for, and direction to the conduct of all foreign intelligence,
+
+counterintelligence, and covert action, and attendant policies
+
+and programs.
+
+      (b)   Covert Action and Other Sensitive Intelligence
+
+Operations.     The NSC shall consider and submit to the President
+
+a policy recommendation, including all dissents, on each
+
+proposed covert action and conduct a periodic review of ongoing
+
+covert action activities, including an evaluation of the
+
+effectiveness and consistency with current national policy
+
+of such activities and consistency with applicable legal
+
+requirements.    The NSC shall perform such other functions
+
+related to covert action as the President may direct, but shall
+
+not undertake the conduct of covert actions.    The NSC shall also
+
+review proposals for other sensitive intelligence operations.
+
+1.3   Director of National Intelligence.    Subject to the
+
+authority, direction, and control of the President, the Director
+
+of National Intelligence (Director) shall serve as the head of
+
+the Intelligence Community, act as the principal adviser to the
+
+President, to the NSC, and to the Homeland Security Council
+
+for intelligence matters related to national security, and
+
+shall oversee and direct the implementation of the National
+
+Intelligence Program and execution of the National Intelligence
+
+
+                                  3
+
+
+Program budget.     The Director will lead a unified, coordinated,
+
+and effective intelligence effort.      In addition, the Director
+
+shall, in carrying out the duties and responsibilities under
+
+this section, take into account the views of the heads of
+
+departments containing an element of the Intelligence Community
+
+and. of the Director of the Central Intelligence Agency.
+
+     (a)    Except as otherwise directed by the President or
+
+prohibited by law, the Director shall have access to all
+
+information and intelligence described in section 1.5(a) of this
+
+order.     For the purpose of access to and sharing of information
+
+and intelligence, the Director:
+
+             (1)   Is hereby assigned the function under
+
+section 3(5) of the Act, to determine that intelligence,
+
+regardless of the source from which derived and including
+
+information gathered within or outside the United States,
+
+pertains to more than one United States Government agency; and
+
+             (2)   Shall develop guidelines for how information
+
+or intelligence is provided to or accessed by the Intelligence
+
+Community in accordance with section 1.5(a) of this order, and
+
+for how the information or intelligence may be used and shared
+
+by the Intelligence Community.     All guidelines developed in
+
+accordance with this section shall be approved by the Attorney
+
+General and, where applicable, shall be consistent with
+
+guidelines issued pursuant to section 1016 of the Intelligence
+
+Reform and Terrorism Protection Act of 2004 (Public Law 108-458)
+
+(IRTPA) .
+
+     (b)     In addition to fulfilling the obligations and
+
+responsibilities prescribed by the Act, the Director:
+
+             (1)    Shall establish objectives, priorities, and
+
+guidance for the Intelligence Community to ensure timely and
+
+effective collection, processing, analysis, and dissemination of
+
+intelligence, of whatever nature and from whatever source
+
+
+                                    4
+
+
+derived;
+
+           (2)   May designate, in consultation with affected
+
+heads of departments or Intelligence Community elements, one or
+
+more Intelligence Community elements to develop and to maintain
+
+services of common concern on behalf of the Intelligence
+
+Community if the Director determines such services can be more
+
+efficiently or effectively accomplished in a consolidated
+
+manner;
+
+           (3)   Shall oversee and provide advice to the
+
+President and the NSC with respect to all ongoing and proposed
+
+covert action programs;
+
+           (4)   In regard to the establishment and conduct of
+
+intelligence arrangements and agreements with foreign
+
+governments and international organizations:
+
+                 (A)   May enter into intelligence and
+
+counterintelligence arrangements and agreements with foreign
+
+governments and international organizations;
+
+                 (B)   Shall formulate policies concerning
+
+intelligence and counterintelligence arrangements and agreements
+
+with foreign governments and international organizations; and
+
+                 (C)   Shall align and synchronize intelligence and
+
+counterintelligence foreign relationships among the elements of
+
+the Intelligence Community to further United States national
+
+security, policy, and intelligence objectives;
+
+           (5)   Shall participate in the development of
+
+procedures approved by the Attorney General governing criminal
+
+drug intelligence activities abroad to ensure that these
+
+activities are consistent with foreign intelligence programs;
+
+           (6)   Shall establish common security and access
+
+standards for managing and handling intelligence systems,
+
+information, and products, with special emphasis on
+
+facilitating:
+
+
+                                   5
+
+
+                 (A)   The fullest and most prompt access to and
+
+dissemination of information and intelligence practicable,
+
+assigning the highest priority to detecting, preventing,
+
+preempting, and disrupting terrorist threats and activities
+
+against the United States, its interests, and allies; and
+
+                 (B)   The establishment of standards for an
+
+interoperable information sharing enterprise that facilitates
+
+the sharing of intelligence information among elements of the
+
+Intelligence Community;
+
+          (7)    Shall ensure that appropriate departments and
+
+agencies have access to intelligence and receive the support
+
+needed to perform independent analysis;
+
+          (8)    Shall protect, and ensure that programs are
+
+developed to protect, intelligence sources, methods, and
+
+activities from unauthorized disclosure;
+
+          (9)    Shall, after consultation with the heads of
+
+affected departments and agencies, establish guidelines for
+
+Intelligence Community elements for:
+
+                 (A)   Classification and declassification of all
+
+intelligence and intelligence-related information classified
+
+under the authority of the Director or the authority of the head
+
+of a department or Intelligence Community element; and
+
+                 (B)   Access to and dissemination of all
+
+intelligence and intelligence-related information, both in its
+
+final form and in the form when initially gathered, to include
+
+intelligence originally classified by the head of a department
+
+or Intelligence Community element, except that access to and
+
+dissemination of information concerning United States persons
+
+shall be governed by procedures developed in accordance with
+
+Part 2 of this order;
+
+          (10)    May, only with respect to Intelligence
+
+Community elements, and after consultation with the head of the
+
+
+                                   6
+
+
+originating Intelligence Community element or the head of the
+
+originating department, declassify, or direct the
+
+declassification of, information or intelligence relating to
+
+intelligence sources, methods, and activities.      The Director may
+
+only delegate this authority to the Principal Deputy Director of
+
+National Intelligence;
+
+          (11)   May establish, operate, and direct one or more
+
+national intelligence centers to address intelligence
+
+priorities;
+
+          (12)   May establish Functional Managers and Mission
+
+Managers, and designate officers or employees of the
+
+United States to serve in these positions.
+
+                 (A)   Functional Managers shall report to the
+
+Director, concerning the execution of their duties as Functional
+
+Managers, and may be charged with developing and implementing
+
+strategic guidance, policies, and procedures for activities
+
+related to a specific intelligence discipline or set of
+
+intelligence activities; set training and tradecraft standards;
+
+and ensure coordination within and across intelligence
+
+disciplines and Intelligence Community elements and with related
+
+non-intelligence activities.     Functional Managers may also
+
+advise the Director on:      the management of resources; policies
+
+and procedures; collection capabilities and gaps; processing and
+
+dissemination of intelligence; technical architectures; and
+
+other issues or activities determined by the Director.
+
+                       (i)      The Director of.the National
+
+Security Agency is designated the Functional Manager for signals
+
+intelligence;
+
+                       (ii)     The Director of the Central
+
+Intelligence Agency is designated the Functional Manager for
+
+human intelligence; and
+
+                       (iii)    The Director of the National
+
+
+                                   7
+
+
+Geospatial-Intelligence Agency is designated the Functional
+
+Manager for geospatial intelligence.
+
+                  (B)   Mission Managers shall serve as principal
+
+substantive advisors on all or specified aspects of intelligence
+
+related to designated countries, regions, topics, or functional
+
+issues ;
+
+           (13)   Shall establish uniform criteria for the
+
+determination of relative priorities for the transmission of
+
+critical foreign intelligence, and advise the Secretary of
+
+Defense concerning the communications requirements of the
+
+Intelligence Community for the transmission of such
+
+communications;
+
+           (14)   Shall have ultimate responsibility for
+
+production and dissemination of intelligence produced by the
+
+Intelligence Community and authority to levy analytic tasks on
+
+intelligence production organizations within the Intelligence
+
+Community, in consultation with the heads of the Intelligence
+
+Community elements concerned;
+
+           (15)   May establish advisory groups for the purpose
+
+of obtaining advice from within the Intelligence Community to
+
+carry out the Director's responsibilities, to include
+
+Intelligence Community executive management committees composed
+
+of senior Intelligence Community leaders.     Advisory groups shall
+
+consist of representatives from elements of the Intelligence
+
+Community, as designated by the Director, or other executive
+
+branch departments, agencies, and offices, as appropriate;
+
+           (16)   Shall ensure the timely exploitation and
+
+dissemination of data gathered by national intelligence
+
+collection means, and ensure that the resulting intelligence is
+
+disseminated immediately to appropriate government elements,
+
+including military commands;
+
+           (17)    Shall determine requirements and priorities
+
+
+                                   8
+
+
+for, and manage and direct the tasking, collection, analysis,
+
+production, and dissemination of, national intelligence by
+
+elements of the Intelligence Community, including approving
+
+requirements for collection and analysis and resolving conflicts
+
+in collection reguirements and in the tasking of national
+
+collection assets of Intelligence Community elements (except
+
+when otherwise directed by the President or when the Secretary
+
+of Defense exercises collection tasking authority under plans
+
+and arrangements approved by the Secretary of Defense and the
+
+Director);
+
+             (18)   May provide advisory tasking concerning
+
+collection and analysis of information or intelligence relevant
+
+to national intelligence or national security to departments,
+
+agencies, and establishments of the United States Government
+
+that are not elements of the Intelligence Community; and shall
+
+establish
+
+             procedures, in consultation with affected heads of
+
+departments or agencies and subject to approval by the Attorney
+
+General, to implement this authority and to monitor or evaluate
+
+the responsiveness of United States Government departments,
+
+agencies, and other establishments;
+
+             (19)   Shall fulfill the responsibilities in
+
+section 1.3(b)(17) and (18) of this order, consistent with
+
+applicable law and with full consideration of the rights of
+
+United States persons, whether information is to be collected
+
+inside or outside the United States;
+
+             (20)   Shall ensure, through appropriate policies and
+
+procedures, the deconfliction, coordination, and integration of
+
+all intelligence activities conducted by an Intelligence
+
+Community element or funded by the National Intelligence
+
+Program.    In accordance with these policies and procedures:
+
+                    (A)   The Director of the Federal Bureau of
+
+
+                                    9
+
+
+Investigation shall coordinate the clandestine collection of
+
+foreign intelligence collected through human sources or through
+
+human-enabled means and counterintelligence activities inside
+
+the United States;
+
+                 (B)   The Director of the Central Intelligence
+
+Agency shall coordinate the clandestine collection of foreign
+
+intelligence collected through human sources or through human-
+
+enabled means and counterintelligence activities outside the
+
+United States;
+
+                 (C)   All policies and procedures for the
+
+coordination of counterintelligence activities and the
+
+clandestine collection of foreign intelligence inside the
+
+United States shall be subject to the approval of the Attorney
+
+General; and
+
+                 (D)   All policies and procedures developed under
+
+this section shall be coordinated with the heads of affected
+
+departments and Intelligence Community elements;
+
+          (21)   Shall, with the concurrence of the heads of
+
+affected departments and agencies, establish joint procedures to
+
+deconflict, coordinate, and synchronize intelligence activities
+
+conducted by an Intelligence Community element or funded by the
+
+National Intelligence Program, with intelligence activities,
+
+activities that involve foreign intelligence and security
+
+services, or activities that involve the 

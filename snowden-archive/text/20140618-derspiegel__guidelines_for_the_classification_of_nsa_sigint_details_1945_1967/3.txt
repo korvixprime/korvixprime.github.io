@@ -1,0 +1,225 @@
+                                               (and older) would enable
+                                                                                 adversaries, who do not
+                                                                                 appreciate how well their
+                                                                                 signals are currently being
+                                                                                 exploited by NSA, to
+                                                                                 ascertain those collection and
+                                                                                 analysis techniques and
+                                                                                 subsequently adopt denial
+                                                                                 practices that could preclude
+                                                                                 further intelligence
+                                                                                 exploitation. Such denial
+                                                                                 would hamper intelligence of
+                                                                                 the modification of old
+                                                                                 systems as well as the newest
+                                                                                 ones.
+                                                                                 (U) Serious or exceptionally
+                                                                                 grave damage to national
+                                                                                 security can be expected if
+                                                                                 this material were to be
+                                                                                 declassified, depending on
+                                                                                 the particular information
+                                                                                 being revealed.
+19. (U//FOUO) A single ELNOT or CONFIDENTIAL//REL TO       50X1    *75 years     (U//FOUO) This category
+    list of ELNOTs or designators USA, FVEY at a minimum   50X3    from date     includes information equating
+    that equate to specific radars,                                of material   a specific ELNOT with a
+    including those from weapons                                                 specific radar nickname, such
+    systems, or similar non-                                                     as a NATO nickname, or a
+    communications signal devices                                                radar model number.
+    weapons system when
+    associated with amplifying data                                              (U//FOUO) A single ELNOT
+    that identifies the emitter radar,                                           or list of ELNOTs or
+    weapon system, country of                                                    designators, e.g., B329A,
+    origin, or ELINT signal                                                      1222Z, T6090, 123MZ, when
+    acquisition method.                                                          used without amplifying data
+                                                                                 that identifies the emitter
+                                                                                 radar, weapon system, or
+                                                                                 country of origin, or ELINT
+                                                                                 signal acquisition method is
+                                                                                 UNCLASSIFIED
+                                                                                 (C//REL TO USA, FVEY)
+                                                                                 Examples:
+                                                                                 - the fact that P307Z and
+                                                                                 P334A emanate from the
+                                                                                 Crotale surface-to-air missile
+                                                                                 is classified
+                                                                                 CONFIDENTIAL//REL TO
+                                                                                 USA, AUS, CAN, GBR,
+                                                                                 NZL
+                                                                                 - the fact that A427B
+                                                                                 emanates from SLOT BACK
+                                                                                 radar is
+                                      TOP SECRLT//SI/TK//N OFORN
+
+
+                                      I OP SECRL I//SI/ I K//NOFORN
+                                                                                    CON K ] Dli NT] A L7 Rli L TO
+                                                                                    USA, AUS, CAN, GBR,
+                                                                                    NZL
+                                                                                    (U//FOUO) Many of the
+                                                                                    collection and exploitation
+                                                                                    methods used prior to
+                                                                                    eontinue to be employed
+                                                                                    today. Declassifying ELINT
+                                                                                    matenal that Is 50 years old
+                                                                                    (and older) would enable
+                                                                                    adversaries, who do not
+                                                                                    appreciate how well their
+                                                                                    signals are currently being
+                                                                                    exploited by N is A, to
+                                                                                    ascertain those col lection and
+                                                                                    analysis techniques and
+                                                                                    subsequently adopt dentil
+                                                                                    practices that could preclude
+                                                                                    further intelligence
+                                                                                    exploitation. Such denial
+                                                                                    would hamper intelligence of
+                                                                                    the modification of old
+                                                                                    systems as well as the newest
+                                                                                    ones.
+                                                                                    (U) Various levels of harm to
+                                                                                    national security can be
+                                                                                    expected if this material were
+                                                                                    to be declassified, depending
+                                                                                    on the particular information
+                                                                                    being revealed.
+20. (U//FOUO) FIS INT-related     SECRET'/REL TO USA,   50X1          *75 years     (U) Exceptions:
+    ma [trial (i.e., information  FVEY at a minimum     50X3          from date     - Refer to the following
+    related to collection,                                            of material   Information Management
+    processing, and analysis of                                                     Ins truetions (1M ] s) for
+    telemetry and beacons,                                                          guidance on specific
+    command uplinks, video data                                                     UNCLASSIFIED FlSlNT-
+    links, tracking, and                                                            related information:
+    arming/fusing/eommand signals                                                   - DEFSMAC M l
+    as well as reporting based on
+    said data types)
+                                                                                    - Soviet Deep Space
+                                                                                    Telemetry Collection 1M1
+
+
+                                                                                    (U//FOUO) FISINT activity
+                                                                                    began in 1956, and amounts
+                                                                                    to information that weapons
+                                                                                    designers use to verify
+                                                                                    weapon system performance
+                                                                                    capabilities. The exact
+                                      I OP SECRL I//SI/ I K//NOFORN
+
+
+                                         TOP SECRET//SI/TK//N OFORN
+                                                                                      collection and exploitation
+                                                                                      methods used from that time
+                                                                                      are still being used
+                                                                                      successfully today.
+                                                                                      (U//FOUO) Declassification
+                                                                                      of FISINT-related material
+                                                                                      that is 50 years old and older
+                                                                                      would show NSA/CSS's
+                                                                                      ability to fully exploit the
+                                                                                      data, even with the lack of an
+                                                                                      identification key and poor
+                                                                                      signal quality, and likely lead
+                                                                                      to widespread data denial
+                                                                                      practices among target
+                                                                                      countries who do not
+                                                                                      currently appreciate how well
+                                                                                      their signals are currently
+                                                                                      being exploited by NSA.
+                                                                                      This would deprive the U. S.
+                                                                                      of vital knowledge of foreign
+                                                                                      weapons and space systems,
+                                                                                      which in turn would
+                                                                                      ultimately lead to policy
+                                                                                      decisions being made on
+                                                                                      faulty/incomplete data and to
+                                                                                      increased loss of life and
+                                                                                      mission failure during future
+                                                                                      military operation.
+                                                                                      (U) Serious or exceptionally
+                                                                                      grave damage to national
+                                                                                      security can be expected if
+                                                                                      this material were to be
+                                                                                      declassified, depending on
+                                                                                      the particular information
+                                                                                      being revealed.
+21. (U//FOUO) SIGINT material           TOP SECRET//SI//NOFORN   50X1   *75 years     (C//REL TO USA, FVEY)
+    pertaining to counterespionage                               50X3   from date     Foreign intelligence services'
+    efforts that reveal NSA/CSS                                  50X6   of material   tradecraft is unique to the
+    knowledge, exploitation, and                                                      individual service.
+    analysis of adversaries'                                                          Declassifying information
+    tradecraft that is still being used                                               indicating that NSA/CSS has
+    today                                                                             successfully exploited their
+                                                                                      activities, or that it
+                                                                                      understands their
+                                                                                      methodologies, would enable
+                                                                                      the adversaries to refine or
+                                                                                      alter their practices to the
+                                                                                      point where it might be
+                                                                                      denied the information/access
+                                                                                      entirely (an example would
+                                                                                      be cover names of agents of
+                                                                                      an adversary's intelligence
+                                                                                      service). Adversaries'
+                                         TOP SECRLT//SI/TK//N OFORN
+
+
+TOP SECRET//SI/TK//N OFORN
+
+                             underlying [radeerait
+                             (including communications
+                             methods and panems, and all
+                             aspects of recruitment and
+                             handling ofagentj) generally
+                             remains the same over time,
+                             and must be protected in
+                             order to maintain NSAVCSS's
+                             ability [o exploit iL In
+                             addition, such material may
+                             reveal Lhe identities of a
+                             person, or the eooperation of
+                             a still-living person, who was
+                             the souree of information for
+                             evidence thai was compiled
+                             against spies who were later
+                             arrested, causing [hat
+                             person's life to be in
+                             jeopardy.
+                             (U) Hxeeptionally grave
+                             damage to national security
+                             can be expected if this
+                             material were to be
+                             declassified.
+
+
+TOP SECRLT//SI/TK//N OFORN
+
+
+TOP SECRET//SI/TK//N OFORN
+                             deelassiiied, depending oil
+                             [he parLÌeular information
+
+
+TOP SECRLT//SI/TK//N OFORN
+
+
+                                     TOP SECRLT//SI TK//NOFORN
+
+
+25. (U) SlGlNT serialized Product CONFIDENT! ALvSl/ZRHL TO 50X1   *75 years     (C/.RLL I'D LISA, ]•'V1 LY1
+    Report [hat contain crypidfagic USA, FVEY at a minimum 50X3   from daLC     Releasing decrypts allows the
+    information                                            50X6   of maLcrial   target to deduce the strength
+                                                                                and range of NSA/CSS's
+                                                                                capabilities at that time.
+                                                                                When there is direct link
+                                                                                between the eiyptologies
+                                                                                used then and those used
+                                                                                today, a straightforward
+                                                                                interpolation would alh>w the
+                                                                                tar^it who builds and uses
+                                                                                indigenous logics to
+                                                                                determine the minimum
+                                                                                strength required to defeat
+                                                                                NS A/CSS's diagnosis and
+                                                                                exploitation today. They can
+                                                                                then build and deploy
+                                                                

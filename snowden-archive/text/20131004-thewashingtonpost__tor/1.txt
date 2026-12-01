@@ -1,0 +1,349 @@
+parsing the payload.
+      (TS//SI) Once MJOLNIR receives a cell, it calls a user-set function,
+payload read handler. This is a pointer to a function that takes a string (the pay-
+load) and its length. Unfortunately, due to the problems described above, there is no way
+to handle an entire response if it comes in more than one cell; each cell is handled individ-
+ually. However, by setting this variable (see the API in the appendix), the calling program
+can do any operation on the incoming cells, thereby parsing out any necessary data. The
+flexibility afforded by this arrangement is largely what makes MJOLNIR’s communication
+capabilities so useful.
+
+4.3    (U//FOUO) MJOLNIR GUI for Windows
+(TS//SI) In addition to porting the MJOLNIR library to Windows in a dynamic link
+library (DLL), we created a graphical user interface (GUI) to implement a custom Tor
+client for Windows.
+      (TS//SI) In its current state, the Windows version of MJOLNIR has the following
+capabilities:
+
+   • Creating new circuits.
+
+   • Appending a node to an already existing circuit.
+
+   • Creating random circuits of arbitrary length.
+
+
+                                             7
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+    • Performing “coil” and “flower” attacks on servers.
+
+    • Appending “coils” and “flowers” to existing circuits.
+
+    • Sending arbitrary packets through a circuit.
+
+   (U//FOUO) See appendix F for detailed information on the Windows version of
+MJOLNIR.
+
+
+5     (S//SI) Tor’s X.509 certificates
+(S//SI) The only part of a normal Tor interaction that does not take place under TLS
+encryption is the TLS handshake, which has to be done in the clear. We chose to focus on
+this traffic to see if there was any way to identify Tor traffic, since all traffic under TLS
+encryption looks the same.
+       (U) Tor creates two X.509 certificates shortly after starting up, in the function
+tor tls context new. The first certificate contains a short-term connection key, and
+is signed by the machine’s public RSA key (its identity key). The second is a self-signed
+certificate containing the identity key.
+       (U) A typical Tor X.509 certificate is shown in table 1.
+       (S//SI) The string “TOR” appears in the organizationName of both the subject
+and issuer portions of the X.509 certificates. This means that we see this string in the
+clear during the TLS handshake. By also taking advantage of the ASN.1 encoding that
+surrounds the string in the certificate, we were able to find a byte sequence that appears
+in every Tor TLS handshake. This makes collection easy, as we simply look for the byte
+sequence in traffic. See table 2 for the sequences.
+
+5.1    (S//SI) MJOLNIR’s X.509 certificates
+(TS//SI) When a Tor server receives a certificate, it will verify that its peer sent it a
+certificate with all of the required fields for X.509 certificates and that its subject’s com-
+monName field exists and is alphanumeric. Tor servers will not reject a certificate with a
+period in them, but they will generate a log message to the effect that someone who is not
+using Tor is trying to connect to the machine. It does not check that the organizationName
+for either subject or issuer is “TOR,” and it does not check to see that the “<identity>”
+string is ever present. Because of this, MJOLNIR can easily send a certificate with false
+or random information and still connect to the Tor cloud.
+       (TS//SI) To send a falsified certificate, MJOLNIR just needs an array of field/value
+pairs, where the field is the field name of the X.509 certificate (e.g. commonName, or-
+ganizationName, countryCode), and the value is the corresponding value of the field (e.g.
+“mjolnir”, “pantheon.se”, “SE”). As long as the field/value pair is valid, MJOLNIR will
+put it into the certificate, so that anyone watching traffic will not immediately realize that
+the traffic from a machine using MJOLNIR is Tor traffic.
+
+
+                                              8
+
+             TOP SECRET//COMINT//20291123
+
+
+          TOP SECRET//COMINT//20291123
+
+
+                       Table 1: (U) Tor’s X.509 certificate
+
+• Version: 3 (0x2) This is hard-coded into Tor.
+
+• Serial Number: some number Currently, we don’t know if this is a random
+  number, or if there is some significance. (We do know that it is created with an
+  OpenSSL function.)
+
+• SignatureAlgorithm: sha1WithRSAEncryption
+
+• Issuer: O=TOR CN=string <identity> “TOR” will always be present as the
+  organizationName. The commonName field is more variable. string will be the nick-
+  name of the server as listed in the public directories. For clients without nicknames,
+  it will be the string “client”. Note that it will always be followed by “ <identity>”.
+
+• Validity:
+
+     – Not Before: time This is the time that the TLS certificate was created by
+       TOR.
+     – Not After: time By default, this is 2 hours later.
+
+• Subject: O=TOR CN=string Again, “TOR” is the organizationName. This
+  is hard-coded, and will always be present. string will be just the nickname of the
+  server in the first certificate, and will contain “ <identity>” in the second, self-signed
+  certificate.
+
+     – Subject Public Key Info:
+         ∗ Public Key Algorithm: rsaEncryption
+            · RSA Public Key:
+            · Modulus (1024-bit): some number Varies.
+            · Exponent: 65537(0x10001) This is hard coded into Tor.
+
+• Signature Algorithm: sha1WithRSAEncryption This is followed by 1024 bits
+  of signature.
+
+
+                                           9
+
+          TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+    • Byte sequence found in all Tor X.509 certificates:
+      30 xx 31 0c 30 0a 06 03 55 04 0a 13 03 54 4f 52 31 xx 30 xx 06 03 55
+      04 03
+
+    • Byte sequence found in X.509 certificates of clients with default settings:
+      30 2a 31 0c 30 0a 06 03 55 04 0a 13 03 54 4f 52 31 1a 30 18 06 03 55
+      04 03 14 11 63 6c 69 65 6e 74 20 3c 69 64 65 6e 74 69 74 79 3e
+      This corresponds roughly to the part of the certificate that says organization-
+      Name=TOR and commonName=client <identity>.
+
+
+                         Table 2: (S//SI) Tor byte sequences
+
+      (TS//SI) If the programmer does not provide MJOLNIR with the subject’s common-
+Name, then it will randomly generate (using OpenSSL’s random byte generator) a legal
+commonName between 10 and 21 bytes long. This ensures that even if the programmer
+forgets to give a certificate to the program, there will be no identifying information in the
+TLS handshake.
+
+
+6     (U) Tor’s hidden services
+(U) Tor allows machines to offer a TCP service without revealing their IP address, using
+the same anonymization techniques as clients connected to the network. Such services
+can only be connected to through the Tor network, and are accessed by special .onion
+addresses resolved by Tor directory servers. This offers several benefits to the operator of
+the service. Such a service can be hosted from behind a firewall or NAT, and any attackers
+attempting to perform a distributed-denial-of-service attack will be stymied because they
+do not know the machine’s IP address. For details on the hidden service protocols, see
+appendix C.
+      (S//SI) Currently, there are roughly 50 publicly advertised hidden services. This
+number seems low. Given Tor’s rising popularity it seems likely that more than 50 hidden
+services exist. The ability to locate hidden services is important, as only then will we be
+able to police and/or exploit them. Unfortunately, we were not able to find any good way to
+discover a new hidden service or to find where a known hidden service is hosted. For more
+discussion, see sections 7.2.2, Locating known hidden services and 7.3, Discovering
+unknown hidden services.
+
+
+7     (U//FOUO) Possible attacks
+(TS//SI) This portion of the paper will be devoted to several possible attacks related to
+Tor. Their application is mostly speculative, as we have not implemented any of them
+except for the MJOLNIR-related attacks, and we have not attempted any of them outside
+
+
+                                             10
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+of the lab. These descriptions are intended to be used as possible avenues for future
+research and development.
+
+7.1     (TS//SI) Denial-of-service-style attacks with MJOLNIR
+(TS//SI) An unmodified Tor client will never include a given server in a circuit more than
+once. This ensures that no server will have to do more work than any other. However,
+only the client can check for repeated servers. With MJOLNIR we can build an arbitrary
+circuit of arbitrary length, violating nearly all restrictions on circuit construction with
+impunity. This capability allows for many interesting DoS-style attacks as we can force
+other server to do many times the work we have to. Since Tor normally sends packets of
+length 586, large circuits can heavily tax the Tor cloud in general, and a targeted server
+in particular.
+      (TS//SI) The biggest problem with these attacks is that they take us a large amount
+of work to set up. For an n-server circuit, we must send at least n cells to set up that
+circuit. Building a circuit can take a large amount of time, especially if the servers are on
+different continents, as is the case in the Tor cloud. The number of packets generated is
+on the order of n2 , and the time to set up a circuit grows similarly. Once the circuit is set
+up, the amount of traffic grows linearly with the number of servers on the circuit.
+      (TS//SI) The point of building these circuits is to get target servers to handle much
+more traffic than our client machine while not disturbing the rest of the Tor cloud. Once
+the circuit is set up, this is not a problem. For example, if we set up a circuit in which one
+server appears 50 times, it will always do at least 50 times more work than our machine
+once the circuit is established. We can use this for two distinct types of attack.
+      (TS//SI) First, there is the possibility that if we had enough circuits running through
+a target machine, we could cause a socket denial of service. Each connection between two
+Tor servers uses distinct sockets. Once two machines are connected to each other, they
+will always use the same sockets, but with enough machines connecting to a server, it is
+theoretically possible to cause a machine to use all of its available sockets.
+      (TS//SI) Also, Tor gives servers the option of sending only a limited amount of traffic
+through the Tor network in a given period (day, week, or month). By targeting a machine
+with these attacks, we could cause a server to hibernate, essentially taking it out of the
+Tor cloud until the next accounting period begins. This could also make bandwidth costs
+prohibitively high for targets.
+
+7.1.1   (TS//SI) Coil attack
+(TS//SI) Our first implemented technique for achieving either type of attack is what we
+call the “coil” attack. For this attack, we choose two target servers and set up a circuit that
+bounces back and forth between the two, “coiling” them around each other. When we set
+up a circuit of nc coils, the circuit will actually be composed of 2nc servers. This is because
+for each coil both targets are included once. This attack is concentrated, but requires two
+targets in order to work. This may be detected by an observant sysadmin, but by default,
+
+
+                                              11
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+Tor’s logs do not store IP addresses, so the information would have to come from elsewhere.
+Even given the necessary IP information, the system administrator will see only the other
+target sending and receiving large quantities of information. Without further investigation
+and some creative thinking, it is highly likely that the system administrator will assume
+our other target is actually launching the DoS attack. We can leverage the anonymity
+provided by Tor to protect ourselves from easy detection by simply appending this coil
+onto the end of a circuit.
+
+7.1.2   (TS//SI) Flower attack
+(TS//SI) Our second implemented technique for achieving a DoS attack is what we call the
+“flower” attack, and it targets only one server. In this attack, MJOLNIR builds a circuit
+to a random server, then to the target, then another random one, then the target, and so
+on for a specified number of “petals.” When we set up a flower with np petals, the circuit
+will actually be composed of 2np servers. The flower attack distributes most of the load
+amongst the machines of the Tor cloud, so at most the target server will suspect that it is
+being attacked. But even if the target knows about an attack, it will have to assume that
+someone is trying a distributed denial-of-service attack. While the system administrator
+will likely recognize that his attacker(s) are leveraging Tor, Tor’s strong anonymity will
+leave him with few options. He will be forced to accept it or reduce/eliminate Tor usage
+of his machine.
+       (TS//SI) Perhaps the most serious flaw with the flower attack is that administrators
+on the petals might notice that their Tor traffic is coming from and going to the same
+server, a violation of Tor’s protocol which clearly requires a custom client. However, the
+petals still would not have enough information to know where the request originated, and
+any attempt to discover this would necessarily break the anonymity of Tor. In order to get
+around this, we could build a petal with two servers between the instances of the target
+server. In this way, no server realizes that it is taking part in an attack.
+
+7.2     (U//FOUO) Traffic analysis
+(S//SI) Is there a way to undo the anonymity that Tor provides? It does not appear that
+Tor leaks any significant information about the client to anyone other than the client.
+However, it is still possible to analyze the pattern of traffic in and out of the Tor cloud to
+try to determine which clients are responsible for which requests. Tor does not make such
+an attack (here referred to as a correlation attack) easy.
+
+7.2.1   (U) A basic Tor circuit
+(U) The most common activity in Tor is carried out across circuits 3 nodes long. A client
+connects to a first server, which connects to a second server, which connects to a third
+server, which connects to the desired web page or other service.
+
+
+                                             12
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+      (TS//SI) For this scenario, we are most interested in tracing a request back to the
+client, assuming that we see an exit node connect to something we deem interesting. The
+worst (and most likely) case is that we will not own any of the servers along the way.
+There are two types of potential correlation attacks, although both are complex.
+
+(S//SI) First method: circuit tracing This method requires data on all of the
+connections for each server in the attacked circuit. While currently unrealistic in general,
+this is a potentially powerful attack. A small, private Tor network, for example, could
+possibly be completely compromised by this technique.
+      (U//FOUO) We also need to have a good idea of how long it takes to send data
+across the network to another machine. This comes with the usual caveats that network
+congestion, distance between links, and packet size affect transmission time. Although in
+theory Tor packets are all the same size owing to the fixed cell size, in practice we see
+different packet sizes, as two or more cells sometimes get sent in the same packet. Despite
+this, we should have a good idea of the network latency. Actual processing time devoted
+to the cells is minimal, and can be ignored.
+      (S//SI) We begin by focusing on an exit node making a connection to material of
+interest. At this point, we must keep track of all of the connections that node has up.
+When the exit node receives data, it will send it back down the circuit that requested
+it. Thus data comes in to the exit node, and then the node will send out data over the
+appropriate connection.
+      (S//SI) Unfortunately, the exit node will almost certainly be sending data out over
+several connections. We must keep track of all of them. Let the network latency be x
+seconds. When we see data get sent to the exit node, we only need to pay attention to
+the outgoing connections that send out data roughly x seconds later. We must take into
+account some error in our timing, to allow for differences in latency owing to differences
+in network conditions. We then make a list of all of the nodes in the Tor cloud that the
+exit server sends data to. These are all potential second nodes.
+      (S//SI) The above process must be recursively performed on the list of potential
+second nodes. Hopefully this number of nodes will not be prohibitive, but we have no
+hard data about how many nodes a given machine in the Tor cloud is simultaneously
+connected and actively sending data to. Again, we will use the timing to determine which
+connections are of interest. This is made slightly easier by the fact that no node will appear
+twice in a circuit, meaning that we can ignore any outgoing connections from our possible
+second nodes to our exit server. We can also ignore any connections made to machines
+outside of the Tor cloud (i.e. clients) because the second server should only be talking to
+other Tor servers. Now we have an even larger list of nodes to look at, and these are our
+possible entry servers.
+      (S//SI) Finally, we look at the outgoing connections from the entry servers that are
+sending out information roughly x seconds after the possible second nodes. This is made
+easier by the fact that we are really only interested in connections into the Tor cloud from
+outside of the Tor cloud, so we can ignore any connections made to other Tor servers. So
+
+
+                                             13
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+now, we have a large list of potential circuits.
+       (S//SI) From here, we watch for more interesting material to be sent to the exit
+server and repeat the process. We should get a different set of potential circuits, as not
+every connection should be active again at roughly the same time except the connections
+along the circuit for which we are looking. There should be some overlap between the two
+lists. This intersection is our new, smaller list of potential circuits. After repeating this
+process enough times, we should only have one circuit, or at most, a handful.
+       (TS//SI) This analysis becomes easier for each box that we own along the circuit,
+since we then know for sure which incoming connection matches which outgoing connection
+on that box. This means that our tree of potential circuits branches one less time. Owning
+the exit server is probably most useful for this type of analysis, since it is the only machine
+known to be a part of the circuit from the beginning.
+       (TS//SI) There are some difficulties. How many potential circuits will result from
+each iteration? Without some data on the real Tor cloud regarding how many connections
+each server is sending data over for a given span of time, it is impossible to say. It would
+not be surprising if this number turns out to be very, very large, even with the pruning at
+each step. Assuming the number of potential circuits is not too large to work with, how
+many iterations of this algorithm will it be necessary to run before we can track down the
+one, true circuit? Again, without some real data about the Tor cloud it is impossible to
+say. Clearly, the more potential circuits we find at each iteration, the more iterations it
+will take to narrow the list down to one.
+       (U//FOUO) The biggest problem with this idea is that Tor will only use a circuit
+for a short period of time before tearing down and b

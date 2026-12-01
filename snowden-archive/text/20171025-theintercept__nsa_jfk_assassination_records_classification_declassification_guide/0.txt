@@ -1,0 +1,174 @@
+                 TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+(U) JFK ASSASSINATION RECORDS CLASSIFICATION/ DECLASSIFICATION
+GUIDE NUMBER: 385-00
+(U) PUBLICATION DATE: 23 JUNE 2000
+
+(U) PROJECT/ACTIVITY NAME: JFK (President John F. Kennedy) Assassination Records
+
+(U) OFFICE OF ORIGIN: DC322
+
+(U) PHONE:
+
+(U) CLASSIFICATION/ DECLASSIFICATION AUTHORITY:                               Director of Policy
+
+(U) CLASSIFICATION/DECLASSIFICATION GUIDANCE: Kennedy, (President John F.) Assassination
+Records
+
+Description of Information                  Classification/   Reason    Exemption      Remarks
+                                            Markings
+(U) Records in response to P.L. 102-526
+("President John F. Kennedy Assassination            -              -          -                   -
+Records Collection Act of 1992")
+1. (U) Intelligence Source Indicator (ISI) SECRET//SI//REL 1.4(c), (d) 20250623        (U) ISI (often
+                                           (at a minimum)                              contained in SIGINT
+                                                                                       product report/
+                                                                                       translation serial
+                                                                                       number)
+2. (U) Time of intercept                    SECRET//SI//REL 1.4(c)      20250623                   -
+3. (U) Case notations                       SECRET//SI//REL 1.4(c), (d) 20250623
+                                                                                                   -
+                                            (at a minimum)
+4. (TS//SI//REL) Individuals' names or     TOP SECRET//       1.4(c) (d) 20250623      (U) For example,
+titles when release would reveal intercept SI//REL                                     Prime Minister
+of Diplomatic or Leadership
+communications
+5. (U) Individuals' names when release      SECRET//SI//REL 1.4(c), (d) 20250623
+would reveal the intercept of specific      (at a minimum)                                         -
+source of communications
+6. (U) Work Sheet numbers                   UNCLASSIFIED      N/A       N/A            (U) generally appears
+                                                                                       at top of report/
+                                                                                       translation (for
+                                                                                       example WS 6511)
+7. (U) Cryptosystem designators             SECRET//SI//REL 1.4(c), (d) 20250623       (S//SI//REL) For
+
+                                             1
+                 TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                                          (at a minimum)                         example, CUIB1 or
+                                                                                 BLPY
+8. (U) Communications lane (foreign       SECRET//SI//REL 1.4(c), (d) 20250623
+                                                                                            -
+FROM/TO entities)                         (at a minimum)
+9. (C//SI) Message/Telex numbers          SECRET//SI//REL 1.4(c), (d) 20250623
+                                                                                            -
+assigned by foreign target                (at a minimum)
+10. (U) SIGINT                              UNCLASSIFIED   N/A       N/A         (U) This is the time
+(COMINT/ELINT/FISINT)                                                            frame established for
+targeting/intercept of Cuban Naval, Air,                                         Cuban Missile Crisis
+and Ground Military communications/                                              declassification effort.
+signals related to the Cuban Missile Crisis
+from 1 January 1959 through 31
+December 1963
+11. (U) SIGINT                            UNCLASSIFIED     N/A       N/A         (U) This is the time
+(COMINT/ELINT/FISINT)                                                            frame established for
+targeting/intercept of communications/                                           Cuban Missile Crisis
+signals of Soviet forces in Cuba (Army,                                          declassification effort.
+Navy, & Air Force) related to the Cuban
+Missile Crisis from 1 January 1959
+through 31 December 1963
+12. (U) SIGINT (COMINT/ELINT/               UNCLASSIFIED   N/A       N/A         (U) This is the time
+FISINT) targeting/intercept of Soviet                                            frame established for
+Forces Cuba (SFC) communications/                                                Cuban Missile Crisis
+signals related to the Cuban Missile Crisis                                      declassification effort.
+from 1 January 1959 through 31
+December 1963
+13. (U) SIGINT (COMINT/ELINT)           UNCLASSIFIED       N/A       N/A         (U) This is the time
+targeting/intercept of Soviet Merchant                                           frame established for
+Shipping communications/signals related                                          Cuban Missile Crisis
+to the Cuban Missile Crisis from 1                                               declassification effort.
+January 1959 through 31 December
+1963
+14. (U) Fact of SIGINT (COMINT/        UNCLASSIFIED        N/A       N/A         (U) This is the time
+ELINT/FISINT) targeting/intercept of                                             frame established for
+Czechoslovakian communications/signals                                           Cuban Missile Crisis
+from 1 January 1960 through 31                                                   declassification effort.
+December 1962                                                                    This "fact of" is not
+                                                                                 limited to Cuban
+                                                                                 Missile Crisis activity.
+15. (U) SIGINT (COMINT/ELINT/             UNCLASSIFIED     N/A       N/A         (U) This is the time
+FISINT) targeting/intercept of                                                   frame established for
+
+
+                                            2
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+Czechoslovakian Air/Air Defense                                                    Cuban Missile Crisis
+communications/signals from 1 January                                              declassification effort.
+1960 through 31 December 1962                                                      This
+                                                                                   targeting/intercept is
+                                                                                   not limited to Cuban
+                                                                                   Missile Crisis activity.
+16. (U) Source of communications other SECRET//SI//REL 1.4(c), (d) 20250623
+than those in items 10, 11, 12, 13, 14,and                                                    -
+15 above
+17. (TS//SI//REL) Fact of COMINT          TOP SECRET//SI// 1.4(c), (d) 20250623
+targeting/intercept of Cuban Diplomatic   REL                                                 -
+and Agent communications
+18. (TS//SI//REL) Covernames of Cuban TOP SECRET//          1.4(c), (d) 20250623   (TS//SI//REL) For
+Agents                                SI//REL                                      example, SERAFIN
+19. (S//SI//REL) COMINT targeting/        SECRET//SI//REL 1.4(c), (d) 20250623
+intercept of international trade                                                              -
+communications (ILC)
+20. (U) NSA employees' names unless       UNCLASSIFIED// N/A          P.L. 86-36   (C//REL) In some
+already publicly known as an NSA          FOUO                                     instances names are
+employee                                                                           classified because of
+                                                                                   prior cover
+                                                                                   assignments.
+21. (U) NSA/SCE reporters' notes          CONFIDENTIAL 1.4(g)         20250623     (C//REL) For
+indicating missing text                   //REL                                    example: [5M/G]
+22. (U) Fact that intercepted             SECRET//SI//REL 1.4(c)      20250623
+                                                                                              -
+communications were encrypted
+23. (U) U.S. Collection Source            UNCLASSIFIED      N/A       N/A          (U) generally found at
+                                                                                   bottom left of product
+                                                                                   report (for example:
+                                                                                   MS 974)
+24. (S//SI//REL) UK SIGAD                 SECRET//SI//REL 1.4 (c), (d) 20250623    (S//SI//REL) generally
+                                                                                   found at bottom left of
+                                                                                   product report (for
+                                                                                   example: UKM-262)
+25. (U) SIGADs of closed/deactivated UNCLASSIFIED                                  (U) These SIGADS
+sites: USA-36, USA-55, USA-66, USA-                                                (assigned to closed
+68, USA-70, USA-71, USA-73, USA-                                                   sites) may be
+                                                                  -          -
+751,USM-4, USM-47, USM-48, USM-49,                                                 declassified even
+USM-84, USM-613, USN-27 & USN-851                                                  though associated
+from 1 January 1959 through 31                                                     with specific SIGINT.
+
+                                            3
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+December 1963                                                                         Location
+                                                                                      corresponding with
+                                                                                      these SIGADS remain
+                                                                                      classified. This is the
+                                                                                      time frame established
+                                                                                      for Cuban Missile
+                                                                                      Crisis declassification
+                                                                                      effort.
+
+NOTE 1: (U) Under provision of the JFK Act, information not responsive to the Act is deleted and marked "Not
+Believed Responsive (NBR)".
+
+NOTE 2: (U) A NOFORN supplement to this guide is available in hard copy form. Contact the Office of
+Information Security Policy to obtain a copy.
+
+
+                                            4
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+

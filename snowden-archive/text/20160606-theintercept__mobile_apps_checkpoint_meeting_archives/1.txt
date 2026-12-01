@@ -1,0 +1,401 @@
+r: Based on WAP/jabber type protocols, so may not be accessible via our current handsets. Detica to
+        investigate feasibility. If feasible, PRD-2 due mid-Nov. Agreement that we go ahead with analysis with Detica. GTE
+        findings also to be made available.
+
+TDIs
+
+        Contractor access to TDI NOCON information resolved: will require signing an NDA - PoC is                       . Request
+        has now been raised.
+        40 to go in HB12.      to follow up No. of Mobile TDIs in this drop.
+
+Characterisation environments:
+
+        Pivotal role of TPS in comms between OPS and Suppliers was stressed to support traffic sample collection using
+        unattributable phones. Comms are now improving.
+              to check whether suppliers have full set of Lawful Intercept devices each, including Windows.
+              is reluctant to use the Mobile IRTF (EAP) for July Apps & Oct Apps, because it represents a new way of working.
+        Agreement that Legal Intercept will be used to collect samples.             is PoG.
+
+Other
+
+        Tunnel timeout during processing:              is pursuing.
+        Ability to distinguish between mobile and desktop versions will be implemented in AA format version 2, expected
+        Feb-Mar 2011. To take advantage of this, any given App will need to be updated.
+        Mobile GTP Experiment Agility Trial will be used for quick evaluation of new software drops. It will not be used for
+        formal testing.
+        Jan 11 apps: list to await outcome of December budget/portfolio review.
+
+[edit] 18 Oct 2010 Project Checkpoint
+Present:
+
+
+Agile development
+
+        The Mobile IRTF (EAP) SyOPs is nearing a state at which it can be circulated to GREENHEART for comment/approval.
+        The need to fit with GREENHEART's normal business activity was stressed, and any use within sensitive sites ruled out.
+
+Bearer tasking
+
+        At this moment EREPO is the only GRX feed still tasked.          is seeking to speed up the process for new/replacement
+        tasking.
+
+Infrastructure
+
+        MAGLITE is delivering IOC capability for: EREPO, Bude (Gn and Gp) processing. Mobile Apps Project approach is
+        then to improve exploitation of apps and associated convergence.
+
+New Apps
+
+        Google Maps legals to be cross-referenced with events being generated. This will be used to inform downstream, to
+        ensure legal compliance.
+        Facebook initial drop is in TERRAIN 10.3 and contains limited capability but should include convergence data.
+                 has provided a detailed breakdown of New App expected features and event/content types. TPS have received
+        asks from other areas, stretching resources - e.g. IM and VoIP are done in-house and resources are barely sufficient to
+        deliver IM asks alone. Prioritisation will be necessary. To help prioritise, Theme needs visibility of projected costs per
+        feature.         to keep Project informed of actual event/content types to be delivered by each TERRAIN rollout.
+
+Processing
+
+        TERRAIN 10.3.7 soak tested on bostrom. Lone dhelix error identified as caused by unexpected data type: no further
+
+
+      instances seen. This version will roll into MVR heartbeat 11.
+
+      TERRAIN 10.3.8 includes new Hotmail protocol. Will shortly start soak testing at Bude. This version will roll out to
+      PRESTON, Mobile, SMO. PoC for SMO schedule is                 . To gain visibility of Mobile benefit, Project will work
+      with            to engage MELs.
+
+      TERRAIN 10.4 is mopping up changes that were missed for 10.3.
+
+      6x Mobile TDIs expected in HB11
+
+      BEGAL processes TDIs within the PPF. Work under way to create an OS-independent version compatible with
+      standalone TERRAIN. For commercial reasons, TDIs are classified TSS2 NOCON - this makes life complicated.
+      TERRAIN 10.6 will provide TDI capability.
+
+[edit] 5 Oct 2010 Project Checkpoint
+Present:
+
+Survey
+
+      TDI progress needs clarifying.        to speak to               and others in OPS.
+
+Bearer tasking
+
+      271 has been providing traffic.
+      SSOS have now tasked 040, 521, 099 and 072 to defined hosts -                    imminently to configure DAG/TERRAIN
+      processing.
+      032 via POKERFACE no longer required.
+      BUDE-TAS still need more training on TERRAIN tasking/monitoring.                        to go down and provide update to
+      training team.   to obtain list of trainees and forward to
+
+Processing
+
+      We have no evidence that webmail is either working properly or not working: issues discussed included likely proportion
+      of webmail in GRX traffic, lack of characterised light, lack of sufficient markers on records to identify collection source,
+      immaturity of current data analysis tools. Neither PRESTON nor the EAP can deliver GTP stream format to allow
+      processing to be confirmed.
+      Significant RISK: IPP have no IA or proposals available for the July '10 apps, due to delay with Roke.
+      Roke report availability problems with our handsets service to generate characterised data. We do not want this excuse to
+      be available to them.       to pursue.
+
+Repositories
+
+      SOC ANTH improved version now in beta.
+      Analysis would like clarification of Convergence QFDs.          to provide on wiki, on or linked from MIKC wiki pages.
+
+[edit] 21 Sept 2010 Project Checkpoint
+Present:
+
+Survey
+
+      Survey tool to identify GTP/GRX in 10G's: RFC raised on Events PC, initial capability due for MIP-2.
+           to find out how many TDIs in the upcoming release are Mobile. [UPDATE: only one.]
+
+New Apps
+
+             should be able to carry out end-to-end tests on webmails using PRESTON handsets, over the next few days.
+      to clarify current TERRAIN build for PRESTON. [UPDATE: An RFC would need raising to update the PRESTON
+      Terrain build - 2 week delay.        is investigating with            whether the PRESTON data can be routed to
+      BOSTROM.]
+      MILKWHITE funding on July'10 and Oct'10 tranches is on target for financial accrual this FY, with apps in
+      Experiment/Explore stage by then. First Facebook increment already received, with content appearing in TERRAIN
+
+
+      10.3.
+      Facebook Windows O/S handset was not available to be included as part of Roke proposal. Issue is being addressed -
+      PoC                  is responsible for unattributable phones.
+
+Tasking & processing
+
+      TERRAIN Support arrangements need strengthening. Current reliance on                           (SSOS/SSE) for
+      access to bearers. Business case for access to bearers via MIDDLESEX GREEN with PTC support.
+      (Mobile Access Lead) to coordinate access. TAS-Bude currently task bearers. TFE and TAS-Bude - tickets not being
+      raised. TFE relationship to be clarified/strengthened.
+
+      ACTION:             to seek formal approval for sustained tasking of 040, 271 and 521 via MIDDLESEX GREEN.
+      Ownership of tasking incidents (e.g. loss of light) to be transferred to TAS-Bude. They have requested training in
+      TERRAIN configuration. No training exists.              has some practical experience:            to investigate building
+      training info on the wiki. Possible option is to revise tasking/support model.
+      Urgent needs to: turn off BlackBerry processing and stop boxes crashing, move 040 to a functional TERRAIN.             is
+      trying to find out how we can task Support to action.
+      EREPO: Details of the MAGLITE sustainability uplift to be clarified with                 .      to check with       and
+                  whether dual-routing to Mobile Ref is acceptable.
+      Agility trial can only be tasked with 4 bearers while in Experiment. Currently Convergence agility trial is tasked with
+      040 and 271. When it moves to Explore, more can be tasked - 12 to 20 bearers.
+
+Processing architecture
+
+      MVR will not provide full Mobile functionality for some time, i.e. GTP content no forecast date. Meanwhile (ca. 1yr)
+      standalone TERRAIN will be used.
+           explained the differences in webmail processing by MVR (Generic Webmail Framework) and TERRAIN
+      (TAMING PASTRIES). In due course these should merge into a common code base.
+
+Repositories
+
+      GMmaps processing is ready although full solution for downstream repository not expected.
+      Not clear whether SOC ANTH can ingest all Facebook Events that will be generated. To be clarified.
+      SOC ANTH - second instance due at Bude in 4-6wks. Queries will be federated across both SOC ANTH instances.
+
+[edit] 7 Sept 2010 Project Checkpoint
+Present:
+
+Project
+
+              presented his Action Plan to stabilise the deliverables for MIP-1, following the disappointing outcomes so far.
+      These actions are necessary before we can move forward - a key objective is to demonstrate value to OPS and gain
+      confidence in the approach. Two stability issues are critical to success: bearer tasking, and New App processing in
+      TERRAIN. Other stability issues relate to DAG cards and EREPO.
+
+Access and survey
+
+      Despite some 900 10G bearers being accessible to GCHQ, their GTP potential is not clear. Only a handful of bearers are
+      known to contain GTP, and tasking of these is unreliable. Project to engage with                            , to ensure
+      adequate stability of feeds to enable Project to deliver benefits.
+
+Processing
+
+                     is going to become tech director for TPS. As a consequence of this and other upcoming staff moves, TPS
+      resourcing is likely to be an issue over the coming months.
+      MVR Heartbeat 10 is coming under threat due to issues with new ENCHANTERSS functionality unrelated to Project
+      needs.
+      Project has closer control of the TPS TERRAIN processing stack, and so will focus on this as the only viable platform
+      for current deliverables.
+               stated that TERRAIN is a better option for processing tunnelled traffic than PPF.
+
+Testing
+
+
+      TPS TERRAIN is now feeding SOCIAL ANTHROPOID.                  to continue IV&V investigations.
+      Little Mobile App intercept has yet been seen.        to arrange for live input stream capture & packet analysis, to
+      confirm presence of Mobile App traffic.
+      (update to Action 14/2):         to arrange cross-BU meeting (Apps/protocol analysis, Testing, CNE) to establish usage
+      requirements for the EAP/LI and handsets.
+
+[edit] 24 August 2010 Project Checkpoint
+Present:
+
+
+Survey
+
+      PPF GTP Survey - all but one field (DNS) already implemented, just not in expected format. Importance of this field to
+      be evaluated. Aim to have pilot to be available by October (MIP-2)
+      Approx. 30 TDIs are in the system to be developed by GTE. Not clear when this will be rolled out to MVR & TERRAIN
+      but may be available on Agility trial earlier.
+
+Tasking
+
+      Bearers such as 271 and 040 remain under threat of de-tasking at any time. ACTION:                                   to
+      present Business Case to board for retention of Mobile bearers.
+      DAG card dropouts:           has asked for a Problem Ticket to be raised for the DAG solution.
+
+Test systems
+
+                               diagrams of the EAP and similar handset test systems.
+      ACTION:           to arrange cross-BU (App/protocol analysis, Testing, CNE) meeting to establish usage requirements of
+      the handset systems.
+      Test processor system (bostrom) now running TERRAIN 10.2.5. BlackBerry decompression seen. Hotmail, Gmail not
+      yet seen.
+                   is having problems recording a sample of 271. ACTION:                to help facilitate recording of 271.
+
+New Apps
+
+      Google Maps legals now sorted,          to engage with TPS.
+      Event and Content types being synchronised between App processing delivery and MVR Heartbeats
+      "July 2010" App analyses due mid September. Might include early release of part functionality, which might then pull
+      forward into MIP-2
+      New CmR traceability ready for implementation on next ("October 2010") apps.
+      6 "October 2010" Apps (5 plus 1 spare) to be identified by Friday 27 Aug: Action on
+
+Processing
+
+      TPS TERRAIN to be upgraded to 10.2.8. Opeval will confirm whether Gmail & Hotmail are working.               to provide
+      definitive statement on Gmail & Hotmail by next Checkpoint: Action on            .
+      TPS TERRAIN: 3rd Line support                   ) is overstretched. Training for DAG cards to be rolled out.
+      MVR HB10 to deliver for core Internet only: MMS & GMM Events, Hotmail, Gmail.                 to follow up why no
+      BlackBerry or Yahoo.
+      MVR PPF promotion to TERRAIN to be resolved for MIP-3.
+      Identification/watermarking of Mobile App intercept from core Internet is TBD.             stressed the importance for
+      Convergence.
+
+Convergence
+
+      SOCIAL ANTHROPOID UAT is imminent in the next few days.
+      Event Unique ID (CAID) can now be used to correlate NGE Events with UDAQ Content (HAUSTORIUM does not do
+      CAID).
+      HAUSTORIUM decommissioning scheduled for October 2010. SALAMANCA to stay for a bit longer.
+
+[edit] 10 August 2010 Project Checkpoint
+
+
+Present:
+
+Project
+
+      MIP-2 to focus on MVR processing, with New Mobile Apps capability being deployed against the core internet.
+      Ownership of Business Change planning to be clarified.
+      Identified uses of the EAP and related facilities include: TDI discovery, GTE quick look at new apps, IPP deeper look
+      and new apps, IV&V. Documented CONOP is required to clarify usage. This work is being actioned.
+
+Tasking
+
+      Limited number of GRX bearers and lack of stability make it hard to demonstrate potential and hence obtain buy-in from
+      the wider organisation. Survey work to date has been tactical and patchy. Quality of the toolset needs to be clarified.
+      Need to engage                                    for access and survey support.
+
+New Apps
+
+      24 TDIs have been requested. Will take up to 6 wks to implement, though will be trialled in Agility before then. GTE can
+      then survey, to inform next tranche of new apps.
+      If needed sooner to maintain spend profile, will default to more webmail apps.
+      Other possibilities include LinkedIn, iTunes, YouTube, although the ability of Content PC to ingest new formats will be
+      limited.
+      TPS-IPP, GTE, OPS roles becoming clearer, but still need Project to help define specific activities and ownerships.
+      Action Mobile Theme to help facilitate clarification of roles.
+
+Processing
+
+      BlackBerry, MMS operational. TERRAIN 10.2 expected to deliver Gmail & Hotmail fixes, BlackBerry decompression,
+      Yahoo mail.
+      Bostrom test box has TERRAIN 10.2.5, awaiting                   to configure system.
+      Gmail has all gone encrypted, so processing may not be possible .
+      Hotmail service is undergoing transition to new design - may affect our ability to process.
+      Emerging trend towards mobile devices, e.g. HTC Desire, spoofing fixed formats when connecting to app services. May
+      need to review processing roadmap.
+
+Targeting
+
+      First 10 TDIs due in TERRAIN 10.3.
+      Mobile selector management for MVR is not so much a problem with TRAFFIC MASTER, as with the ability of
+      BROADOAK, MONKEY PUZZLE, TACHO, etc. to ingest Mobile selectors.
+
+Convergence
+
+      NGE are revisiting their roadmap and delivery schedule again. SOC ANTH likely to slip again, eMB and HA
+      convergence work likely to slip beyond August.
+
+[edit] 27 July 2010 Project Checkpoint
+Present:
+
+Project
+
+      MIP-1 impacted by further NGE delays. A second exception is being raised with delivery date now 25 Aug for Social
+      Anthropoid.
+
+Tasking
+
+      3 new GRX ends, including both ends of 521, have been tasked. Data flow not yet confirmed, some issues with UDAQ.
+
+Processing
+
+      TERRAIN 10.2.5 now on Test system (bostrom). Hopefully this will give us Gmail and Hotmail
+      E2E testing held up until           can fix one of the DAG cards.
+      MVR Heartbeat 10: although GTP processing is being held back, expectation is that Mobile Apps should still roll out to
+
+
+      Core Internet.         has asked IPP for formal statement of Mobile features to be delivered.
+
+New Apps
+
+      Tranche 2 - Features all now with Industry. Facebook requirement now being considered by industry.
+      Next set needs to kick off.            suggested that more mobile webmail would be valuable and easy, also perhaps
+      restarting Viscom if it is visible in the new feeds.
+
+Data characterisation
+
+      We need characterised data to inform New App requirements as well as to inform testing. Project has incomplete
+      technical knowledge of the facilities available. ACTION:         to pull together details of the technical
+      capabilities/features of the EAP and other sources of characterised handset data.
+
+[edit] 13 July 2010 Project Checkpoint
+Present:
+
+Project
+
+      MIP-1 rescheduled for 30 July 2010
+      There is a disconnection between Project needs and TPS delivery.             to update CmRs,            to update product
+      database.
+
+Processing
+
+      PPF promotion to TERRAIN currently uses a temporary solution which could overwhelm TERRAIN.
+        to progress a long-term solution.
+      TPS will produce Telephony Events in AA format for ingestion by the Events Buffer and subsequent passing to
+      SALAMANCA or equivalent.
+
+New Apps
+
+      Action 04/6: Google Mobile Map Tile Events need to be defined.     requested that this Action be reworded
+      accordingly.
+      Tranche 2 App features to be defined this week by                              can progress the preliminary
+      analysis.
+      Facebook and BlackBerry decompression are candidates for TERRAIN 10.3 -         to confirm status.
+      ACTION:            to follow up Gmail decryption with ETPD
+
+[edit] 22 June 2010 Project Checkpoint
+Present:
+
+Project
+
+      Directors Workbook Review (DWR) due 1 July.
+      Checkpoint meetings moved to new dates/times, to avoid clash with Maglite checkpoint. Revised, more focused list of
+      invitees.
+                is receiving stakeholder requests which need to be formally actioned. ACTION:       to call meeting to link
+      stakeholder requests with change control.
+      Operationally lots of queries being raised as MELs start to analyse GRX collection.
+
+Enterprise Access Point
+
+      Due to go online at end of June.
+
+New Apps
+
+      Google Mobile Maps:                 to provide steer on legalities for Events vs. Content and consequent
+      processing/storage of intercept. This is needed to inform plannning.
+      Analysis work by Ops/GTE/TPS to inform requirements is not formally controlled i.e. no forecast completion dates or
+      formal dependency. ACTION:                         to define cutoff date for initial analysis of the 5 second-tranche apps.
+
+
+Dataflow
+
+      Events for Hotmail and Gmail on Nokia & iPhone will be forwarded via AA to NGE within HB8. These events will only
+      be available via legacy events systems until Social Anthropoid is completed.
+
+Converged Events
+
+      SOCIAL ANTHROPOID has slipped, pushing MIP-1 out of tolerance. Exception action underway with Project Board.
+      Availability for UAT is now 30 July 2010.
+      NGE plan currently has no milestone for SA UAT availability. Ideally we will link to this dependency milestone within
+      P6.
+
+[edit] 8 June 2010 Project Checkpoint - Status Summary (Updated 14 June)
+Present:
+
+Access
+
+      Bearers being processed by ueda01:
+            040, 271 - routed via POKER FACE
+            044 - was expected to have disappeared but some intercept still arriving,  to check.
+            EREPO GAMMA - problems reported yesterday. [Update]                       have been asked to investigate.
+      Bearers available on the OSDS:
+            035 (Saudi STM-16) - both ends

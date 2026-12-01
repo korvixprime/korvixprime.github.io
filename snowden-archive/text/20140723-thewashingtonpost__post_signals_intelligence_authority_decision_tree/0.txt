@@ -1,0 +1,45 @@
+                                                                                                                        Start
+                                                                                                                        Here!
+SIGINT Authority decision tree
+For targeting in response to a valid Foreign InteUigence requirement
+                                                                                                                   Is your target a
+                                                                                                                   US person?
+                        LEGEND:
+    FISA    = Foreign Intelligence Survcillance Act of 1978
+    FISC    = Foreign Intelligence Surveillance Court
+    FAA     = FISA Amendments Act of 2008                                                                                         FISC Orders arc normally-
+                                                                                         Is the non-US person
+    HO 12333= Executive Order 12333 of 2008                                                                                       required for this type of
+                                                                                         target located inside
+    CAA     = Classified Annex Authority                                                                                          collection. These may use
+          (Annex to NSA/CSS Policy 1 -23 of 2009)
+                                                                                         of the United States?
+                                                                                                                                  FISA or FAA Section 703,
+                                                                                                                                  704, or 705b authority.
+                                                             Is the collection
+                                                             site inside of the                                             FISC Orders are usually
+                                                             United States?                                                 required; however, some
+                                                                                                                            additional authorities like
+                                                                                                                            the C A A may apply.
+                               Is the target a Second
+                               Party Citizen or                                                                     FAA Section 702
+                               located inside of a                                                                  Certifications applies when
+                               Second Party territory                                                               using US Carrier assistance
+                                                                                                                    and the target fits within a
+                                                                                                                    certification target sct.*
+ Executive Order 12333
+ applies to the target.                                                                                     Signals Intelligence
+                                                                                                            Directorate Policy requires
+                                                                                                            an additional approval to
+                                                                                                            target Second Party persons.
+                                                                                                            See Additional Authorities
+                                                                                                            Lesson for details.
+
+       Target status:                      • U S person           OR       • Non-US person
+       Target locateo:                     • inside US            OR       • outsrie U S
+       Collection site or tecfcrkjje:      • inside US (702. 703) O R      0 ojtskte U S (704. 705b)
+
+      • Some FORM SAT and SCS sites may be physically loeated inside of the United States however;
+      they are treated like foreign Conventional Collection sites
+
+

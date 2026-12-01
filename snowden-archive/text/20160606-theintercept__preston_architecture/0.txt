@@ -1,0 +1,332 @@
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+
+
+                                  PRESTON Architecture
+
+
+                                                     Version 3.0
+
+
+                                                      Synopsis
+
+                     This document presents an architecture for PRESTON.
+
+
+                                                                             Signature                       Date
+
+Creator:
+                       (PRESTON SDA)
+
+Approver(s):
+                       (MoMo TD)
+
+
+                                                        1 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+
+Distribution
+By email/softcopy:
+            (H/OPA-SSOS)                                                    (TPS)
+                 (OPA-SSOS)                                                 (OPD-GTE)
+            (OPA-SSOS)                                                       (NTAC)
+                        (OPA-SSOS)                                            (NTAC)
+             (OPA-SSOS)                                                            (NTAC)
+            (OPA-SSOS)                                                         (TPM)
+                 (OPA-SSOS)                                                   (TFE)
+                  (TFE)                                                               TPM)
+                          (TFE)                                                   (TDB)
+                    (TDB)                                                  (TPS)
+                       (TDB)                                                        (TDB)
+            (NTAC)                                                             (TPS)
+                      (ITIP)                                              (TIS)
+                 (TDB)                                                            (TDB)
+              (TDB)                                                          (TPS)
+
+
+Document Amendment History
+ Version                   Date                     R&A                                Amendments
+
+     1.0              10 May 2006                    yes           First formal release
+
+     2.0           4 October 2006                    yes           Second formal release (reference
+                                                                   RFC136
+                                                                   Sigmod/00080CPO/4502/SIG006400/12)
+
+     3.0              5 July 2007                    yes           Third formal release
+
+
+                                                        2 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                 SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+
+Contents
+1      INTRODUCTION.................................................................................................5
+
+1.1 Purpose..............................................................................................................5
+1.2 Scope .................................................................................................................5
+1.3 Glossary.............................................................................................................5
+
+2      ARCHITECTURAL REPRESENTATION............................................................7
+
+3      ARCHITECTURAL GOALS AND CONSTRAINTS ............................................8
+
+3.1 Features .............................................................................................................8
+3.2 Volumetric requirements ..................................................................................9
+
+4      USE-CASE VIEW .............................................................................................11
+
+4.1 Enable interception.........................................................................................11
+4.2 Business process detail .................................................................................12
+4.3 Collection system ...........................................................................................16
+4.4 Stream routing.................................................................................................17
+4.5 Analysis model................................................................................................17
+
+5      LOGICAL VIEW: OVERVIEW ..........................................................................21
+
+5.1 Delivery ............................................................................................................21
+5.2 Streamed data .................................................................................................21
+5.3 Processed data................................................................................................22
+5.4 Offline processing and storage .....................................................................22
+
+6      LOGICAL VIEW: INTERCEPTION ...................................................................23
+
+6.1 Overview ..........................................................................................................23
+6.2 Collection domain ...........................................................................................23
+6.3 Supplementary domain ..................................................................................24
+6.4 Delivery domain ..............................................................................................24
+6.5 Other sources..................................................................................................25
+
+                                                        3 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+6.6 Application layer handover ............................................................................25
+
+7      LOGICAL VIEW: PROCESSING......................................................................27
+
+7.1 Processing.......................................................................................................27
+7.2 Stream Subsystem ..........................................................................................28
+7.3 Processed data subsystem ............................................................................32
+7.4 Filtering and selection ....................................................................................35
+7.5 Events ..............................................................................................................39
+
+8      LOGICAL VIEW: OFFLINE PROCESSING AND STORAGE ..........................40
+
+8.1 Offline processing...........................................................................................40
+8.2 Dataflows .........................................................................................................41
+
+9      DEPLOYMENT VIEW: PROCESSING SYSTEM .............................................42
+
+9.1 Deployment overview .....................................................................................42
+9.2 Deployment details .........................................................................................43
+
+10     SIZE AND PERFORMANCE ............................................................................44
+
+10.1 LI network ........................................................................................................44
+10.2 Volume management ......................................................................................44
+10.3 Diode availability.............................................................................................45
+
+11     QUALITY ..........................................................................................................47
+
+
+Reference Documents
+[a]    PRESTON Vision
+       vob: preston/tech/reqts/preston-vision.doc
+[b]    PRESTON Business Processes
+       vob: preston/tech/business/preston-business-processes.doc
+[c]    PRESTON System Requirements Specification
+       vob: preston/tech/business/preston-system-requirements-specification.doc
+[d]    PRESTON Volumetric Model Overview
+       vob: preston/tech/analysis/preston-volumetric-model.doc
+[e]    FAST GROK
+
+                                                        4 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+1         INTRODUCTION
+
+1.1        Purpose
+The purpose of this document is to present the PRESTON architecture.
+Version 3 incorporates developments for NHIS 2 processing.
+
+1.2        Scope
+From DCSD web site:
+          “PRESTON collection is the warranted intercept of UK line access. It covers
+          fixed and mobile communications; and voice and data. Each target must be
+          covered by a RIPA 8(1) warrant. GCHQ is one of eight intelligence and law
+          enforcement agencies involved in this type of collection.”
+RIPA 8(1) provides for warrants to be placed on a person or organisation.
+This document provides an end-to-end architecture for deriving intelligence from
+packet-based intercept acquired from RIPA 8(1) warrants. Intercept acquired in this
+manner is often referred to as Lawful Intercept (LI).
+This PRESTON architecture is future facing, so the following things are in scope:
+          C2C intercept.
+          LI streams and processed data, which are delivered using the LI, network.
+           (a.k.a. NTAC strategic network)
+and so the document excludes:
+          Circuit-switched intercept. Much of this is likely to be superseded when the UK
+           infrastructure migrates to VoIP. VoIP intercept is in scope. Circuit-switched
+           intercept which is translated to an IP intercept handover is in scope.
+          BOXSTER, MARMION, GENTIAN. These systems are legacy circuit switched
+           and line access solutions.
+
+1.3        Glossary
+GCHQ           Government Communications Headquarters
+NTAC           National Technical Assistance Centre, and is responsible for maintenance
+               of the LI capability on the UK on behalf of the intelligence and law
+               enforcement agencies.
+LI             Lawful Intercept refers to intercept gained as a result of the use of a legal
+               instrument to obtain interception services from a CSP.
+Active LI LI intercept which doesn’t follow the standard passive LI intercept model.
+          Interaction with the CSP may be required e.g. cloned email accounts.
+                                        5 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+NHIS           National Handover Interface Specification – the UK-mandated handover
+               mechanism for warranted intercept.
+TERRAIN C2C Processing system used at GCHQ.
+CSP            Communication Service Provider
+
+
+                                                        6 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+2       ARCHITECTURAL REPRESENTATION
+The features which deliver the PRESTON architecture are largely realised in the
+PRESTON Processing system. Thus, the representation of the PRESTON
+Processing system forms the largest part of this document.
+The PRESTON architecture is represented using the following views:
+        Section 4 presents a Use-Case view. This is a brief overview of the use
+         cases which are architecturally significant.
+        Section 5 presents a Logical view overview.
+        Section 6 presents a Logical view of the Lawful Intercept capability. This
+         describes the functionality which implements the warrants derived from the
+         Enable collection business use case and delivers the intercept to GCHQ. This
+         part of the system is provided by NTAC.
+        Section 7 presents a Logical view of the Processing capability. This
+         describes the part of the system which integrates the NTAC-managed delivery
+         network, applies processing and derives intercept items for storage.
+        Section 8 presents a Logical View of the Offline processing and storage
+         aspects which store and render intercept for analysts.
+        Section 9 presents a Deployment view which describes how the facilities
+         described in the Logical views are deployed.
+
+
+                                                        7 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+3       ARCHITECTURAL GOALS AND CONSTRAINTS
+
+3.1       Features
+This table is a copy of the Features from the PRESTON Vision (reference [a]):
+Id              Description                                                               Priority           Derived
+FEAT2           The system will be deployed diversely across                              Highly             NEED7
+                two sites to allow operations to continue on                              Desirable
+                failure of one site.
+FEAT3           The system will support processing of                                     Essential          NEED7
+                broadband1 intercept.
+FEAT4           A comprehensive LI interception capability will                           Essential          NEED7
+                be provided by NTAC.
+FEAT5           The system will present intercept to analysts in                          Highly             NEED7
+                a manner consistent with other accesses.                                  Desirable
+FEAT6           The system will support processing of mobile                              Essential          NEED7
+                intercept.
+FEAT7           The system will support the processing of data Essential                                     NEED7
+                which is received from NTAC’s PDO (Processed
+                Data Output) service.
+FEAT105 The MTRR of the operational LI processing                                         Highly             NEED7
+        service shall be less than 24 hours.                                              Desirable
+FEAT9           The legacy PRESTON delivery infrastructure                                Highly             NEED7
+                shall cease to incur maintenance costs.                                   Desirable
+FEAT10          A secure managed interface will provide an                                Essential          NEED7
+                accredited interface to the NTAC LI network.
+FEAT106 The system shall ensure the integrity of data so                                  Desirable          NEED7
+        that data loss is no worse than 0.05% by
+        volume.
+FEAT12 The system shall support processing throughput                                     Essential          NEED7
+        up to 34 Mb/s.
+FEAT103 The system shall support processing throughput                                    Highly             NEED7
+        up to 100 Mb/s.                                                                   Desirable
+FEAT14          The system will support delivery of LI streams to                         Highly             NEED8
+                SD analysis labs for analysis.                                            Desirable
+
+
+1
+    broadband: IP stream accesses with bandwidth above 128k e.g. ADSL or Cable modem.
+                                                        8 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+FEAT19          The system will support delivery of LI streams to                         Desirable          NEED9
+                CESG analysis labs for the application of
+                intrusion detection techniques.
+FEAT109 The system will support delivery of LI streams to                                 Desirable          NEED9
+        A&R labs for the purpose of applied research.
+FEAT15 The system will be capable of processing VoIP                                      Essential          NEED7
+        presented as NHIS 2.0.
+F

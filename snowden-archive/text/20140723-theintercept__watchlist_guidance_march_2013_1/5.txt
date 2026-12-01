@@ -1,0 +1,322 @@
+    PERIODIC REVIEW OF THE WATCHLISTING GUIDANCE
+
+       1.72 This Watchlisting Guidance shall be reviewed no less than every two years following the
+            conclusion of the previous review, or as needed.
+
+
+       35
+            See Appendix 8, Redress MOU; see also FN 16, supra.
+
+
+            UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                    Page I 29
+
+
+       UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                         CHAPTER 2: MINIMUM IDENTIFYING CRITERIA
+
+ 1.         BIOMETRIC NOMINATIONS
+
+
+      2.1    Biométrie information refers to the measurable biological (anatomical or physiological) and
+             behavioral characteristics that can be used for recognition. Examples include facial
+             photographs, fingerprints, iris scans, digital images, latent prints, DNA and gait. A biométrie
+             is sufficient to meet the minimum identifying criteria for nominations to the NCTC's TIDE
+             and/or the TSC's TSDB, provided that the nomination also meets the minimum substantive
+             derogatory criteria, or one of the exceptions. Biométrie nominations without minimum
+             biographic information will be provided only to those SCREENERS that have the technical
+             capability to screen against or otherwise make assessments using the biometrics.
+             Notwithstanding the above, all N O M I N A T O R S are encouraged to include all available associated
+             biographic information with any biométrie nomination.
+
+II.         MINIMUM BIOGRAPHIC NOMINATION REQUIREMENT
+
+      2.2    TIDE. N O M I N A T O R S shall provide NCTC, for inclusion into TIDE, F R A G M E N T A R Y
+             INFORMATION that suggests an individual may have a nexus to TERRORISM and/or TERRORIST
+             ACTIVITIES and any additional information that will facilitate identification of these
+             individuals. Nominations to TIDE under this section will be considered for inclusion in the
+             TSDB if the N O M I N A T I N G A G E N C Y believes there is R E A S O N A B L E SUSPICION to believe that the
+             individual is a K N O W N or S U S P E C T E D TERRORIST.
+
+             2.2.1 Nominations of individuals based on F R A G M E N T A R Y INFORMATION who fail to meet the
+                   minimum identifying criteria for nomination to TSDB should be provided to NCTC for
+                   inclusion in TIDE when there is D E R O G A T O R Y INFORMATION suggesting that the
+                   individual is associated with TERRORISM and the N O M I N A T I N G A G E N C Y determines that
+                   there are sufficient identifiers for possibly facilitating a match to existing TIDE records.
+                   Unless otherwise directed, N O M I N A T I N G AGENCIES should prioritize the nominations of
+                   individuals who satisfy the minimum identifying criteria before addressing nominations
+                   based on F R A G M E N T A R Y INFORMATION.
+
+      2.3    S C R K E N E R Discretion.
+                                       As appropriate, SCREENERS have the discretion to decide not to
+             include in their screening systems common names received from the TSDB, where
+             insufficient identifying information exists for identification.
+
+      2.4    TSDB. Nominations to the TSDB must include a last name, N O M I N A T I N G A G E N C I E S should
+             also provide any additional identifying information available. In addition to a last name,
+             nominations must include:
+
+             2.4.1 first name;
+
+
+       UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                  Page I 30
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+       2.4.2 Or any one of the following additional identifiers:
+
+             2.4.2.1       Full date of birth (eight digit "mm/dd/yyyy" format);
+             2.4.2.2       Passport number (with or without country of issuance);
+             2.4.2.3    Unique identifying numbers such as alien registration numbers, visa numbers,
+                   and social security numbers;
+             2.4.2.4       Telephone number(s)36;
+             2.4.2.5       E-mail address(es)";
+             2.4.2.6       License plate number(s).
+
+       2.4.3 Or any two of the following additional identifiers ' 8 :
+
+             2.4.3.1       Country of citizenship, if different from place of birth;
+             2.4.3.2       Place of birth (city or country), if different from country of citizenship;
+             2.4.3.3       Circa or partial date of birth (partial: e.g., 1960; or range: e.g., 1960-1965);
+             2.4.3.4     Full name of an immediate family member (e.g., parent, spouse, sibling, or
+                   children);
+             2.4.3.5       Occupation or current employer;
+             2.4.3.6       Specific degrees received;
+             2.4.3.7       Schools attended;
+             2.4.3.8       Physical identifiers such as race, height, or weight;
+             2.4.3.9       Unique physical identifiers such as scars, marks or tattoos;
+             2.4.3.10      Street address or other sufficiently specific location information.
+
+
+36
+   Only unclassified phone numbers that are authorized for passage to TSC pursuant to Paragraph 7(m) of Addendum B
+to the TSC MOU, will be included in TSDB. See Appendix 4. Unclassified phone numbers will only be provided to
+those SCREENERS that have the technical capability to receive this data.
+37
+   Only unclassified email addresses that are authorized for passage to TSC pursuant to Paragraph 7(m) of Addendum B
+of the TSC MOU will be included in TSDB. See Appendix 4. Unclassified email addresses will only be provided to
+those SCREENERS that have the technical capability to receive this data.
+™ As required here, there must be two distinct identifiers that must be sufficiently specific to account for the large
+number of possible matches common identifiers may produce. For example, if one identifier is rather common (e.g.,
+physical identifiers), the other identifier must be more specific to pemiit the screening official to successfully match a
+record with an individual. As a further example, a nomination with the last name listed as Khan, location listed as
+Kabul, Afghanistan, and occupation listed as a baker alone would be insufficient for screening purposes because it is
+highly unlikely a successful match could be made against such data. However, a nomination with the name listed as R.
+Khan, location listed as residence of 123 Sunshine Street, Kabul, Afghanistan, and occupation listed as a baker at ABC
+Bakery, would be sufficient for screening purposes.
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 31
+
+
+        UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+III.         MINIMUM BIOGRAPHIC INFORMATION REQUIRED FOR EXCEPTIONS TO THE
+             MINIMUM SUBSTANTIVE DEROGATORY STANDARDS FOR TERRORIST
+             YVATCHL1ST1NG
+
+       2.5      There are certain exceptions to the minimum substantive derogatory standards for TERRORIST
+                watchlisting that support immigration and visa screening activities by DI IS and DOS. 39
+                Examples of these categories of records include, but may not be limited to, records relating to
+                an individual who has a defined relationship with the KNOWN or SUSPECTED TERRORIST, but
+                whose involvement with the KNOWN or SUSPECTED TERRORIST'S activities is unknown (TIDE
+                Category Code 50) and those with insufficient DEROGATORY INFORMATION TO meet the
+                REASONABLE SUSPICION standard for watchlisting (TIDE Category Code 99).
+
+
+       2.6      NOMINATING AGENCIES should provide all additional identifying information available. All
+                nominations under this section must include a full name (first name, last name) and one of
+                the following identifiers:
+
+                2.6.1 Full date of birth;
+
+                2.6.2 Full passport number (with or without country of issuance);
+
+                2.6.3 Unique identifying numbers such as alien registration numbers, visa numbers, and social
+                      security account numbers;
+
+                2.6.4 Telephone number(s);
+
+                2.6.5 Email address(es);
+
+                2.6.6 License plate number(s);
+
+                2.6.7 Biometrics, such as facial image, iris scans or fingerprints.
+
+
+       39
+            See Chapter 3, Section V.
+
+            UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                       Page I 32
+
+
+       UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+             CHAPTER 3: MINIMUM SUBSTANTIVE DEROGATORY CRITERIA
+
+ I.         INTRODUCTION AND PURPOSE
+
+      3.1     TSC issued an updated U.S. Government Protocol Regarding Terrorist Nominations on
+              February 25, 2009, that included an appendix identifying the minimum substantive derogatory
+              criteria for acceptance of K N O W N or S U S P E C T E D T E R R O R I S T nominations into the TSDB.
+              Based on the attempted terror attack of December 25, 2009, the Watchlisting Guidance was
+              reviewed to determine whether adjustments were needed. The revised guidance was approved
+              by the White House Deputies Committee on May 25, 2010 and issued to the watchlisting
+              community on July 16, 2010, after a multi-agency classification review.
+
+      3.2      This Chapter of the Watchlisting Guidance has been updated to reflect the watchlisting
+              community's experiences with the Guidance since issuance in July of 2010 by the Deputies
+              Committee. One of the more notable changes of this updated version of the Watchlisting
+              Guidance is the restructuring of instances for when PAR TICULARIZED D E R O G A T O R Y
+              I N F O R M A T I O N is required. Another notable change includes the re-introduction of guidance
+              relative to the T E R R O R I S T facilitators or supporters from an earlier version of the Watchlisting
+              Guidance and the inclusion of additional exceptions to the minimum substantive derogatory
+              standards for T E R R O R I S T watchlisting that support immigration and visa screening activities of
+              the DOS and DHS.
+
+II.         REASONABLE SUSPICION
+
+      3.3      For purposes of watchlisting an individual to the TSDB, the N O M I N A T O R should determine
+               whether there is R E A S O N A B L E S U S P I C I O N that an individual is a K N O W N or S U S P E C T E D
+               TERRORIST.40
+
+
+      3.4      R E A S O N A B L E S U S P I C I O N . To meet the R E A S O N A B L E SUSPICION S t a n d a r d , the N O M I N A TOR,
+               based on the totality of the circumstances, must rely upon articulable intelligence or
+               information which, taken together with rational inferences from those facts, reasonably
+               warrants a determination that an individual is known or suspected to be or has been knowingly
+               engaged in conduct constituting, in preparation for, in aid of, or related to T E R R O R I S M and/or
+               T E R R O R I S T A C T I V I T I E S . There must be an objective factual basis for the N O M I N A T O R to believe
+               that the individual is a K N O W N or S U S P E C T E D TERRORIST. Mere guesses or hunches are not
+               sufficient to constitute a R E A S O N A B L E S U S P I C I O N that an individual is a K N O W N or S U S P E C T E D
+               T E R R O R I S T . Reporting of suspicious activity alone that does not meet the R E A S O N A B L E
+               S U S P I C I O N standard set forth herein is not a sufficient basis to watchlist an individual. The
+               facts, however, given fair consideration, should sensibly lead to the conclusion that an
+               individual is, or has, engaged in T E R R O R I S M and/or T E R R O R I S T ACTIVITIES.
+
+
+      40
+        In i n s t a n c e s w h e r e REASONABLE SUSPICION is n o t f o u n d , NOMINATORS s h o u l d a l s o d e t e r m i n e w h e t h e r t h e i n d i v i d u a l
+      should be n o m i n a t e d to s u p p o r t immigration and visa screening by D H S and D O S (see C h a p t e r 3, Section V).
+
+
+           UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                                                             Page I 33
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+3.5   Due Weight. In determining whether a R E A S O N A B L E SUSPICION exists, due weight should be
+      given to the specific reasonable inferences that a NOMINATOR is entitled to draw from the facts
+      in light of his/her experience and not on unfounded suspicions or hunches. Although
+      irrefutable evidence or concrete facts are not neccssary, to be reasonable, suspicion should be
+      as clear and as fully developed as circumstances permit. For additional guidance regarding
+      the nomination of U . S . PERSONS, see Paragraph 3.15.
+
+3.6   N O M I N A T O R S shall not nominate an individual based on source reporting that N O M I N A T I N G
+      personnel identify as, or know to be, unreliable or not credible. Single source information,
+      including but not limited to "walk-in", "write-in", or postings on social media sites, however,
+      should not automatically be discounted merely because of the manner in which it was
+      received. Instead, the N O M I N A T I N G A G E N C Y should evaluate the credibility of the source, as
+      well as the nature and specificity of the information, and nominate even if that source is
+      uncorroborated, assuming the information supports a R E A S O N A B L E SUSPICION that the
+      individual is a K N O W N or S U S P E C T E D TERRORIST or there is another basis for watchlisting the
+      individual.
+
+3.7   Criteria and Data Ouality. To demonstrate that the nomination has sufficient indicia of
+      reliability to support a R E A S O N A B L E SUSPICION determination, N O M I N A T I N G A G E N C I E S should
+      incorporate processes designed to ensure that nominations are free of errors, and to the extent
+      possible given the nature of the reporting, have not come from sources known or determined
+      to be unreliable. N O M I N A T I N G AGENCIES should, to the extent possible, verify the accuracy
+      and reliability of the information included in nominations. In addition to ensuring that
+      nominations are free from errors, N O M I N A T I N G AGENCIES should implement procedures
+      designed to ensure that recalled or revised information is reviewed regularly, and that
+      necessary corrections to nominations based on those revisions/retractions are made.
+
+3.8   PARTICULARIZED DEROGATORY INFORMATION.                      PARTICULARIZED D E R O G A T O R Y
+      INFORMATION            is the type of information relied on to determine whether R E A S O N A B L E
+      SUSPICION is met. This is information that demonstrates the nature of an individual's or
+      group's association with TERRORISM and/or TERRORIST ACTIVITIES that is descriptive and
+      specific to an event or activity, and is more than a label. For example, "Subject X provides
+      false travel documentation for Al-Qaida operatives" is PARTICULARIZED D E R O G A T O R Y
+      I N F O R M A T I O N , whereas "Subject Y is a supporter," standing alone, is not considered
+      PARTICULARIZED D E R O G A T O R Y INFORMATION.
+
+
+3.9   Potential Behavioral Indicators. In making a R E A S O N A B L E SUSPICION determination,
+      N O M I N A T O R S should consider behavioral indicators known to be associated with particular
+      K N O W N or S U S P E C T E D TERRORISTS. The following is a list or a few examples of those
+      indicators. It is not an exclusive list and it includes activity that may have innocent
+      explanations wholly unrelated to TERRORISM. Furthermore, some activities conducted by U . S .
+      PERSONS or activities taking place within the United States, may be an exercise of rights
+      guaranteed by the First Amendment. Watchlisting an individual for engaging solely in
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 34
+
+
+        UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+              constitutionally protected activities is prohibited.41 For these reasons, it is critical that each of
+              these activities—as with all possible indicators of TERRORIST ACTIVITY—not be judged in
+              isolation. Each must be viewed in the context in which it occurs and considered in
+              combination with all other known information to ensure that any nomination based in whole
+              or in part on this behavior comports with the standards set forth above:
+
+              3.9.1 Attendance at training camps known to the IC as facilitating TERRORIST ACTIVITIES42;
+
+              3.9.2 Attendance at schools/institutions identified by the IC as teaching an ideology that
+                    includes the justification of the unlawful use of violence or violent extremism;
+
+              3.9.3 Repeated contact with individuals identified by the IC as teaching or espousing an
+                    ideology that includes the justification of the unlawful use of violence or violent
+                    extremism; or,
+
+              3.9.4 Travel for no known lawful or legitimate purpose to a locus of TERRORIST ACTIVITY.
+
+III.         KNOWN TERRORISTS
+
+       3.10 Definitions.
+
+              3.10.1   KNOWN TERRORIST. A KNOWN TERRORIST is an individual whom the U.S.
+                    Government knows is engaged, has been engaged, or who intends to engage in
+                    TERRORISM and/or TERRORIST ACTIVITY, including an individual (a) who has been
+                    charged, arrested, indicted, or convicted for a crime related to TERRORISM by U.S.
+                    Government or foreign government authorities; or (b) identified as a TERRORIST or
+                    member of a designated foreign terrorist organization pursuant to statute, Executive
+                    Order or international legal obligation pursuant to a United Nations Security Council
+                    Resolution.
+
+              3.10.2     TERRORISM and/or TERRORIST ACTIVITIES.                   In general, TERRORISM and/or
+                    TERRORIST ACTIVITIES are acts that: (a) involve violent acts or acts dangerous to human
+                    life, property, or infrastructure that may be a violation of U.S. law, or may have been, if
+                    those acts were committed in the United States; and, (b) appear intended to intimidate or
+                    coerce a civilian population, influence the policy of a government by intimidation or
+                    coercion, or affect the conduct of government by mass destruction, assassination,
+                    kidnapping, or hostage-taking. This includes activities that facilitate or support
+
+
+       41
+         See Chapter I, Section III.
+       42
+         Attendance at TERRORIST training camps alone meets the REASONABLE SUSPICION standard. Note that under the INA
+       section 212 (a)(3)(BXi)(VIII)[8 U.S.C. 1182(aX3)(BXi)(VIII)], an alien who has received military-type training (as
+       define

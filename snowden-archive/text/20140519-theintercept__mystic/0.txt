@@ -1,0 +1,37 @@
+(LO General Iiiformation
+
+
+                                             MYSTIC
+        YEAR ESTABLISHED       (U) 2009
+                               (TS//SI//NF) MYSTIC is an SSO program for embedded
+                               collection systems overtly installed on target networks,
+                               predominantly for the collection and processing of wireless/mobile
+           DESCRIPTION         communications networks. The oveit purpose is for legitimate
+                               commercial services for the Telco's themselves; our coveit mission
+                               is the provision of SIGINT.
+        INTELLIGENCE VALUE
+                               (TS//SI//NF) Hies e systems directly support!
+         MAJOR TARGETS             Bin t h e i r C o u n t e r
+                               Terrorism, Counter Narcotics, and International Crime missions.
+                               (TS//SI//NF) The MYSTIC program encompasses a number of
+       MAJOR BENEFACTORS       subprograms, which are variously sponsored by NCSC, DEA, and
+     & USERS OF INFORMATION    CIA.
+
+
+          (TS//SI//NF) Plan for MYSTIC accesses against projected
+          new mission requirements (i.e. 3G and 4G technologies,                      3.1, 3.3
+          Voice data, etc.) (MOD)
+
+
+  Other CIA sponsored sites:
+     5. DUSKPALLET - US-3270/DA - Kenyan GSM
+
+    6. EVENINGEASEL (US-3411A/4F) Mexican Wireless
+
+
+   B) (TS//SI//REL TO USA, FVEY) ^ ^ Sponsored
+  * Known as SOMALGET sites with common US-3310-XX, PDDG ZD
+     1. BASECOAT - US-3310A Bahamas A-link GSM
+          o Includes sites US-3310A1 and US-3310A2
+
+

@@ -1,0 +1,190 @@
+assification              Remarks
+                                                    IMarkings                               Date
+                                                                                                          under Executive Order 12958,
+                                                                                                          as amended. Infonnation may
+                                                                                                          not be removed from the
+                                                                                                          STL W compartment without
+                                                                                                          approval from an appropriate
+                                                                                                          Original Classification
+                                                                                                          Authority and in coordination
+                                                                                                          with the appropriate SIGINT
+                                                                                                          authority (STL W Program
+                                                                                                          Manager (PM) or DIPM, S 12
+                                                                                                          Infonnation Sharing Services,
+                                                                                                          and NSA OGe). The NSA
+                                                                                                          OGC can be used as an initial
+                                                                                                          POC/contact point.
+
+                                                                                                          (U//FOUO) Maintain
+                                                                                                          STELLARWIND controls on
+                                                                                                          existing reports. Remove from
+                                                                                                          the STLW compartment and
+                                                                                                          release in new fonnat if
+                                                                                                          required. Individual reports
+                                                                                                          may be reclassified to TOP
+                                                                                                          SECRET//SI//
+                                                                                                          ORCONINOFORN, but must
+                                                                                                          be cancelled and reissued, in
+                                                                                                          the new fonnat, at the new
+                                                                                                          classification, after
+                                                                                                          decompartmentation. Tearlines
+                                                                                                          cannot be re-distributed
+                                                                                                          without reissuing the original
+                                                                                                          report.
+55. (TS//SI/INF) Dialed Number                 TOP SECRET//STLW/          1.4(c)          25 Years*       (TS//SI/INF) Although the
+Recognition (DNR) Metadata Reports             SI//ORCONINOFORN                                           Director of National
+Includes all metadata reporting derived from                                                              Intelligence decision (see
+special authorization or FISA court                                                                       introduction section of this
+
+                                                      TOP SECRETIISI//ORCONINOFORN                                                       29
+
+
+                                           TOP SECRETIISII/ORCONINOFORN
+
+
+        Description of Information   Classification         Reason        Declassification              Remarks
+                                       IMarkings                               Date
+authorization and currently marked                                                           guide) allowed NSA to remove
+STELLARWIND                                                                                  certain data from the STL W
+                                                                                             compartment, not all legacy
+                                                                                             data (to include reporting) was
+                                                                                             automatically removed from
+                                                                                             the STL W compartment.
+                                                                                             Consequently there is reporting
+                                                                                             in the STL W databases that is
+                                                                                             eligible to be removed from the
+                                                                                             compartment, but was not. The
+                                                                                             data still carries a STL W
+                                                                                             marking and must be protected
+                                                                                             as such until it is formally
+                                                                                             removed from the
+                                                                                             compartment. Consequently, it
+                                                                                             is necessary to restrict access to
+                                                                                             existing reports to all but a
+                                                                                             cadre of cleared SIGINT
+                                                                                             Intelligence Directorate
+                                                                                             Counterterrorism personnel.
+                                                                                             Additional RFI can be used to
+                                                                                             identify information needed to
+                                                                                             be reviewed and subsequently
+                                                                                             removed from the STL W
+                                                                                             compartment. Distribution may
+                                                                                             be expanded. If reporting is
+                                                                                             removed from the STL W
+                                                                                             compartment and reissued,
+                                                                                             procedures must be in place so
+                                                                                             that the source of the
+                                                                                             information can be readily
+                                                                                             determined.
+
+                                                                                              (U//FOUO) Information
+                                                                                             currently marked as STL W
+                                                                                             remains compartmented until
+                                          TOP SECRETIISII/ORCONINOFORN                                                     30
+
+
+                                                 TOP SECRET//SI//ORCONINOFORN
+
+
+       Description of Information          Classification         Reason        Declassification             Remarks
+                                             IMarkings                               Date
+                                                                                                   appropriate action is taken
+                                                                                                   under Executive Order 12958,
+                                                                                                   as amended. Information may
+                                                                                                   not be removed from the
+                                                                                                   STL W compartment without
+                                                                                                   approval from an appropriate
+                                                                                                   Original Classification
+                                                                                                   Authority and in coordination
+                                                                                                   with the appropriate SIGINT
+                                                                                                   authority (STL W Program
+                                                                                                   Manager (PM) or DIPM, S 12
+                                                                                                   Information Sharing Services,
+                                                                                                   and NSA OGe). The NSA
+                                                                                                   OGC can be used as an initial
+                                                                                                   POC/contact point
+
+                                                                                                   (UIIFOUO) Maintain
+                                                                                                   STELLARWIND controls on
+                                                                                                   existing reports. Remove from
+                                                                                                   the STLW compartment and
+                                                                                                   release in new format if
+                                                                                                   required. Individual reports
+                                                                                                   may be reclassified to TOP
+                                                                                                   SECRETIISIII
+                                                                                                   ORCONINOFORN, but must
+                                                                                                   be cancelled and reissued, in
+                                                                                                   the new format, at the new
+                                                                                                   classification, after
+                                                                                                   decompartmentation. Tearlines
+                                                                                                   cannot be re-distributed
+                                                                                                   without reissuing the original
+                                                                                                   report.
+56. (TSIISIIINF) NSNCSS disseminated    TOP SECRETIISTLWI          1.4(c)          25 Years*       (TSIISIIINF) Although the
+serialized STL W product derived from   SIIIORCONINOFORN                                           Director of National
+STELLARWIND and currently marked                                                                   Intelligence decision (see
+
+                                               TOP SECRETIISI//ORCONINOFORN                                                     31
+
+
+                                        TOP SECRETIISI//ORCONINOFORN
+
+
+     Description of Information   Classification         Reason        Declassification               Remarks
+                                    IMarkings                               Date
+STELLAR WIND                                                                              introduction section of this
+                                                                                          guide) allowed NSA to remove
+                                                                                          certain data from the STL W
+                                                                                          compartment, not all legacy
+                                                                                          data (to include reporting) was
+                                                                                          automatically removed from
+                                                                                          the STL W compartment.
+                                                                                          Consequently there is reporting
+                                                                                          in the STL W databases that is
+                                                                                          eligible to be removed from the
+                                                                                          compartment, but was not. The
+                                                                                          data still carries a STL W
+                                                                                          marking and must be protected
+                                                                                          as such until it is formally
+                                                                                          removed from the
+                                                                                          compartment. Consequently, it
+                                                                                          is necessary to restrict access to
+                                                                                          existing reports to all but a
+                                                                                          cadre of cleared SIGINT
+                                                                                          Intelligence Directorate
+                                                                                          Counterterrorism personnel.
+                                                                                          Additional RFI can be used to
+                                                                                          identify information needed to
+                                                                                          be reviewed and subsequently
+                                                                                          removed from the STL W
+                                                                                          compartment. Distribution may
+                                                                                          be expanded. If reporting is
+                                                                                          removed from the STL W
+                                                                                          compartment and reissued,
+                                                                                          procedures must be in place so
+                                                                                          that the source of the
+                                                                                          information can be readily
+                                                                                          determined.
+
+                                                                                          (U//FOUO) Information
+                                                                                          currently marked as STL W
+                                      TOP SECRETIISI//ORCONINOFORN                                                     32
+
+
+                                   TOP SECRETIISI//ORCONINOFORN
+
+
+Description of Information   Classification         Reason        Declassification             Remarks
+                               IMarkings                               Date
+                                                                                     remains compartmented until
+                                                                                     appropriate action is taken
+                                                                                     under Executive Order 12958,
+                                                                                     as amended. Information may
+                                                                                     not be removed from the
+                                                                                     STL W compartment without
+                                                                                     approval from an appropriate
+                                                                                     Original Classification
+                                                                                     Authority and in coordination
+                                                                                     with the appropriate SIGINT
+                                                                                     authority (STL W Program
+                         

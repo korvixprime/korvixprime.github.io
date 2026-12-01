@@ -1,0 +1,245 @@
+elopment phase. The gates
+shown in the compliance process represent distinct requirements that must be satisfied in order to provide reasonable assurance of compliance. The
+architects of the new technology develop engineering documents to support these requirements. The TD certification group reviews the artifacts to verify
+the compliance process requirements are being met.
+
+(TG//GI//NI~) The compliance certification process begins by registering i n I I          I I Access the site by typing I               Into your web
+browser. Once registration is complete, you will receive a requirements pa
+
+(U//FOUO) Compliance is an ongoing process. Anv change or update to previously certified software requires recertify                    compliant. In other
+words, if you develop a modification or upgrade to the software, then you need to register the software modification in                to begin the
+recertification process.
+
+                                                            TOP SECRET//SI//NOFORW-
+                                                                  Page 7 of 30
+
+
+                                                      TOP SECRET//SI//NOFOR-N-
+
+(TO//OI//NO Formal approval is required for all new and/or different BR and PR/TT systems. Under no circumstances can a change be made to a software
+system (even for testing purposes) without going through the compliance certification (or recertification) process.
+
+
+                                                      TOP SECRET//SI//NOFORW-
+                                                            Page 7 of 30
+
+
+                                                        TOP SECRET//SI//NOFOR-N-
+
+DATE/PREPARER: SLS                                      Topic                        Page Classification                      Screen Number
+                                               (U) The Dataflow Process                                                           14 of 20
+
+                                                        Home                  Exit         Glossary                Back                     Next
+FRAME ID: 7150
+                                              (U) The Dataflow Process
+
+                                              (U//FOUO) The goal of dataflow governance is to provide reasonable assurance of
+NEXT FRAME ID: 7170                           accountability and compliance for NSA mission data as it moves throughout NSA systems
+
+                                              (U//FOUO) Triggers for entering the dataflow governance process include (but are not
+                                              limited to):
+BACK FRAME ID: 7140                               • Adding a | |
+ALT TAG:                                          • Replacing an existing repository
+                                                  • Inserting a process or system into the flow
+GRAPHIC/AV:
+(U) Image of Technical Character sitting at
+                                                  • Adding a new mission element
+a desk                                            • Legacy migration
+
+fFS#SWNF} (Technical Character): The Collection Strategies and Requirements Center (CSRC) is responsible for dataflow governance, which provides
+reasonable assurance of accountability and compliance for NSA mission data as it moves throughout NSA systems. This is critical to protect the data, and
+when we are talking about volumes of U.S. person data you can understand why this is so important.
+
+-fFS#S+#NF)-The process begins by submitting a dataflow request (usually done by the system builder or access owner) for a new dataflow solution. Then
+ some level of research is needed to determine the type of request and associated needs. Once the requirements are determined, a new processing
+ capability may be developed, or an existing flow may be reconfigured to meet the new requirement. The solution must then be tested and obtain official
+ sign-off at which time CSRC authorization to operate would be issued.
+
+(U/ZFOUOHryjeneranriaa^                       dataflow governance process include (but are not limited to):
+
+         Replacing an existing repository
+        Inserting a process or system into the flow
+        Adding a new mission element
+        Legacy migration (moving an existing unmanaged flow to a managed flow)
+
+(TS//SI//NF) Formal approval is required for all new and/or different BR and PR/TT data flows. Under no circumstances can a change be made to a data
+flow (even for testing purposes) without going through the dataflow governance process.
+
+(U//FQUO) To find out more about the dataflow process, please refer to the Dataflow webpage by typing 'go dataflow' in your web browser.
+
+
+                                                        TOP SECRET//SI//NOFORW-
+                                                              Page 7 of 30
+
+
+                                                             TOP SECRET//SI//NOFOR-N-
+
+DATE/PREPARER: SLS                                   Topic                         Page Classification                                    Screen Number
+                                                 (U) Knowledge                TOP jECRET//COMiNT//NOrORN                                      15 of 20
+                                                    Check 3
+                                                     Home                    Exit                Glossary                     Back                       Next
+FRAME ID: 7170                                 (U) Knowledge Check 3
+
+                                                                   i compliance certification process for new systems is triggered by
+
+                                                        a)   (U) Entering a ticket into|
+                                                        b)   (U//FOUO) Contacting NSA Way Team
+NEXT FRAME ID: 7180
+                                                        c)   (U//FOUO) Entering the new software or system i n t o j ^ ^ ^ ^ ^ ^ ^ ^ J
+                                                        d)   (U) All of the above
+
+                                               8.                                                        f ° r entering the dataflow governance process?
+BACK FRAME ID: 7150
+                                                        b)   (U) Replacing an existing repository
+ALT TAG:                                                c)   (U) Inserting a process or system into the flow
+                                                        d)   (U) Modifying a bulk metadata query
+GRAPHIC/AV:
+                                                        e)   (U) Moving an existing unmanaged flow to a managed flow
+
+                                               9. (TQ//0I//Nrt Before an analytic software upgrade is released on a system that handles BR or PR/TT data,
+                                               the developers would need to                in order to remain compliant.
+                                                       a) (U) contact the CSRC and undergo comoliancygcertMcation
+                                                       b) (U) register the software release i n ^ ^ ^ ^ ^ ^ ^ ^ H a n d undergo compliance recertification
+                                                       c) (U) obtain OGC approval
+                                                       d) (U) register your system with ODOC
+
+
+(U) (Technical Character): Let's make a few notes in our travel journal and check to see what you remember from this topic!
+                    UO) Correct! The compliance certification process for new systems is triggered by entering the new software or system in
+
+                    ct. The correct answer is c). The compliance certification process for new systems is triggered by entering the new software or system in
+
+
+Question 8. (U//F9UQ) Correct! Modifying a bulk metadata query is not a reason for entering the dataflow governance process.
+(U//FOUO) Incorrect. The correct answer is d). Modifying a bulk metadata query is not a reason for entering the dataflow governance process.
+
+Question 9. (U//FOUO) Correct! Befoi^ai^nalvtic software upgrade is released on a system that handles BR or PR/TT data, the developers would need to
+register the software release in ^ ^ ^ ^ ^ ^ ^ ^ K n d undergo compliance recertification in order to remain compliant.
+(LWFOUO) Incorrect. The c o r r e ^ ^ ^ ^ ^ ^ ^ ^ ^ e f o i ^ a i ^ n a l y t i c software upgrade is released on a system that handles BR or PR/TT data, the developers
+would need to register the software reli i in ^ ^ ^ ^ ^ ^ ^ B B n n r l undergo compliance recertification in order to remain compliant.
+
+                                                             TOP SECRET//SI//NOFORW-
+                                                                   Page 7 of 30
+
+
+                                                          TOP ¡3ECRET//0I/ NOl'ORN
+
+DATE/PREPARER: SLS                                      Topic                            Page Classification                        Screen Number
+                                               (U) Practice Scenario 1                                                                  16 of 20
+
+                                                        Home                     Exit         Glossary                     Back              |        Next
+FRAME ID: 7180                           (U) Practice Scenario 1
+                                         fFS#SW/NF) You are one of                               technic ^ ^ ^ ^ ^ ^ ^ ^ p o n s i b l e for metadata management
+                                         within NSA's metadata repositories. You are working with other ^ ^ ^ ^ ^ ^ ^ H - c l e a r e d developers on new query
+NEXT FRAME ID: 7190                      processes and tools. You ^^mma set of properly marked recor                         y your team for development
+                                         purposes from the PR/TT metadata. This set of PR/TT metadata records is stored on a physically isolated system
+                                         within NSA's secure network and is accessible only to the members of your team. Are your actions in
+                                         compliance with the terms of the PR/TT Orders?
+
+BACK FRAME ID: 7160                      (U) Please select the BEST answer:
+
+ALT TAG:                                             a) -(TS#SWNF) Yes, because the PR/TT Orders explicitly authorize properly trained technical
+GRAPHIC/AV:                                              personnel to develop and test new technologies to be used with the PR/TT metadata.
+                                                     b) (TS#SI#NF) No, because the PR/TT Orders prohibit the use of new query processes against any of
+                                                         the PR/TT metadata.
+
+                                                        markings and software controls on the physically isolated system to restrict access to
+                                                        those records t o | | | | | | H c l e a r e d personnel.
+                                                     d) (U) None of the above are correct.
+
+(U) (Technical Character): Now let's practice what we have learned using real-life scenarios. Carefully read the scenario and then select the best answer.
+
+ANSWER:
+   a) (TS//SI//NF) Incorrect. This statement is accurate, but this is not what makes your actions compliant. The correct answer is c). Yes, because the
+      ^ ^ ^ ^ ^ ^ ^ ^ t ^ R / T T metadata records still carry the unique markings and software controls on the physically isolated system to restrict access to
+      those records t o ^ ^ ^ ^ ^ ^ ^ ^ J l e a r e d personnel.
+   b) ¿TS/^SI/^NFIJncorrect. The current Court Orders authorize NSA to develop new query processes. The correct answer is c). Yes, because the
+      ^ ^ ^ ^ ^ ^ ^ • P R / T T metadata records still carry the unique markings and software controls on the physically isolated system to restrict access to
+      those records to ^ ^ ^ ^ ^ ^ ^ ^ • c i e a r e a personnel.            ^^^^^^^^^^
+   c) {TS#SWNF)-Correct! The best answer is c). Yes, because the ^ ^ ^ ^ ^ ^ ^ ^ v R / T T metadata record^fitill carry the unique markings and
+      software controls on the physically isolated system to r e s t r i c ^ ^ ^ ^ ^ ^ ^ ^ ^ e records t ° | | | | | | ^ ^ l e a r e ( l personnel.
+   d) {TS//SI//NF) Incorrect. The correct answer is c). Yes, because                                metadata records still carry the unique markings and
+      software controls on the physically isolated system to restrict access to those records to ^ ^ ^ ^ ^ ^ ^ M - c l e a r e d personnel.
+
+
+                                                          TOP S E CRE T//SI//I1 JOF ORI11
+                                                                 Page 25 of 3»
+
+
+                                                        •T6P SECRET//SI//NOFORN
+
+DATE/PREPARER: SLS                                      Topic                       Page Classification                          Screen Number
+                                               (U) Practice Scenario 2        TOP jE-GRET//COMHsFFtfNOFOR-N—                         17 of 20
+
+                                                        Home                     Exit         Glossary               Back                     Next
+FRAME ID: 7190                                (U) Practice Scenario
+                                                               are a                  cleared developer of contact chaining analytic tools. Your
+                                              management chain has requested alTriefing to demonstrate your progress on the latest version of the tool.
+                                              You provide the briefing, which includes screen shots of the tool and query results generated by the tool. Are
+                                              your actions in compliance with the Orders?
+NEXT FRAME ID: 7200
+                                              (U) Please select the BEST answer:
+
+                                                          a)   (U//F0U0) No, unless all of those or^ouyleveloDment team and all those who
+                                                               attended your briefing held c u r r e n t ^ ^ ^ ^ ^ ^ ^ H c l e a r a n c e s .
+BACK FRAME ID: 7180                                       b)   (U) No, because the Court Orders do not permit testing of tools under development using
+                                                               real data.
+ALT TAG:                                                  c)   (U) Yes, as long as the query results shared during the briefing are never used for
+                                                               intelligence analysis purposes.
+GRAPHIC/AV:
+                                                          d)   (U) None of the above are correct.
+
+
+ANSWER:
+   a) (U) Correct! This is the best answer. You cannot provide a demonstration unless all of the individuals who attended the briefing have
+      completed the required training and received the necessary accesses.
+   b)   (U//FOUO) Incorrect. The correct answer is a). No, unless all of those on your development team and all those who attended your briefing held
+                                         1r
+        cu rre nt                           ' a ra n ces.
+   c)   (U//FOUO.')Jncorrect._The correct answer is a). No, unless all of those on your development team and all those who attended your briefing held
+        current
+   d)   (U//FOUO) Incorrect. The correct answer is a). No, unless all of those on your development team and all those who attended your briefing held
+        current ^ ^ ^ ^ ^ ^ ^ ^ I c l e a r a n c e s .
+
+
+                                                        TOP SECRET//S//NOFORN
+                                                              Page 26 of 3»
+
+
+                                                         TOP SECRET//SI//NOFOR-N-
+
+DATE/PREPARER: SLS                                      Topic                     Page Classification                              Screen Number
+                                                (U) Practice Scenario 3      TOP 3E€RET//00MtfffWNOFOR-N—                              18 of 20
+
+                                                          Home               Exit               Glossary                        Back                    Next
+FRAME ID: 7200                                (U) Practice Scenario 3            ^^^^^^^^
+                                              {•TS//SI//NE).You are one of t h e ^ ^ ^ ^ ^ ^ ^ ^ H c l e a r e d technical personnel responsible for metadata
+                                              management within NSA's metadata repositories. You are responsible for the maintenance of backup
+                                              systems and Continuity of Operations (COOP) planning and implementation. You have contro^ver the
+                                              backup tapes that hold PR/TT metadata collected since the inception of the PR/TT a u t h o r i t y ^ ^ ^ H In
+                                              accordance with your COOP plans, you know that if a disaster strikes and NSA's online metaaatEi
+NEXT FRAME ID: 7210                           repositories are destroyed, you could use these backup tapes to repopulate the repositories with PR/TT
+                                              metadata. Although the backup tapes contain information older than five years, the processes you would
+                                              employ to repopulate the online analytic metadata repositories would select only metadata collected within
+                                              the last five years. Is your maintenance of backup tapes holding PR/TT metadata collected more than five
+BACK FRAME ID: 7190                           years ago in compliance with the terms of the PR/TT Orders?
+
+ALT TAG:                                      (U) Please select the BEST answer:
+GRAPHIC/AV:
+                                                           a) (TS#SI#NF)-Yes, because the older-than-five-years PR/TT metadata on the backup tapes
+                                                              will never be available for intelligence analysis purposes.
+                                                           b) (TS//SI//NE) Yes, because the PR/TT Orders specifically authorize NSA to maintain backup
+                                                              tapes of the PR/TT metadata.
+                                                           c) (TS//SI//NE) No, because the PR/TT Orders mandate the destruction of the PR/TT
+                                                              metadata no later than five years after its initial collection, with no exception for
+                                                              metadata on backup tapes.
+                                                           d) (U) None of the above are correct.
+
+ANSWER:
+   a) (TS#SW/NF) Incorrect. The correct answer is c). No, because the PR/TT Orders mandate the destruction of the PR/TT metadata no later than five
+      years after its initial collection, with no exception for metadata on backup tapes. This is different from other authorities, for example FAA 702 does
+      not require the destruction of data in the archives.
+   b) (iS#SW/NF) Incorrect. The correct answer is c). No, because the PR/TT Orders mandate the destruction of the PR/TT metadata no later than five
+      years after its initial collection, with no exception for metadata on backup tapes.
+   c) (7S//SI//NF) Correct! This is the best answer. No, because the PR/TT Orders mandate the destruction of the PR/TT metadata no later than
+      five years after its initial collection, with no exc

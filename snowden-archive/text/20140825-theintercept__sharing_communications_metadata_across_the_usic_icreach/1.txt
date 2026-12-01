@@ -1,0 +1,276 @@
+                                    '   * '»
+                                                                              ' *
+
+
+                     Current NSA Communications Metadata Holdings
+& A T K g¡,
+
+
+              (S//SI//REL) ICReach will share over 850 billion NSA event records at IOC
+              with an additional 1-2 billion records added daily
+
+
+               Telephony (1999-Apr ' 07)                                                                     PNI (2004-Apr '07)
+
+              Total Call Events                                            est. 711 Billion                 Total Events                   est. 143 Billion
+
+              Total Call Events from                                       est. 126 Billion                  No DNI yet from 2 nd Parties
+                        2nd Parties
+Billions
+                                            Call Events                                                                    DNI Events
+                                                                                              Billions/
+                                                                                              100y
+
+
+               1999 2000 2001 2002 2003 2004 2005 2006 Jan- Feb- Mar- Apr-                                2004   2005    2006    Jan-07    Feb-07   Mar-07   Apr-07
+                                                        07 07 07 07                                                        Yearly Totals
+                                            Yearly Totals
+
+                                                                                                                        SECRET//COMINT//REL TO USA, FVEY// 20320108
+
+
+SECRET//COMINT//REL TO USA, FVEY//20320108
+
+
+ÜÄ                   Large Scale Expansion of NSA Metadata Sharing
+  ¿jAnscrt,
+
+
+              (S//SI//REL) Increases NSA communications metadata sharing
+              from 50 billion records to 850+ billion records (grows by 1-2 billion
+              records per day)
+
+                      600
+
+
+                      500
+
+
+                      400
+                tn
+                c
+                                                                               •   Projected DNI
+                 o
+                =     300
+                                                                               •   DNI
+                CQ
+
+                      200
+                                                                               •   Projected PSTN
+                                                                               •   PSTN
+                      100
+
+
+                                                          nd
+                     *(C//REL) Includes Call Events from 2     Party SIGINT Partners (est 126 Billion
+                     records)
+                                                                            SECRET//COMINT//REL TO USA, FVEY// 20320108
+
+
+(S//NF) NSA populates these fields in PROTON:
+•     Called & calling numbers, date, time & duration of call
+
+
+(S//SI//REL) ICREACH users will see telephony metadata* in the following fields:
+
+
+    DATE & TIME                                  IMEI - International Mobile Equipment
+    DURATION - Length of Call                        Identifier
+    CALLED NUMBER                                MSISDN - Mobile Subscriber Integrated
+    CALLING NUMBER                                   Services Digital Network
+    CALLED FAX (CSI) - Called Subscriber         MDN - Mobile Dialed Number
+       ID                                        CLI - Call Line Identifier (Caller ID)
+    TRANSMITTING FAX (TSI) -                     DSME - Destination Short Message
+       Transmitting Subscriber ID                        Entity
+    IMSI - International Mobile Subscriber       OSME - Originating Short Message
+       Identifier                                        Entity
+    TMSI - Temporary Mobile Subscriber           VLR - Visitor Location Register
+       Identifier
+                                                                  SECRET//COMINT//NOFORN//20320108
+
+
+Ä4nso*
+                                         ICREACH
+ (S//SI//REL) ICREACH telephony metadata fields (con't):
+
+         MCC - Mobile Country Code                         CALLING RTIN - Reverse Terminal
+         MNC - Mobile Network Code                                 Identification Number
+
+         LAC - Local Area Code                             DIALED NUMBER
+
+         CELL ID - Serving Cell Identification             FWD SIM - Forward Subscriber
+                                                                   Identity Module
+         TIMING ADV - Timing Advance Value
+            (distance from base transceiver)               REV SIM - Reverse Subscriber
+                                                                    Identity Module
+         LAT/LONG - Latitude/Longitude in
+                degrees and minutes                        MES TYPE - Message Type
+         CALLING FTIN - Forward Terminal
+                 Identification Number
+
+
+  (S//SI//REL) ICREACH users will also see this DNI metadata:
+
+  Email addresses           Chat handles         Date & Time    Protocols
+
+
+                                                                     SECRET//COMINT//RELTOUSA, FVEY// 20320108
+
+
+SECRET//COMINT//REL TO USA, FVEY//20320108
+
+   -           Increases Number of SIGINT Metadata
+                     Modes and Fields Shared
+                                    Metadata Field        PSTN   INMARSAT        PCS             DNI
+                                Date                       X        X              X              X
+                                Time                       X        X              X              X
+       Currently J              Duration                   X
+                                Called Number              X
+         Shared |               Calling Number             X
+
+
+                           r    Called Fax number
+                                Transmitting Fax number
+                                                           x
+                                                           X
+                                IMSI                                               X
+                                TMSI                                               X
+                                IMEI                                               X
+                                MSISDN                                             X
+                                MDN                                                X
+                                CLI                                                X
+                                DSME                                               X
+                                OSME                                               X
+                                VLR                                                X
+                                MCC                                                X
+      ICReach )                 MNC                                                X
+                                LAC                                                X
+    Expansion \                 Cell ID                                            X
+                                Timing Advance                                     X
+                                Lat/Long                            X              X
+                                Calling FTIN                        X
+                                Calling RTIN                        X
+                                Dialed Number                       X
+                                Forward SIM                         X
+                                Reverse SIM                         X              X
+                                Email Address                                                     X
+                                Chat Handle                                                       X
+                                Protocols                                                         X
+
+                                                                            SECRET//COMINT//REL TO USA, FVEY// 20320108
+
+
+SECRET//REL TO USA, FVEY//20320108
+
+
+^ArtsOj,
+                                                                    ICREACH
+           <S> ic:_wi ACII I 1.CJ - Netsrnpe                                                                                                                                                                                          E H ®
+           -  Fili-i Fi lil     Gii Fi ii ikiiirtr   Tunis Wi il li iw Hi-«l|i
+                          (¡>       O                I ©                                       | cj-eo chWc bA pp/looin. do ?«3UID-r9009NL p LLnDOrSV g0yC93yTJTrCGN | Search
+                                                                                                                                                                                        '
+             / 53! B l Mnil -ÌLÌ Hi hum (i £ Rnilin |Wvl MH si ni ik     -SHHr i 1 i ÉZJ RiîïîKi'i i-ir ks ^ WS A N kw s VkkI i n         i 1 i Ti «« ils              ic
+                                                                                                                                                                           |
+                                                                                                                                                                         HHI I ^
+                                                                                                                                                          SFAR CHI TGHT <> Wwl i Shi
+                                                                                                                                                                                   r vi «
+           S£|    >•<- Kt/\«LH l.U                             \ % (U//I-OUO) l-3rqet Development bervices C...                                                                                                                              O
+                                                                     DYNAMIC PAGE HIGHEST POS SEBLE CL AS SEFICATIOIV IS
+                                                                          T OP SE CELE T/7C O ]VEQYT//]>rOFORJNr//202S» 1123
+
+                                                                                     Federated Q . u e r y                   A c c o u n t Info                     Logoff
+
+
+                                                                                                           FEDE RATED QUERY        1
+
+
+                                                                       Query        |        Results          |    Feedback              |     Help                 |       What's Mew
+
+                                                                                        AA
+                                                                                                   Wilduyrd yyyruhey nre riul yuppurlfd
+                                                                                             S e a r c h e s a r e l i m i t e d to 150 or fewer s e l e c t o r s
+
+                                                                  Date Range:                      |2006092-i           to      2006102^1
+                                                                  Selector:                                                                     (   c   o   m   m       a   d   e    l i m i t e d )
+
+
+                                                                  File o f Selectors: |                                                             Browse... |                     { o n e   . o e r   f > n e )
+
+
+                                                                  Query Name:
+
+
+                                                                                                                         Submit
+
+
+                                                                                 JL> Y N AJMULC 1'A.txK - JLJLUxJlULS 1" 1' QtJjSUUIjJbl CJbx-VSSULJLCx-Y HO M IS
+
+
+           Cffi       <Q ^^J^L ^ I ransfamng daU Iron                                                                                                                                                                                      I^
+
+
+                                                                                                                                                                                                                    SECRET//COMINT//NOFORN//20320108
+
+
+^nsoj,
+                                          ICREACH Query Summary
+         <ÈP IC REACH 1.0 - Ndlsüdpa                                                                                                                                                                                                                                                                          E H I
+           r i Ir    rrlih   Vir:w        Grt     Qnnkmrtrk-s   T n n k          WinHn»A>   M ^ ' p
+
+
+                             O O O Q i ^ h«pS                                                      ic_rcochWebApp/loq in. do C
+                                                                                                                             /U
+                                                                                                                              -jUU»— h'^WNL pLLnL> JhbVq^yc,'^Jy IJI rC-C^NO | \ Q» bCQrch |
+                             (E3 Moil              Home CTïî Küdio Ï™y] Nctscopo    bcorch EDBooùmorks NbA News ^ Yecha Qbcorch ic-ob ^ bLAK<LHLlC.Hl ^ web Help ^ bervie c
+                                                                         \ (U//hüUU) lorqet Development bcrviccs (... |
+         ¿U    \ ^    IC. K t A C H       1.Ü
+
+
+                                                                                DYNA1UŒC PAGE - HIGHEST PO 3SIBLE CLASS EFT CATION IS                                                                                                                                                                               0
+                                                                                  TOP SECRET//COÄ1INT//NOFORIW20291123
+
+                                                                                                              F   e   d   e   r   a   t   e    d        Q    u       e       r       y               A       c       c   o   u   n   t      I n f o          L o g o f f
+
+
+                                                                                                                          IVÌl JL> it' JKA'l' Jti JL) QUKKY «UJMJN JLAJKY
+                                                                                            Ouery         |       Results                           |            Feedback                                                    |       Help              |         What's New
+
+                                                                                                                                                        i    c   _       r       e       a   c       h   j       e       s u i t s
+
+                                                                                                                                          2 0 0 6 0 9 2 4                                        t       o       2 0 0 6 1 0 2 4
+
+
+                                                                                                                                          Save As I Text - Ì Savu |
+                                                                                                        Yuur quwrY rn aLuhwiJ rtiuurdt: iri Uiw fulluwiri^ dylyby««y.
+                                                                                                           Click on the selector to view its expanded results.
+                                                                                                                                                                                 L E G E N D
+
+                                                                                             1   r c | n s T N                                r r           | n c s                                                          G N         | C h J D B       L S   ( I N M A R S A T
+
+                                                                                                 F |Frmr Orni irrftrH 1 ¡Invalid Flftlftntnr
+                                                                                                                                                    Swlvclui                                                 FC FP GM LS
+                                                                                                                                                                                                              ?  n •I n
+
+                                                                                                                                                    ivfilfic.*nr                                             re m r.M 1 s;
+                                                                                                                                                                                                             17 0 1 0
+
+                                                                                                                                                   Selector                                  GN LS
+                                                                                                                                                                                             F C             F P
+
+
+                                                                                                                                               I                                     ira 1Ì1 O I IMI
+                                                                                                                                                    Selector                                                         hC hH   LS
+                                                                                                                                                                                                                      0 J3 1 0
+         dS)    L — 0 &               i   n     I Document:   Don*   p . 7 9 7    iocs)                                                                                                                                                                                                                    =3E=   I ÉB
+
+                                                                                                                                                                                                                                                                                     TOP SECRET//C0MII\n"//N0F0RN 20320108
+
+
+^ArtsOj,
+                                               ICREACH                                                                        Results
+              ICI (3 FACT H 1 .Cl - Netscape
+            tilo tdit iùcw LiO tîool<rnorlc5 loob iûindcw tlclp
+                                                                                                                                                                                             •0®
+                                Q Q o                                    r
+                                                                                              |ic _jtcqc h WcbApp/l QQin. dortjUAU—h'J WJNLpL Lnu Jhbvqcey c, 'J Jyl JI r<L<^lNiP | [^bcûrch [ •O
+               M> (O M*il     I Inrnr            R^Hin [mv| NrKrnpr       ,ftAirh Qnnnknwk<5

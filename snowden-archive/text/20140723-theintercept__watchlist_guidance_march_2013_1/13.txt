@@ -1,0 +1,244 @@
+ addresses
+
+   5.20.4 Applications or Petitions for Immigration Benefits. USCIS may rcceive an
+         application from an alien for immigration benefits or petitions. Depending on the
+         completed form, USCIS may have information from the following non-exhaustive
+         categories:
+
+            1. Residences domestic and foreign
+            2. Family Members (often extended family)
+            3. Occupation
+            4. Bank account information
+            5. Biometrics
+            6. Gender
+            7. Identity documents
+            8. Travel document information (and 1-94)
+            9. Civil documents—POB, COC data
+            10. Employer/Prospective Employer
+            11. Religious Affiliations
+            12. Resumes
+            13. Educational Background
+            14. Past marriages or divorces
+            15. Biographical Information
+
+   5.20.5 E N C O U N T E R S by HSPD-6 Foreign Partners. On some occasions, and based on the
+         arrangement with and legal authorities of the particular foreign partner involved, an
+         ENCOUNTER PACKAGE may include the KNOWN or SUSPECTED TERRORIST'S visa
+         application to a foreign partner. One such student visa/permit application to a foreign
+         partner could include information provided from the KNOWN or SUSPECTED TERRORIST in
+         the following categories:
+
+            1.   Name as shown in passport
+            2.   Other names known by or ever known by
+            3.   Name in ethnic script
+            4.   Gender
+            5.   Date of birth
+            6.   Town/city of birth
+            7.   Country of birth
+
+
+ UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                         Page | 76
+
+
+        UNCL ASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                     8.    Passport number, country, expiration date
+                     9.    Country of citizenship
+                    10.    Other citizenships held
+                    11.    Residential address and telephone number in home country
+                    12.    Local residential address and telephone number (if already in country)
+                    13.    Name and address for communication about this application
+                    14.    Name and address of friends, relatives, or contacts you have in the country (if
+                           applicable)
+                     15.   All periods of employment, including self-employment (to/from dates, name of
+                           employer, location, type of work/occupation/job title)
+                     16.   Financial information used to support visa application including bank
+                           statements, salary slips/letters, and property records
+                     17.   Length of planned stay in country
+                     18.   Questions concerning the person's character (e.g., whether the person has ever
+                           been convictcd, charged, or under investigation for any offensc(s) against the
+                           law in any country; ever deported, excluded or refused a visa by/rcmoved from
+                           any country; and police certificates (as evidence of charactcr) from home
+                           country or countries of citizenship and from all countries where the person has
+                           lived for five or more years since age 17)
+                     19.   Whether the application is for a student visa, a student permit, or a limited
+                           purpose visa
+                    20.    Whether the application is for a variation of conditions to work
+                    21.    Course of study and details of the course(s) enrolled
+                    22.    Arrangements for outward travel from host country
+                    23.    Name of legal guardian, other names legal guardian is known by, and
+                           relationship (e.g., mother, father, legal guardian)
+                    24.    Any national identity number or other unique identifier issued by a government
+                    25.    Any completed military service (e.g., from/to dates, rank, unit name or number,
+                           role)
+                    26.    Whether presently subject to military service obligation in any country
+                    27.    Any association with any intelligence agency or group, or law enforcement
+                           agency
+                    28.    Any association with any group or organization that has used or promoted
+                           violence to further their aims
+                    29.    Any involvement in war crimes, crimes against humanity, and/or human rights
+                           abuses
+                    30.    Payment method for application fee (e.g., bank check/draft, credit card, or
+                           personal chcck)
+
+VIII.      OBTAINING ENCOUNTER INFORMATION THROUGH TSC'S DAILY
+           ENCOUNTER REPORTS
+
+        5.21 In addition to the aforementioned TSC/OI IIRs following an ENCOUNTER with a person who is
+             a POSITIVE MATCH to a KNOWN or SUSPECTED TERRORIST, Agencics can obtain the Daily
+
+          UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+        Page | 77
+
+
+UNCL ASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+   Summary Report (DSR) to assist them in identifying ENCOUNTERS of interest to their
+   organizational missions. DSRs will contain as much information as legally permissible.
+   DSRs are available from the following locations:
+
+   5.21.1 On the Secret Internet Protocol Router Network (SIPRNET), www.fbi.saov.aov/,
+         click on the "TSC Intel Daily Summary Reports" link on the right side.
+
+   5.21.2   On Law Enforcement Online (LEO) via www.leo.aov
+
+   5.21.3   On Regional Information Sharing Systems via www.riss.net
+
+   5 . 2 L ^ ^ O n IIS SLIC (for access contact state or local fusion center) or email:
+
+
+   5.21.5 Two sources on FBINet:
+         5.21.5.1 TSC's homepage at http://home.fbinet.lbi/nsb/tsc/Paaes/Default.aspx
+         5.21.5.2    Current Intelligence Report at http://di.lbinet.fbi/ims/ciu/ciro/
+
+
+ UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                          Page | 78
+
+
+        UNCL ASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                   Encounter Roles and Responsibilities
+
+
+                                                                                              N o t i f i c a t i o n of       Initial                Advanced                Targeted
+ Encounter           Situations^ *                  Encounter          Packages
+                                                                                                 Encounter                     Review                 Analysis                Analysis
+
+
+                                                                                                                                Encounter
+                                                                                                                            Information and                                   Responsible
+      Entity                  Type                  Data Format          Recipients             Responsible Entity                                  Responsible Entity
+                                                                                                                             new identifiers                                    Entity
+                                                                                                                           entered Into EMA
+                Apprehension
+                Retention
+                APIS Query
+                ESTA                                                                                                                            FBI (Open cases. USPFR.
+                                                                     1. NCTC (posts to      1. TSOIJ- Operational
+                Pre-Flight Inspection                Encounter                                                                 TSC/TSTOC               or the KST Is
+                                                                     NOL, NOL-J. NOL-S)     Notification
+DMS/CBP/NTC     Land Border Crossing                  Package                                                              (Receives Electronic admitted/Is In the U.S.)        NCTC
+                                                                     2. FBI                 2. TSC-OI (UR)-Community            Referral)
+                Vessel Manifest                                                                                                                 OHS/i&A. (Is responsible
+                                                                     3. DHS                 Notification
+                Carito Shipment                                                                                                                    for denied entries)
+                night Manifests (Inbound and
+                Outbound International)
+
+
+                Removal
+                Investigation                                                                                                                     FBI (Open coses. USPCR,
+                                                                     1. NCTC (posts to      1. TSOU-Operational
+                Extradition (in coordination         Encounter                                                                 TSC/TSTOC                 or the KST Is
+                                                                     NOL. NOL-J. NOL-S)     Notification
+DHS/ICE         with OOS and DOJ)                     Package                                                              (Reviews Electronic    odmltted/is in the U.S.)      NCTC
+                                                                     2. FBI                 2. TSC-OI (UR)-Community
+                SEVIS Recurrent Vetting                                                                                          Referral)        DHS/IAA (Is responsible
+                                                                     3. DHS                 Notification
+                DHS National Security                                                                                                                for denied entries)
+                Overstay Initiative
+
+                Secure Flight                                                                                                                   FBI (Open coses. USPCR.
+                                                                     1. NCTC (posts to      1. TSOU Operational
+                Credentlallng (OIA)                  Encounter                                                                 TSC/TSTOC               or the KST is
+                                                                     NO!. NOL-J. NOL-S)     MMth Mtan
+DHS/TSA         Pre-Flight Inspection                 Package                                                              (Receives Electronic admitted/Is in the U.S.)        NCTC
+                                                                     2. FBI                 2. TSC-OI (IIR¡-Community
+                Flight Manifests*                                                                                               Referral)       DHS/IAA (1« responsible
+                                                                     3. DHS                 Notification
+                Other                                                                                                                              for denied entries)
+
+                                                                     1. Ncrc (posts to                                                            / Bl (Open cases. USPCR.
+                Applicant                                                                   1. T SOU-Ope rational
+                                                    Application/     NOL. NOL-J. NOL-S)                                          TSC/CIS                  or the KST Is
+                Petitioner                                                                  rj,,tif,, ation
+DHS/USCIS                                           Previous Visa    2. FBI                                                     (Reviews           admitted/Is In the U.S.)      NCTC
+                Beneficiary                                                                 2. TSC-OI (IIR¡-Community
+                                                    Applications     3. DHS                                                    Application)        DHS/IAA (Is responsible
+                                                                                            Notification                                              for denied entries)
+                                                                     4. TSC
+                APIS Query
+                Vessel Manifest                                                                                                                   FBI (Open cases. USPCR.
+                Maritime Credentlallng                               1. NCTC (posts to      1. TSOO Operational
+                                                     Encounter                                                                                           or the KST Is
+DHS/US Coast    Vessel & Port Inspections                            NO!. NOL-J. NOL-S)     Notification
+                                                      Package                                                                  TSC/TSTOC          admitted/Is in the U.S.)       NCTC
+Guard           Investigations                                       2. FBI                 2. TSC-OI (IIR) Community                             OHS/IS.A (1, responsible
+                Lew Enforcement                                      3. DHS                 Notification                                             for denied entries)
+
+
+                                                                     1. NCTC (posts to      1. TSOU-Ope rational
+                                                     Encounter                                                                                    FBI (Open coses. USPCR.
+DHS/US Sacrat   investigations                                       NOL. NOL-J. NOL-S)     Notification
+                                                      Package                                                                  TSC/TSTOC                or the KST Is            NCTC
+Sarvlca         Political and Special Events                         2. FBI                 2. TSC-CM (IIR¡-Community
+                                                                                                                                                  admitted/Is in the U.S.)
+                                                                     3. DHS                 Notification
+
+                                                                      1. NCTC (posts to
+                                                                                            J. TSOU-Operational
+                                                                      NOL. NOL-J. NOL-S)                                        TSC/DOS
+                                                  C urrent/Previous                         Notification                                                   NCTC
+                Visa Application                                      a i in                                                  (Reviews Visa                                      NCTC
+                                                      Applications                          2. TSC-CM (IIR¡-Community                                       FBI
+                                                                      3. DOS                                                   Application)
+                                                                                            Notification
+                                                                      4. TSC
+                                                                      1. NCTC (posts to
+                                                                                            1. TSOU-Ope rational
+                                                                      NOI. NO!-J. NO1 -S)                                       TSC/OOS
+                                                  C or re nt/Prevlous                       Notification                                                   NCTC
+DOS             Visa Revocations                                      2. FBI                                                  (Reviews Visa                                      NCTC
+                                                      Applications                          2. TSC-OI (lift¡ Community                                      FBI
+                                                                      J. DOS                                                   Application)
+                                                                                            Notification
+                                                                      A. TSC
+                                                                      J. NCTC (posts to
+                                                                                            1. TSOU Operational
+                                                                      NOL. NOL-J. NOL-S)                                       TSC/TSTOC
+                                                  riirr«>nl/Prpulnin                        rvon/.t or/on                                                  NCTC
+                Passport Application                                  2. FBI                                                (Reviews Passport                                    NCTC
+                                                      Applications                          2. TSC-CM (IIR)-Community          Application)                 FBI
+                                                                      3. DOS
+                                                                                            Notification
+                                                                         TSC
+                                                                   1. NCTC (post% to
+                                                                                      1. TSOU-Ope rational
+                                                                   NOL. NOL J. NOL S)                                          TSC/USAID
+                                                    Application                       Notification
+USAID           Benefits                                           2. TSOO                                                 (Receives Electronic            NCTC                  NCTC
+                                                  (When Available)                    2. TSC-CM (IIR)-Comm unity
+                                                                   3. TSC                                                       Referral)
+                                                                                      Notification
+
+
+                                                      Foreign
+                                                                                            1. TSOU-Ope rational                                  FBI (Open cases. USPCR.
+                                     

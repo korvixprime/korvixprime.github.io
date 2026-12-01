@@ -1,0 +1,189 @@
+                                                                   7
+                                                                                                                •&
+
+                                                                                                               14
+                                                                                                                   8    9 10 F o r H e r d
+
+                                                                                                                     •itì 17 P e r B a t
+                                                                                                               » 22 E.jJ •24
+                                                                                            L .as: •26         28 29: •30. |
+                                                                                                                             utions For Herd
+
+
+                                                                                                        M a x i m u m C o n c u r r e n t E x e c u t i o n s P e r Bot
+
+
+                                                                                                        Delay Interval For Herd ( s e c o n d s )
+
+
+                                                                                                        Delay Interval For Bot ( s e c o n d s )
+
+
+                                                                                           Update ] [ update And Activate j                                 [ Add ACommand Spec ]
+
+
+                                                                                                            TOP SECRET//COMINT//REL USA, FVEY
+
+
+                                                                                                    TOP SECRET//COMINT//REL USA, FVEY
+File   Edit   View   History   Bookmarks     Tools   Help
+
+                                                                                                                                                                                    û -   : I ) ' Google                          PI
+LA] Most Visited     Getting Started   . Latest Headlines
+
+ Q Botlnstances: edit                        hjj        Botlnstances: show                                                                                                                                                         IB
+ THerdsl TBotsl TConnected B o t s l TBot T v p e s l TMachinesl TIP U s a g e s ! r c o u n t r i e s l TCommand R e c u r r e n c e s ! TCommand T y p e s l                                             L o g g e d in a s : 738B2
+
+CommandRecurrerice w a s s u c c e s s f u l l y c r e a t e d .
+
+
+                                                                                      Editinq C o m m a n d Recurrence 'Dirwalks FTW
+
+                                                                                        Recurrence Name                   C o m m a n d Type N a m e               Herd Name
+
+                                                                                       Dirwalks F W                    I GetDirWalk                    lH|   | My N e w Herd   v|
+
+                                                                                    Earliest Execution Time               Latest Execution Time
+
+
+                                                                                       04/22/2010
+
+
+                                                                                    [Yes   v    Cycle Commands?
+
+                                                                                     Yes   v    Broadcast Commands?
+
+
+                                                                                                M a x i m u m Total Executions For Herd
+
+
+                                                                                                M a x i m u m Total E x e c u t i o n s P e r Bot
+
+
+                                                                                                Maximum Concurrent Executions For Herd
+
+
+                                                                                                M a x i m u m Concurrent Executions Per Bot
+
+
+                                                                                                Delay Interval For Herd ( s e c o n d s )
+
+
+                                                                                                Delay Interval For Bot ( s e c o n d s )
+
+
+                                                                                    Update j [ Update And Activate | | Deactivat               [ Add ACommand Spec )
+
+
+                                                                                                    TOP SECRET//COMINT//REL USA, FVEY
+
+
+                                                                                                                TOP SECRET//COMINT//REL USA, FVEY
+File    Edit    View   History   Bookmarks     Tools    Help
+
+
+0              •c x                i                                                                                                                                                    i   Google                           PI
+L £ J Most Visited     Getting Started     Latest Headlines
+
+  •    Botlnstances: edit                       ly     Q Botlnstances: show                         ML                                                                                                                        f"
+
+  f H e r d s l f B o t s l [ C o n n e c t e d B o t s l fBot T y p e s ! [Machines] flP U s a g e s ! [Countries] r c o m m a n d R e c u r r e n c e s ! [Command T y p e s !                     L o g g e d i n a s : 73882
+
+
+                                                                                                                                  Editing C o m m a n d Spec
+                                                                                                                                _                     Command R e c u r r e n c e
+                                                                                                                       Previous S p e c                 ~~ ; , ~ . -
+                                                                                                                                  *—                    De ete This S p e c
+
+
+                                                                                                                                                       rnotpath
+
+
+                                                                                                                                                   reeur^eDepth
+
+
+                                                                                                                                    Update a n d go to...
+                                                                                                                                    | Previous      | | Command Recurrence | 1 Next 1
+
+
+                                                                                                                TOP SECRET//COMINT//REL USA, FVEY
+
+
+                                                                                                            TOP SECRET//COMINT//REL USA, FVEY
+File    Edit   View   History   Bookmarks    Tools   Help
+
+
+ÉÉ             * e x tè 'H                                                                                                                                                                                             Ù - iH'ià»;                           PI
+LA] Most Visited      Getting Started   . Latest Headlines
+
+       Botlnstances: edit                     y i I Q Bot Inst an ces: show                                                                                                                                                                                   F
+ f H e r d s l f B o t s l ["Connected B o t s l fBot T y p e s ! [Machines] riP U s a g e s ! f C o u n t r i e s l fCommand R e c u r r e n c e s ! ["Command T y p e s !                                                          L o g g e d i n a s : 73882
+
+CommandSpec was successfully updated.
+
+
+                                                                                             Editing C o m m a n d Recurrence T Dirwalks FTW r
+
+                                                                                               Recurrence Name                      C o m m a n d Type N a m e                  Herd Name
+
+                                                                                              Dirwalks F W                       I GetDirWalk                       lH|   I My N e w Herd           v|
+
+                                                                                           Earliest Execution Time                  Latest Execution Time
+
+
+                                                                                           [Yes    v    Cycle Commands?
+
+                                                                                            Yes    v    Broadcast Commands?
+
+
+                                                                                                        M a x i m u m Total Executions For Herd
+
+
+                                                                                                        M a x i m u m Total E x e c u t i o n s P e r Bot
+
+
+                                                                                                        Maximum Concurrent Executions For Herd
+
+
+                                                                                                        M a x i m u m Concurrent Executions Per Bot
+
+
+                                                                                                        Delay Interval For Herd ( s e c o n d s )
+
+
+                                                                                                        Delay Interval For Bot ( s e c o n d s )
+
+
+                                                                                           Update ] [ Update And Activate |                               [ A d d A C o m m a n d S p e c ] [ View Command S p e c s
+
+
+                                                                                                            TOP SECRET//COMINT//REL USA, FVEY
+
+
+TOP SECRET//COMINT//REL USA, FVEY
+
+
+TOP SECRET//COMINT//REL USA, FVEY
+
+
+                                                                                                         TOP SECRET//COMINT//REL USA, FVEY
+File    Edit   View       History       Bookmarks    Tools    Help
+
+* *              s    '     C       X    f   t   d                                                                                                                                                           ù   -    f i - i *                            PI
+
+L^J Most Visited ^        Getting Started        Latest Headlines
+
+       Botlnstances: show                            yi      Q Botlnstances: show                                                                                                                                                                          If
+
+ f H e r d s l f B o t s l ["Connected B o t s l fBot T y p e s ! [Machines] riP Usages'! ["Countries] fCommand Recurrences'! fCommand T y p e s ]                                                                                L o g g e d i n a s : 73882
+
+Comm-andRecurrerice w a s s u c c e s s f u l l y u p d a t e d and a c t i v a t e d .
+
+
+                                                                                    Executions for C o m m a n d Recurrence r Dirwalks FTW 1
+                                                                       Execution     Spec   Bot I n s t a n c e   Creation Time *   Transmission Time   A c k no w1 e d g eme n i Ti m e   Completion Time   Status
+
+
+                                                                                                         TOP SECRET//COMINT//REL USA, FVEY
+
+

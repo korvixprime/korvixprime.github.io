@@ -1,0 +1,481 @@
+      NIOC MARYLAND ADVANCED COMPUTER
+         NETWORK OPERATIONS COURSE
+
+
+                    Coordinated by
+
+
+NAVIOCOM Maryland            Center of Excellence for Non-Kinetic Options —
+
+
+                           SECRET//REL   TO USA, A
+
+
+                                          Title
+
+•     Content
+
+
+    NAVIOCOM    Maryland
+                           SECRET//REL   TO USA, A
+
+
+US, CAN, GBR,   NZL
+
+
+Center of Excellence for Non-Kinetic Options —
+US, CAN, GBR,   NZL
+
+
+                        SECRET//REL   TO USA, AUS, CAN, GBR,      NZL
+
+
+               WHY ARE WE TEACHING THIS?
+
+ 5 Pillars of IO:
+  -   OPSEC
+  -   MILDEC
+  -   MISO
+  -   EW
+  -   CNO
+ The next major conflict will start in cyberspace
+  -   Whether we recognize the signs is another matter
+  -   Recent conflicts have already shown the importance of CNO    (Russia/Georgia)
+  -   Think China will make a move on Taiwan without bringing down their   communications
+      networks?
+ As IW officers (or IDC) - we are expected to know and understand
+ CNO and communicate with decision makers
+ Recently announced plans from Command in Chief and Pentagon
+ officials emphasize cyber space operations
+ Basic 1810/IDC quals are a good foundation, but CO/XO want you to
+ know more about CNO
+
+NAVIOCOM Maryland                                Center of Excellence for Non-Kinetic Options —
+                        SECRET//REL   TO USA, AUS, CAN, GBR, NZL 53
+
+
+                          SECRET//REL   TO USA, AUS, CAN, GBR,   NZL
+
+
+                              Course Overview
+
+
+Wednesday, April   11th
+Location: 0PS2B
+2B4118-1
+        Time                               Topic                              Briefer
+0730-0900                 CNO Intro/ TAO Overview                      LTU •M/CTNl
+                                                                       CTNl             / CTN2
+0900-1000                 Analysis
+                                                                       CTN1 ^ ^ ^ B / CTNl
+1000-1100                 EAO
+1100-1200                 Lunch
+1200-1300                 lOD/Scanning
+1300-1400                 DNT
+1430-1500                 TAO Brief/Tour
+
+
+    NAVIOCOM Maryland                              Center of Excellence for Non-Kinetic Options —
+                          SECRET//REL   TO USA, AUS, CAN, GBR,   NZL                         53
+
+
+                         SECRET//REL        TO USA, AUS, CAN, GBR,      NZL
+
+
+                             Course Overview
+
+Thursday, April 12th
+Location: 0PS2B   2B4118-
+3
+            Time                                     Topic                              Briefer
+                                                                              LTJG^^Z         LTJG
+0800-0900                                                                               (S:
+                            CND Intro/Threat          Brief
+                                                                              CTN2                 CTN2
+                                                                                               (5:   ^ m
+0900-1000
+                                                                                     • U:
+                            Red Team         Brief
+
+                                                                              LCDR                (s:   ^ m
+1000-1030
+                            Blue Team        Brief
+                                                                              CTRl      Brown/CTR1
+1030-1100                   JCMA    Brief                                                 (S:
+
+                                                                              ÇT7V2
+1100-1130                   Hunt    Brief                                            • U:
+                                                                              ;
+1130-1300                   Lunch
+                                                                              CTN2              (S:     H
+
+WAWOmM        Maryland      Tutelage Dn'ef               Center of Excellence                           ions   —
+1400-1530                                                        GBR,   NZL
+
+
+                         SECRET//REL   TO USA, AUS, CAN, GBR,   NZL
+
+
+                            Course Overview
+
+
+Friday, April 13 th
+Location: OPS2B
+2B4118-3
+
+          Time                            Topic                                Briefer
+
+0800-0900               POD                                          CTN2Ì
+
+0900-1000               OCO
+                                                                     ¿ T ^ ^ H / M / V
+1000-1100               Legal Authorities                        \
+
+1100-1200               Lunch
+
+1200-1400               PKC/PKI (Asymmetric       Encryption)        LT\
+
+1400-1430               Debrief/Discussion                           LT I
+
+
+    NAVIOCOM Maryland                             Center of Excellence for Non-Kinetic Options —
+                         SECRET//REL   TO USA, AUS, CAN, GBR,   NZL                        53
+
+
+                                           USCYBERCOM LOO's
+                                     CND
+                                     CNA
+                                     CNE
+
+        Class I
+
+        •Automated
+
+    r                            i
+        Class II
+r                                     I
+        •Interactive
+
+
+        Human-enabled
+
+        -Proximal Access
+        -Physical Interdiction
+        •Multi-Staged
+                                                       FLTCYBERCOM / C1 OF
+                                             + + *   U.S. FLEET CYBER COMMAND/U.S. TENTH FLEET +
+
+
+                               DoD Global Information Grid Operations (D
+
+                DGO operations consist of aspects of NetOps directing operation ofthe GIG
+I                                                                                                                   I
+I                                                                                                                    '
+                Goal: support efforts to build, configure, secure, operate, maintain and sustain DoD, networks
+
+
+                Desired end-state: enable pillars of Information Assurance
+
+
+                Achieved via Proactive Network Operations (PNO)
+I                                                                                                                   1
+I                                                                                                                   1
+                DISA operates the GIG, but USCYBERCQM ensures operation and availability
+
+
+    Pillars of Information                       Responsible
+                                                                         USCYBERCQM
+    Assurance                                    Organizations:
+
+    Confidentiality                                        r
+    Integrity                                                                JWICS: DIA           navy.mi
+                                                     IAD & MTOC
+    Availability
+
+    Non-Repudiation
+                                                                         Navy Cyber Defense         NAVNETWARCOM
+                                                                         Operations Command
+    Authentication                                                           (CTF 1020)
+                                                                                                       (CIP 1010)
+
+
+                                                                  FLTCYBERCOM /C10F
+                                                               U.S. FLEET CYBER COMMAND / U.S. TENTH FLEET
+
+
+            Defensive Cyberspace Operations
+
+  Direct and synchronize actions to detect, analyze, counter and
+  mitigate cyber threats and vulnerabilities
+
+  Protect critical missions, enable freedom of action in cyberspace
+
+  Flexible response, incorporating Title 10 and Title 50 authorities
+  to defend the GIG
+
+Responsible Organizations:
+
+
+ USCYBERCOM:                 NCDOC:                    DHS:
+     .mil                    navy.mil                   •gov
+
+
+       NTOC
+                             HAWKEYE                EINSTEIN
+    usesSIGINT
+
+                               - FLTCYBERCOM /C10F
+                               U.S. FLEET CYBER COMMAND / U.S. TENTH FLEET * + +
+
+
+           Offensive Cyberspace Operatio
+
+ Enabling and attack effects in cyberspace
+
+Support national and CCDRs' objectives via cyber actions
+
+Remote Operations Center, civilians and military personnel
+
+ Enables active defense against cyber actors/adversaries
+ROC Relationships:
+
+
+                     USCYBERCOM
+                        tasks
+      Remote                                       Navy's Role:
+     Operations                                    Force Provider
+      Center
+                        NSA/CSS
+                         controls
+
+                         FLTCYBERCOM /C10F
+                       U.S. FLEET CYBER COMMAND / U.S. TENTH FLEET
+
+
+                         10 Department
+                        NIOC Maryland
+
+
+          Computer Network Operations
+
+
+                                          mission
+                                          infrastructure
+                                          TECH NOLOGIES
+
+
+—   NAVIOCOM Maryland      Center of Excellence for Non-Kinetic Options —
+                                                                     11
+
+
+TAO Overview
+-   Mission Aligned Cells (MAC)
+
+Manning / Placement
+Department Operations
+-   Summary
+-   Examples: Russia & Lebanon
+-   Joint Cyber Attack Team
+-   NCAT Vision
+-   Afloat CNO
+
+Discussion Topics
+
+
+                              _ Directorate ilTD]           ™
+                              TAO Organization
+
+
+Requiremen        Remote              Data        Telecommuni            Access            Mission
+    ts &         Operations         Network           cations         Technologie       Infrastructu
+ Targeting         Center         Technologie        Network               s &                 re
+                                                  Technologies        Operations        Technologie
+ Manage ops      Conduct On-net
+requirements      ops (exploit,       Develop          Develop           Conduct
+Perform target    collect, geo-     operational       operational     physical access        Design,
+ development         locate)       concepts and      concepts and         (off-net)       development
+                                     software     software implants     operations      and delivery of
+                                    implants to    to exploit phone      Conduct        the end-to end
+                                      exploit          switches        expeditionary     infrastructure
+                                     computer     Develop network           CNO           that supports
+                                     networks           warfare          Develop              GENIE
+                                                  Network shaping:       f(rm]far&        upcl ctLtUf lb
+                                                                        /mpjantf-to
+                                                                      açc^çi^pj^:'^;
+                                                                       or.corn^i^f
+                                                                        n^yyofks,-
+
+                                                                                                           A, FVEY
+
+
+                    . .        Directorate (LTD)
+    Jg Jg ^ _
+                B
+                Mission Aligned Cells (M
+Concept:
+•   TAO recently completed a major effort to align resources from
+    R&T, ROC, DNT and MIT into mission focused teams.
+•   Mission Aligned Cells
+    -   Teams composed of operators, analysts and developers working together to focus on
+        a specific target set.
+•   Allows TAO to efficiently resources on high-priority projects and
+    targets.
+
+
+Current MAC's:
+•   China/North Korea (NSAW, NSAH)
+•   Iran (NSAW, NSAG)
+•   Russia (NSAW, NSAH)
+•   Cyber Counterintelligence (CCI) (NSAW, NSAG, NSAT, NSAH)
+•   Counterterrorism (CT) (NSAW, NSAG)
+•   Target Service Provider (TSP) (NSAW, NSAT)
+•   Regional Targets (RT) (NSAW, NSAT)
+
+                    TOP SECRET//SI//REL   TO USAr AUS, CAN, GBR,   NZL
+
+
+                    . J(/¡Jt' „
+                   innrminH    iMtiÍMw
+                        OittctotUt                                                Directora
+                                                         TAO- Front
+
+
+                                                                                                      Leadership Positions:
+                                                                                                      r d m l ^ ^ ^ M
+Requirements &      Remote      Data Network   Telecommunications      Access          Mission
+                                                                                                      • Deputy Chief, TAO
+  Targeting        Operations   Technologies         Network        Technologies &   Infrastructure
+                     Center                       Technologies       Operations      Technologies
+
+
+                                                                                                      CAPT^^^M
+                                                                                                      •   TAO Cyber Operations Integrated
+                 S32:                                                                                     Lead (COIL)
+                 Staff (2/2/0)                                                                        •   Principle advisor to TAO leadership
+                                                                                                          for operational cyber issues
+
+
+                   [Billet Description                              (BA/COB/Deployed)]
+
+
+                                                                                                                              NZL
+
+
+                                                                                                      Leadership Positions:
+                                                                                                      LCDR
+Requirements &      Remote      Data Network   Telecommunications      Access          Mis sion
+                                                                                                         D/Chief, CT & Afghanistan
+                                                                                                      LCDR
+  Targeting        Operations   Technologies        Network         Technologies &   Infrastructure
+                     Center                       Technologies       Operations      Technologies
+
+
+                                                                                                         In training - slated for Hard Targets Division, DPRK
+                                                                                                         Branch
+                 S327:
+                 R&T Influence (8/6/0)
+                                                                                                      LTl
+                                                                                                            CNO Coordinator - China/DPRK Branch
+                 Endpoint Exploitation (57/35/0)
+
+
+                   [Billet Description (BA/COB/Depioyed)]
+
+
+   fimfiumntjM««
+                        _                            Ä   Directorate (ITD)                  ~
+                       Remote Operations Center (S
+                                                                   Leadership Positions:
+                                                                   C   A    P   T   ^   ^   H
+                                                                       Deputy Chief, ROC
+                                                                   LCDR
+     Remoe
+         t
+    Operations
+                 Data Network
+                 Technologies
+                                Telecomnunication«
+                                     Network
+                                                                   •   D-Chief, STO
+      Center                       Technologies
+
+
+                                                                       Chief; Iran MAC (IMAC')
+ S321:                                                             CTNCS
+                                                                   • ROC SER
+ ROC Influence (9/9/0)                                             LCDR
+ Lead (3/3/0)                                                      •       Chief, Cyber Operations Branch
+ Interactive Operator (49/26/0)                                    L T J G ^ ^ ^ ^ B
+ Production Operator (25/14/0)                                     •       Tech Lead, Cyber Operations Branch
+
+
+[Billet Description (BA/COB/Deployed)]
+
+
+                                                                                    Leadership Positions:
+                                     TAO
+                                                                                    LT\
+                                                                                          Chief, Cyber Technologies Branch
+                                                                                    LTl
+ements «       Remote      Data Network   Telecommunications
+I etilici     Operations   Technologies        Network
+                Center                       Technologies
+
+
+                                                                                          Chief, Engineering Services Division
+
+            S323:
+            Development (Officer) (2/2/0)
+            Development (Enlisted) (16/6/0)
+
+
+              [Billet Description                              (BA/COB/Deployed)]
+
+
+                                                                                         Leadership Positions:
+                                                                                         L T ^ ^ ^ M
+                                                                                              Chief, Operations Branch
+                                                                                         LT
+Requirements &      Remote      Data Network   Telecommunications      Access
+  Targeting        Operations   Technologies                        Technologies &
+                     Center                                          Operations
+
+
+                                                                                              D-Chief, EAO
+
+                 S328:
+                 ATO (Officer) (4/4/0)
+                 ATO (Enlisted) (23/15/1)
+
+
+                   [Billet Description                              (BA/COB/Deployed)]
+
+
+S325 - Mission Infrastructure   Technologies:
+Infrastructure (Enlisted) (7/1/0)
+
+S352 - Global Access Operations:
+Global Access (Officer) (0/1/0)
+Global Access (Enlisted) (1/1/1)
+
+
+10 Dept Summary:
+Officers**
+• 28 BA / 26 COB = 93%                          **2/9 CS P-coded officer billets filled; need M.S.
+                                                Computer Science personnel
+Enlisted
+• 182 BA /101 COB = 55%
+
+
+           [Billet Description (BA/COB/Deployed)]
+
+
+         mM» I..
+         firtClOfJlt       _     Directorate (ITD)
+                           Operations Sumr
+    Weekly Interactive                CNE                    Target Sets - R&T
+          operations                                               Analysts
+                        ALL
+                                                          China
+                Operators       Ops Conducted             Russia
+All      

@@ -1,0 +1,364 @@
+                           Handset                         MONKEYCALENDAR
+       MONKEYCALENDAR
+                                                 returns                        commands handset to
+        sits idle waiting for
+                                              location info                      send encrypted data
+                trigger
+                                                                                      via SMS
+
+                                         MONKEYCALENDAR
+                                         receives location info
+                                                                                  Handset sends out
+                                             from handset
+                                                                                   encrypted SMS
+
+
+                                                                                           i
+                                                                                      Handset idle
+                                                                                                                                             I
+                                                                                         T9PSECRemc.9.M».NT,
+                 (U //FO U O ) M O N K E Y C A LE N D A R - O p e ra tio n a l S c h e m a tic
+                                                                                                                                             I
+(TS//SI//REL) Modern SIM cards (Phase 2+) have an application program interface
+known as the SIM Toolkit (STK). The STK has a suite of proactive commands that
+allow the SIM card to issue commands and make requests to the handset.
+MONKEYCALENDAR uses STK commands to retrieve location information and to
+exfiltrate data via SMS. After the MONKEYCALENDAR file is compiled, the
+program is loaded onto the SIM card using either a Universal Serial Bus (USB)
+smartcard reader or via over-the-air provisioning. In both cases, keys to the card
+may be required to install the application depending on the service provider's
+security configuration
+
+
+U nit Cost: SO
+
+Status: Released, not deployed.
+
+POC: U//FOUOI                    I . S 3 2 2 2 2 .I
+                                                                                                         D e n ve d F ro m : NSA/CSSM 1-S2
+                                                                                                                              D ated: 20070108
+                                                                                                                 D e c la s s ify O n : 20320108
+
+
+                                TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                       SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                  PICASSO
+                                                                               GSM HANDSET
+      (S//SI//REL) Modified GSM (target) handset that collects user data, location
+      information and room audio. Command and data exfil is done from a laptop and
+      regular phone via SMS - (Short Messaging Service), without alerting the target.                       06 / 20/08
+
+
+ (S//SI) Target Data via SMS:
+
+• Incoming call numbers
+• Outgoing call numbers
+• Recently registered networks
+• Recent Location Area Codes (LAC)
+•Cell power and Timing Advance
+information (GEO)
+•Recently Assigned TMSI. IMSI
+•Recent network authentication
+challenge responses
+• Recent successful PINs entered into
+the phone during the power-on cycle
+•SW version of PICASSO implant
+                                        (S //S I) P IC A S S O O p e r a tio n a l C o n c e p t
+
+                                             (S//SI//REL) Uses include asset
+                                                                                                                           I
+•* Hot-mic' to collect Room Audio
+• Panic Button sequence (sends location      validation and tracking and target
+                                             templating. Phone can be hot
+information to an LP Operator)
+• Send Targeting Information (i.e.
+current IMSI and phone number when it
+                                             mic'd and has a “Panic Button"
+                                             key sequence for the witting user.
+                                                                                                                           I
+is turned on - in case the SIM has just
+been switched).
+•Block call to deny target service.              S tatus: 2 weeks ARO (10 or less)
+
+                                                           U nit C ost: approx $2000
+     (S //S I//R E L ) H a n d s e t
+          O p tio n s
+•Eastcom 760c+
+•Samsung E600, X450
+•Samsung C140
+•(with Arabic keypadAanguage option)
+
+
+                                                                                        O e five d £com : NSA/CSSM 1-S2
+  POC:|                      S32242.                   5>nsa.ic.qov                                         D ated: 20070108
+                                                                                                O e c la *s rfy O n : 20320108
+
+
+                                         SECRET//COMINT//REL TO USA. FVEY
+
+
+                                    TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                             TOTECHASER
+                                                                                                        ANT Product Data
+(TS//SI//REL) TOTECHASER is a Windows CE implant targeting the Thuraya 2520
+handset. The Thuraya 2520 is a dual mode phone that can operate either in SAT or
+GSM modes. The phone also supports a GPRS data connection for Web browsing,                                                      10/ 01/08
+e-mail, and MMS messages. The initial software implant capabilities include
+providing GPS and GSM geo-location information. Call log, contact list, and other
+user information can also be retrieved from the phone. Additional capabilities are
+being investigated.
+
+
+                TO PM CR1T ' I
+
+
+                      lliin . iy . iG S M
+                            P flO W             CPS - C u r r e n t FIm . L m I FIn . L e s t 10
+                                                G S M M C C . M N C . L A C , I v n i n g A rtv
+                                                M cm ey          M S I.M K I
+                                                C a ll I o , |    O u t. In .
+                                                C o n ta c t L is t    H em ss. P A ons N u m b s **
+
+
+                    □
+                 a iS k i/
+                  C o lle c tio n
+                                                                 T O P S fC R F T S I ? # ? 5 1 1 7 3
+                                                                                                                                                 I
+                      [U iib O U O ) TO TbC H ASfcR - O p e ra tio n a l S c h e m a tic
+
+(TS//SI//REL) TOTECHASER will use SMS messaging for the command, control,
+and data exfiltration path. The initial capability will use covert SMS messages to
+communicate with the handset. These covert messages can be transmitted in
+                                                                                                                                                 I
+either Thuraya Satellite mode or GSM mode and will not alert the user of this
+activity. An alternate command and control channel using the GPRS data
+connection based on the TOTEGHOSTLY implant is intended for a future version.
+(TS//SI//REL) Prior to deployment, the TOTECHASER handsets must be modified.
+Details of how the phone is modified are being developed. A remotely deployable
+TOTECHASER implant is being investigated. The TOTECHASER system consists
+of the modified target handsets and a collection system.
+(TS//SI//REL) TOTECHASER will accept configuration parameters to determine
+how the implant operates. Configuration parameters will determine what information
+is recorded, when to collect that information, and when the information is exfiltrated.
+The configuration parameters can be set upon initial deployment and updated
+remotely.
+U nit C ost: S
+
+Status:
+                                                                                                             O e five d £com : NSA/CSSM 1-52
+                                                                                                                                  D ated: 20070108
+POC: U//FOUOI                               S32222.1                                                                 D e c la s s ify O n : 20320108
+
+
+                                    TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                         TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                             TOTEGHOSTLY 2.0
+                                                                                                     ANT Product Data
+(TS//SI//REL) TOTEGHOSTLY 2.0 is a STRAITBIZARRE based implant for the
+Windows Mobile embedded operating system and uses the CHIMNEYPOOL
+framework. TOTEGHOSTLY 2.0 is compliant with the FREEFLOW project,                                                                     10/ 01/08
+therefore it is supported in the TURBULENCE architecture.
+
+   TO* 4 t « U l C O M W l W l
+
+                                                                                                       A nalyst
+    Target Device
+
+
+                                                              R O C L o w S ide         j
+
+
+                                                                                       'V            ROC H ig h S id e
+                                                                                                                           \
+
+                                                                                                                               j
+
+                                                                                               V
+
+                                 (U //FO U O ) T O T E G H O S T LY - D ata F lo w S c h e m a tic
+                                                                                                                                                      I
+(TS//SI//REL) TOTEGHOSTLY 2.0 is a software implant for the Windows Mobile
+operating system that utilizes modular mission applications to provide specific
+SIGINT functionality. This functionality includes the ability to remotely push/pull files
+from the device. SMS retrieval, contact list retrieval, voicemail, geolocation, hot mic,
+                                                                                                                                                      I
+camera capture, cell tower location, etc. Command, control, and data exfiltration
+can occur over SMS messaging or a GPRS data connection. A FRIEZERAMP
+interface using HTTPSIink2 transport module handles encrypted communications.
+(TS//SI//REL) The initial release of TOTEGHOSTLY 2.0 will focus on installing the
+implant via close access methods. A remote installation capability will be pursued
+for a future release.
+(TS//SI//REL) TOTEGHOSTLY 2.0 will be controlled using an interface tasked
+through the NCC (Network Control Center) utilizing the XML based tasking and data
+forward scheme under the TURBULENCE architecture following the TAO GENIE
+Initiative.
+
+U nit Cost: SO
+
+Status: (U) In development
+                                                                                                                   O e five d £com : NSA/CSSM 1-52
+POC: U //F O U O I                        H S32222. |                   I                   nsa.gov                                    D ated: 20070108
+                                                                                                                           O e c la * s .fy O i* 20320108
+
+
+                                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                               SECRET//COMINT//REL TO USA. FVEY
+   ’SiCU#/
+                                                           CANDYGRAM
+                                                      GSM Telephone Tripwire
+   iMnsc*
+
+(S//SI//REL) Mimics GSM cell tower of a target network. Capable of operations at
+900.1800. or 1900 MHz. Whenever a target handset enters the CANDYGRAM
+base station's area of influence, the system sends out an SMS through the external                       06 / 20/08
+network to registered watch phones.
+
+
+                                                                           C o m m a n d C anter
+
+
+               (S//SI//REL) CANDYGRAM O perational Concept
+
+(S//SI//REL) Typical use scenarios are asset validation, target tracking and
+identification as well as identifying hostile surveillance units with GSM handsets.
+                                                                                                                         I
+Functionality is predicated on aprion target information.
+
+       (S //S I//R E L ) S y s te m H W
+
+ • GPS processing unit
+                                                     (S //S I//R E L ) S W F e a tu re s
+                                                                                                                         I
+                                                   • Configurable 200 phone number
+                                                   target deck.
+ • Tri-band BTS radio
+                                                   • Network auto-configuration
+ • Windows XP laptop and cell phone*               • Area Survey Capability
+                                                   • R em ote O peration C apability
+ •9" wide x 12 " long x 2 " deep
+                                                   • Configurable Network emulation
+ • External power (9-30 VDC).                      • Configurable RF power level
+                                                   • Mutli-Units under single C&C
+ •Remote control software can be used
+                                                   • Remote restart
+ with any connected to the laptop (used
+                                                   • Remote erasure (not field
+ for communicating with the
+                                                   recoverable)
+ CANDYGRAM unit through text
+ messages (SMS).                                   Status: Available 8 mos ARO
+
+                                                   U nit Cost: approx $40K
+POC:                 S32242,                    consa.ic.gov
+                                                                                     D e rive d fr o m : NSA/C SSM 1-S2
+                                                                                                          D ated: 20070108
+                                                                                             D e c la s s ify O n : 20320108
+
+
+                               SECRET//COMINT//REL TO USA. FVEY
+
+
+                                  TOP SECRET//COMINT//REL FVEY
+      stCU#/
+
+                                                                             CROSSBEAM
+                                                                                        ANT Product Data
+
+  (TS//SI//REL) CROSSBEAM is a GSM module that mates a modified commercial                                                   08/05/08
+  cellular product with a WAGONBED controller board.
+
+
+  (TS//SI//REL) CROSSBEAM is a reusable CHIMNEYPOOL-compliant GSM
+  communications module capable of collecting and compressing voice data.
+  CROSSBEAM can receive GSM voice, record voice data, and transmit the received
+  information via connected modules or 4 different GSM data modes (GPRS. Circuit
+  Switched Data. Data Over Voice, and DTMF) back to a secure facility. The
+  CROSSBEAM module consists of a standard ANT architecture embedded computer,
+  a specialized phone component, a customized software controller suite and an
+  optional DSP (ROCKYKNOB) if using Data Over Voice to transmit data.
+
+                       CROSSBEAM Voice Handling
+                                                                                                                                           I
+                                                                          voce
+
+
+                                                                                      CWC8SBEAM
+                                                                                                                                           I
+                                irrc fc rte o T o w / S w ic*
+
+
+                         CROSSBEAM Data Handling
+                                     i                          GPP!
+            DTMF.CXV
+            CSO.GPQS
+
+
+CTO6SEEAM
+
+                            COfrTOTC*! NfVCfV
+                                                                                 CR C G SE EM I
+
+
+  Status: Limited Supply Available                                                U nit C ost: S4k
+  Delivery: 90 days for most configurations
+
+  POC:                     S3223.                                      j>nsa.ic.QOv               D e rive d F ro m : NSA/CSSM 1-S2
+                                                                                                                       O ared 20070108
+  ALT POC:             . S3223,                                                                           D e c la s s ify O n: 20320108
+
+
+                                  TOP SECRET//COMINT//REL FVEY
+
+
+                                SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                               CYCLONE Hx9
+                                                                                   Base Station Router
+
+
+ (S//SI//FVEY) EGSM (900MGz) macro-class Network-ln-a-Box (NIB) system. Uses
+ the existing Typhon GUI and supports the full Typhon feature base and applications.
+
+ (S//SI//REL) O perational R estrictio ns       > (S//SI//REL) Enclosure:
+ exist fo r equipm ent deploym ent.                   • 3.5*H x 8.5*W x 9'D
+
+                                                      • Approximately 8 lbs
+                                                      • Actively cooled for extreme
+                                                      environments
+
+                           _ • -                > (S//SI//REL) Cyclone Hx9 System Kit:
+             i                  *
+                                                      • Cyclone Hx9 System
+
+                 □ 0    LU -                          • AC/DC power converter
+
+                                                      • Antenna to support MS. GPS. WIFI. &
+> (S//SI//REL) Features:                              RF
+
+      • EGSM 900MHz                                   • LAN. RF. & USB cables
+
+      •Macro-class (+43dBm)                           • Pelican Case                                                 I
+      • 32+Km Range                                   • (Field Kit only) Control Laptop and
+                                                      Accessories
+      • Optional Battery Kits
+      • Highly Mobile and Deployable            ^ (S//SI//REL) Separately Priced Options:                            I
+      • Integrated GPS. MS. & 802.11                  • 800 WH Lilon Battery Kit
+      • Voice & High-speed Data                 r (S//SI//REL) Base Station Router Platform:
+      • GSM Security & Encryption                     • Overlay GSM cellular communications
+                                                      supporting up to 32 Cyclone Mx9
+>(S//SI//REL) Advanced Features:                      systems providing full mobility and
+                  

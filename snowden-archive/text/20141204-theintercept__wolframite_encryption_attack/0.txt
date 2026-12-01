@@ -1,0 +1,27 @@
+                                   TOP SECRET STRAP1
+9 March 2011                                 DISCOVE R ID 5100181                              ANNEXA
+ Strategic
+               Goal/Aim                 Programme Outcomes                        Target Capability deliveries for 2011112
+ Objective
+
+                          Meet the Mobile Broadband challenge.                •      Scaling up the exploitation of handsets
+                                                                                     and Mobile Apps.
+
+                          Provide capability against Mobile encryption        •      WOLFRAMITE - Definition and
+                                                                                     prototyping of GSM A5/3 decryption
+                                                                                     (funding decision to be made (of the
+                                                                                     order of £4m) probably in 20 of 11/12)
+
+
+                                   TOP SECRET STRAP1
+9 March 2011                                 DISCOVE R ID 5100181                              ANNEXA
+Strategic
+               Goal/Aim                  Programme Outcomes                    Target Capability deliveries for 2011/12
+Objective
+
+                          Respond to the roll out of the next Mobile OTA          WOLFRAMITE R&D and definition.
+                          encryption standard for GSM (A5/3) by developing an
+                          attack with NSA, and for which there is significant SIA
+                          interest.
+
+

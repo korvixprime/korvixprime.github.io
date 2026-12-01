@@ -1,0 +1,346 @@
+mation and
+                                                         instructions to and from radar systems, weapon
+                                                         systems (e.g., surface-to-air missiles, anti-aircraft
+                                                         artillery, fighter aircraft), and control centers.
+
+
+                    TOP SECRET//COMINT//NOFORN//X1
+                                  63
+
+
+                   TOP SECRET//COMINT//NOFORN//X1
+
+Term                Expansion                           Definition/Description
+
+PTN                 Pacific Tributary Network          (U//FOUO) A dedicated UHF Satellite
+                                                       communications net providing 24-hour voice
+                                                       communications support between national and Pacific
+                                                       theater commands.
+RASIN               Radio Signals Notation             (U//FOUO) The COMINT Signal Classification
+                                                       System for classifying and reporting a wide variety of
+                                                       signals with their associated parametrics and
+                                                       characteristics.
+RSOC                Regional Security Operations       (U) An NSA/CSS operations center that produces
+                    Center                             SIGINT on a specific region of the world, supporting
+                                                       regional CINCs and warfighters as well as national
+                                                       decision makers.
+SCIENCE &                            n/a               (U) Position designation for Station 20 onboard EP-
+TECHNOLOGY (S&T)                                       3E aircraft, normally manned by a Cryptologic
+OPERATOR                                               Technician Special Signals Operator.
+SCARAB                               n/a               (U) Commercial name for a ruggedized computer
+                                                       used for the LUNCHBOX PROFORMA processor.
+                                                       Carried onboard the EP-3E.
+SENSOR PACER                         n/a               (U//FOUO) Nickname assigned to the secure, digital,
+                                                       air-ground-air communications system used for
+                                                       SIGINT reporting and advisory support.
+SEVAL               Senior Evaluator                   (U) The officer in charge of SIGINT collection
+                                                       operations aboard the EP-3E (Senior Naval Flight
+                                                       Officer)
+SOI                 Signals Operating Instructions     (U) Target data such as frequencies and call signs that
+                                                       enables communicants to establish and maintain
+                                                       communications.
+SOO                 Senior Operations Officer          (U) At NSA, the SOO is the senior officer on watch at
+                                                       NSOC. Represents DIRNSA afterhours.
+SRO                 Sensitive Reconnaissance Operation (U) Airborne and shipborne platforms operating under
+                                                       the Joint Chiefs of Staff Sensitive Reconnaissance
+                                                       Operation program.
+SSA                 Special Support Activity           (U) At NSA, the SSA is responsible for disseminating
+                                                       time-sensitive, SIGINT-derived threat warning
+                                                       information and coordinating NICKELBACK support
+                                                       to SRO and other reconnaissance operations.
+TACREP              Tactical Report                    (U//FOUO) SIGINT-derived reporting vehicle used to
+                                                       provide information on the status of continuing or
+                                                       potential threats, and other events of high interest.
+UAV                 Unmanned Aerial Vehicle                                       n/a
+USSID               United States Signals Intelligence (U//FOUO) The mechanism through which the
+                    Directives                         Director, National Security Agency/Chief, Central
+                                                       Security Service exercises operational control of the
+                                                       U.S. SIGINT System
+VQ-1                Fleet Air Reconnaissance Squadron (U) U.S. Navy reconnaissance squadron based at NAS
+                    One (FAIRECONRON ONE)              Whidbey Island, WA.
+                                                       VQ-1 operated the incident EP-3.
+ZEROIZE                              n/a               (U) A process that erases the key variable or other
+                                                       stored material, and renders the devices essentially
+                                                       useless and the data unrecoverable.
+
+
+                   TOP SECRET//COMINT//NOFORN//X1
+                                 64
+
+
+              TOP SECRET//COMINT//NOFORN//X1
+
+Term           Expansion            Definition/Description
+
+ZIRCON Chat                n/a      (U) A commercial internet relay chat application used
+                                    on the secure Joint Worldwide Intelligence
+                                    Communications System network. Allows multiple
+                                    intelligence providers to communicate with deployed
+                                    threat warning recipients.
+
+
+              TOP SECRET//COMINT//NOFORN//X1
+                            65
+
+
+                        TOP SECRET//COMINT//NOFORN//X1
+
+
+Appendix A
+
+                        (U) Summary of Recommendations
+       (U) This appendix lists all recommendations in matrix form and suggests a
+responsible organization for each.
+
+Section Reference       Recommendation / POC
+(U) COMINT Equip        Recommendation #1 (U//FOUO) Limit classified and sensitive materials
+and Documentation       carried onboard SRO platforms to mission-essential materials only. Minimize
+Section 4.2; also 4.3   hardcopy materials in favor of electronic media.
+
+                        POC/Action: NSA and SRO Units
+(U) COMINT Equip        Recommendation #2 (U//FOUO) Identify computer hard drives for priority
+and Documentation       destruction and/or jettison. Mark hard drives with a location for striking to
+Section 4.2; also 4.3   ensure physical destruction.
+
+                        POC/Action: NSA and SRO Units
+(U) COMINT Equip        Recommendation #3 (U//FOUO) Eliminate source code from fielded
+and Documentation       software.
+Section 4.2
+                        POC/Action: NSA and other software originators
+(U) COMINT Equip        Recommendation #4 (U//FOUO) Eliminate tape-based recording, replacing
+and Documentation       it with computer-based recorders with built-in equipment.
+Section 4.2
+                        POC/Action: NSA and SCEs
+(U) COMINT Equip        Recommendation #5 (S//SI) Remove processing capability for the HUNTER
+and Documentation       and PREDATOR UAV and JASSM datalink signals from LUNCHBOX.
+Section 4.2
+                        POC/Action: NSA and Platform Sponsors
+(U) COMINT Equip        Recommendation #6 (S) Provide a tailored signals processing capability that
+and Documentation       fully meets mission requirements for rapid signal detection and identification.
+Section 4.2
+                        POC/Action: NSA
+(U) COMINT Equip        Recommendation #7 (U//FOUO) Replace the SCARAB computer key-lock
+and Documentation       mechanism with a manual quick-release bolt.
+Section 4.2
+                        POC/Action: SRO Units
+(U) COMINT Equip        Recommendation #8 (C) Review compromised USSID material to determine
+and Documentation       if there is a need to change, modify, or update any USSID.
+Section 4.2
+                        POC/Action: NSA
+(U) COMINT Equip        Recommendation #9 (S) Continue to monitor PRC communications for
+and Documentation       evidence of denial and deception activities related to SRO missions.
+Section 4.2
+                        POC/Action: NSA
+(U) SIGINT              Recommendation #10 (U//FOUO) Work with industry and the Intelligence
+Configuration Mgmt      Community to develop and implement safeguard capabilities for SIGINT
+Section 4.4             equipment and materials used by SRO platforms and other SIGINT collection
+                        activities at risk.
+
+                        POC/Action: NSA
+
+
+                        TOP SECRET//COMINT//NOFORN//X1
+                                      66
+
+
+                          TOP SECRET//COMINT//NOFORN//X1
+
+Section Reference         Recommendation / POC
+(U) SIGINT                Recommendation #11 (U//FOUO) Develop and implement configuration
+Configuration Mgmt        controls to govern the use of NSA-deployed software versions and maintain
+Section 4.4               cognizance of field modifications; include procedures to annually overwrite all
+                          software with the most currently available software.
+
+                          POC/Action: NSA and SCEs
+(U) Cryptographic         Recommendation #12 (U//FOUO) Limit COMSEC materials and
+Materials and Equip       cryptologic devices onboard deployed platforms to those required to
+Section 5.3               accomplish the platform's mission in a specific timeframe and in a given area
+                          of responsibility.
+
+                          POC/Action: SRO Units
+(U) Cryptographic         Recommendation #13 (U//FOUO) Use electronic key loading devices and
+Materials and Equip       leave hardcopy key tape and canisters at the staging base.
+Section 5.3
+                          POC/Action: SRO Units
+(U) Cryptographic         Recommendation #14 (U//FOUO) Maintain a comprehensive and readily
+Materials and Equip       available inventory of all field-deployed COMSEC materials and cryptologic
+Section 5.3               devices.
+
+                          POC/Action: NSA
+(U) Cryptographic         Recommendation #15 (U) Maintain destruction records and supersession
+Materials and Equip       messages at the staging base.
+Section 5.3
+                          POC/Action: SRO Units
+(U) Cryptographic         Recommendation #16 (S) Continue to refine procedures for timely
+Materials and Equip       supersession of GPS worldwide key.
+Section 5.3
+                          POC/Action: SPACECOM
+(U) Cryptographic         Recommendation #17 (S) Make crosscut shredders available for emergency
+Materials and Equip       destruction of keying material.
+Section 5.3
+                          POC/Action: SRO Units and SCEs
+(U) Cryptologic           Recommendation #18 (U//FOUO) Coordinate notification procedures and
+Foreign Partner Impact    notify foreign partners of pertinent information compromised to the PRC.
+Section 6.3
+                          POC/Action: NSA, in coordination with Intelligence Community
+(U) Counterintelligence   Recommendation #19 (U//FOUO) Remove names of all individuals and
+Issues                    organizations from forwarding instructions, technical material, and software
+Section 6.5               carried on SRO or other sensitive SIGINT operations.
+
+                          POC/Action: NSA and software providers
+(U) Counterintelligence   Recommendation #20 (U//FOUO) Reduce the amount of personnel
+Issues                    information in mission materials to the minimum possible. Do not reference
+Section 6.5               organizations, offices, or names of personnel.
+
+                          POC/Action: SRO Units
+(U) U.S. Cryptologic      Recommendation #21 (U/FOUO) Implement streamlined NSA policy
+System Crisis Response    regarding raw SIGINT.
+Section 7.10
+                          POC/Action: NSA
+
+
+                          TOP SECRET//COMINT//NOFORN//X1
+                                        67
+
+
+                         TOP SECRET//COMINT//NOFORN//X1
+
+Section Reference        Recommendation / POC
+(U) U.S. Cryptologic     Recommendation #22 (U//FOUO) The Secretary of Defense in coordination
+System Crisis Response   with the DCI should charter a damage assessment team within 48 hours of a
+Section 7.10             potential compromise involving DoD assets. The team should serve as the
+                         lead for producing findings, damage assessment, and recommendations.
+
+                         POC/Action: OSD/CMS
+(U) U.S. Cryptologic     Recommendation #23 (C) Implement procedures to increase the SIGINT
+System Crisis Response   system's responsiveness during crisis events.
+Section 7.10
+                         POC/Action: NSA
+(U) U.S. Cryptologic     Recommendation #24 (C) Tie the monitoring of international distress
+System Crisis Response   frequencies to specific NICKELBACK advisory conditions.
+Section 7.10
+                         POC/Action: NSA
+(U) U.S. Cryptologic     Recommendation #25 (U//FOUO) Acquire a record and playback capability
+System Crisis Response   immediately for all Pacific Tributary Network (PTN) broadcasts at the
+Section 7.10             KRSOC.
+
+                         POC/Action: NSA
+(U) U.S. Cryptologic     Recommendation #26 (U//FOUO) Allot sufficient time for intelligence
+System Crisis Response   debriefings in order to allow a thorough determination of potentially
+Section 7.10             compromised data.
+
+                         POC/Action: JPRA
+(U) U.S. Cryptologic     Recommendation #27 (U//FOUO) Incorporate intelligence debriefing into
+System Crisis Response   JPRA personnel recovery procedures if there is an Intelligence Community
+Section 7.10             equity.
+
+                         POC/Action: JPRA
+(U) U.S. Cryptologic     Recommendation #28 (U//FOUO) The Secretary of Defense and the DCI
+System Crisis Response   jointly prepare a damage assessment "how to" guide for intelligence
+Section 7.10             compromises.
+
+                         POC/Action: OSD/CMS
+(U) Policy               Recommendation #29 (U//FOUO) Establish written guidance for aircrew
+Section 8.2              actions in the event of hazardous maneuvers by reacting fighters.
+
+                         POC/Action: JCS/CINCs
+(U) Policy               Recommendation #30 (U//FOUO) Provide detailed guidance for Mission
+Section 8.2              Commander and crew actions in the event of a forced landing of the mission
+                         aircraft in countries within range of the mission track.
+
+                         POC/Action: JCS/CINCs
+(U) Policy               Recommendation #31 (U//FOUO) Require peacetime detention training for
+Section 8.2              all reconnaissance personnel and personnel engaged in other sensitive
+                         operations where there is a risk of detention.
+
+Due: Jan 01              POC/Action: SRO Units and SCEs
+(U) Policy               Recommendation #32 (U) Explore pursuing an agreement with the PRC to
+Section 8.2              establish joint procedures to prevent dangerous military activities.
+
+                         POC/Action: JCS/CINCs
+
+
+                         TOP SECRET//COMINT//NOFORN//X1
+                                       68
+
+
+                     TOP SECRET//COMINT//NOFORN//X1
+
+Section Reference    Recommendation / POC
+(U) Radio            Recommendation #33 (U//FOUO) Incorporate guidance into emergency
+Communications       destruction procedures identifying communication equipment that should not
+Section 8.3          be zeroized or destroyed until no longer needed.
+
+                     POC/Action: SRO Units
+(U) Radio            Recommendation #34 (U//FOUO) Train flight crew personnel in the
+Communications       emergency communication procedures used by countries in their areas of
+Section 8.3          operations.
+
+                     POC/Action: Navy Type Commanders, and other service equivalents
+(U) Radio            Recommendation #35 (U//FOUO) Provide guidance in the DoD Flight
+Communications       Information Handbook specific to emergency communications with the PRC
+Section 8.3          and other target nations.
+
+                     POC/Action: NIMA (National Imagery & Mapping Agency) working with
+                     Theater CINCs
+(U) Internal         Recommendation #36 (U//FOUO) Improve the performance and
+Communications       intelligibility of the EP-3E PA system to operate better in all environments.
+Section 8.4
+                     POC/Action: NAVAIR
+(U) Internal         Recommendation #37 (U//FOUO) Increase training using helmets during
+Communications       drills so that crew members are proficient at communicating while wearing
+Section 8.4          helmets.
+
+                     POC/Action: SRO Units
+(U) Internal         Recommendation #38 (U//FOUO) Reemphasize the critical role of clear
+Communications       communications between the flight station and aircrew cabin during
+Section 8.4          emergency procedure and Aircrew Coordination Training.
+
+                     POC/Action: SRO Units
+(U) Internal         Recommendation #39 (U//FOUO) Drill emergency crew communications
+Communications       procedures in-flight on a routine basis, practicing reconfiguration of internal
+Section 8.4          communications and alternate communications paths for all combinations of
+                     emergencies.
+
+                     POC/Action: SRO Units
+(U) Internal         Recommendation #40 (U//FOUO) As a required part of pre-mission
+Communications       briefings, identify by name key personnel and alternates responsible for
+Section 8.4          leading crew actions and making status reports during emergency destruction.
+
+                     POC/Action: SRO Units
+(U) Internal         Recommendation #41 (U//FOUO) Design and implement improved
+Communications       emergency communications procedures and hardware on the EP-3E to enable
+Section 8.4          reliable communications at all times, especially during abnormal flight
+                     conditions. Investigate wireless communications systems.
+
+                     POC/Action: NAVAIR
+(U) Classified and   Recommendation #42 (S//SI) Ensure the Mission Commander and other
+Sensitive Material   personnel responsible for emergency destruction are fully cognizant of the
+Handling             scope and nature of all classified materials onboard the aircraft and are in
+Section 8.5          compliance with USSID 3.
+
+                     POC/Action: SRO Units and SCEs
+
+
+                     TOP SECRET//COMINT//NOFORN//X1
+                                   69
+
+
+                          TOP SECRET//COMINT//NOFORN//X1
+
+Section Reference         Recommendation / POC
+(U) Classified and        Recommendation #43 (C) Review USSID 3 requirements for the protection
+Sensitive Material        of COMINT systems and data at all classification levels.
+Handling
+Section 8.5               POC/Action: NSA
+(U) Classified and        Recommendation #44 (U//FOUO) Issue policy to increase the detail in
+Sensitive Material        material inventories to support a rapid and accurate page-for-page
+Handling                  reconstruction of all sensitive and classified materials, including all files on
+Section 8.5               hard disks, CD ROMs, and floppy disks.
+
+                          POC/Action: NSA and SCEs
+(U) Classified and        Recommendation #45 (U//FOUO) Maintain exact backup copies of all
+Sensitive Material        electronic media at a ground support facility for every mission.
+Handling
+Section 8.5               POC/Action: SSO Navy, SRO Units
+(U) Cl

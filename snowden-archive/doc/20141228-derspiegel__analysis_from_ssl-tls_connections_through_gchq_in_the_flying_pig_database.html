@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analysis From Ssl tls Connections Through GCHQ In The Flying Pig Database · Snowden Archive · Korvix Prime</title>
+  <meta name="description" content="Full-text search of the Snowden documents published by news outlets from 2013 to 2018, with dates, outlets and classification markings.">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="Analysis From Ssl tls Connections Through GCHQ In The Flying Pig Database · Snowden Archive · Korvix Prime">
+  <meta property="og:description" content="Full-text search of the Snowden documents published by news outlets, 2013 to 2018.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../snowden-archive/archive.css">
+</head>
+<body class="page-graph page-archive">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html" aria-label="Korvix Prime home">
+        <img src="../../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../../index.html#cover">What we cover</a>
+        <a href="../../index.html#latest">Latest</a>
+        <a href="../../index.html#about">About</a>
+        <a href="../../usaid-files-graph.html">USAID Files</a>
+        <a href="../../snowden-archive.html">Snowden Archive</a>
+        <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="d-title">
+      <div class="wrap">
+        <p class="muted"><a href="../../snowden-archive.html">← Back to search</a></p>
+        <div class="page-hero">
+          <span class="section-label">Snowden Archive · Der Spiegel · 2014-12-28</span>
+          <h1 id="d-title">Analysis From Ssl tls Connections Through GCHQ In The Flying Pig Database</h1>
+        </div>
+        <p><a class="btn btn-ghost arc-pdf" href="../pdfs/2014/20141228-derspiegel__analysis_from_ssl-tls_connections_through_gchq_in_the_flying_pig_database.pdf" rel="noopener">Open the original PDF</a></p>
+        <dl class="arc-meta"><dt>Published</dt><dd>2014-12-28 by Der Spiegel</dd><dt>Pages</dt><dd>11</dd><dt>File size</dt><dd>1.5 MB</dd><dt>Text source</dt><dd>Embedded PDF text</dd><dt>Highest marking found</dt><dd>None detected</dd><dt>Markings found</dt><dd>None detected</dd><dt>Declassify on</dt><dd>None found</dd><dt>Dates mentioned</dt><dd>None found</dd><dt>File name</dt><dd>20141228-derspiegel__analysis_from_ssl-tls_connections_through_gchq_in_the_flying_pig_database.pdf</dd></dl>
+        <p class="arc-nav"><a data-prev href="20141214-theintercept__gchq_stargate_cne_requirements.html">← Previous document</a> <a data-next href="20141228-derspiegel__analytic_challenges_from_active_passive_integration_when_nsa_attacks_ipsec_vpns.html">Next document →</a></p>
+        <details class="arc-text" open><summary>Extracted text</summary><pre id="t">TS//SI//REL
+
+
+TLS trends at GCHQ
+
+
+       TS//SI//REL
+
+
+                     TS//SI//REL
+
+
+             Source of data
+• Our TLS events come from our TLS app
+  -Runs on special source (approx. 200 x 10G) and
+   Comsat data
+  -Produces unselected events: about 10 billion Server
+   Helios per week
+• Records details about the handshake: IPs, Hello
+ messages, Certificate, Key Exchanges
+• Events stored for 6 months in our clouds
+
+
+                      TS//SI//REL
+
+
+                     TS//SI//REL
+
+
+            Trends Reports
+• We summarise these events to produce weekly
+ trends reports, which record:
+ -Types of key exchange (RSA/DH/EC)
+ - &quot;Top 40&quot; TLS services in use, highlighting new
+   services and changes in existing services
+ - Details about the crypt (e.g. DH moduli)
+ -&quot;Watchlist&quot; to keep an eye on widely-used services
+   (Facebook, Gmail, Hotmail, etc)
+
+
+                      TS//SI//REL
+
+
+                                                                                                                               TS//SI//REL
+
+
+                                           Exam pie top 40 services
+#•1 Top C e r t i f i c a t e s seer by Common Name
+
+|                        common Name                                  |               Modulus                  | v a l i d From | v a l i d u n t i l   |                  issuer org       | Postion |          % of Total       | Past % |          Raw count
+
+    &quot;.facebook. com                                                       BDAF38FB408B8B337E1D.. .(1024)         13/01/1Q            11/04/13               DigiCert Inc                     1 ill             9. 291 (10.205)                 968772690 (1127419008)
+    a248. e. akamai. net                                                  B40134F190AEBE48066F.. .(1024)         01/09/11            31/08/12               GTE c o r p o r a t i o n        2 (2)             7. 695 (7. 046&#x27;)                802295227 (778458790)
+    ww.facebook.com                                                       B87BD0B4783DF3CB4611.. .(1024)         17/11/11            13/07/12               V e r i s i g n Trust Network    3 (31             5. 096 (5.443)                  531368555 (601326037)
+    api.twitter.com                                                       [&gt;8ABCC50A9C36696D9AB. . . (2048)      18/05/10            17/05/12               Verisign, inc.                   4 (4)             4. 440 (4.839)                  463021773 (534657717)
+    &quot; . hotmail.com                                                       956F4C1D7B4904F9CAA6.. . (2048)        13/07/11            12/07/13                                                5 (5)             2. 728 (2.624&#x27;)                 284430903 (289947972)
+    urs.microsoft.com                                                     A7182FC26B834C47BFBC. . .(1024)        16/05/11            15/05/12                                                6 (61             2. 656 (2.584)                  276995437 (285510909)
+         channel. facebook. com                                           C5386D6248B91DE95A[&gt;4. . .(1024)       23/11/10            26/11/13               D i g i c e r t inc              7 (7)             2. 242 (2.401)                  233793675 (265316019)
+    s-static.ak.fbcdn.net                                                 C8E627515E97A92B68EE. . .(1024)        01/08/11            01/08/12               Akamai Technologies Inc          8 (10)            2. 180 (1. 584&#x27;)    = &gt;===      227382435 (175019929)
+    rn.facebook.com                                                       D10FC5EBFC66EB82D938. . .(10241        29/05/11            01/06/13               Equifax                          9 (14)            2. 046 (1.520)      = &gt;===      213407210 (&quot;1679419771
+    &quot;.data.toolbar.yahoo.com                                              AF227F382DE62FFA4 5EE.. .(1024)        24/06/10            2 5/08/13              Equifax                          10 (11)           1. 737 (1.573)                  181117743 (173876822)
+    login.yahoo.com                                                       B4F12A8383C1C3CD6CCE. . .(1024)        21/12/10            03/01/13               DigiCert Inc                     11 ( 1 / )        1. /19 (1.409)                  179230294 (15 5713115)
+    &quot; . i c l o u d . com                                                 B9053E899228403B6457.. . (20481        02/06/11            02/08/13               Entrust, Inc.                    12 (9)            1. 714 (1.753)                  178784944 (&quot;1936629021
+    &quot; . google.com                                                        A9619B9515B2AF7884A5.. .(1024)         08/03/12            08/03/13               Google i r e                     13 (12)           1. 478 (1.542)                  154111639 (17044 5646)
+    ww.update.microsoft.com                                               AC563853D7E933BD71F7.. . (2048)        19/04/11            18/04/13                                                14 (15)           1. 296 (1.466)                  13 5141462 (161960265)
+    s - s t a t i c . ak.facebook.com                                     AD58EA4811BD7ÛEDFC21.. .(10241         29/07/11            29/07/12               Akamai Technologies inc          15 (18)           1. 252 (1.354)                  13Û543626 (&quot;1496305451
+    api.login.icq.net                                                     C4B160ABD2B025383DF4. . . (2048)       30/06/11            16/08/17               V e r i s i g n , Inc.           16 (35)      ¥f      18« (0.478)      &gt; = &quot;&lt;      123931507 (52863604)
+                                                                                                                                                                                                          U
+    imap.qmail.com                                                        9AFDA9BEF8573B238052. . .(1024)        18/11/11            18/11/12               Google inc                       17 (25)              160 (0.659)                  120963041 (72889992)
+    l o g i n . [ l i v e , com                                           C548[)3D383 594EAC8B19. . . (2048)     28/09/11            27/09/12               Verisign, inc.                   18 (21)           1. 094 (0.9601                  114138558 (106107395)
+    p o p 3 . l i v e . com                                               A906AECB8EB6826C51BE. . . (2048)       24/03/11            23/03/13                                                19 (20)           1. 04 H (1.0241                 109361276 (113150224)
+    twitter.com                                                           9A21AA930F4ÛAE99EFBD.. . (20481        07/07/11            27/07/12               V e r i s i g n , Inc.           20 (19)           0. 969 (1.128)                  101088158 (&quot;1246472481
+    http.mws.mobile.live.com                                              F8B16F57A4 599C6F346F. . .(1024)       12/08/10            30/09/14               V e r i s i g n Trust Network    21 (16)           0. 955 (1.450)                  99584853 (160275556)
+    &quot; . ak.fbcdn. net                                                     AB42786DB7E50E2EFEBF. . .(1024)        13/01/12            13/01/13               Akamai Technologies Inc          22 (22)           0. 931 (0.907)                  9715 5933 (100210124)
+    &quot;.facebook. com                                                       AE94B171E2DECCC1693E. . .(10241        14/07/11            13/07/12               V e r i s i g n Trust Network    23 (13)           0. 843 (1.525)                  87967311 (168474280)
+    &quot; . imap.mail.yahoo,com                                               [&gt;4EBE5BEC7F392CC63E2. . . (2048)      11/05/11            15/05/13               D i g i c e r t inc              24 (29)           0. 702 (0.584)                  73246541 (64522656)
+    &quot;.itunes.apple.com                                                    BE929951748692EDF512. . .(1024)        23/06/09            22/06/14               V e r i s i g n , Inc.           25 (23)           0. 688 (0.739)                  71781445 (81745924)
+    Trustedsourceserver IMQAOI                                            DAB6BEB776DCFBBD33ÛB.. .(1024)         13/02/10            01/01/38               see                              26 (28)           0. 669 (0.614)      —           69784882 (67857652)
+    ww.google.com                                                         DEB72643A69985CD38A7. . .(1024)        26/10/11            30/09/13               Thawte Consulting (Pty) Ltd.     27 (24)           0. 665 (0.738)                  69403948 (81563480)
+    &quot;.whatsapp.net                                                        DA6040129F6D3C9ACE3B. . . (2048)       31/12/09            31/12/12               GoDaddy.com, Inc.                28 (27)           0. 627 (0.627)      = ====      65465951 (69350595)
+    game;.met as ervices.mi cr osoft.com                                  C83ÛF15AD53CE2589378. . . (2048)       16/05/11            15/05/13                                                29 (26)           0. 605 (0.6301      = ==&gt;=      63213853 (696066261
+    &quot; . c i t y v i l l e . zyrga. com                                    D5A3EE989786818E9EC2.. . (2048)        29/06/11            28/06/12               V e r i s i g n , Inc.           30 ( 3 / )        0. 583 (0.4 51)                 60885889 (49891238)
+    &quot; . zynga.com                                                         LF2A2823980A14D70D9F. . .(1024)        01/09/11            30/12/13               DigiCert Inc                     31 (33)           0. 569 (0.521)                  59409296 (57599432)
+    &quot;.twitter.com                                                         ACBEDF362314AÛ1E035E. . . (2048)       17/07/11            17/09/13               GeoTrust, i n c .                32 (30)           0. 5 54 (0.5751                 57778165 (63623 5771
+    &quot;.mail.ru                                                             AFD70CA3E329E37B15A6. . . (2048)       12/03/12            11/05/14               Thawte, Inc.                     33 (42)           0. 530 (0.425)      -&gt;          55267751 (46962081)
+    contacts, tnsn. com                                                   965A1B80E8E656C1D69E. . . (2048)       12/05/11            11/05/13                                                34 (34)           0. 514 (0.506)                  53694286 (55968833)
+    &quot; . s3.amazonaws.com                                                  93CD13 5CD0DBDED5608C. . .(1024)       15/12/10            18/12/13               D i g i c e r t inc              35 (38)           0. 509 (0.4501                  53084116 (497203391
+    &quot;.addons.mozilla.org                                                  B612D697D0571AFE9153. . . (2048)       27/12/10            29/12/12               GeoTrust, Inc.                   36 (31)           0. 492 (0.550)                  51395280 (60762021)
+    &quot; . s e c u r e s t u d i e s . com                                   K1591DBÛB316C39526B. . . (2048)        02/03/12            19/03/13               COM  O  D O CA Limited           37 (82)      &quot;    0.470 (0.143)       &gt;           49056755 (15851007)
+    s b O l . c y s h e i e v . h t i t . p r d . m i y o w a . net       [&gt;78B03FOD9C9E8B94415. . . (2048)      19/04/11            20/04/13               The U5ERTRUST Network            38 (39)           0. 444 (0.4471                  46338349 (493949881
+    &quot;.castle.zynga.com                                                    DA8920SÛ6F8929E98631.. .(10241         01/09/11            30/12/13               DigiCert Inc                     39 (44)           0. 438 (0.396)                  45721029 (43761752)
+    gs-loc.apple.com                                                      CC785DBDA5E720FE810B. . . (2048)       04/10/10            01/10/12               Entrust, inc.                    40 (43)           0. 419 (0.421)                  43766504 (46590125)
+    &quot;.Lalendar.yahoo.com                                                  C024E51Q1CAÛ4AAB04F7. . . (2048)       13/03/12            20/03/13               DigiCert Inc                     41 (63)      If   Q
+                                                                                                                                                                                                                  405 (0.205)      &gt;&gt;          42323610 (22677002)
+
+
+                                                                                                                                   TS//SI//REL
+
+
+                           TS//SI//REL
+
+
+    Trends Reports: Findings
+. RSA:DH:EC ratio roughly constant (90:5:5)
+  _ EC almost entirely Google (plus a bit of whatsapp)
+. New certificates mostly use 2048-bit RSA keys
+. We&#x27;ve seen new services jump up the list:
+  - S u m m e r 2011: Google&#x27;s switch to Elliptic Curves
+  _ A u t u m n 2011: Apple&#x27;s iCIoud service
+  - S p r i n g 2012: Increase in mobile Facebook encryption
+
+
+                             TS//SI//REL
+
+
+                    TS//SI//REL
+
+
+          TLS and targets
+• Trends reports not based on targeted data
+• How do we judge interest in TLS services,
+  and get analysts involved? Two ways
+  we&#x27;ve tried:
+  -Associate TLS events with targets, and inform
+    the relevant analysts (TargeTLS)
+  - Put TLS data out there for analysts to search
+    (FLYING PIG)
+
+
+                     TS//SI//REL
+
+
+                      TS//SI//REL
+
+
+           TargeTLS reports
+. BROAD OAK: GCHQ&#x27;s repository of target info
+• We match TLS events against this:
+  - Is the server IP in BROAD OAK?
+  - Does the certificate&#x27;s domain match a URL selector,
+    or a number of email selectors?
+• Email the relevant POC to ask if the traffic is of
+  interest
+• About 15% of the services we&#x27;ve identified in
+ this way have been worth looking into further
+
+
+                       TS//SI//REL
+
+
+                  TS//SI//REL
+
+
+             FLYING PIG
+• TLS knowledge base. Summarises all
+  TLS events to answer multiple
+  questions, e.g.:
+ - W h a t certificates are present on a given
+   IP?
+ -Which client IPs access a given service?
+ -Which TDIs can be associated with a
+   given service?
+
+
+                   TS//SI//REL
+
+
+                                                                                                                                                                                TS//SI//REL
+
+
+      Example:
+F L Y I N G PIG
+                search by domain
+TLB/SSL                            KNOWLEDGE                                    BABE
+                                                                                                                                                                                                                                                                                                                     Prototype owner: I
+HRA J u s t i f i c a t i o n      Q u e r y F L Y I N G P I G - g e n e r a l SSL t o o l k i t             Query Q U I C K A N T - Tor e v e r t s QFD
+
+ Query FLYING PIG                                                                                                                            S e r v e r certificate fields to s e a r c h within;
+  IP / n e t w o r k / certificate f i e l d          %mail.m                                                                            Subject common name                            [y]
+                                                                                                                           J
+                                                                                                                                         Subject organisation name
+ Q u e r y as: Q Client I P Q S e r v e r I P O                       B o t h
+                                                                                                                                         Issuer common name
+             or: O N e t w o r k [ e . g . 1 . 2 . 3 . 0 / 2 4 ]
+                                                                                                                                         Issuer organisation name
+             o r : £§) S e r v e r C e r t i f i c a t e [ e . g . % e x a m p l e , c o m ( u s e % f o r w i l d c a r d s ) ]         RSA m o d u l u s
+    Run Query!
+
+ [ C e r t i f i c a t e f i e l d s e a r c h : Q-&#x27;omail.ru|
+All H T T P r e q u e s t s m a t c h i n g y o u r q u e r y ( ?               )
+
+ 1 - 5 o f 5DD i t e m s                                                                                                                          10 1 2 5       1 50     1 100                                                                                                                                                                     1 2      3    4    5    6 7     1    H +
+
+S e r v e r IP                              Hnst name                                                                                                                                                                                                             First seen                          Last seen                                Count w / e                 Count all t i m e
+                                                                                                                                                                                                                                                                                                                                               25th Nov
+           ,184.105                        s w a , mail.ru                                                                                                                                                                                                       2011-10-13          16:05:53.0       2011-11-25 2 1 11 59.0                  6085663                   42640739
+            184.104                        5wa.mail.ru                                                                                                                                                                                                           2011-10-13          17:29:13.0       2011-11-25 2 1 11 55.0                  6073183                   36825411
+            134.201                        fc.ef.d4.cf.bd.al.top.mail.ru                                                                                                                                                                                         2011-10-13 21:43:10.0                2 0 1 1 - 1 1 - 2 5 2 1 10 4 9 . 0      4049743                   19360920
+            135.13                         top5.mail.ru                                                                                                                                                                                                          2011-10-14 20:00:00.0                2 0 1 1 - 1 1 - 2 5 2 1 12 0 5 . 0      3006868                   14168963
+            135,12                         top3.mail.ru                                                                                                                                                                                                          2011-10-14 20:00:00.0                2 0 1 1 - 1 1 - 2 5 2 1 10 4 8 . 0      2400950                   12306999
+All c e r t i f i c a t e s m a t c h i n g y o u r q u e r y ( ?         )                                                                                                                                                                                                                                                            Server IPs ( ?
+
+ Tip 1 : R i g h t click o n a r o w t o f i n d all s e r v e r I P s t h a t s e r v e t h a t c e r t i f i c a t e !                                                                                                                                                                                                                   T i p 1 : R i g h t click o n a s e r v e r IP t o
+ T i p 2 : Click o n t h e d i s k i c o n in t h e t i t l e b a r t o d o w n l o a d d a t a i n CSV f o r m a t !                                                                                                                                                                                                                      e x p l o r e it f u r t h e r !
+
+ Tip 3 : D o u b l e-click o n a f i e l d t o e n a b l e c o p y a n d p a s t e !                                                                                                                                                                                                                                                       1 - 2 5 of 5 0 0                    1 2     3 4
+ T i p 4 : C h a n g e d i s p l a y e d c o l u m n s ( &#x27; B a s i c &#x27; is d e f a u l t ; &#x27; A d v a n c e d &#x27; a d d s RSA M o d u l u s a n d c i p h e r s u i t e d i s t r i b u t i o n c o l u m n s ) :   Basic c o l u m n s      Advanced columns                                                                                  items                        5 6    7 • w
+                                                                                                                                                                                                                                                                                                                                           Server I P                 Cert        Cert
+ 1 - 10 of 70 i t e m s                                                                                                   IO    I 25      I 50     I 100                                                                                                                                    1   2 3   4   5   6    7     •                                            count       c o u n t all
+                                                                                                                                                                                                                                                                                                                                                                      w/e        time
+Full                            First seen                                          Count            C o u n t all      Valid from                 Valid to                    Subject common                     Subject         S u b j e c t org      Issuer common                  Issuer         I s s u e r org        Self                                    25th
+Certificate                                                                         vv/e             time                                                                      name                               country         name                    name                          country         name                  signe                                   Nov
+                                                                                    25th
+                                                                                    Nov
+                                                                                                                                                                                                                                                                                                                                                           Explore this server IP further!
+308203CD3032I2011-09-22                               2011-11-25                 ¡2952729           1 6 6 3 3 9 5 3 2011-01-31                    2012-03-27                  * mail.ru                           ru             lie m a i r u         i t h a w t e ssl ca            us             thawte,       nc.      ¡N
+                                                                                                                                                                                                                                                                                                                                                     177.1         333592          10526 IS
+              13:17:32                                19:01:59                                                      00:00:00                      23:59:59
+                                                                                                                                                                                                                                                                                                                                                     191.213       330212          1300617
+308203613082C2011-09-22                               2011-11-25                 249926             1085232            2010-01-21                 2011-02-20                  * mail.ru                           ru             lie m a i r u          t h a w t e premium            ¿a             thawte                 N
+              14:05:50                                10:5B:32                                                         00:00:00                   23:59:59                                                                                              s e r v e r ca                                c o n s u iti ng cc                            184.16        308599         2496916
+30820303308212011-10-07                               2011-11-25                    10059           30520              2011-09-25                 2013-11-23                  * .money.mail.ru                    ru             lie m a i r u          t h a w t e ssl ca             us             thawte,       nc.      N                       184.17        297282         2226133
+             20:29:55                                 18:53:40                                                         00:00:00                   23:59:59                                                                                                                                                                                           184.15        294437         2395012
+3082035130B2C2011-09-23                               2011-11-25                 576                B517               2010-01-25                 2012-01-27                  maii.ru.is                          is             m a i i . r u .15                                     us             equifax                N                       189.160       168414         659037
+             17:01:53                                 15:40:05                                                         15:42:05                   18:12:59                                                                                                                                                                                           164.77        120533         560336
+3 0 8 2 0 2 C83O02C2O11-0 B - 2 2                     2011-09-06                 0                  14B2               2011-03-04                 2012-03-03                  maii.ru-sib.ru                      us                                    maii.ru-sib.ru                 us                                    Y                       184.74        113555         515169
+                   08:14:21                           06:15:35                                                         06:42:12                   06:42:12
+                                                                                                                                                                                                                                                                                                                                                     184.75        112574         538512
+3002043B30B2C2011-10-17                               2011-11-25                 22                 1236               2011-05-27                 2012-07-25                  mail.ru-com.ru                                     m a i i . r u - c o m . r u t h a w t e du ssl ca     us             thawte,       nc.      N                       184.76        110325         690090
+             14:09:52                                 18:50:10                                                         00:00:00                   23:59:59
+                                                                                                                                                                                                                                                                                                                                                     135.55        3779           6023
+3OO2O3C43O02(2011-10-00                               2011-11-25                 301                1150               2010-02-13                 2012-11-00                  nrixl.5hogo-maN.ru                  ru             shogo                  shogo.ru                       ru             shogo                  N
+                                                                                                                                                                                                                                                                                                                                                     135.56        3740           7350
+             00:05:24                                 17:04:02                                                         14:19:06                   14:19:06
+                                                                                                                                                                                                                                                                                                                                                     134.151       3564           8498
+3OO2O4153O02C2O11-11-01                               2011-11-25                 246                693                2011-09-15                 2012-09-14                  limgs.mail.ru                       ru                                    lsp.cegedim.fr                 fr             cegedim                N
+             07:36:53                                 14:26:29                                                         11:47:51                   11:47:51                                                                                                                                                                                          63.121         2532           4SS7
+3OO2O2E43O02C2011-10-14                               2011-11-21                 201                306                2011-10-05                 2014-10-04                  m e d e r . f o t o .maii.ru        ru             maii.ru                meder.foto.mail.ru             ru             mail.ru                Y                       136.43        2523           9226
+             18:20:34                                 05:13:34                                                         08:07:34                   08:07:34                                                                                                                                                                                           134.98        2360           9165
+308204153082C2011-10-31                               2011-11-25                 99                 259                2011-09-15                 2012-09-14                  auth.mail.ru                        ru                                    isp.cegedim.fr                 fr             cegedim                N                       179.89        2227           7600
+             14:14:12                                 15:45:50                                                         11:47:51                   11:47:51                                                                                                                                                                                           175.90        2051           7320
+                                                                                                                                                                                                                                                                                                                                                     136.84        1981           8442
+
+
+                                                                                                                                                                                      TS//SI//REL
+
+
+                                                                                                                                                      TS//SI//REL
+
+                                         Example: search by server
+                                                                                                                                                                         i n
+FLYING
+T L S / S S L                        K N O W L E D G E
+                                                                          PIG     B A S E
+                                                                                                                                                                                                                                                                              Prototype owner:
+ HRA Justification                   Query F L Y I N G P I G - g e n e r a l SSL t o o l k i t      Query Q U I C K ANT - Tor events QFD
+
+  Query F L Y I N G P I G                                                                                                                                  S e r v e r IP-specific panels
+   IP / n e t w o r k ¡ certificate field                               ,184,14                                        General IP info                           •/    SSL Server certificates seen o n t h i s IP
+                                                                                                                       Top 10 SSL client geos                    •/    SSL P a t t e r n of life                   J
+  Query as;                Client I P @ S e r v e r I P    Both
+                                                                                                                       Top 10 SSL s e r v e r ports               j    HTTP r e q u e s t s t o t h i s IP         /
+        ori                N e t w o r k [e,g, 1,2,3,0/24]
+                                                                                                                       Top 10 SSL case n o t a t i o n s               Top 100 SSL clients
+               ori      • S e r v e r Certificate [ e , g %e:-¡ample,com (use % for wildcards)]                        SSL Traffic state
+     Run q u e r y !
+
+ [Certificate field searchi a /.jmail.ru|                                 Iserver [pT            • 184.141   O
+General I P info for s e r v e r I P          1B4.14
+Geolocation ( ? ):              W H O I S info i ? ):                                                                             AS info ( ? ):                                                                         D N S ( ? ):                                             Tor node ( ? J:
+Country; RU (M)                 Network;              1 7 6 . D / 2 0 , Network t y p e ; No r e s u l t s .                      A d v e r t i s e d by AS: 4 7 7 6 4 , Found w i t h i n n e t w o r k                 No results                                               No matches
+City: M O S C O W (L)           Company; Moil.Ru. Domain: mail.ru.                                                                                   76.D/2D
+                                                                                                                                  AS n a m e : M A I L R U - A S Limited liability cnmpany Mall.Ru.
+Top 10 S S L client geos ( ? )                                  Top 10 S S L s e r v e r ports ( ? )     Top 10 S S L case notations ( ? )                                                                                S S L Traffic stats f ?      1:
+                                                                                                                               Overall                                        Paired ( a p p r o x i m a t e )            For w e e k e n d i n g 2D11-12-23;
+                                                                                                                                                                                                                          No. unique clients = 1 0 4 3 1 7 .
+                                                                                                                                                                                                         o                % client-server IPs w i t h traffic s e e n in b o t h directions -
+
+           •                                                                                                                                                                                              D &#x27;
+
+
+           :
+           j
+           ]
+
+                                                                                                                                                                                                                          | L n i q u e clients with client-s    ;r J   Unique clients with s                ¡ U n i q u e clients with
+                                                                                                                                                                                                                          traffic only                             traffic only                            bidirectional traffic
+
+
+SSL Certificates seen on this IP f ? &gt;
+ Tip 1: Right click on a certificate t o e x p l o r e it f u r t h e r !
+
+  1 - 3 of 3 items                                                                                                           If     1 25     50 1     00                                                                                                                                                                          1
+
+ First seen on this I P                               L a s t seen nn this I P              Count w / e 25th         Count all time               Valid from                          Valid to                             S u b j e c t common name                                   I s s u e r common name
+                                                                                            Now
+2011-09-22 13:31:06                                  2011-11-25 19:01:47                    357643                   2359179                   2011-01-31 00:00:00                   2012-03-27 23:59:59                  +
+                                                                                                                                                                                                                              .rnail,ru                                               t h a w t e ssl ca
+2011-08-08 12:23:45                                  2011-11-25 07:50:07                    1441                     1447304                   2011-01-31 00:00:00                   2012-03-27 23:59:59                      mail.ru                                                 t h a w t e ssl ca
+2011-11-16 14:13:03                                  2011-11-16 14 13:03                                                                       2011-OB-O5 1 0 : 3 4 : 1 9            2014-03-05 10:34:19                                                                              go d a d d y secure certification a u t h o r i t y
+A v e r a g e pattern of life for a client ( s e e d e d around S S L events to this s e r v e r I P ) ( ? |                          )                        HTTP requests to this I P (top 1 0 0 ) ( ?          U )
+
+T i p 1 : Filter by m i r . *Vb occurrences of e v e n t :                                             11%       Apply filtering                               Tip 1 : Right click on a s e r v e r IP t o e x p l o r e it as a n SSL server!
+
+  1 - 8 of 2 3 3 items                                                  10 | 25 | 50 | 100                          1 2 3 4 5 6 7 *                            1 - 10 Of 2 2 6 items                                       ID    | 25 I 5 0 I 1QQ                                                     1 2 3 4 5 6 7 h                     M
+
+ Correlated e v e n t                                                                                                        Event         Percentage          Server IP                  H o s t name requested                                                                                 Count last             C o u n t all t i m e
+                                                                                                                             port          occurrences                                                                                                                                           week
+                                                                                                                                           of event                    184,14            e.maikru                                                        2011-10-14           2011 11-25        1989215                13SSE636
+GET r e q u e s t t o t o p 3 . m a i l . r u                                                           .135.12             00             20.1                        184.14            m.maikru                                                        2011-10-14           2011 11-25        89268                  664189
+GET r e q u e s t t o top5.rnail,ru                                                                     ,135,13             so             15,1                        104.14                       .104.14                                              2011-10-14           2011 11-25        17426                  100536
+GET r e q u e s t t o d O , c l , b f , a l . t o p , m a i l , r L j                                   .134,253            80             14,2                        184.14            a u t h . mail.ru                                               2011-10-14           2011 11-25        11738                  70020
+GET r p n n p s t t n mw mail ru                                                                         1 0 4 40           RO             13 2                        1 ÖJ 1 A          r-d m =.11 n                                                    o n i 1 _1 n_i j .   oni 1 1 1         öüüd                   íqqjn
+
+
+                                                                                                                                                           TS//SI//REL
+
+
+             TS//SI//REL
+
+
+           Contacts
+TLS trends: Crypt Operations
+BULLRUN team
+                              gchq)
+                            |@gchq)
+FLYING PIG: ICTR Network
+Exploitation
+                            |@gchq)
+
+
+              TS//SI//REL</pre></details>
+        <p class="graph-note">Text, markings and dates were extracted automatically and may contain errors. The PDF is the authoritative copy.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../../index.html">
+            <img src="../../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../../index.html#cover">What we cover</a>
+          <a href="../../index.html#latest">Latest</a>
+          <a href="../../index.html#about">About</a>
+          <a href="../../usaid-files-graph.html">USAID Files</a>
+          <a href="../../snowden-archive.html">Snowden Archive</a>
+          <a href="../../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+          <!-- PENDING counsel/terms confirmation: include this Grok credit only if counsel confirms SpaceXSI/Grok terms apply to these portraits. Exact tool, prompt, and commercial-use terms are currently UNCONFIRMED. -->
+          <!-- <p class="footer-meta">Team portraits created with Grok. These images are AI-generated and are not photographs of real people.</p> -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../snowden-archive/doc.js" defer></script>
+  <script src="../../js/follow-card.js?v=2" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

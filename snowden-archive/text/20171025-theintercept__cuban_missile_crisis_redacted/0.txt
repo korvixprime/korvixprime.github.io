@@ -1,0 +1,75 @@
+
+
+
+                            SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+-    by ELNOT and by
+     identification of the
+     associated system.
+21. (U) The fact of land-based     UNCLASSIFIED                N/A       N/A
+ELINT collection during and
+related to the crisis.
+22. (U) The fact of airborne       UNCLASSIFIED                N/A       N/A
+ELINT collection during and
+related to the crisis.
+23. (U) The identification of      Classification determined                         (U) Details relating to
+types of aircraft used for ELINT   on a case-by-case basis.                          specific airborne
+collection during and related to                                                     platforms and systems
+the crisis.                                                                          used during the crisis
+                                                                                     should be treated
+                                                                                     according to applicable
+                                                                                     guidance.
+24. (U) The identification of a    CONFIDENTIAL//              1.4 (c)   25 years*   (U) Regardless of how
+specific aircraft used for ELINT   REL TO USA, AUS, CAN,                             identified.
+collection during and related to   GBR, NZL
+the crisis.
+25. (U) The fact of shipborne      UNCLASSIFIED                N/A       N/A
+ELINT collection during and
+related to the crisis.
+26. (U) The identification of      UNCLASSIFIED                N/A       N/A
+types of ships used for ELINT
+collection during and related to
+the crisis.
+27. (U) The identification of a    UNCLASSIFIED                N/A       N/A
+specific ship used for ELINT
+collection during and related to
+the crisis.
+28. (U) The fact of                UNCLASSIFIED                N/A       N/A
+satellite/overhead ELINT
+collection during and related to
+the crisis.
+29. (U) Details regarding          CONFIDENTIAL//              1.4 (c)   25 years*   (U) The association of a
+satellite/overhead ELINT           REL TO USA, AUS, CAN,                             specific ELINT intercept
+collection during and related to   GBR, NZL                                          with satellite/overhead
+the crisis.                                                                          collection is classified.
+                                   At a minimum.
+30. (U) The association of a       SECRET//                    1.4 (c)   25 years*
+specific ELINT intercept during    REL TO USA, AUS, CAN,
+and related to the crisis with a   GBR, NZL
+specific type of collection.
+31. (U) The association of a       SECRET//                    1.4 (c)   25 years*
+Circular Error of Probability      REL TO USA, AUS, CAN,
+(CEP) or a confidence ellipse      GBR, NZL
+with an ELINT intercept during
+and related to the crisis.         At a minimum.
+32. (U) Parametric data derived    SECRET//                    1.4 (c)   25 years*
+from ELINT intercept during        REL TO USA, AUS, CAN,
+and related to the crisis.         GBR, NZL
+
+                                   At a minimum.
+
+
+                            SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+             SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+(U) * 25 years: Declassification in 25 years indicates that the information is
+classified for 25 years from the date a document is created or 25 years from the date
+of this original classification decision, whichever is later.
+
+
+             SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+

@@ -1,0 +1,325 @@
+n Register and Trap and Trace Provisions (U)
+
+       The pen register and trap and trace surveillance provisions of FISA, 50 U.S.C. §§ 1841-
+1846, and of the criminal law, 18 U.S.C. §§ 3121-27, do not apply to the communications
+metadata analysis that NSA wishes to conduct. (S//SI)
+
+        First, for the purpose of these provisions, "pen register" is defined as "a device or process
+which records or decodes dialing, routing, addressing or signaling information." 18 U.S.C.
+§ 3127(3); 50 U.S.C. § 1841(2). When NSA will conduct the analysis it proposes, however, the
+dialing and other information will have been already recorded and decoded. Second, a "trap and
+trace device" is defined as "a device or process which captures the incoming electronic or other
+impulses which identify the originating number or other dialing, routing, addressing and
+signaling information." 18 U.S.C. § 3127(4); 50 U.S.C. § 1841(2). Again, those impulses will
+already have been captured at the point that NSA conducts chaining. Thus, NSA's
+communications metadata analysis falls outside the coverage of these provisions. (S//SI)
+
+                         SECRET//COMINT//QRCON,NOFORN//Xl
+
+
+                         S EC RET//CO M I N T//O RCO N ,N O FO RN//X1
+
+
+        Title III (U)
+
+        The federal criminal wiretap statute, Title III of the Omnibus Crime Control and Safe
+Streets Act, 18 U.S.C. § 2510, et seq., prohibits the unauthorized "interception]" of any wire,
+oral or electronic communication, id. at § 2511(1), which is defined as the acquisition of the
+"contents" of the communication, id. at § 2510(4). It also prohibits the use and disclosure of the
+"contents" of such a communication if it was unlawfully intercepted. See id. at § 2511(1). For
+the purpose of these prohibitions, "contents" is defined as "information concerning the substance,
+purport, or meaning of that communication." Id. § 2510(8); see United States v. New York
+Telephone Co., 434 U.S. 159 (1977) (holding that Title III does not cover the acquisition of
+metadata with pen registers). By its terms, the Supplemental Procedures' definition of the
+communications metadata to be analyzed excludes information about the substance, purport, or
+meaning of the communication. For this reason at least, the prohibitions of section 2511 (1 ) do
+not apply to the proposed communications metadata analysis. (S//SI)
+
+       Executive Order 12333 and Related Procedures (U)
+
+         Executive Order 12333 requires the NSA to conduct its signals intelligence activities
+involving the collection, retention, or dissemination of information concerning United States
+persons in accordance with procedures approved by the Attorney General. See id. § 2.3; § 2.4.9
+These procedures must permit the collection, retention, and dissemination of certain types of
+information including foreign intelligence information in a manner that protects constitutional
+and other legal rights and limits the use of the information to lawful government purposes. See
+id. § 2.4. The Attorney General approved the current Department of Defense procedures and
+Classified Annex in October 1982. (U)
+
+         The current DOD procedures and their Classified Annex may be read to restrict NSA's
+ability to conduct the desired communications metadata analysis, at least with respect to metadata
+associated with United States persons. In particular, this analysis may fall within the procedures'
+definitions of, and thus restrictions on, the "interception" and "selection" of communications.
+
+
+       9
+          hi addition, section 2.5 of Executive Order 12333 provides that the "Attorney General
+hereby is delegated the power to approve the use for intelligence purposes, within the United
+States or against a United States person abroad, of any technique for which a warrant would be
+required if undertaken for law enforcement purposes." Because individuals have no reasonable
+expectation of privacy in the types of metadata at issue here, no warrant would be required to
+analyze this information for law enforcement purposes. In addition, the analysis of information
+legally within the possession of the government is likely neither a "search" nor a "seizure" within
+the meaning of the Fourth Amendment. See note 4, supra. Section 2.5 thus does not require the
+Attorney General to approve NSA's proposed analysis of communications metadata. (S)
+
+                        SECRET//COMINT//ORCON,NOFORN//Xl
+
+                                              - 8-
+
+
+                        SECRET//COMINT//ORCON,NOFORN//Xl
+
+
+Accordingly, the Supplemental Procedures that would govern NSA's analysis of communications
+metadata expressly state that the DOD Procedures and the Classified Annex do not apply to the
+analysis of communications metadata. Specifically, the Supplemental Procedures would clarify
+that "contact chaining and other metadata analysis do not qualify as the 'interception' or
+'selection' of communications, nor do they qualify as 'usfing] a selection term,' including using a
+selection term 'intended to intercept a communication on the basis o f . . . [some] aspect of the
+content of the communication." Once approved, the Supplemental Procedures will clarify that
+the communications metadata analysis the NSA wishes to conduct is not restricted by the DOD
+procedures and their Classified Annex. (S//SI)
+
+        The Supplemental Procedures define the terms "communications metadata," "contact
+chaining," and "metadata analysis." The Supplemental Procedures also state that NSA will
+conduct contact chaining and other metadata analysis only for valid foreign intelligence
+purposes; disseminate the results of its analysis in accordance with current procedures governing
+dissemination of information concerning U.S. persons as set forth in Section 4.A.4 of the
+Classified Annex; and investigate any apparent misuse or improper dissemination of metadata
+and report the same to the appropriate oversight organization(s). (S//SI)
+
+        In addition, the NSA letter accompanying the Supplemental Procedures proposes a
+regulatory and oversight regime for the handling of communications metadata of U.S. persons.
+NSA states that access to communications metadata will be restricted to only those personnel
+with a need for this data in the performance of their official duties. Before gaining access to
+communications metadata, NSA or other personnel working under the authority of the Director
+of NSA will receive mandatory training approved by the General Counsel of NSA on the proper
+use of such databases and chaining tools. When logging into the electronic data system, users
+will view a banner that re-emphasizes key points regarding use of the data, chaining tools, and
+proper dissemination of results. NSA will also create an audit trail of every query made in each
+database containing U.S. communications metadata, and a network of auditors will spot-check
+activities in the database to ensure compliance with all procedures. In addition, the NSA
+Oversight and Compliance Office will conduct periodic super audits to verify that activities
+remain properly controlled. Finally, NSA will report any misuse of the information to the NSA's
+Inspector General and Office of General Counsel for inclusion in existing or future reporting
+mechanisms related to NSA's signals intelligence activities. (S//SI//OC,NF)
+
+        NSA also states it will report any changes to this oversight regime to the Assistant
+Attorney Genera] for the National Security Division, and, by October 15 of each year, will submit
+a report to the Attorney General regarding the kinds of information the NSA is collecting and
+processing as communications metadata, NSA's implementation of its compliance procedures,
+and any significant new legal or oversight issues that have arisen in connection with NSA's
+activities described in this memorandum. (C)
+
+
+                         SECRET//COMINT//ORCON,NOFORN//Xl
+                                              _ 9_
+
+
+                         S E C R ET7/ CO MINT//0 RC O N,NO FO R N//X1
+
+
+       As drafted, the Supplemental Procedures meet the requirements of Executive Order
+12333. Together with the current approved procedures, they continue to permit the collection of
+foreign intelligence and other information and, as explained above, the metadata analysis will be
+for lawful government purposes and consistent with the Constitution and other applicable law.
+(S)
+RECOMMENDATION:              Based on the information provided by NSA and our analysis of
+applicable law, we conclude that there are no constitutional or statutory restrictions on NSA's
+proposed use of communications metadata. We therefore recommend that you approve the
+Supplemental Procedures. (S//SI)
+
+
+                        S ECR ET//COMINT//0 RCON,N O FORN//X1
+
+                                             - 10 -
+
+
+(S//SÏ) Department of Defense Supplemental Procedures Governing
+Communications Metadata Analysis
+
+Sec. 1: Purpose
+
+(S//SI) These procedures supplement the Procedures found in DoD Regulation
+5240.1-R and the Classified Annex thereto. These procedures govern NSA's
+analysis of data that it has already lawfully collected and do not authorize
+collection of additional data. These procedures also clarify that, except as stated
+in section 3 below, the Procedures in DoD Regulation 5240.1-R and the Classified
+Annex thereto do not apply to the analysis of communications metadata.
+
+Sec. 2: Definitions
+
+(S//SI) Communications metadata means the dialing, routing, addressing, or
+signaling information associated with a communication, but does not
+include information concerning the substance, purport or meaning of the
+communication. The two principal subsets of communications metadata are
+telephony metadata and electronic communications metadata.
+
+        (a) Telephony "metadata" includes the telephone number of the calling
+party, the telephone number of the called party, and the date, time, and
+duration of the call. It does not include the substance, purport, or
+meaning of the communication.
+
+       (b) For electronic communications, "metadata" includes the information
+appearing on the "to," "from," "cc," and "bee" lines of a standard
+e-mail or other electronic communication. For e-mail communications,
+the "from" line contains the e-mail address of the sender, and the "to,"
+"cc," and "bcc" lines contain the e-mail addresses of the recipients.
+"Metadata" also means (1) information about the Internet-protocol (IP)
+address of the computer from which an e-mail or other electronic
+communication was sent and, depending on the circumstances, the IP
+address of routers and servers on the Internet that have handled the
+communication during transmission; (2) the exchange of an IP address and
+e-mail address that occurs when a user logs into a web-based e-mail
+service; and (3) for certain logins to web-based e-mail accounts, inbox
+metadata that is transmitted to die user upon accessing the account.
+"Metadata" associated with electronic communications does not include
+information from the "subject" or "re" line of an e-mail or information
+from the body of an e-mail.
+
+
+       (S//S1) Contact chaining. Contact chaining is a process by which
+communications metadata is organized. It shows, for example, the telephone
+numbers or e-mail addresses that a particular telephone number or e-mail address
+has been in contact with, or has attempted to contact. Through this process,
+computer algorithms automatically identify not only the first tier of contacts made
+by the seed telephone number or e-mail address, but also the further contacts made
+by the first tier of telephone numbers or e-mail addresses and so on.
+
+Sec. 3: Procedures
+
+   (a) (S//SI) NSA will conduct contact chaining and other communications
+metadata analysis only for valid foreign intelligence purposes.
+
+   (b) (S//SI) NSA will disseminate the results of its contact chaining and other
+analysis of communications metadata in accordance with current procedures
+governing dissemination of information concerning US persons. See Section
+4.A.4 of the Classified Annex to Procedure 5 of DoD Regulation 5240.1-R.
+
+   (c) (U//FGUO) Any apparent misuse or improper dissemination of metadata
+shall be investigated and reported to appropriate oversight organization(s). See
+Procedure 15 of DoD Regulation 5240.1 -R.
+
+Sec. 4: Clarification
+
+       (S//SI) For purposes of Procedure 5 of DoD Regulation 5240.1-R and the
+Classified Annex thereto, contact chaining and other metadata analysis do n.<t
+qualify as the "interception" or "selection" of communications, nor do they qualify
+as "usfing] a selection term," including using a selection term "intended to
+intercept a communication on the basis o f . . . [some] aspect of the content of the
+communication."
+
+
+                                                  /a
+DL Robert Qátes                                  Date
+Secretary of Defense
+
+
+Michael B. Mukasey                               Date
+Attorney General
+ of the United States
+
+
+                        SECRET//COMINT//ORCONJN[OFO»N//XI
+                       NATIONAL SECURITY AGENCY
+                    r o w moms     e. meads, M a r y l a n d m t b b - m m
+
+
+                                                      Serial: GC/120/06
+                                                      28 September 2006
+
+Mr. Ismea A. Baker
+Counsel for Intelligence Policy
+U.S. Department of Jnsticc
+950 Pennsylvania Avmue, N.W.
+Washington, D.C. 20530
+
+Dear Jim:
+
+       (S//SI) The National Security Agency <NS A) is requesting thai the Secretary of
+Defease and fee Attorney General approve an amendment to the Classified. Annex to
+Deptotmeni of Defease Procedures Under Executive Order 12333 (May 27,1988). That
+amendment would permit NSA personnel analyzing communications metadata to analyse
+contacts involving U.S. telephone numbers, e-mail addresses, and other identifiers.
+While NSA has for several years »gaged in such activities» it has heretofore? applied
+procedures in a manner that has precluded it from chaining "from" or "through"
+communications connections withtelephonenumbers and electronic ccsmmunications
+metadata when it has had reason to believe the comnajmcations were those of U.S.
+persons.
+
+         (S//SI/OC,NF) NSA is committed to vigorous and effective oversight of all of its
+activities thai afifect ifceprivacy interests of U.S. parsons. With respect to the
+communications metadata of U.S. parsons affected by this smsaadment, NSA wishes to
+inform you of the following:
+
+         1. NSA acquires this comtmmicationa metadata under its authority to collect,
+process, and disseminate signals intelligence information under Executive Order 12333.
+All ofthe communications metadata that NSA acquires under this authority should have
+at least one communicant outside tb® United Ststes.
+
+       2. The Oversight and Compliance Office in NSA's Sigaals Intelligence
+Directorate conducts oversight of NSA's activities involving Communications metadata,
+
+       3. NSA restricts access to communications metadata to those analytic and other
+personnel with a need for this data in the po&nnance of their official duties.
+
+
+                                                          Derived From: NSA/CSSM 1-52
+                                                                        Dated; 20041123
+                                                                 Declassify on: 20291123
+
+
+                        SEQ8JCT//COMINT//ORCON^iOFORN//Xl
+
+
+                         SECRIT//COMDTr//ORCC»iJSOFOÄN//Xl
+
+
+       4. Bsftr© NSA or other personnel working under the authority oftfie Director of
+NS A obtain access to comauaucsiions metadata, such personnel will receive mandatoiy
+training, approved by the General Counsel ofNSA, on the prop® me of such databases
+and chaining took. That traioiog may be provided on-lmt. U s e s will complete sad
+acknowledge the training before access. The training will highlight tie sensitivity of the
+data and the users' obligations when accessing the data, the restriction oil-use of tie data
+to foreign intelligence proposes only, and the requirement tofollowrequiredprocedures
+when, disseminating results.
+
+        5. Before accessing the data, m m will view a banner, displayed upon login and
+positively acknowledged by the user, that re-emphasizes the key points regarding use of
+the data and chaining tools, sod props" dissemination of aay results obtained.
+
+       6. NSA creates audit trails of evesy quay mads in each database containing U.S.
+communications metadata, and has a network of auditors who will be responsible for
+spot-checking activities in the database to ensure that activities remain compliant with the
+procedures «tombed for the data's use. The Oversight and Compliance Office conducts
+periodic super audits to verify that activities remain properly controlled.
+
+        7. NSA will report-any misuse of fee information to NSA's Inspector General
+and Office of General Counsel for inclusion in existmg orfoturereports^
+relating to NSA's signals intelligence activities.
+
+        (C) Should any of these statements change, NSA will promptly inform the
+Assistant Attorney General, Naiionai Security Division, U.S. Department of Justice. In
+this event, NSA will discuss with the Assistant Attorney General what other steps NSA
+Should take to ensure effbetive oversight ofcommumcationg metadata of U.S. persons.
+
+        (C) In addition, each year by October 15 th, I will report to the Attorney General
+on (i) the kinds of information that NSA is collecting and processing as communications
+metadata; <ii) NSA's implementation of the steps described above; and (iii) any
+significant new legal or oversight issues that have arisen in connection with NSA's
+collection, processing, or dissemination of coxmnunications metadata of U.S. persons.
+
+
+                                   VITOT. POTENZA
+                                  Acting General Counsel
+
+
+cc: General Counsel, Department of Defease
+    General Counsel, Office of Director ofNaiional Intelligence
+    Civil Liberties Protection Officer, Office of Director of National Intelligence
+
+
+                         sEcmTmoMMT/mRcm^mom/m
+
+

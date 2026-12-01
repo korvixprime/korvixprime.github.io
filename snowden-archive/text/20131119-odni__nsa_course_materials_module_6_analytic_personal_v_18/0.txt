@@ -1,0 +1,332 @@
+                                                                                                                             Version 18 (Final)
+                                                                                                                             Updated 10/17/11
+                                                           TOP SECRET//SI//NOFORN
+                                                                                                                      Includes CAO feedback changes
+COURSE: (TS//SI//NF) OVSC1205 Special Training on FISA (Analytical)
+Module 6: (U) The Analytical Work Role
+
+DATE/PREPARER:                                        Topic                         Page Classification                                Page Number
+                                                   (U) Module                    TOP SECRET//SI//NOF ORN                                  1 of 12
+                                                   Introduction
+                                                      Home                Exit       |        Glossary                     Back           |          Next
+FRAME ID: 6010
+                                                (U) Module 6
+
+                                                (U) The Analytical Work Role
+NEXT FRAME ID: 6020
+                                                (U) This module will enable you to:
+
+                                                     •   (TS//SI//NF) Identify how BR and PR/TT fit into the analytic workflow
+BACK FRAME ID: n/a
+                                                     •   (TS//SI//NF) Recognize how BR and PR/TT authorities apply to real-life scenarios
+ALT TAG:
+
+GRAPHIC/AV:
+
+
+(TS//SI//NF) (OGC Attorney): Throughout the first five modules of our course, we have discussed the BR and PR/TT Orders and the policies and
+procedures NSA has implemented to provide reasonable assurance of compliance with the Orders. We also have looked at the community of people and
+the work roles that are involved across the Enterprise to support that aspect of the mission.
+
+(TS//SI//NF) (HMC Character): This part of our trip is designed specifically for anyone working in an analytical role, or supervising staff in an analytical role,
+in support of the BR and PR/TT Bulk Metadata Programs. In particular we will discuss facets of BR and PR/TT that are of interest to analysts and HMCs.
+This module will enable you to:
+    •    (TS//SI//NF) Identify how BR and PR/TT fit into the analytic workflow
+    •    (TS//SI,'/NF) Recognize how BR and PR/TT authorities apply to real-life scenarios
+
+                                                                                                                              Classified By: slsanc2
+                                                                                                                    Derived From: NSA/CSSM 1-52
+                                                                                                                                   Dated: 20070108
+                                                                                                                           Declassify On: 20350501
+                                                           TOP SECRET//SI//NOFORN
+                                                                 Page 1 of 12
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                            Topic                        Page Classification                          Page Number
+                                                (U) The CT Analyst's Toolkit        TOP SECRET//SI//NOFORN                             2 of 12
+
+                                                           Home                  Exit   |      Glossary                  Back           |         Next       |
+FRAME ID: 6020
+                                               (TS//SI//NF) BR and PR/TT Programs enable NSA to fill collection gaps left by our other
+                                               authorities
+
+
+NEXT FRAME ID: 6030
+
+
+BACK FRAME ID: 6010
+
+ALT TAG:
+
+GRAPHIC/AV:
+(TS//SI//NF) (Display introductory
+images/graphics pertinent to the Zazi
+story).
+(TS/.'SI.'/NF) Graphic showing the portfolio
+of CT authorities with BR and PR/TT
+highlighted. Possible video footage of the
+arrest.
+(TS//SI//NF) (HMC Character): In Module 1, we mentioned that in order to gain comprehensive insight into a target's activities, it is often necessary to
+leverage multiple authorities and tools. CT targets have maintained an ongoing desire to conduct attacks within the United States. Given the unique U.S.-
+focus of the BR and PR/TT Programs, NSA is able to fill collection gaps left by our other authorities.
+
+(TS//SI//NF) To illustrate how these various authorities can complement each other to fill critical gaps, as well as to show how BR and PR/TT fit into the
+analytic workflow, we'll step through the example of Najibullah Zazi and the New York subway plot.
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 2 of 12
+
+
+                                                           TOP SECRET//SI//NOFORN
+DATE/PREPARER:                                             Topic                         Page Classification                           Page Number
+                                               (U) Applying BR and PR/TT in           TOP SECRET//SI//NOFORN                              3 of 12
+                                                   the Analytic Work Flow
+                                                           Home                    Exit          Glossary                   Back                     Next
+FRAME ID: 6030
+
+
+NEXT FRAME ID: 6040
+
+
+BACK FRAME ID: 6020
+
+ALT TAG:
+
+GRAPHIC/AV:
+(TS//SI//NF) Graphic showing the portfolio
+of CT authorities with BR and PR/TT
+highlighted
+
+
+(TS//SI//NF) (HMC Character):                                        CT analysts discovered a Pakistan-based email address associated with
+external operations                                                                                                                   the analysts
+tasked the address to FAA 702 and reviewed the subsequent traffic on a regular basis.
+
+(TS//SI//NF) In Fall of 2009, one particular piece of content collection obtained from FAA 702 revealed an email exchange between a Pakistan-based target
+and an unknown individual suggesting that an unspecified terrorist operation was about to take place. Within this email, the analyst also discovered what
+appeared to be a U.S.-based phone number that was missing the country code.                                                                               Comment [a1]: Graphic of 2 terrorists sending
+                                                                                                                                                                 email to each other, show email indicating threat and
+                                                                                                                                                                 containing a number without country code
+
+
+                                                           TOP SECRET//SI//NOFORN
+                                                                 Page 3 of 12
+
+
+                                                      TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                           Topic                    Page Classification                       Page Number
+                                             (U) Applying BR and PR/TT in      TOP SECRET//SI//NOF ORN                         4 of 12
+                                                 the Analytic Work Flow
+                                                         Home               Exit         Glossary                 Back                   Next
+FRAME ID: 6040
+
+
+NEXT FRAME ID: 6050
+
+
+BACK FRAME ID: 6030
+
+ALT TAG:
+
+GRAPHIC/AV:
+(TS//SI//NF) Graphic showing the portfolio
+of CT authorities with BR and PR/TT
+highlighted
+
+
+                                                 NSA reported the suspicious activity and minimized U.S. phone number in a standard EGRAM. After
+receiving the unminimized U.S. phone number through NSA's Identity Release process, the FBI learned that the user of the unknown email address and
+owner of the phone number was a Colorado-based individual named Najibullah Zazi. FBI immediately started an investigation into Zazi's activities.    [ a 2 ] : Maybe show report or something
+                                                                                                                                                     ^ I t o send serial numbers
+
+
+                                                      TOP SECRET//SI//NOFORN
+                                                            Page 4 of 12
+
+
+                                                           TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                              Topic                         Page Classification                            Page Number
+                                                (U) Applying BR and PR/TT in           TOP SECRET//SI//NOF ORN                              5 of 12
+                                                    the Analytic Work Flow
+                                                            Home                    Exit          Glossary                    Back                     Next
+FRAME ID: 6050
+
+                                               (TS//SI//NF)
+                                                                                            person Najibullah Zazi is the user oft
+                                                                                                      | According to SIGINT reporting
+NEXT FRAME ID: 6060                                                    I a Pakistan-based al-Qa'ida(AQ) facilitator,
+                                                                                                   Ireceived an emailfromNaiiDUllanzazion                        6
+
+
+BACK FRAME ID: 6040
+                                                                                              phone number.
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Show graphic of the RAS equation
+here.
+(TS//SI//NF) Graphic showing the portfolio
+of CT authorities with BR and PR/TT
+highlighted
+(U) Highlight the important parts of the
+statement
+(TS//SI//NF) (HMC Character): Simultaneously, to gain a fuller picture of Zazi's contacts, an NSA CT analyst submitted a RAS-approval request to an HMC
+on Zazi's phone number and email address. Recall from Module 3 that, in order to meet the RAS standard, an identifier must be tied to s p e c i f i c ^ ^ l
+                                    In this case, the analyst met the RAS standadJjyJja£jngJh£Ju£ijii£ation on the fact that Zazi was in direct
+communication with the Pakistan-based email address used by a member of                                        Zazi is a U.S. person, after the RAS
+requests on Zazi's identifiers were reviewed by an HMC, they were then sent to OGC, who performed a First Amendment review and gave the final
+approval.
+                                                                                                                                                                  Comment [chr4]: With the RAS 'template' are
+(TS//SI//NF) When considering RAS, analysts should remember to include just the basic facts needed with supporting documentation, as was done in the we going to pull up the key items in text bubbles or a
+Zazi case, and not clutter the justification with excess information or documentation.                                                               'cloud' ala the rainbow slide presentation?
+
+
+                                                           TOP SECRET//SI//NOFORN
+                                                                 Page 5 of 12
+
+
+                                                             TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                                Topic                          Page Classification                              Page Number
+                                                  (U) Applying BR and PR/TT in            TOP SECRET//SI//NOF ORN                                6 of 12
+                                                      the Analytic Work Flow
+                                                              Home                     Exit           Glossary                    Back                      Next
+FRAME ID: 6060
+
+
+NEXT FRAME ID: 6070
+
+
+BACK FRAME ID: 6050
+
+ALT TAG:
+
+GRAPHIC/AV:
+(TS//SI//NF) Graphic showing the portfolio
+of CT authorities with BR and PR/TT
+highlighted
+(U) Use screen shots to illustrate main
+points
+
+
+(TS//SI//NF) (HMC Character): After the RAS requests were approved, using the BR and PR/TT modes of                              CT analysts began running federated
+metadata queries on the approved identifiers, as we discussed in Module 4. The analyst querying ZazTsColoradoDhone number discovered that around
+the time that Zazi exchanged emails with the                                     he had also c o n t a c t e d ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ h o n e numbers. Using the
+guidance that we discussed in Module 4, the analyst determined that Zazi's contacts with these ^ ^ ^ ^ ^ B i u i i i l n i        i n unique to BR metadata. Based on
+this uniqueness, the analyst began drafting a report in accordance with the dissemination guideli                we reviewed in Module 4. Before the report was
+released, the Chief of S l 2 determined that the report met the CT Nexus criteria and approved its release.                                                          Comment [a5]: Use one of screenshots showing
+                                                                                                                                                                       what a chain/query looks like
+(TS//SI//NF) Remember, even "fact o f statements describing what BR- or PR/TT-unique data was discovered are considered "query results" under FISC
+guidelines and must be handled in accordance with the Court Orders. However, once formally disseminated to customers, it no longer requires the
+             ¡protection and is treated as normal SIGINT analysis, as is the case with the example we have just described.
+
+
+                                                             TOP SECRET//SI//NOFORN
+                                                                   Page 6 of 12
+
+
+                                                   TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                        Topic                    Page Classification           Page Number
+                                          (U) Applying BR and PR/TT in      TOP SECRET//SI//NOF ORN             7 of 12
+                                              the Analytic Work Flow
+                                                      Home               Exit       Glossary          Back             Next
+FRAME ID: 6070
+
+
+NEXT FRAME ID: 6080
+
+
+BACK FRAME ID: 6060
+
+ALT TAG:
+
+GRAPHIC/AV:
+(TS/SI//NF) News report of the arrest
+(Raid/conviction in New York)
+(U) Use screen shots to illustrate main
+points
+
+
+(TS//SI//NF) (HMC Character):|
+
+
+                                                   TOP SECRET//SI//NOFORN
+                                                         Page 7 of 12
+
+
+TOP SECRET//SI//NOFORN
+
+
+TOP SECRET//SI//NOFORN
+      Page 8 of 12
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: SLS                                  Topic                         Page Classification                              Screen Number
+                                                (U) Knowledge                  TOP SECRET//SI//NOF ORN                                 8 of 12
+                                                   Check 1
+                                                    Home                Exit               Glossary                     Back                      Next
+FRAME ID: 6081                                (U) Knowledge Check
+
+                                              3) (TS//SI//NF) In this scenario, information was discovered that was unique to the BR authority. If that same
+                                              information had also been discovered in E.O. 12333 collection, a CT Nexus determination would still need to
+                                              be made in order to disseminate that information because the information was in the BR repository.
+NEXT FRAME ID: 6100                                a) (U) True
+                                                   b) (U) False
+
+                                              4) (TS//SI//NF) Why are students without|                 I allowed to learn that Zazi had contact with other New
+                                              York numbers?
+BACK FRAME ID: 6080                                a) (TS//SI//NF) That information is not specific enough to qualify a s |
+                                                   b) (TS//SI//NF) The information is over one year old
+ALT TAG:
+                                                   c) (TS//S!//NF) The information has been previously disseminated outside of NSA
+                                                   d) (TS//SI,'/NF) It is being shared for training purposes
+
+GRAPHIC/AV:
+
+
+(No audio or transcript on this page)
+
+Question 3. (TS//SI//NF) Correct! If the same information is discovered through another source, neither the BR nor PR/TT rules and requirements apply.
+(TS//SI//NF) Incorrect. The correct answer is b) (False). Neither the BR nor PR/TT rules and requirements apply if the same information is discovered
+through another source.
+
+Question 4. (TS//SI//NF) Correct! The information can be disclosed to those without |                 | because it has previously been disseminated outside
+of NSA.
+(TS//SI//NF) Incorrect. The correct answer is c). The information can be disclosed to those without |                      because it has previously been
+disseminated outside of NSA.
+
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 9 of 12
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: SLS                                     Topic                           Page Classification                            Screen Number
+                                              (U) Practice Scenario 1               TOP SECRET/,'S!//NOFORN                               9 of 12
+
+                                                     Home                          Exit    |    Glossary       |          Back            |          Next
+FRAME ID: 6090                         (U) Practice Scenario 1
+
+                                       (TS//SI//NF) You are                     cleared analyst who, through PR/TT metadata analysis of seeds associated
+                                       with a high value CT target, has identified a PR/TT-unique direct contact - email a d d r e s s ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+                                       believed to be used by someone i n Y e m e n Y o u a r e n o t s u r e whether the identifier warrants further development as
+                                       a target, but to find out you place                                   in a tasking database to enable content collection from
+NEXT FRAME ID: 6100
+                                       E.O. 12333 sources. This tasking aaObaseiswiaelyavaNaDle to all intelligence analysts in the SIGINT Production
+                                       Chain. For this reason, you note in the comments field that this

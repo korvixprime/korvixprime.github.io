@@ -1,0 +1,336 @@
+                        TOP SECRET//COMINT//NOFORN//20320108
+
+
+                                            EXHIBIT A
+
+ PROCEDURES USED BY THE NATIONAL SECURITY AGENCY F O i f f A l b i T I l i s 3
+   NON-UNITED STATES PERSONS REASONABLY BELIEVED TO BE LOCATED
+     OUTSIDE THE UNITED STATES TO ACQUIRE FOREIGN I N T E L X i f l s i i ^ E ^'bUr
+ IN FO RM ATI ON PURSUANT TO SECTION 702 OF THE FOREIGN INTELLIGENCE
+                  SURVEILLANCE ACT OF 1978, AS AMENDED
+
+(S) These procedures address: (I) the manner in which the National Security Agency/Central
+Security Service (NSA) will determine that a person targeted under section 702 of the Foreign
+Intelligence Surveillance Act of 1978, as amended ("the Act"), is a non-United States person
+reasonably believed to be located outside the United States ("foreignness determination"); (II)
+the post-targeting analysis done by NSA to ensure that the targeting of such person does not
+intentionally target a person known at the time of acquisition to be located in the United States
+and does not result in the intentional acquisition of any communication as to which the sender
+and all intended recipients are known at the time of acquisition to be located in the United States;
+(III) the documentation of NSA's foreignness determination; (IV) compliance and oversight; and
+(V) departures from these procedures.
+
+I. (U) DETERMINATION OF W H E T H E R THE ACQUISITION TARGETS NON-
+UNITED STATES PERSONS REASONABLY BELIEVED TO BE LOCATED OUTSIDE
+THE UNITED STATES
+
+(S) NSA determines whether a person is a non-United States person reasonably believed to be
+outside the United States in light of the totality of the circumstances based on the information
+available with respect to that person, including information concerning the communications
+facility or facilities used by that person.
+
+(S) NSA analysts examine the following three categories of information, as appropriate under the
+circumstances, to make the above determination: (1) they examine the lead information they
+have received regarding the potential target or the facility that has generated interest in
+conducting surveillance to determine what that lead information discloses about the person's
+location; (2) they conduct research in NSA databases, available reports and collateral
+information (i.e., information to which NSA has access but did not originate, such as reports
+from other agencies and publicly available information) to determine whether NSA knows the
+location of the person, or knows information that would provide evidence concerning that
+location; and (3) they conduct technical analyses of the facility or facilities to determine or verify
+information about the person's location. NSA may use information from any one or a
+combination of these categories of information in evaluating the totality of the circumstances to
+determine that the potential target is located outside the United States.
+
+(TS//SI) In addition, in those cases where NSA seeks to acquire communications about the
+target that are not to or from the target, NSA will either employ an Internet Protocol filter to
+ensure that the person from whom it seeks to obtain foreign intelligence information is located
+                                                                   Derived From: NSA/CSSM 1-52
+                                                                                  Dated: 20070108
+                                                                          Declassify On: 20320108
+
+                        TOP SECRET//COMINT//NOFQRN//2Q320108
+
+
+                        TOP SECRET//COMINT//NOFGRN//20320108
+
+
+overseas, or it will target Internet links that terminate in a foreign country. In either event, NSA
+will direct surveillance at a party to the communication reasonably believed to be outside the
+United States.
+
+(S) Lead Information
+
+(S) When NSA proposes to direct surveillance at a target, it does so because NSA has already
+learned something about the target or the facility or facilities the target uses to communicate.
+Accordingly, NSA will examine the lead information to determine what it reveals about the
+physical location of the target, including the location of the facility or facilities being used by the
+potential target.
+
+(S) The following are examples of the types of lead information that NSA may examine:
+
+        a) Has the target stated that he is located outside the United States? For example, has
+           NSA or another intelligence agency collected a statement or statements made by the
+           target indicating that he is located outside the United States?
+
+       b) Has a human intelligence source or other source of lead information indicated that the
+          target is located outside the United States?
+
+        c) Does the lead information provided by an intelligence or law enforcement agency of
+           the United States government or an intelligence or law enforcement service of a
+           foreign government indicate that the target is located outside the United States?
+
+       d) Was the lead information about the target found on a hard drive or other medium that
+          was seized in a foreign country?
+
+       e) With whom has the target had direct contact, and what do we know about the location
+          of such persons? For example, if lead information indicates the target is in direct
+          contact with several members of a foreign-based terrorist organization or foreign-
+          based political organization who themselves are located overseas, that may suggest,
+          depending on the totality of the circumstances, that the target is also located overseas.
+
+(S) Information NSA Has About the Target's Location and/or Facility or Facilities Used by
+the Target
+
+(S) NSA may also review information in its databases, including repositories of information
+collected by NSA and by other intelligence agencies, as well as publicly available information, to
+determine if the person's location, or information providing evidence about the person's location,
+is already known. The NSA databases that would be used for this purpose contain information
+culled from signals intelligence, human intelligence, law enforcement information, and other
+sources. For example, NSA databases may include a report produced by the Central Intelligence
+Agency (CIA) with the fact that a known terrorist is using a telephone with a particular number,
+or detailed information on worldwide telephony numbering plans for wire and wireless telephone
+systems.
+
+
+                        TOP SECRET//COMINT//NOFORN//20320108
+                                                2
+
+
+                        TOP SECRET//COMINT//NOFORN//203201Q8
+
+
+(S) NSA Technical Analysis of the Facility
+
+(S) NSA may also apply technical analysis concerning the facility from which it intends to
+acquire foreign intelligence information to assist it in making determinations concerning the
+location of the person at whom NSA intends to direct surveillance. For example, NSA may
+examine the following types of information:
+
+(S) For telephone numbers:
+
+        a) Identify the country code of the telephone number, and determine what it indicates
+           about the person's location.
+
+       b) Review commercially available and NSA telephone numbering databases for
+          indications of the type of telephone being used (e.g. landline, wireless mobile,
+          satellite, etc.), information that may provide an understanding of the location of the
+          target.
+
+(S) For electronic communications accounts/addresses/identifiers:
+
+       Review NSA content repositories and Internet communications data repositories (which
+       contain, among other things, Internet communications metadata) for previous Internet
+       activity. This information may contain network layer (e.g., Internet Protocol addresses)
+       or machine identifier (e.g., Media Access Control addresses) information, which NSA
+       compares to information contained in NSA's communication network databases and
+       commercially available Internet Protocol address registration information in order to
+       determine the location of the target.
+
+(S) Assessment of the Non-United States Person Status of the Target
+
+(S) In many cases, the information that NSA examines in order to determine whether a target is
+reasonably believed to be located outside the United States may also bear upon the non-United
+States person status of that target. For example, lead information provided by an intelligence or
+law enforcement service of a foreign government may indicate not only that the target is located
+in a foreign country, but that the target is a citizen of that or another foreign country. Similarly,
+information contained in NSA databases, including repositories of information collected by NSA
+and by other intelligence agencies, may indicate that the target is a non-United States person.
+
+(S) Furthermore, in order to prevent the inadvertent targeting of a United States person, NSA
+maintains records of telephone numbers and electronic communications accounts/addresses/
+identifiers that NSA has reason to believe are being used by United States persons. Prior to
+targeting, a particular telephone number or electronic communications account/address/identifier
+will be compared against those records in order to ascertain whether NSA has reason to believe
+that telephone number or electronic communications account/address/identifier is being used by
+a United States person.
+
+
+                       TOP SECRET//COMINT//NOFORN//20320108
+                                                3
+
+
+                           TOP SECRET//COMINT//NOFORN//20320108
+
+
+(S) 111 the absence of specific information regarding whether a target is a United States person, a
+person reasonably believed to be located outside the United States or whose location is not
+known will be presumed to be a non-United States person unless such person can be positively
+identified as a United States person, or the nature or circumstances of the person's
+communications give rise to a reasonable belief that such person is a United States person.
+
+(S) Assessment of the Foreign Intelligence Purpose of the Targeting
+
+(S) In assessing whether the target possesses and/or is likely to communicate foreign
+intelligence information concerning a foreign power or foreign territory, NSA considers, among
+other tilings, the following factors:
+
+    a. With respect to telephone communications:
+
+             Information indicates that the telephone number has been used to communicate
+             directly with another telephone number reasonably believed by the U.S. Intelligence
+             Community to be used by an individual associated with a foreign power or foreign
+             territory;
+
+             Information indicates that a user of the telephone number has communicated directly
+             with an individual reasonably believed by the U.S. Intelligence Community to be
+             associated with a foreign power or foreign territory;
+
+         •   Information indicates that the telephone number is listed in the telephone directory of
+             a telephone used by an individual associated with a foreign power or foreign territory;
+
+             Information indicates that the telephone number has been transmitted during a
+             telephone call or other communication with an individual reasonably believed by the
+             U.S. Intelligence Community to be associated with a foreign power or foreign
+             territory;
+
+         •   Publicly available sources of information (e.g., telephone listings) match the
+             telephone number to an individual reasonably believed by the U.S. Intelligence
+             Community to be associated with a foreign power or foreign territory;
+
+             Information contained in various NSA-maintained knowledge databases containing
+             foreign intelligence information acquired by any lawful means, such as electronic
+             surveillance, physical search, or the use of a pen register and trap or trace device, or
+             other information, reveals that the telephone number has been previously used by an
+             individual associated with a foreign power or foreign territory; or
+
+
+1
+  (TS//SI//NF) The NSA knowledge databases that would be used to satisfy this factor contain fused intelligence
+information concerning international terrorism cullcd from signals intelligence, human intelligence, law enforcement
+information, and other sourccs. The information compiled in these databases is information that assists the signals
+intelligence system in effecting collection on intelligence targets. For example, a report produced by the CIA may
+include the fact that a known terrorist is using a telephone with a particular number. NSA would include that
+information in its knowledge databases.
+
+                           TOP SECRET//COMINT//NOFORN//20320108
+                                                       4
+
+
+                TOP SECRET//COM1NT//N OFO RN//203 20108
+
+
+•   Information made available to NSA analysts as a result of processing telephony
+    metadata records acquired by any lawful means, such as electronic surveillance,
+    physical search, or the use of a pen register or trap and trace device, or other
+    information, reveals that the telephone number is used by an individual associated
+    with a foreign power or foreign territory.
+
+With respect to Internet communications:
+    Information indicates that the electronic communications account/address/identifier
+    has been used to communicate directly with an electronic communications
+    account/address/identifier reasonably believed by the U.S. Intelligence Community to
+    be used by an individual associated with a foreign power or foreign territory;
+
+    Information indicates that a user of the electronic communications account/address/
+    identifier has communicated directly with an individual reasonably believed to be
+    associated with a foreign power or foreign territory;
+
+    Information indicates that the electronic communications account/address/identifier is
+    included in the "buddy list" or address book of an electronic communications
+    account/address/identifier reasonably believed by the U.S. Intelligence Community to
+    be used by an individual associated with a foreign power or foreign territory;
+
+    Information indicates that the electronic communications account/address/identifier
+    has been transmitted during a telephone call or other communication with an
+    individual reasonably believed by the U.S. Intelligence Community to be associated
+    with a foreign power or foreign territory;
+
+°   Public Internet postings match the electronic communications account/address/
+    identifier to an individual reasonably believed by the U.S. Intelligence Community to
+    be associated with a foreign power or foreign territory;
+
+    Information contained in various NSA-maintained knowledge databases of foreign
+    intelligence information acquired by any lawful means, such as electronic
+    surveillance, physical search, the use of a pen register or trap and trace device, or
+    other information, reveals that electronic communications account/address/identifier
+    has been previously used by an individual associated with a foreign power or foreign
+    territory;
+
+»   Information made available to NSA analysts as a result of processing metadata
+    records acquired by any lawful means, such as electronic surveillance, physical
+    search, or the use of a pen register or trap and trace device, or other information,
+    reveals that the electronic communications account/address/identifier is used by an
+    individual associated with a foreign power or foreign territory; or
+
+    Information indicates that Internet Protocol ranges and/or specific electronic
+    identifiers or signatures (e.g., specific types of cryptology or steganography) are used
+    almost exclusively by individuals associated with a foreign power or foreign territory,
+
+                TOP SECRET//COMINT//NOFORN//20320108
+
+
+                      TOP SECRET//COMINT//NOFGRN//20320108
+
+
+           or are extensively used by individuals associated with a foreign power or foreign
+           territory.
+
+II. (S) POST-TARGETING ANALYSIS BY NSA
+
+(S//SI) After a person has been targeted for acquisition by NSA, NSA will conduct post-
+targeting analysis. Such analysis is designed to detect those occasions when a person who when
+targeted was reasonably believed to be located outside the United States has since entered the
+United States, and will enable NSA to take steps to prevent the intentional acquisition of any
+communication as to which the sender and all intended recipients are known at the time of
+acquisition to be located in the United States, or the intentional targeting of a person who is
+inside the United States. Such analysis may include:
+
+   For telephone numbers:
+
+   c   Routinely comparing telephone numbers tasked pursuant to these procedures against
+       information that has been incidentally collected from the Global System for Mobiles
+       (GSM) Home Location Registers (HLR). These registers receive updates whenever a
+       GSM phone moves into a new sendee area. Analysis of this HLR information provides a
+       primary indicator of a foreign user of a mobile telephone entering the United States.
+
+   •   NSA analysts may analyze content for indications that a foreign target has entered or
+       intends to enter the United States. Such content analysis will be conducted according to
+       analytic and intelligence requirements and priorities.
+
+   For electronic communications accounts/addresses/identifiers:
+
+   ® Routinely checking all electronic communications accounts/addresses/identifiers tasked
+     pursuant to these procedures against available databases that contain Internet
+     communications data (including metadata) to determine if an electronic communications
+     account/address/identifier was accessed from overseas. Such databases contain
+     communications contact information and summaries of communications activity from
+     NSA signals intelligence collection. The foreign access determination is made based on
+     comparing the Internet Protocol address associated with the account activity to other
+     information NSA possesses about geographical area(s) serviced by particular Internet
+     Protocol addresses. If the IP address associated with the target activity is identified as a
+     U.S.-based network gateway (e.g., a Hotmail server) or a private Internet Protocol
+     address, then NSA analysts will be required to perform additional research to determine if
+     the access was in a foreign country using additional criteria such as machine identifier or
+     case notation (NSA circuit identifier) of a communications link known to be foreign.
+     Such databases normally maintain information about such activity for a 12-month period.
+     This data will be used in an attempt to rule out false positives from U.S.-based network
+     gateways. If the account access is determined to be from a U.S.-based machine, further
+     analytic checks will be performed using content collection to determine if the target has
+     moved into the United States.
+
+
+                      TOP SECRET//COMINT//NOFORN//20320108
+                                             6
+
+
+                        TOP SECRET//COMINT//NOFORN//20320108
+
+
+    •   Routinely comparing electronic communications accounts/addresses/identifiers tasked
+        pursuant to these procedures against a list of electronic communications accounts/
+        addresses/identifiers already identified by NSA as being accessed from inside the United
+        States. This will help ensure that no target has been recognized to be located in the
+        United States.
+
+    o   NSA analysts may analyze cont

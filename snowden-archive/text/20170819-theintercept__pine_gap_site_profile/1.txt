@@ -1,0 +1,187 @@
+outine, tasked mission. Intelligence
+Concept Partners     coordination, activity tip-off and fusion of COMINT, ELINT, and FISINT activity
+(CCCPs)              between RAINFALL, the Cryptologic Centers, the CCCPs, and other SIGINT and
+                     Intelligence Community (IC) watch operations is handled primarily by the Mission
+                     Situational Awareness (MSA) Cell at USJ-751. Coordination with remote partners in
+                     response to non-routine events or resolution of resource conflicts is performed by the
+                     MD in concert with Senior Watch Officers at the remote facilities.
+
+
+(U) Government of    5.3. (C//REL) As stated in the Implementing Arrangement between governments, the
+Australia            right to task RAINFALL by GOA will be accomplished through the USSS IAW existing
+                     U.S./Australian SIGINT arrangements. RAINFALL SIGINT analysts will only have
+                     access to data releasable to at least the U.S. and Australia per Australian rules governing
+                     Full Knowledge and Concurrence (FK&C). RAINFALL will not be operated for any
+                     purpose without the FK&C of the GOA. The GOA has the right of access to the full
+                     product of the facility through procedures established in NSA/CSS-DSD agreements and
+                     practices. The U.S. and Australia agreed to the principles of FK&C in the 1976
+                     Implementing Arrangement for JDFPG. FK&C is important so that the Australian
+                     Government can assure the Australian Parliament and the Australian people that all
+                     activities conducted at JDFPG are managed with the GOA’s full agreement and
+                     understanding.
+
+
+(U) Third Party      5.4. (U//FOUO) RAINFALL maintains no Third Party relationships.
+Liaison
+
+
+                                    SECTION 6 - (U) TRAINING
+
+
+(U) Training         6.1. (U//FOUO) In addition to the training requirements outlined in Section 6 of USSID
+                     SE5330, RAINFALL has the following requirements.
+
+
+(U) Cryptologic      6.2. (U//FOUO) As a remote facility with limited training opportunities, RAINFALL
+Training             relies on the recruitment process to receive fully trained operators on site. RAINFALL
+                     specifically:
+
+                        a. (C//REL) Provides limited specialized operational training for personnel in
+                        signals collection, processing, signals and target analysis, and reporting.
+
+                        b. (C//REL) Develops and maintains positional training programs and training aids
+                        to assist signals collectors and analysts in the skill areas necessary to fulfill
+                        RAINFALL’s mission.
+
+                        c. (U//FOUO) Ensures classification guidance training is provided, to include web
+                        classification standards and guidance, in coordination with NSA/CSS classification
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+                         requirements.
+
+                         d. (U//FOUO) In coordination with site leadership, provides a mechanism for
+                         ensuring personnel awareness of mandatory training requirements, e.g., records
+                         management, information assurance, computer security, physical security, etc.
+
+                         e. (U//FOUO) In conjunction with the Intelligence Oversight Program Manager,
+                         ensures intelligence oversight (IO) training is accomplished IAW annual
+                         requirements, to include familiarization with IO regulations, orders, rules, and
+                         policies.
+
+
+                             SECTION 7 - (U) COMMUNICATIONS
+
+
+(U) Network Access 7.1. (C//REL) The site host, NRO/CIA, is responsible for ensuring availability of
+                   adequate secure communications facilities at RAINFALL with the exception of the
+                   following for which RAINFALL operates:
+
+                         a. (U) Various enterprise-wide collaboration tools; and
+
+                         b. (U//FOUO) Video-teleconferencing (VTC) via NSA/CSS's Medianet system.
+
+                     7.2. (U//FOUO) RAINFALL has access to the following communications networks
+                     through the NRO/CIA or DSD:
+
+                         a. (U) NSANet;
+
+                         b. (U) Critical Intelligence Communications System (CRITICOMM);
+
+                         c. (U) Special Operations Communications (SOCOMM);
+
+                         d. (C//REL) SECRET Internet Protocol Router Network Releasable FIVE EYES
+                         (SIPRNet REL);
+
+                         e. (U) Non-CLASSIFIED Internet Protocol Router Network (NIPRNet); and
+
+                         f. (U) Secure Terminal Equipment (STE).
+
+
+              SECTION 8 - (U) CONTINGENCY AND READINESS PLANNING
+
+
+(U) Requirements     8.1. (U//FOUO) RAINFALL’s contingency and readiness planning requirements will
+                     follow those outlined in Section 8 of USSID SE5330. In the event of severe loss or
+                     disruption of facilities infrastructure, RAINFALL will follow the procedures listed in the
+                     AMGS Contingency Operations (COOP) Operating Instruction dated May 2012.
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+                                   SECTION 9 - (U) SECURITY
+
+
+(U) Security         9.1. (U//FOUO) All of RAINFALL’s security requirements are outlined in Section 9 of
+                     USSID SE5330.
+
+
+                                SECTION 10 - (U) REFERENCES
+
+
+(U) NSA/NRO       10.1. (S//REL) An MOA between DIRNSA/CHCSS, DNRO and the Deputy Director for
+Memorandum of     Science and Technology/CIA, dated 30 December 1997, describes assignment of
+Agreements (MOAs) personnel to RAINFALL. The MOA and accompanying annexes and appendices define
+                  policies, procedures, and conditions concerning the assignment of NSA/CSS civilian and
+                  Service Cryptologic Component (SCC) military personnel and family members on
+                  permanent change of station (PCS) assignment to RAINFALL.
+
+                     10.2. (S//TK//REL) An MOA between the NSA/CSS and the NRO for System
+                     Requirements and SIGINT Satellite Operations, dated 20 February 2006, describes the
+                     operational responsibilities at RAINFALL.
+
+                        a. (S//TK//REL) NSA/CSS and NRO will share the responsibility for the responsive
+                        operation of the SIGINT satellite and ground systems at SIGINT Mission Ground
+                        Stations (MGSs). This cooperative enterprise will take advantage of the strengths of
+                        each organization.
+
+                        b. (C//REL) NSA/CSS will have responsibility for SIGINT collection, processing,
+                        analysis, and reporting operations and related mission and system resource
+                        management at each MGS. The DIRNSA/CHCSS will appoint a senior representative
+                        at each MGS to execute this responsibility, acting as Chief of (SIGINT) Operations.
+                        There are no prescribed limits on number of personnel assigned; they will be
+                        consistent with mission requirements in support of SIGINT customers and consistent
+                        within the limits imposed by funding, infrastructure, and good management practice.
+
+                        c. (C//REL) NSA/CSS and NRO will share responsibility for MGS mission
+                        planning, training, and other activities in order to efficiently and effectively manage
+                        the MGS in the performance of its mission. Specific roles and responsibilities not
+                        otherwise designated within the MOA will be agreed upon separately for each MGS.
+
+                     10.3. (S//TK//REL) An MOU between the NRO’s Network Operations Group and
+                     NSA/CSS’s Technology Directorate dated October 2010 describes the operational and
+                     maintenance responsibilities for NSA-specific communications equipment at
+                     RAINFALL.
+
+                     10.4. (U//FOUO) Additionally, the following areas will adhere to NRO policy:
+
+                        a. (U//FOUO) Financial Management. NRO will accept Military Interdepartmental
+                        Purchase Request funds from NSA/CSS for expenses incurred by NSA/CSS site
+                        personnel. Budget and travel policy, including Temporary Duty (TDY) and Rest &
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+                         Recuperation processing, will be executed consistent with Joint Federal Travel
+                         Regulations, the NSA/CSS Personnel Management Manual, State Department
+                         guidance, and site policy. TDY and PCS travel funded by NSA/CSS will follow
+                         established NSA/CSS guidelines.
+
+                         b. (U//FOUO) All NSA/CSS civilian and military personnel assigned to site will be
+                         under the operational control of the COF for host responsibilities, ensuring
+                         compliance with applicable federal, state, and local environmental and safety laws
+                         and regulations and applicable host nation laws and regulations. Personnel
+                         management for NSA/CSS personnel assigned to site will be the responsibility of the
+                         COP. The COP, in conjunction with NSA/CSS, will ensure resource allocations are
+                         commensurate with the mission as tasked.
+
+                         c. (U//FOUO) Property Management will be the responsibility of the NRO and NSA
+                         as appropriate.
+
+
+Proceed To:
+NSA | Director | SID | SID Staff | SID Policy | USSID Index
+
+                                                           Derived From:     NSA/CSSM 1-52
+                                                                   Dated:    8 January 2007
+                                                           Declassify On:    20370801
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+

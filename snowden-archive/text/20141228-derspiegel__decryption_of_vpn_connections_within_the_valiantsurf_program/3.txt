@@ -1,0 +1,328 @@
+ytic p r o j e c t for details).
+              • (S) Added capability to p r o c e s s Toygrippe file classification d e t e r m i n e d by DNC M e t a d a t a .
+
+         • (S) Spin 12 - The VPN Analytic has b e e n r e - n a m e d as the VIAS (VPN IKE Analytic Service). In this spin, t h e r e w e r e 2 m a j o r
+           changes.
+              • (S) First, t h e analytic w a s c o n v e r t e d to r u n in t h e M e t r o t u b e 2 f r a m e w o r k , as a J S o r c e r e r Service on t h e M e t r o t u b e
+                Service Bus.
+              • (S) Second, t h e VIAS is now r e l e a s e d by t h e ValiantSurf (DNC) t e a m directly to Turbulence, w h e r e Spin 11 a n d e a r l i e r
+                versions w e r e p a c k a g e d by t h e DNC t e a m , delivered informally to M e t r o t u b e Services w h o p e r f o r m e d t h e s o f t w a r e
+                r e l e a s e to T u r b u l e n c e .
+
+         • (S) Spin 11 and prior - VPN Analytic r u n s as a M e t r o t u b e 1 service.
+              • (S) An i m p r o v e m e n t to t h e IkeSessionizer a l g o r i t h m correctly m a t c h e d up t h e initiator and r e s p o n d e r by waiting for t h e
+                r e s p o n d e r to r e t u r n a non-ZRC (Zero R e s p o n d e r Cookie).
+
+      (U) CIET Tasking
+         • (S//SI//REL) Tasking for TEC/MHS/CROSSCUT
+
+
+      (U) Test
+      VALlANTSURF/TestData
+
+         • (S//SI//REL) RFCs Required f o r T M L 18.1 a n d e a r l i e r r e l e a s e s
+         • (S//SI//REL) VALIANTSURF RFCs
+
+      (S//SI//REL) DNC M e t a d a t a
+
+         • (S//SI//REL) S p i n l 4 VPN IKE M e t a d a t a Test D o c u m e n t
+         • (S//SI//REL) S p i n l 3 VPN IKE M e t a d a t a Test D o c u m e n t •
+         • (S//SI//REL) S p i n l 2 VPN IKE M e t a d a t a Test D o c u m e n t
+
+
+                                                                                                                                                                                        9 of 13
+
+
+VAL I ANT S U RF - Wikilnfo
+
+
+       (TS//SI//REL) DNC Decrypt
+
+           • (TS//SI//REL) S p i n l 2 VPN D e c r y p t Test D o c u m e n t •
+
+       (U//FOUO) LONGHAUL Test
+
+       LONGHAUL Test D o c u m e n t a t i o n Page
+
+       (U//FOUO) One CA Server T o g g l e d a m o n g M u l t i p l e TURMOILs
+
+       (U//FOUO) This section d e s c r i b e s a n e t w o r k d e s i g n to have one CA s e r v e r s e r v e multiple TURMOILs. Note t h a t a CA S e r v e r c a n
+       only c o m m u n i c a t e to o n e TURMOIL a t a time.
+
+       Motivation:
+
+         1. Power/space/cooling limitations
+         2. Long lead t i m e to gain approval to add CA Services s e r v e r s
+         3. H a r d w a r e c o s t
+
+         4. Limits on public IP a d d r e s s s p a c e at s o m e sites
+
+       Click f o r details on t h e CA S e r v e r Bank.
+       For m o r e i n f o r m a t i o n . C o n t a c t o n e o f t h e s e POCs
+
+                          "ML N e t w o r k E n g i n e e r
+                          CA Services D e v e l o p e r
+                           TML I n t e g r a t i o n a n d Test
+                          TURMOIL Lab M a n a g e r
+                           T1 VS T h r e a d Lead
+
+       (U) Deployments
+       VALLANTSURF Deployment Roles & Responsibilities
+       (U) CIET Deployment Overview
+       (U) VALIANTSURF Levels of Success
+
+
+       (U//FOUO) VALIANTSURF RFC a n d DR N e e d s for TURMOIL B a s e l i n e D e l i v e r i e s 2 0 1 1
+
+       (U//FOUO) VALIANTSURF RFC a n d DR N e e d s for TURMOIL B a s e l i n e D e l i v e r i e s 2 0 1 0
+
+           • (TS//SI//ORCON/REL) RFC DR N e e d s TURMOILBaselines
+
+       (U//FOUO) Live D a t a f l o w
+
+       TU FLE VPN M e t a d a t a B e a c o n s !
+
+
+       (U//FOUO) TURMOIL I n s t a l l a t i o n s
+
+         RPH Log
+
+
+       (U//FOUO) IPsec/IKE M e t a d a t a R o u t i n g
+
+                                                                                             TUBE
+                                                          TUBE      TUBE                                                                       METROTUBE ME'
+                                                                                             MAILORDER
+        Site                        SIGAD                 MAILORDER MAILORDER                                    System              R o u t e MAILORDER MA
+                                                                                             System
+                                                          PDDG      Trigraph                                                                   PDDG      Trig
+                                                                                             Digraph
+                                                                                                                                     via
+                                                          AH                   HXN           51                  MHS-LIVE-T16             00                        TYG
+                                                                                                                                     NSAW
+                                                                                                                                     via
+                                                          KY                   EXM           52                  MHS-DEV-T16
+                                                                                                                                     NSAW
+                                                                                                                                                oo                  TYG
+        MHS LATTICE                 USJ-759
+                                                                                                                                     via
+                                                          N/A                  N/A           N/A                 MHS-DEV-T16         Site       KY                  TYG
+                                                                                                                                     Store
+
+                                                                                                                                     via
+        MHS-STARQUAKE               USJ-759A              AH                   HXN           51                  MHS-LIVE-T16
+                                                                                                                                     NSAW
+                                                                                                                                                oo                  TYG
+
+
+                                                                                                                                                                          10 of 13
+
+
+VALIANTSURF - Wikilnfo
+
+
+                                                                                                      via
+                                               KY                EXM   52               MHS-DEV-T16        OO               TYG
+                                                                                                      NSAW
+
+                                                                                                      via
+                                               KY                TYG   QX               MHS-DEV-T16   Site    N/A           N/A
+                                                                                                      Store
+
+                                                                                                      via
+                                                                 EXN   51               G1-T16             OO               TYG
+                                                                                                      NSAW
+
+                                                                                                      via
+                                                                 DVN   52               G2-DEV-T16         OO               TYG
+                                                                                                      NSAW
+
+                                                                                                      via
+                                                                 LPN   53               G3-LPT             OO               TYG
+                                                                                                      NSAW
+                              US-3150          RU
+                                                                                                      via
+                                                                 LPN   54               G4-LPT             OO               TYG
+                                                                                                      NSAW
+                                                                                                      via
+                                                                 LPN   55               G5-LPT             OO               TYG
+                                                                                                      NSAW
+
+                                                                                                      via
+                                                                 DVN   56               G6-DEV-LPT         OO               TYG
+                                                                                                      NSAW
+
+                                                                                                      via
+      TEC                     USD-1001TEC BL                     EXM   51               TEC-T16            OO               TYG
+                                                                                                      NSAW
+
+                                                                                                      via
+      YRS                     USF-787          MH                EXM   51               YRS3-LPT           OO               TYG
+                                                                                                      NSAW
+
+
+      (U//FOUO) I P s e c / E S P M e t a d a t a R o u t i n g FALLOUT t o TOYGRIPPE
+
+      FALLOUT P r o c e s s i n g & Dataflow
+      FALLOUT Dataflow Statistics I
+
+                                                                                       TUBE
+                                                                                       Upstream
+                                                                             FALLOUT   Source
+                                               FALLOUT   FALLOUT   TOYGRIPPE                       Upstream
+                                                                             MAILORDER S y s t e m
+       Site                   SIGAD            MAILORDER MAILORDER MAILORDER                       Source
+                                                                             System    Digraph
+                                               PDDG      Trigraph  Trigraph                        System
+                                                                             Digraph   (Source
+                                                                                       System
+                                                                                       Atom)
+
+                                                                       TYF              D0,D9         51        MHS-L1VE-T16
+       MHS-LATTICE            USJ-759          AH                KLG
+                                                                       TYF              D0,D9         52        MHS-DEV-T16
+                                                                       TYF              D0,D9         51        MHS-L1VE-T16
+       MHS-STARQUAKE USJ-759A                  KY                KLG
+                                                                       TYF              D0,D9         51        MHS-DEV-T16
+
+                                                                       TYF              D0,D9         51        G1-T16
+
+                                                                       TYF              D0,D9         52        G2-T16
+
+                                                                       TYF              D0,D9         53        G3-LPT
+                              US-3150          RU                KLG
+                                                                       TYF              D0,D9         54        G4-LPT
+
+                                                                       TYF              D0,D9         55        G5-LPT
+
+                                                                       TYF              D0,D9         56        G6-LPT
+
+      TEC                     USD-1001TEC BL                     KLG   TYF              D0,D9         51        TEC-T16
+
+       CROSSCUT               US-3301          U6                KLG   TYF
+
+       SARATOGA               US-3167          IL                KLG   TYF
+       MUSCULAR               DS-200B          C4                KLG   TYF
+
+                                                                       TYF              D0,D9         51        YRS 1-LPT
+
+      YRS                     USF-787          MH                KLG   TYF              D0,D9         52        YRS2-LPT
+
+                                                                       TYF              D0,D9         53        YRS3-LPT
+
+
+      (S//SI//REL) VAO STATUS
+      POISONNUT Wiki
+
+         • Last U p d a t e d Wed Mar 5 20:36:00    GMT   2008
+         * RUNNING
+
+
+                                                                                                                               11 of 13
+
+
+VALIANTSURF - Wikilnfo
+
+
+      (U//FOUO) D e p l o y m e n t s a n d D e v e l o p m e n t s y s t e m s
+
+      (U//FOUO) VAL1ANTSURF TURMOIL c o m p o n e n t s a r e deployed directly to t h e TURMOIL systems.
+
+      (U//FOUO) The VAL1ANTSURF mission-application is deployed on t h e CAServer platform. See C A S e r v e r # D e p l o y m e n t s for site
+      specific configuration.
+
+      (U//FOUO) CIET D e p l o y m e n t s
+
+            Site        Type |Current TURMOIL N e x t TURMOIL H a r d w a r e CA S e r v e r C o m m e n t
+      JCE               Dev      Unknown                          Core 3.0.10                    1-BCH   none    none
+       MHSESO           Dev      Unknown                          TBD                            TBD     none    none
+       SMKG2            Dev      18.1.5                           Core 3.0.10                    TBD     TBD     none
+       SARATOGA         Live     17.1                             Core 3.0.10                    TBD     TBD     none
+       MUSCULAR Live             18.1.1                           18.1.5                         TBD     TBD     none
+       SMK              Live     17.1                             Core 3.0.10                    TBD     TBD     none
+       CROSSCUT         Live     15.6.1                           Core 3.0.10                    TBD     TBD     none
+       MHS              Live     15.6.1                           Core 3.0.10                    TBD     TBD     none
+      TEC               Live     15.6.1                           15.6.1                         TBD     TBD     none
+
+      (U//FOUO) M o n i t o r i n g
+
+            (U//FOUO) CA s e r v e r s a r e m o n i t o r e d by t h e T3332 Data O p e r a t i o n s C e n t e r (DOC)as p a r t of their TU monitoring
+            fSLACKKEY) DOC TU SlackKev H o m e p a g e . To a c c e s s the TopView TU P R C - DOC I
+
+
+         • (U//FOUO) The VALIANTSURF SOP used by t h e DOC VALIANT SURF Tab Special Instructions
+
+         • (U//FOUO) During b u s i n e s s hours, t h e DOC u s e s t h e following c o n t a c t list: DOC b u s i n e s s h o u r s POC l i s t # VALIANTSURF
+
+         • (U//FOUO) DOC After Hours Call-in P r o c e d u r e s
+
+         • (U//FOUO) VALIANTSURF CA S e r v e r T r o u b l e s h o o t i n g Guide
+
+      (U) Governance
+      (U) DNC T h r e a d S c h e d u l e s
+
+      (U) VALIANTSURF T h r e a d S t a t u s W e e k l y M e e t i n g s 2 0 1 2
+
+      (U//FOUO) VALIANTSURF Activity L e a d s S t a t u s R e v i e w
+
+      (S//S1//REL) The VALIANTSURF Leads M e e t i n g reviews a r e held weekly on Mondays. The p u r p o s e of this review is to discuss t h e
+      m a j o r goals and s t a t u s of activities taking place. Any r o a d b l o c k s t h a t would c a u s e a failure in m e e t i n g the e s t a b l i s h e d goals
+      should b e d i s c u s s e d a t this time.
+
+      (U) T e a m M e m b e r s
+
+                                 'S31322 T h r e a d Lead
+                                  Rl,IDA/CCS(CON) A r c h i t e c t u r e Lead
+                                  S 3 1 3 2 2 ( I n t e g r e e ) A r c h i t e c t u r e Team
+                                      1322 Architecture Team
+                                  S31322(CON) Systems E n g i n e e r
+                                  3 1 3 2 2 Systems E n g i n e e r
+                                  S31322 Systems E n g i n e e r
+                                       / S 3 1 3 2 2 SW Developer
+                                1322 SW Developer
+                                     S 3 1 3 2 2 SW D e v e l o p e r
+                                S 3 1 3 2 2 SW Developer
+                                  S 3 1 3 2 2 ( C O N ) SW D e v e l o p e r
+                               S 3 1 3 2 2 ( C O N ) SW D e v e l o p e r
+                                       1322 SW Developer
+                                       S31322(CON) CAS Deployment
+                                      l/S31322(CON) Integration & Test Lead
+                                   S31322(CON) I n t e g r a t i o n & Test E n g i n e e r
+                                   •/S31322(CON) I n t e g r a t i o n & Test E n g i n e e r
+                               |/S31322(CON) I n t e g r a t i o n & T e s t E n g i n e e r
+
+
+                                                                                                                                                                           12 of 13
+
+
+VAL I ANT S U RF - Wikilnfo
+
+
+             (U)l                    fS31322(CON) I n t e g r a t i o n & Test E n g i n e e r
+
+
+       T e a m Alias: DL Valiantsurf (mailto:
+
+       <U) S t a k e h o l d e r s
+
+
+       weekly
+
+       (U) VALIANTSURF Historical -
+       (U//FOUO) D e p l o y m e n t D o c u m e n t s
+
+          • (S//SI//REL) Spin 11/12 M e t a d a t a Flow m a n a g e m e n t -
+          • (U) Spin 9 VPN PIQ Blade Version Description D o c u m e n t (VDD) for MHS, YRS, TEC -
+          • (U) Spin 9 MHS PIQ Blade Baseline C h a n g e R e g u e s t -
+          • (U) Spin 8 VPN TML Test Checklist 2 0 0 7 0 4 1 6 •
+          • (U) Spin 8 VPN MHS Checklist 2 0 0 7 0 4 1 6
+
+       (U) D e s i g n R e v i e w s a n d Technical E x c h a n g e s
+
+          • (S//SI//REL) VPN TU IT m e e t i n g m i n u t e s 1 May 2 0 0 9 -
+          • (S//SI//REL) VPN/TUMMS r e q u i r e m e n t s m e e t i n g m i n u t e s 2 3 April 2 0 0 9
+          • (S//SI//REL) VPN TUBE M e t a d a t a Bundle Classification m e e t i n g m i n u t e s 3 April 2 0 0 9 •
+          • (S//SI//REL) Brief to YRS d u r i n g TDY 1 7 - 2 1 Nov 2008
+          - (S//SI//REL) Spin 12 TURBULENCE VPN Technical Review
+          • (S//SI//REL) Spin 10 TURBULENCE VPN Technical Review Minutes -
+          • (S//SI//REL) Spin 10 TURBULENCE VPN

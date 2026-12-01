@@ -1,0 +1,23 @@
+1. If you know the particular website the target visits. For this example, I'm looking
+   for everyone in Sweden that visits a particular extremist web forum.
+
+Search: H T T P Activity
+
+                    Query Name:        HTTP in Sweden
+                     Justification:    SwedishExtremist website visitors
+          Additional Justification:
+                                                                                     The website URL (aka "host) is
+                Miranda Number:
+                                                                                      entered in with a wildcard to
+                                                                                     account for "www" and "mail"
+                        Datetime:       1 Week         Start:   2009-01-20 B    0(
+                                                                                               other hosts.
+                       HTTP Type:
+                                                                                     To comply with USSID-18 you
+                               Host:             com                                   must AND that with some
+Scroll down to enter a country code (Sweden is se                                    other information like an IP or
+                    Country:      SE                                                            country
+                                                                     v
+                    Country:                                               To
+
+

@@ -1,0 +1,195 @@
+                            TOP SECRET//COMINT//NOFORN//MR
+                              Targeting Rationale (TAR)
+(C//SI//REL TO USA, FVEY) The basic premise of this process is to memorialize why you the
+analyst have requested targeting. This rationale will be provided to our external FISA
+Amendment Act (FAA) overseers, the Department of Justice and Office of the Director of
+National Intelligence, for all FAA targeting.
+
+(S//SI//REL TO USA, FVEY) While we do want to provide our FAA overseers with the
+information they need, we DO NOT want to give them any extraneous information Please
+follow these instructions carefully to place a "Targeting Rationale" in the Target Information
+Comments field in UTT and the Selector Comments field in Octave (Note: There are additional
+instructions below concerning issues with Octave.). This rationale can be no longer than one
+short sentence. Please see the screen captures below for proper placement.
+
+(U//FOUO) The TAR must be in the following format: ///TAR: Targeting Rationale (TAR)
+sentence./// (Note: The "TAR:" and leading and trailing triple slashes are critical.)
+
+(U//FOUO) Targeting Requests will be sent back to draft when the TAR is not present or does
+not meet the below criteria. Please contact your FAA Product Line Lead for help as needed.
+
+(S//SI//REL TO USA, FVEY) The essential elements of information needed in the targeting
+rationale are: "User" of the selector, link between the user and the foreign intelligence purpose,
+and the foreign intelligence purpose. Avoid the use of acronyms when possible, when used they
+must be expanded.
+
+(C//SI//REL TO USA, FVEY) Your rationale MUST NOT contain any additional information
+including: probable cause-like information (i.e. pro of of your analytic judgment), how you came
+to your analytic conclusions, any RAGTIME information, classification marking, or selector
+information.
+
+(TS//SI//NF) Below are some actual examples (please use the term "User" or "Selector" not your
+target's name). Analysts should consult their FAA Product Line Lead for questions concerning
+TAR construction.
+
+Foreign Government Certification Examples
+
+///TAR: User is a minister plenipotentiary                           Ministry of Foreign
+Affairs.///
+///TAR: User is in direct contact with                        Iran .III
+///TAR: User is the secretary for                                               111 Iraq.///
+///TAR: User is in dj^c^ontacUvjtiUh^Venezuelan                         ran.///
+///TAR: User is a                                   Chinese                      supplying
+        to Sudan.///
+///TAR: User is a telecommunications engineer and systems administrator ^ B
+                                       the Middle East and Southwest Asia.///
+
+
+                                                      Derived From: NSA/CSSM 1-52
+                                                                     Dated: 20070108
+                                                             Declassify On: 39480914
+                            TOP SECRET//COMINT//NOFORN//MR
+
+
+                            TOP SECRET//COMINT//NOFORN//MR
+///TAR: User is the head of tlie Libya's delegation
+        ///
+///TAR: User is t h ^ e c o n ^ e c i ^ t a ^ ^ U h e E m b a s s y in Cuba.///
+///TAR: User is ^ ^ ^ ^ ^ ^ H ^ ^ H t o the President of Iran.///
+
+Combating Proliferation Certification Examples
+
+///TAR: User                                       t PAEC (Pakistan Atomic Energy Commission)
+
+///TAR: User is the                                  of ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ K ' a k i s t a n Atomic
+Energy' Commission (PAEC).///
+///TAR: User is the                                                Research Center
+                                                                        in Iran.///
+///TAR: User is a Syrian bomb maker involved in supplying electronics for use in IEDs to Iraqi
+customers.///
+///TAR: User is involved with the RDT&E (Research, design, testing and evaluation) of
+space and missile weapons systems.///
+///TAR • I    is onpratinp in Trnn to m n s t m c t ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ f r v h i d - i could provide
+
+///TAR: User works for the Atomic Energy Organization of Iran
+
+///TAR: User is involved in ^ ^ • m i s s i l e - r e l a t e d research a
+            Tehran for Iran.///
+
+Counterterrorism Certification Examples
+
+///TAR: User is in direct contact with Hezbollah member///
+///TAR: User h a y j w j j r e c ^ o n t a c ^ i t l T j ^ and weapons/drugs smuggler.///
+///TAR: User is                                                 -associated web forums.///
+///TAR: User is in direct contact with close associate of Al-Qaeda facilitator.///
+///TAR: Selector was found on recovered media of Al-Qaeda East Africa leader in Somalia///
+///TAR: Selector was found on buddy list of Al-Qaeda East Africa associate///
+
+Working with other examples:
+
+Analyst Input ///TAR:             |is a senior level Saudi oil official
+                                who advises
+Re-worded: ///TAR: User is an advisor to the Saudi Arabia] _
+
+Analyst Input: ///TAR: This email address is used by a PRC nationall              Iwho is an
+IT professional w                                                                      la PRC
+nuclear                   //
+Re-worcled: ///TAR: User is an information technology professional at a Chines nuclear
+weapons
+
+Analyst Input: ///TAR: Mohammad Badguy was on the buddy list of Al-Qaed<
+Mogadishu Somalia, Mohammad Badguy's brother-in-law.
+Re-worked: ///TAR: Selector was found 011 buddy list of A l - Q a e d a ^ ^ ^ ^ ^ B n Somalia.///
+
+
+                                 TOP SECRET//COMINT//NOFORN//MR
+
+
+                                             TOP SECRET//COMINT//NOFORN//MR
+
+
+                                                           UTT Example
+4C
+ ///TAR: User is the Second Secretary at the ^ ^ J E m b a s s y i n ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ! T
+PLEASE DO NOT USE YOUR TARGET'S NAME 111 the TAR, it will be injected by Oversight!
+ Target Information                                                                                                           Clear All I   Search
+
+     Target Identity
+     Unknown
+     Target N o m e         |Muhammad F a k e N a m e                                   Query H y m r o d j
+
+     S h a r e a b l e N a m e |Muhammad F a k e N a m e
+
+     Shaieahle
+     Justification
+
+
+     T a I (j et Type        Person                        U
+     Nationality                                                                                                              Add     y
+
+
+     Location
+                                                                                                                    U
+     Target                 SECRET//SI//REL           TO U S A ,    AUS,   CAN, GBR, N Z L / / 2 0 3 2 0 1 0 8    View*dit;
+     Classific.ition                                                                                               gear   j
+
+
+     Restrict Visibility
+     T a i get
+
+
+     Intelligence
+     Geopolitical A i e a - S e l e c t Geopolitical A r e a -
+                                                                                                              3
+ Topic                       -First select Geopolitical A r e a -
+     Suhtopic                -First select Geopolitical A r e a -
+     S I G I N T Priority
+     HRA Compliant
+
+      Tag                                                                                                                                    Add     y
+
+
+                                             TOP SECRET//COMINT//NOFORN//MR
+
+
+                                  TOP SECRET//COMINT//NOFORN//MR
+                                              Octave Example
+Additional Octave Instructions:
+Should the analyst not have access to the Selector Comments Field (i.e. TOPI vs. ROPI issue) or
+have run out of room for the TAR within and are not able to re-arrange the text, please send an
+E-mail containing an explanation, which includes the selector, along with your TAR to "dl
+tb octave" for resolution.
+
+"///TAR: User is a    to the Iranian President.///"
+PLEASE DO NOT USE YOUR TARGET'S NAME in the TAR, it will be rejected by Oversight!
+* E n t i y Class Code:
+
+
+                                    R«rttv« Top*c* I W Quick Search          Top* |
+
+
+Legal Authorization
+
+
+Legal Authoiization E x p n e s
+
+                                  ///TAR: USER is a
+                                  the Iranian President./,
+Selectol Comment
+
+
+Comment Foi Change Lop,
+
+
+Extended Tasking Features         TRAFFIC THIEF D t « Tippint Control
+                                  Tipping: OFF    Edit Tipping |
+
+
+                                         Submit & Return Results           Submit a Defer Results |
+
+                                                                   Close
+
+
+                                  TOP SECRET//COMINT//NOFORN//MR
+
+

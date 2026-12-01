@@ -1,0 +1,241 @@
+                   TOP SECRET//SI/TK//N OFORN
+
+                NATIONAL SECURITY AGENCY
+                CENTRAL SECURITY SERVICE
+
+
+            (U) CLASSIFICATION GUIDE FOR
+SIGINT Material Dating from 16 August 1945 -31 December 1967
+
+
+                                Effective [hiit: 21 December 2(1 ] 1
+
+
+                                Revised Date(s): 24 February 2012, BAprll 2012
+                                                 2S Apri J 2012
+
+
+                                CLASSIFIED BY
+                                 I nleJJigente Director
+                                REASON FOR CLASSIFICATION:
+                                  ].4(0,1.4 (ti)
+                                DECLASSIFY ON: *75 years from da le of
+                                ma leda J or event, as indicated
+
+
+                                ENDORSED IJY:|
+                                 Deputy Associa lie Director for Policy unii
+                                 Ketords
+
+
+                   TOP SECRLT//SI/TK//N OFORN
+
+
+                            TOP SECRET//SI/TK//N OFORN
+
+
+                                     (U) Change Register
+
+Change No.                               Change                                Date Made     By
+                                                                                mm/dd/yy   (initials)
+    1        Numerous administrative changes were made to clarify               02/24/12     SLS
+             certain guidance, correct some errors in dates, revise the
+             proposed exemption categories, and correct typos.
+    2        Entry 24 was amended to account for two specific exceptions.       4/13/12      SLS
+    3        Entry 3 was amended to bring it in line with previous              4/25/12      SLS
+             guidance regarding intercept or reference to specific intercept
+             of belligerent or non-belligerent communications through 31
+             December 1946
+
+
+                            TOP SECRLT//SI/TK//N OFORN
+
+
+TOP SECRET//SI/TK//N OFORN
+
+
+TOP SECRLT//SI/TK//NOFORN
+
+
+                                            TOP SECRET//SI/TK//N OFORN
+
+             (U) Classification Guide for SIGINT Material Dating Prior to 1 January 1968
+
+             (U) PUBLICATION DATE:
+
+             (U) OFFICE OF ORIGIN: SID
+
+             (U//FOUO) P O C ^ ^ ^ ^ f                      S02
+
+             (U) PHONE: ^ ^ ^ H
+
+             (U) ORIGINAL C L A U D I C A T I O N AUTHORITY:
+             SIGINT Director
+             (U) This classification guide describes the SIGINT material that is dated from 16 August
+             1945 - 31 Dccember 1967 and warrants protection for more than 50 years. It supersedes
+             all prior guidance relating to material originating during this timeframe. This guidance
+             pertains to N S A / C S S as well as to its predecessor organizations.
+Description of Information         C hi.ssi fita lion/Md rk i IIL; s   Reason   DecJaas     Remarks
+1. (U) All sources- and methods-   CONFIDENTI AU/REL TO                50X1     *75 yeans   (U//FOUO) This meludes
+   related metadata added to       USA, h'VEY at a minimum             50X3     from date   information sueh as SIGINT
+   SIGINT product reports by                                           50X6     of          addresses (SlGADs),
+   NS A/CSS or included in                                                      material    Producer Designator
+   N S A/C SS metr ie s reports                                                             Digraphs (PDDt is), Case
+                                                                                            Notations (CASNs), RASLX
+                                                                                            Manual designators, intercept
+                                                                                            designators, SKls, Crypt
+                                                                                            System Titled, Intel lignee
+                                                                                            bouree Indicators (iSLs),
+                                                                                            Time of Intercept ("l'Olì,
+                                                                                            Communications Lanes
+                                                                                            (foreign FROM/TO entities),
+                                                                                            Message Telex numbers
+                                                                                            assigned by foreign target,
+                                                                                            number of messages collected
+                                                                                            for a specific target, number
+                                                                                            of messages decrypted for a
+                                                                                            specific target, etc.
+                                                                                            (U) Exceptions: For the
+                                                                                            period of the Vietnam
+                                                                                            conflict (through 31
+                                                                                            December 1%7) - all
+                                                                                            metadata for otherwise
+                                                                                            releasable reports in which
+                                                                                            the targeted entity was a
+                                                                                            participant in the Vietnam
+                                                                                            conflict Ls UNCLASSIFIED,
+                                                                                            (U//KOUO! "I" he
+                                                                                            methodologies used by
+                                            TOP SECRLT//SI/TK//N OFORN
+
+
+                                           TOP SECRET//SI/TK//N OFORN
+                                                                                      NSA/CSS to log, track,
+                                                                                      account for, and analyze
+                                                                                      collection prior to 1968 are
+                                                                                      still used today. Revealing
+                                                                                      this "who," "when," "where,"
+                                                                                      and "how" could provide an
+                                                                                      adversary with a great deal of
+                                                                                      insight into NSA's targets,
+                                                                                      collection sites, and other
+                                                                                      collection- and analysis-
+                                                                                      related information that is
+                                                                                      still being used today.
+                                                                                     (U) Various levels of harm to
+                                                                                     national security can be
+                                                                                     expected if this material were
+                                                                                     to be declassified, depending
+                                                                                     on the particular information
+                                                                                     being revealed.
+2. (S//NF) Information revealing      SECRET//REL TO USA,   75X1        *75 years (U) The fact of NSA/CSS
+   the fact of NSA/CSS targeting,     FVEY at a minimum     75X3        from either targeting, collecting, or
+   collecting, or processing the                            75X6        the date of processing against any nation
+   communications of these                                              material or not listed as classified
+   specific foreign                                                     the end of through 1967 is
+   countries/international                                              the          UNCLASSIFIED.
+   organizations:                                                       particular
+                                                                        partnership, (U) Revealing these specific
+    - Algeria after 31 Dec 1946                                         whichever targets will enable
+    - Belgium after 31 Dec 1946                                         is longer    adversaries to deduce the
+    - France after 31 Dec 1946                                                       strength and range of
+    - Germany (i.e., West Germany)                                                   NSA/CSS's capabilities at
+        after 31 Dec 1946                                                            that time. When there is
+    - Netherlands after 31 Dec 1946                                                  direct link between the
+    - Norway after 31 Dec 1946                                                       communications systems used
+    - Saudi Arabia after 31 Dec                                                      then and those used today,
+        1946                                                                         the targets can adopt blanket
+    - Sweden after 31 Dec 1946                                                       denial practices not currently
+    - Tunisia after 31 Dec 1946                                                      used because they simply do
+    - Turkey after 31 Dec 1946                                                       not appreciate how well their
+                                                                                     signals are currently being
+    - Taiwan (Formosa) after                                                         exploited by NSA/CSS. In
+      31 Dec 1949                                                                    addition, certain historical
+                                                                                     targets are also (and were in
+    -Italy after 31 Dec 1947                                                         the timeframe covered by this
+    - Jordan after 31 Dec 1947                                                       guide) SIGINT partners, and
+                                                                                     revealing that NSA/CSS
+    - Denmark after 31 Dec 1953                                                      targeted nations that are
+    - South Korea after 31 Dec                                                       current partners could have
+      1953                                                                           an immediate negative effect
+                                                                                     on those relationships.
+    -Japan after 31 Dec 1954
+                                                                                      (U) The fact that NSA/CSS
+    -Austria after 31 Dec 1955                                                        processed intercepted Israeli
+                                                                                      communications during the
+    - Israel for any timeframe (see                                                   USS Liberty incident (24
+                                           TOP SECRLT//SI/TK//N OFORN
+
+
+                                             TOP SECRET//SI/TK//N OFORN
+      remark for specific exception)                                                    May - 8 June 1967) is
+    - Pakistan for any timeframe                                                        UNCLASSIFIED.
+    - Singapore for any timeframe
+                                                                                       (U) Serious or exceptionally
+    - all international organizations                                                  grave damage to national
+                                                                                       security can be expected if
+                                                                                       this material were to be
+                                                                                       declassified, depending on
+                                                                                       the particular information
+                                                                                       being revealed.
+3. (S//NF) Information revealing        SECRET//NOFORN        75X1        *75 years (S//NF) Second Party
+   the fact of NSA/CSS targeting,                             75X3        from either partnerships are among
+   collecting, or processing the                              75X6        the date of NSA/CSS's strongest, oldest,
+   communications of a Second                                 75X9        material or and most important.
+   Party country                                                          the end of Revealing the fact that
+                                                                          the          NSA/CSS targeted their
+                                                                          partnership, communications at any time
+                                                                          whichever would most likely have
+                                                                          is longer    serious implications for, and
+                                                                                       could cause irreparable
+                                                                                       damage to, the partnerships.
+                                                                                       (U) Serious damage to
+                                                                                       national security can be
+                                                                                       expected if this material were
+                                                                                       to be declassified.
+4. (U) The identities of specific       SECRET//REL TO USA,   75X1        *75 years (U//FOUO) NSA/CSS's
+   NSA/CSS Third Party SIGINT           FVEY at a minimum     75X3        from either Third Party partners provide
+   partners                                                   75X6        the date of NSA with unique and
+                                                                          material or valuable insights on
+                                                                          the end of counterterrorism, combating
+                                                                          the          proliferation, and regional
+                                                                          particular   stability issues. They also
+                                                                          partnership, often provide NSA/CSS
+                                                                          whichever information about each other.
+                                                                          is longer    Although they may suspect
+                                                                                       they were targets prior to
+                                                                                       1968, their level of
+                                                                                       cooperation with NSA is
+                                                                                       expected to diminish if it
+                                                                                       became a known fact.
+                                                                                       Conversely, if information
+                                                                                       that NSA/CSS has relating to
+                                                                                       these countries that is outside
+                                                                                       the scope of the partnerships
+                                                                                       were to be released, the
+                                                                                       countries could gain insight
+                                                                                       into NSA's other SIGINT
+                                                                                       capabilities, and could also
+                                                                                       become aware of information
+                                                                                       that NSA/CSS has not been
+                                                                                       sharing. The future of
+                                                                                       NSA/CSS's Third Party
+                                                                                       SIGINT foreign partnerships
+                                                                                       would be at stake.
+                                             TOP SECRLT//SI/TK//N OFORN
+
+
+                                          TOP SECRET//SI/TK//N OFORN
+
+                                                                                    (U) Serious or exceptionally
+                                                                                    grave damage to national
+                                                                                    security can be expected if
+                                                                                    this material were to be
+                                                                                    declassified, depending on
+                                                                                    the particular information
+                                                                                    being revealed.
+5. (U) The fact that NSA/CSS         CONFIDENTIAL//REL TO     75X1     *75 years (U//FOUO) NSA/CSS's
+   shared particular SIGINT          USA, FVEY at a minimum   75X3     from either Second Party partnerships are
+   material with a specific Second                            75X6     the date of extraordinarily close, and in
+   Party partner, when the partner                            75X9     material or some cases it is impossible to
+   is identifiable                     

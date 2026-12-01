@@ -1,0 +1,471 @@
+HOUT OGC APPROVAL
+                                 TOP SECRET//COMIOT//NOFORN
+
+
+the two numbers must be direct contact.
+
+        16. (U//FOUO) We hope this information is useful to you. Enclosure 3 to this
+memorandum is a chart that sets out the most typical sources of information on which
+NSA analysts rely in making assessments of reasonable articulable suspicion. If you
+have questions or would like assistance in making determinations, please
+attorneys in the office of the Associate General Counsel (Intelligence Law) a t ^ ^ ^ ^ B
+An attorney is available 24/7 and can be reached after hours through NSOC.
+
+
+                                                  Deputy General Counsel
+                                                        (Operations)
+
+Ends:
+ a/s
+
+cc: Chief of the Homeland Security Analysis Center
+    Deputy Chief of the Homeland Security Analysis Center
+    Homeland Mission Coordinators
+
+
+                                TOP SECRET//COMINT//NOFORN
+                                             7
+
+
+                          UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                                               Enclosure 1
+
+The following chart sets out common standards of proof, the level of proof required in
+legal actions to discharge the burden of proof, as well as common applications of the
+standard. The standards are listed from the highest standard to the lowest.
+
+           Standard of Proof                                   Application
+
+Beyond a Reasonable Doubt                     Required for criminal conviction.1
+
+Clear and Convincing Evidence                 Required to prevail in some civil actions.
+
+Preponderance of Evidence                     Required to prevail in most civil cases. The
+                                              standard is met if the proposition is more
+                                              likely to be true than not true.
+
+Probable Cause                                Required for search and arrest warrants.3
+
+Reasonable Articulable Suspicion              Required for "Terry" (investigative) stop; see
+                                              pp. 2-3 of memorandum.
+
+
+1
+  This standard historically has been reserved for criminal cases. The Supreme Court has held that "the
+Due Process Clause protects the accused against conviction except upon proof beyond a reasonable doubt
+of every fact necessary to constitute the crime with which he is charged." In re Winship, 397 U.S. 358,364
+(1970).
+2
+  A landmark Supreme Court case reviewing the standard of proof required for involuntary commitment of
+an individual held that an individual's "interest in the outcome of a civil commitment proceeding is of such
+weight and gravity that due process requires the state to justify confinement by proof more substantial than
+a mere preponderance of the evidence." The Court held that the "clear and convincing" standard was
+required to meet due process guarantees.. Addington v. Texas, 441 U.S. 418,427 (1979).
+3
+  The Supreme Court has held probable cause to mean "a fair probability that contraband or evidence of a
+crime will be found." Illinois v. Gates, 462 U.S. 213,238 (1983).
+
+                         UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                     TOP S ECRET//COMINT//NQFORN
+
+
+                                Enclosure 2
+Use of telephone number or electronic identifier as Seed based on contact alone
+
+  Unknown Party A u s i n g ^ ^ ^ H m H H H i s in contact with Party B.
+  Absent additional information, in order to use • • • • • • • • • • • • l a s a
+  "seed," the contact with Party B must be direct and it must be more likely than not
+  that Party B is
+
+
+                                                        Yes, standard is met; using Party A's;
+                                                          identifier as a "seed" would be ^
+                                                                    authorized.
+
+
+     -      (FISC approved
+     ; or otherwise
+                 not
+
+
+ Unknown Party A usinj                                |is in contact with Party X
+ who is in contact with I'arty B who is                       . Absent additional
+ information, Party A's                               nay not be used as a "seed."
+
+                                                         No, standard, is not met; do not use
+       Proposed seed:                                    Party A's identifier as a "s:eed/' ^
+
+
+                                                   Derived From: NSA/CSSM 1-52
+                                                                  Dated: 20041123
+                                                          Declassify On: 30320726
+                    TOP SECRET//COMINT//NOFORN
+
+
+                                TOP S ECRET//COMINT//NQFORN
+
+
+                                               Enclosure 3
+
+The following chart sets out the most typical sources of information on which NSA
+analysts rely in making assessments of reasonable articulable suspicion^Whatever the
+source, the analyst proposing to engage in contact chaining o r ^ ^ ^ ^ ^ ^ ^ B i e e d s to be
+able to articulate facts that give rise to a reasonable articulat
+telephone number or electronic identifier is associated withl
+
+In addition, analysts must comply with the other procedures set out by the Court
+authorization or management for effecting the chaining.
+
+FBI                         Information satisfying the standard that FBI has in any of
+                            the following:
+                                 • Published report
+                                 e Preliminary investigation
+                                 o Full Field investigation
+                                 ® FISA1
+
+CIA                         Information satisfying the standard that CIA has in any of
+                            the following:
+                                 ® Published CIA report
+                                 ® Electronic copy of a sensitive case file cable,
+                                     which is similar to an FBI preliminary
+                                     investigation or full field investigation. CIA will
+                                     provide a reference with date to the cable traffic.
+                                 ® FISA2
+
+NCTC                        Information satisfying the standard that NCTC has in any
+                            of the following:
+                                 • Published report
+
+NSA                         Information satisfying the standard that NSA has in any
+                            of the following:
+                                 o Published NSA report
+                                 • Unpublished SIGINT collection where research
+                                     and analysis have led to the discovery of new
+
+
+1
+  The standard for chaining on a proposed seed is met when |
+selector currently the subject of a FISC authorization pled as(
+provided there isn't additional conflicting information; the totality of the circumstances related to a
+proposed seed must be reviewed.
+ See footnote 1 above.
+                                                                               Derived From: NS A/CSSM 1 -52
+                                                                                              Dated: 20070108
+                                                                                     Declassify On: 20320108
+                               TOP SECRET//COMINT//NOFORN
+
+
+   T o r SECIŒT//C0MINT/m0r0RN
+
+
+        SIGDEV work which is tied to published
+        information or part of a target development effort
+
+        mail address or telephone number :
+
+
+        Known contact with a unique electronic identifier
+
+                            already known to be
+        associated with.
+                    | where the contact may not have
+        been captured in the meta data chain and may
+        come from other SIGINT sources
+        Information contained in target knowledi
+        databases, to include the |
+
+                                       I and the S2I4
+        Station '
+        Information obtained through forensic ;
+        seized media belonging to a member of I
+
+
+Information satisfying the standard that the|
+in any of the following:
+     • Published            report
+     ® SIGDEV work which is tied to published
+        information
+
+Information satisfying the standard that the I           has
+in any of the following:
+    • Published report
+    ® Transcripts
+
+Facts reliably in the public record (e.g., a newspaper
+article, public internet postings)
+
+
+   TOP SECIŒT//COMINT//NOFOKN
+
+
+                         TOP S ECRET//COMINT//NQFORN
+
+
+                          FISA Metadata Collection ÎPRTT)
+
+
+FISA Collection Verification Requirements:
+
+
+      Verify that the data is                        [escribed in the order.
+
+      Verify that the data is of the type authorized by the order (i.e., metadata).
+
+             Under no circumstances may the content of communications be collected
+      under this order.
+
+
+Specific Court-Ordered Procedures and Restrictions:
+
+
+      Storage
+
+      Metadata must be stored separately and may not be co-mingled with other
+      metadata.
+
+      Data may be kept on-line for 4.5 years (54 months) from the date of acquisition.
+
+      Data older than 4.5 years (54 months) from the date of acquisition must be
+      destroyed.
+
+
+      Access
+
+       Access to the data is limited to specifically cleared analysts and
+       administrators.
+
+       All queries must have prior approval of one of the following:
+
+               a) SID Deputy Program Manager for Counterterrorism Special Projects,
+                  Analysis and Production
+               b) Chief Homeland Security Analysis Center
+               c) Deputy Chief Homeland Security Center
+               d) Homeland Mission Coordinator.
+
+       Automatic log must be generated for each occasion when the info is accessed.
+       Log must contain: a) user login, b) user IP address, c) date and time, d) retrieval
+       request.
+
+
+                         TOP SECRET//COMINT//NOFORN
+
+
+                  TOP S ECRET//COMINT//NQFORN
+
+
+Metadata may be accessed only through the use of contact chaining |
+       ¡described in the FISA application.
+
+Seed accounts must be particular known accounts or addresses that meet the
+targeting standard articulated by the Court (i.e., based on the factual and practical
+considerations of everyday life on which reasonable and prudent persons act, that
+there are facts giving rise to areasonablearticulable suspicion that such account
+or address is associated with I
+
+
+       No targeting U.S. persons based upon 1st Amendment protected activities.
+
+       OGC must review and approve targeting of U.S. persons to ensure that
+standards are met.
+
+       No queries on the                                              idated using
+           information.
+
+
+Training & Oversight
+
+OGC must train the analysts on the targeting standard and retrieval, storage, and
+dissemination procedures.
+
+OGC must monitor the designation of individuals with access to such information
+and the working of the automatic logging/auditing device.
+
+OGC must conduct two random spot checks of J                   Ito ensure that
+  Hare configured and functioning properly.
+
+
+Minimization Rules
+
+US SID 18 minimization procedures must be applied to the activity.
+
+Chief of Information Sharing must approve dissemination of USP identities as
+necessary to understand or assess the foreign intelligence.
+
+
+Duration of the Collection
+
+FISA order is valid for 90 days.
+
+
+                  TOP SECRET//COMINT//NOFORN
+
+
+                  TOP S ECRET//COMINT//NQFORN
+
+
+Reporting and Renewal Requirements
+
+File a report to the Court every 30 days containing:
+
+       1. a discussion of the queries that have been made since the last report,
+          and a description of how we applied the standard for targeting;
+       2. any change in the description of the I
+
+
+When we seek renewal, a report that includes:
+
+       1. detailed information regarding any new facilities proposed to be
+          added;
+       2.
+
+
+                 TOP SECRET//COMINT//NOFORN
+
+
+                          TOP S EC RET//COMINT//N O FO RN
+
+
+              FISA Business Records Telephony Metadata Collection
+
+
+Verification Requirement:
+
+
+      Verify that the data is of the type authorized by the order (i.e., call-detail records/
+      telephony metadata). (See page 2 of the Order.)
+
+              Under no circumstances may the substantive content of communications
+      be received under this order.
+
+
+Specific Court-Ordered Procedures and Restrictions (see pages 5-12 of the Order):
+
+
+      Standard for Accessing Data
+
+      Any search or analysis of the data archive shall occur only after a particular
+      known telephone number 1
+
+                       Seed queries must be particular known telephone numbers that
+      meet the targeting standard articulated by the Court -based on the factual and
+      practical considerations of everyday life on which reasonable and prudent persons
+      act, there are facts giving rise to a reasonable, articulable suspicion that the
+      telephone number is associated wit
+
+      provided, however, that a telephone number believed to be used by a U.S. person
+      shall not be regarded as associated with|
+                                                                                  solely
+      on the basis of activities that are protected by the First Amendment to the
+      Constitution. (See Order, f 3(A).)
+
+             No targeting U.S. persons based upon 1st Amendment protected activities.
+
+             OGC must review and approve targeting of U.S. persons to ensure that
+      standards are met.
+
+
+      Other Access Requirements
+
+      Access to this data is limited to authorized analysts. NSA's OGC shall monitor
+      the designation of individuals with access to the archive. Access to the archive
+      shall be controlled by user name and password. When the metadata archive is
+                                                Derived From: NSA/CSSM 1-52
+                                                               Dated: 20041123
+                                               Declassify On: Source Marked XI
+                          TOP SECRET//COMINT//NOFORN
+
+
+               TOP SECRET//COIN1INT//NOFORN//MR
+
+
+accessed, the user's login, IP address, date and time, and retrieval request shall be
+automatically logged for auditing capability.
+
+All queries must have prior approval of one of the following:
+
+       a) SID Program Manager for Counterterrorism Special Projects
+       b) Chief, Homeland Security Analysis Center
+       c) Deputy Chief, Homeland Security Analysis Center
+       d) Homeland Mission Coordinator
+
+The above individuals must establish management controls for access to the data.
+
+Automatic log must be generated for each occasion when the info is accessed.
+Log must contain: a) user login, b) user IP address, c) date and time, d) retrieval
+request.
+
+
+Manner of Accessing Data
+
+NSA is permitted to perform two sorts of queries: 1) contact chaining to a third
+tier of contacts, and 2) I
+
+
+Storage
+
+Metadata must be stored and processed on a secure private network that NSA
+exclusively will operate.
+
+Metadata received under this Order may be kept online for 5 years and then
+destroyed.
+
+
+Training & Oversight
+
+OGC must train analysts concerning the authorization and querying standard, as
+well as other procedures and restrictions regarding the retrieval, storage, and
+dissemination of the archived data.
+
+OGC must monitor the designation of individuals with access to the data and the
+functioning of the automatic logging/auditing.
+
+OGC must conduct two random spot checks during the authorization period to
+ensure that NSA is receiving only data as authorized by the Court and not
+receiving the substantive content of communications.
+
+
+               TOP SECRET//COMINT//NOFORN//MR
+
+
+               TOP SECRET//COMINT//NOFORN//MR
+
+
+DoJ shall conduct a review at least twice every 90 days of a sample of NSA's
+queries against the data.
+
+
+The IG, OGC and SID Oversight must periodically review the program.
+
+
+Minimization Rules
+USSID 18 minimization procedures must be applied to the activity.
+
+Prior to dissemination of any U.S. person identifying information, the Chief of
+Information Sharing Services must determine that information identifying U.S.
+persons is related to counterterrorism information and that it is necessary to
+understand or assess the counterterrorism information.
+
+
+Duration of Authorization
+
+FISC order is valid for 90 days.
+
+
+Reporting and Renewal Requirements
+
+NSA must file a report eveiy 45 days with the Court that includes:
+
+       1. the queries that have been made since this Order was granted;
+       2. the manner in which NSA applied the standard required by the Court
+          for accessing the data, and
+       3. any proposed changes in the way in which the call-detail records
+          would be received.
+
+
+              TOP SECRET//COMINT//NOFORN//MR
+
+

@@ -1,0 +1,220 @@
+                    TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+TOP SECRET STRAP 2 // REL TO USA, AUS, CAN, GBR, NZL
+
+
+                                NETWORK                           y-qfSJVlLySIS                        EBIS(TRS
+
+
+        Making Network Sense of
+         the encryption problem
+               Roundtable
+
+                                                                           Head of GCHQ NAC
+
+
+              This information is exempt from disclosure under t h e F r e e d £ m o ! n i o i m a i i o n A £ L 2 0 2 0 a n d m a y J b e ^ u ! b e £ l ! ? exemptioQgrived   From* NSA/CSSM 1 - 52
+              legislation. Refer disclosure requests to GCHQ on
+                                                                                                                                                                                 Dated: 20070108
+                                                                                                                                                                          Declassify On: 20360501
+
+                    TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                      TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+TOP SECRET STRAP 2 // REL TO USA, AUS, CAN, GBR, NZL
+                                              GCHQ metadata
+
+
+   •   GCHQ now creating metadata on:
+       - SSL/TLS
+       - IKE
+       - OpenVPN
+       - SSH
+       - SQUEAL signatures (Various crypt packages)
+   • Data available in BEARDED PIGGY and/or the
+     CLOUD
+
+
+                  This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information
+                  legislation. Refer disclosure requests to GCHQ
+
+
+                      TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                  TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+TOP SECRET STRAP 2 // REL TO USA, AUS, CAN, GBR, NZL
+                How can Network Analysis help ?
+
+
+     Can NAC help
+     make sense using
+     network
+     knowledge of the
+     volumes of data to
+     isolate that which
+     we want to
+     decrypt...                                                                                             Share B B À
+              This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information
+              legislation. Refer disclosure requests to GCHQ on
+
+
+                  TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                        TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+TOP SECRET STRAP 2 // REL TO USA, AUS, CAN, GBR, NZL
+                                           The Seed Approach
+
+
+   •   Intercepted documentation reveals details of VPN set up...
+
+
+                    This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information
+                    legislation. Refer disclosure requests to GCHQ
+
+
+                        TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                        TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+TOP SECRET STRAP 2 // REL TO USA, AUS, CAN, GBR, NZL
+                                           The Seed Approach
+
+
+   •   Turn Seed IP into network block
+   •   Query on network block against metadata
+   •   Chain outwards / fuzzy subnet logic
+   •   Basis of NTAT developed tradecraft:
+       -   IRASCIBLE HARE
+       -   IRASCIBLE RABBIT
+       -   IRASCIBLE MOOSE
+       -   IRASCIBLE EMITT
+
+
+                    This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information
+                    legislation. Refer disclosure requests to GCHQ
+
+
+                        TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                     TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+TOP SECRET STRAP 2 // REL TO USA, AUS, CAN, GBR, NZL
+                                                   Known usage
+
+
+     Target known to use encryption
+      - Identify target subnet
+      - Select on subnet against metadata
+     Or...
+      - Start with an AS - look for most interesting wheel
+      - BELGACOM - A S 6 7 7 4 - known to run GRX links to MNO
+         over VPN
+
+
+                 This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information
+                 legislation. Refer disclosure requests to GCHQ
+
+
+                     TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+EESBESZ9BS
+ .il?   Edit   Vew   Int                                             TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL                      jajjjf
+                                                                             & I m « 11 a < m
+         p B t h K Ä          i ' 1 0   i * o a & Ä & 0 s- p- n-ai
+                                                 +   -   >   O       =   -    - Li   - ^   -   A   %
+
+' A56774_ÏA_Cu;borïi9i_Copy   X ^ha'í
+
+
+                                                                                                                   Pu Lui Lu k .uknJJc IISC
+
+                                                                                                                  Ii Li IBM id in uAiolÜ-i- mAiu
+
+
+                                                                 S
+
+ "FT                                                                 TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+AS677¿ lift   utï                                                       ^Jfljxj
+                    TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+                    TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                        TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+TOP SECRET STRAP 2 // REL TO USA, AUS, CAN, GBR, NZL
+                        Network Knowledge enrichment
+
+
+   •   Internet Registry information
+   •   IP Geolocation
+   •   DNS
+   •   Data derived from network device configuration files
+       (routers/Firewalls etc)
+   •   Network information on surrounding IPs (i.e. rest of subnet is
+       MNO related)
+
+
+                    This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information
+                    legislation. Refer disclosure requests to GCHQ
+
+
+                        TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                         TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+TOP SECRET STRAP 2 // REL TO USA, AUS, CAN, GBR, NZL
+                                           Access Optimisation
+
+
+   •   A given role of Network Analysis is optimising access for a given
+       problem - in this case enabling two-ended collection
+   •   Or    Identifying opportunities to get at the data before it is
+       encrypted therefore no need to make sense of encrypted data.
+       Can do this both:
+       -   Passive
+       -   Active
+
+
+                     This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information
+                     legislation. Refer disclosure requests to GCHQ
+
+
+                         TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                  TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL jajjjf
+
+
+TOP SECRET STRAP 2 // REL TO USA, AUS, CAN, GBR, NZL
+                                       Your Idea's Please
+
+
+              This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information
+              legislation. Refer disclosure requests to GCHQ
+
+
+                  TOP SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+

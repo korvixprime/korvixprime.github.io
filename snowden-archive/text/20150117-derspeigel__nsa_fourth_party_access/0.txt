@@ -1,0 +1,343 @@
+ TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+(U) Fourth Party
+ Opportunities
+                O
+
+
+                SECRET//COMINT//REL TO USA, FVEY
+
+                                       th
+            (U) What is 4 Party
+
+               th
+                             o
+(S//SI//REL) 4 party collection leverages
+CCNE accesses to provide Foreign
+Intelligence from foreign CNE victims
+               th
+(U) Types of 4 Party opportunities
+o (U) Passive Acquisition
+° (U) Active Acquisition
+° (U) Victim Stealing / Sharing
+° (U) Re-purposing
+
+
+                 SECRET//COMNT//REL TO USA, FVEY
+
+
+                                            Country A
+                                                                Foreign CNE C2 Node
+(S//SI//REL) Passive
+acquisition utilizes
+mid-point collection
+to target information
+being ex-filtrated                                                     Foreign CNE Infrastructure
+from victims of                                                       Country Y
+foreign CNE activities.
+This often involves
+CES efforts to decrypt
+or de-obfuscate the
+collected data.                 Countr\V
+
+
+                                                                     Foreign CNE Victims
+
+                                                   S//SI//REL
+
+
+                          (U) Passive Acquisition
+
+
+                          SECRET//COMNT//REL TO USA, FVEY
+
+
+                          SECRET//COMINT//REL TO USA, FVEY
+
+
+(S//SI//REL) Active
+acquisition utilizes
+end-point collection
+to target foreign CNE
+infrastructure in order
+to collect victim
+information.
+
+
+                                                  S//SI//REL
+
+
+                          (U) Active Acquisition
+
+
+                          SECRET//COMNT//REL TO USA, FVEY
+
+
+                         SECRET//COMINT//REL TO USA, FVEY
+
+
+(S//SI//REL) Victim
+stealing exploits
+weaknesses in foreign
+CNE implants and C2
+systems to gain
+access to victims and
+either take control of
+the foreign implant or
+replace it with our
+own. This is NOT a
+disruption or CNA
+activity. It is solely
+used to further CNE
+accesses.
+
+
+                                                 S//SI//REL
+
+
+                         (U) Victim Stealing / Sharing
+
+
+                         SECRET//COMNT//REL TO USA, FVEY
+
+
+                       SECRET//COMINT//REL TO USA, FVEY
+
+
+       n
+(S//SI//REL) Re-
+purposing utilizes
+captured foreign CNE
+components
+(implants, exploits,
+etc) to shorten the
+development cycle of
+our own CNE tools.
+
+
+           v
+                                               S//SI//REL
+
+
+                       (U) Re-purposing
+
+
+                       SECRET//COMNT//REL TO USA, FVEY
+
+
+        a                 SECRET//REL TO USA, FVEY
+
+
+(U) 4th Party
+Decision Tree
+(S//REL) The best
+sustained outcome is
+passive acquisition
+of valuable 4th party
+collected
+information. Where
+the 4th party is not
+collecting
+information of
+interest, but the
+victim is still of
+interest victim
+stealing can be
+pursued. Where
+passive or
+cryptographic issues
+prevent (or delay)
+passive acquisition,
+active acquisition will
+be pursued.                                           S//SI//REL
+
+                          SECRET/COMNT/REL TO USA, FVEY
+
+
+(U) 4th Party
+Lifecycle
+(S//REL) The                              Prioritize
+prioritization,
+development and
+exploitation cycle is
+continuous until the
+priority is lowered to
+standby or the
+intelligence value is
+being realized                                         Develop
+through passive          I            J
+alone.
+
+
+                             Passiv
+
+
+Fourth Party Example
+                  o
+                VOYEUR
+
+
+    UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                            TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                    (U) VOYEUR Network Map
+                              O
+                                   Iranian MOIS Implant
+
+
+                                        R e d ¡rectors
+
+                                                                          Voyeur
+vor EUR                                                                  C2 S e r v e r s
+VICTIMS                                DK         US K S
+
+
+                                      0CA
+                                                    0
+                                                  UK a 2
+                                                                                      »
+
+
+                      XOR I SCZ                                                        MOIS
+                                                                   SSL         Listening P o s i
+
+
+                                             IT
+H E Z B O L L A H
+
+  V i C T I M S
+
+
+                                                                                 H û z b û i l a h
+
+                                                                             L i s t e n i n g   P d s I
+
+
+                                             IT
+
+                            TOP SECRET//COMNT//REL TO USA, FVEY
+
+
+                                                                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                                           (U) VOYEUR Backend
+                                                                   O
+Jjle   C^it   View   I listory       Dookmarks   Tools   JJsIp
+
+
+®J Hez Start    @MOIS Start
+                                                                                                                                                   3
+«] Start page                    K     © Start page              M   @ Infection Statistics   K _ [ © Infection Statistics   j (i) me2 - Console
+
+Console - Archive - Packed - Upload RimThis - Sysinfo Datamine - Pack All
+
+
+                                                                                 TOP SECRET//COMNT//REL TO USA, FVEY
+
+
+                                                                                                                      TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                                              (U) VOYEUR SQL Interface
+  «
+                                                                        O                                     125.10.42.230:10443 1 l o i a l h o s t / me2 / S e n d e r L o g | p h p M y A d m l n 3.3.2 - Mozilla r i r e f o : i
+I file    Çdit     View   1 listory    Bookmarks              Tools        Me p
+
+                                                                                                                                                                                                                                                                                        v            Google
+                                                                                                                                                                                                                                                                                                                                                          m
+| •::• Hez Start     :::• MOIS Start
+
+ I©] Start paga                        M     I®] Start page                                      |®J Infection Statistics                 K    |e] Infection Statistics            M j j | | m e 2 - Console                                                       (®| m e 2 - Consols
+
+                                           gjj l o c a l h o s t > p          m e 2 • |m| S e n d e r L o g
+
+
+         dSBHffl                            ||] B r o w s e
+
+
+                                                   1
+                                                                    [^structure             5^SQL        .Search            -Tracking
+
+                                                                           jj 1 - 79 (5.CT fi tritai. Q i i p r y f o r k Cl (11 M sac)
+                                                                                                                                                -¡-¿Insert    PiExport            fljlmport      ^Operations              [H E m p t y    >vDrop
+
+
+                                           SaECT
+  ne2(20)                                  nun o
+                                                                                                                                                                                                                                                                             • Profiling [ Edit ] [ Explain SQL ] [ Create PHP Cade ] t Refresh ]
+
+
+                                                                      Show : | |30           J row(s) s:arting "rom r e i o r d #         30                              [ > j    [ »   j       Page n u m b e r :   L      |v ]
+
+ M Alias                                          in        horizontal                             v I nrode and repeat headers after [ LOO               ] cells
+ HI Allownucs
+ g AllowTcMe2a                             Sert by key:            None
+ g AllovwVersloi4
+ H Attacks                                 +• Options
+ g DenyRules                                                                                                                      FromName                                                                      TcName                                                   GraupName                        Message                      EffectivePlugins
+                                                                      Id       User                 FromEmail                                                               ToEmail                                                      AttackSerial       AttacklO
+ ID Events                                        «-T-*
+ g FileManCommands
+ S FlashPFrmitt-ptJ-î
+                                             •                 X       1      admin                                                                                                                                                 4d4977754675776a63£a       44277     m e h r a b -link-   Please use UTF-8 Character               linkPlugin
+ g ForwardLinks                                                                                                                                                                                                                                                          8B1Î1/               t n c o d i n g t o v i e w this e...
+ @ Groups
+ Hj Nomnter5hellCommand5
+                                             •                 X       2      admin                                                                                                                                                 69775941306d784239£4       44278     m e h r a b -link-   Please use u t f - 8 c h a r a c t e r   linkPlugin
+ M RuriThis                                                                                                                                                                                                                                                              8 8 1 7              FnrnHing f n uìpw this; e
+ g SenderLog                                 n                 X       3      admin                                                                                                                                                 4'5a58684b7063637032       44279     m e h r a b -link-   Please usa UTF-8 Character               linkPlugin
+ g ShellRequests
+ Hj Sy;info-adaptor                                                                                                                                                                                                                                                      881217               Encoding t o v i e w this e...
+ Hj Syiinfo-arp                                                        4      admin                                                                                                                                                 7 L38706d4a4d4b4c764a      44280     m e h r a b -link-   Please use UTF-8 Character               linkPlugin
+                                             0         J?      X
+ S Sysinfo-info
+ S Sysinfo-program                                                                                                                                                                                                                                                       881217               EriLudiny Lo view Lhis e...
+ @ Vidms
+                                             •         J-      X              • dmin                                                                                                                                                5231575fG731!ja713331      4^-281    m e h r a b -link-   Please usa UTF-8 Character               linkPlugin
+                                                                                                                                                                                                                                                                         881217               Encoding t o v i e w this e...
+                                             • &               X       6      admin                                                                                                                                                 3356505a55726c615953       44282     m e h r a b -link-   Please use UTF-8 Character               linkPlugin
+                                                                                                                                                                                                                                                                         881217               Encoding t o v i e w this e...
+                                             •         J       X       7      admin                                                                                                                                                 537575765f4931574132       44283     m e h r a b -link-   Please usa UTF-8 Character               linkPlugin
+                                                                                                                                                                                                                                                                         881217               Encoding t o v i e w this e...
+
+                                             •         J'      X       8      admin                                                                                                                                                 6c685667305445552d71       44284     m e h r a b link     Please use UTF 8 Character               linkPlugin
+                                                                                                                                                                                                                                                                         881217               Encoding t o v i e w this e...
+                                             El        J?      X              admin                                                                                                                                                 63693578797445463345       4^285     m e h r a b -link-   Please usa UTF-8 Character               linkPlugin
+                                                                                                                                                                                                                                                                         881217               Encoding t o v i e w this e...
+
+                                             •         J?      X      10      admin                                                                                                                                                 757 13441725364496b?L      44286     m e h r a b -link-   Please use UTF-8 Character               linkPlugin
+                                                                                                                                                                                                                                                                         881217               Encoding t o v i e w this c...
+                                             •                 X      LI      admin                                                                                                                                                 4a5ad4737574525f34É2       44287                          hi
+
+                                             •                 X      12      admin                                                                                                                                                 3331d56a384f52546259       44288     m e h r a b -iink-   Please use UTF-8 Character               linkPlugin
+                                                                                                                                                                                                                                                                         881217               Encoding t o v i e w this e...
+                                             El                X      13      admin                                                                                                                                                 776d&a49586848576333       44289     m e h r a b -link-   Please usa UTF-8 Character               linkPlugin
+                                                                                                                                                                                                                                                                         881217               Encoding t o v i e w this e...
+                                             •                 X      14      admin                                                                                                                                                 3468624a48726e756b4f       44290                          hi
+
+                                             •         sf      X      L5      admin                                                                                                                                                 7848536366&f5a345254       4*^29 _                        hl<bri>                                  linkPlugin
+                                                                                                                                                                                                                                                                                                                                       docxpPlugin
+                                                                                                                                                                                                                                                                                              <a
+
+
+         Find:   aoou                                       •^Previous        +Ne*t           Highlight all    •   viatçh case
+
+
+                                                                                                                      TOP SECRET//COMNT//REL TO USA, FVEY
+
+
+                                                   TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+|j£    F i »        [MS     ^VF
+
+
+      6 W t
+      L-j-d     P• kJfi M     FfiUH
+                                                     CWT1RÖL             i€MiF            CX          KEWOTB5
+                                                                               

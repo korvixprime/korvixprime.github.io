@@ -1,0 +1,219 @@
+overnm ent and the
+     SIG IN T m ission. The DDAP will provide the SIG INT Director with an annua! report on the
+     tasks so "franchised" over the previous fiscal year, how any recovered resources were
+     reemployed, and the customer impacts o f both.
+
+(U ) G oal 3 : Annually increase the use o f business cases to allocate pay and non-pay dollars and
+scarce skills for better returns on investm ent than alternative w ays o f using the sam e resources.6
+A. (U //FO U O ) R esponsibility and A ccountability: B eginning in FY08, the c h ie f SIG IN T
+     strategist will identify those skills that, for lack o f critical m ass, keep us from m eaningfully
+     m igrating to new net centric tools and techniques, even i f resources arc adequate to expand
+     existing types o f collection, processing, or analysis operations. Prior to each y e a r ’s program
+     build cycle, the ch ief SIG INT strategist will provide investment portfolio managers and the
+     SIGINT m ission’s senior leadership with an annual list o f work roles whose incumbents are
+     to be considered "scarce resources" for business planning purposes.
+It. (U ) R esponsibility and Accountability: B eginning in KY08, the D D CR and the ADD
+     SIG D EV will fuse insight into technology and geopolitical trends and then clearly articulate
+     the prioritized im plications for the SIG IN T m ission. Prior to each y ea r's program build
+     cycle, the DDCR and the ADD SIGDHV will provide investment portfolio managers with
+     easily consumable and actionable planning guidance aim ed at avoiding technological or
+     strategic surprise and optimally ordering potential investments.
+C. (U ) Responsibility and Accountability: B eginning w ith the F Y 10-15 program build, the
+     Collection & O perations, Processing & E xploitation, A nalysis & Production, and M ission
+     M anagem ent investm ent portfolio m anagers will revalidate o r construct new business cases
+     covering ever larger proportions o f their pay and non-pay subm issions. A s part o f each
+     y ea r's program build cycle, each o f the fo u r investment managers will submit business cases
+     to the SIGINT Director covering more o f their portfolio than previous budgets.
+
+
+I (U) INVESTMENTS-----------------------------------------
+(U ) The national intelligence program allocates pay and non-pay dollars to the SIG IN T m ission
+through seven investm ent portfolios. As discussed below , the work o f each m ust be tailored for
+success in a changing world. Ultim ately, desired custom er outcom es dem and certain operational
+concepts and functions. These require sets o f personnel and technical capabilities and supporting
+infrastructure, all playing the right role at the right tim e as scripted by system engineering.
+ft') C ollection and O perations
+(TS//SI//R E L) H istorically, w e ’ve arrayed independent accesses against various stream s o f point-
+to-point com m unications. As w e shift from intercepting links to exploiting netw orks though,
+m ultiple collection platform s m ust be engineered and outfitted to w ork in concert, and often in
+real-tim e. Vast quantities o f m essage externals and other netw ork m etadata m ust be harv ested.
+
+
+            (U ) S u ch b u sin ess coses sh o u ld lake in to ac co u n t n atio n al priorities, g eo p o litical an d tech n o lo g y forecasts,
+m issio n a ssessm en t data, and d efen sib le cost inform ation.
+
+
+                      TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                                                               7
+
+
+                       TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+often via bulk “m idpoint” collection o f global backbones. V endors and sendee providers m ust
+also be leveraged to obtain m etadata and other targeting and vulnerability inform ation, as well as
+traffic. “ E ndpoint” operations m ust expand, to retrieve m ore targeted data directly and to alter
+routing or encryption for the benefit o f passive sensors.
+(S//SI//R E L ) M idpoint collectors will still be used to acquire content (and no t ju s t m etadata), but
+w ith less success and at greater cost as traffic volum es and velocities rise. M obile and tactical
+system s, covert and clandestine program s, and overhead assets will continue to perform their
+specialized tasks until the spread o f netw ork technology offers a better play, and will be
+m odernized as the m ission requires o r when autom ation or new technology can significantly
+reduce long-term manpow e r o r lifc-cyclc support costs. E ndpoint m ethods w ill be used for m ore
+E LIN T and FIS tasks, gathering data on som e w eapons or em itters before th ey ’re deployed.
+(I ) P rocessing a n d E xploitation
+(S//SI//R E L ) I f collection operations around the globe are to work in tandem in real-tim e, then
+the processing and exploitation fabric o f the SIG IN T system m ust provide for distributed storage
+and robust m essaging. Fast, flexible, front-end processors m ust spot targets based on patterns,
+events, or m etadata rather than pre-defined selectors or brute force scanning o f content. High
+perform ance com puting system s m ust extract m eaning from huge data sets and to negate data
+encryption and com puter access controls.
+(S//SI//R E L ) Ncwr developm ents will stress standardized interfaces that let diverse applications
+share infrastructure, and w ill favor autom ation and off-the-shelf technology over m anual
+processes and point solutions. New SIG IN T system architectures will de-couple event detection
+from follow-on reaction and processing, so that applications can be added or deleted w ith little
+im pact to ongoing operations and so that sensors and processors can serve m any tasks rather than
+one operational stovepipe. All this - and increased use o f rem otely configurable com m ercial
+hardw are - will also cut the tim e needed to retool o r refocus technical infrastructure as custom er
+needs, target behaviors, or technical constraints change; they'll reduce life-cycle costs as well.
+(L ) A nalysis and Production
+(S//SI//R E L ) In the afterm ath o f the digital revolution, pow erful analytics and em pow ered
+analysts are how w e discover targets and their secrets and how w e harness our technical
+capabilities to o u r custom ers’ m issions. A dvances in collection and processing m ust let us flag
+events o f interest as they happen, accum ulate far m ore context-rich m etadata, and collate
+targeted com m unications and transactions across accesses. T o take advantage o f this, analysts
+m ust have new tasking, association, and presentation tools, and larger and m ore adaptable
+storage and retrieval system s. Fortunately, inform ation m anagem ent and m ining is central to the
+Internet age and next-generation analytics can em ploy many com m ercial products and practices.
+(S//R EL ) Looking forw ard, w e will continue to devote m ore analysts to exploiting digital
+netw ork intelligence and to w orking problem s related to counter-terrorism , counter-proliferation.
+C hina, Iran, and the M iddle East, aggressively investing in the necessary tools and training, and
+“ franchising” some m ature m issions to qualified partners. W e will deem phasize the traditional
+concept o f a SIG IN T storefront (requirem ents in/reporting out) in favor o f having far m ore
+analysts w orking physically o r virtually w ithin the m issions that they support. They w ill act
+m ore as a consultancy than a sim ple data source, helping shape custom er plans to reflect the “art
+
+          (U //F O U O ) S o m e c h aracterizatio n o f actual em itters in real w orld o p eratio n m ay still, h o w ev er, be
+n ecessary.
+
+
+                     TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                                                    8
+
+
+                 TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+o f the possible" and giving each custom er’s own analytic w orkforce the pow er and know ledge to
+reap, rather than ju st consum e. SIGINT.
+ (II) M ission M anagem ent
+(U //FO U O ) T o optim ize ever m ore com plex, fast-m oving, cross-access operations, we m ust
+introduce intelligent agent technology that autom atically updates tasking and status as it interacts
+w ith technical infrastructure, visualization tools, and authoritative databases. T o prevent
+strategic surprise, w e m ust track geopolitical and technology trends to identify potential gaps and
+m itigate them before m ission perform ance degrades. T o accom m odate an increased fusion o f
+SIG IN T analysis w ith custom er activities, we m ust develop new m ission m anagem ent tools that
+capture and handle a freer flow o f interactions and new form s o f support. T o pave the w ay for
+m ore m eaningful productivit>r estim ates and m ore enlightened investm ent decisions, w e must
+instrum ent collection, processing, and dissem ination system s so that sources can be linked
+through analysis to custom er outcom es.
+(1‘) Research
+(S//S1//REL) O u r ability to m aster global netw orks and handle previously uniinagined volum es
+o f raw data from both passive and active collection will depend in large part on successful
+research. Requirem ents include ever m ore pow erful m ethods o f know ledge discovery and
+m anagem ent, highly capable softw are im plants and m obile agents, optim al distributed storage
+arrangem ents, and advanced analytic algorithms.           U nderpinning all this m ust be high
+productivity com puting system s and w orld-leading cryptanalytic talent that can both cope with
+pervasive hard encryption and find and exploit m eaning in large data sets gcneralfy. Researchers
+m ust also break new ground in the area o f enterprise security m anagem ent i f w e 're to fully
+realize a m ore interconnected, distributed, and autonom ous SIG IN T operations fabric and
+geographically dispersed analytic collaboration.
+ (U ) Enterprise IT and Enterprise M anagem ent
+(U //FO U O ) New operational strategies and capabilities c a n 't deliver on their prom ises without
+the right m ilitary, civilian, and contractor w orkforce, a m odernized enterprise inform ation
+technology infrastructure, and an assured 21s' century' physical plant. The quantity and quality o f
+language analysts, intelligence analysts, m athem aticians, and com puter netw ork exploitation
+specialists are priorities, as is rebuilding the acquisition, system engineering, and
+business/project m anagem ent workforce.         A nother im perative is m odernizing enterprise
+netw orks, platform s, and services; this effort ranges from bandw idth expansion, to server
+consolidation and refresh, to introducing user tokens and other infonnation assurance m easures.
+A third is dealing w ith long-deferred real property m aintenance and the m itigation o f long-
+sim m ering pow er, space, and cooling shortfalls.
+
+
+               TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                        9
+
+
+                  TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+  (U) APPENDIX A: Assessing Overall Performance
+
+(U//FOUO) C ustom ers request SIG IN T by specifying the “essential elem ents o f inform ation”
+(EEIs) that they w ant to uncover. The National Intelligence Priorities Fram ew ork (NIPF) maps
+each F.EI into one o f three bands (A , B. or C ) o f successively decreasing concern according to
+general topic, and assigns a I-5 priority based on the com bination o f the topic and specific
+geopolitical o r non-state entity involved. Responsive SIG IN T is delivered in several form s, but
+serialized reporting dom inates, and so one indicator o f end-to-end m ission perform ance is the
+percentage o f requested E EIs for which at least som e responsive reporting is provided (i.e., the
+EEI citation rate).
+(U//FOUO) A t a m acro-level, the overall citation rate for “Band A” E EIs should be greater than
+that for “ Band B,” which in turn should exceed that for “Band C ”. Beyond that, perform ance
+against each “ Band A” topic is also w eighed in accordance w ith the follow ing first-order rules.
+Perform ance is poor i f a “ Band A” to p ic’s rate doesn’t even exceed the overall “ Band B” rate.
+Perform ance is weak i f a to p ic 's rate is above the overall “ Band B” rate, but less than the overall
+“Band A” rate. Perform ance is fa ir or gootl i f a to p ic’s rate is at o r above the overall “Band A”
+rate, w ith the latter also requiring that the rate for the topic’s “priority 1” E EIs be higher than that
+for the to p ic 's EEIs generally.
+(U ) C itation rates reflect only the existence o f responsive SIG IN T, and not its impact. M oreover,
+they don’t directly account for requests that are addressed entirely by other than serialized
+reporting, and they can be skewed by careless recordkeeping or differences in granularity'
+betw een EEIs. Therefore, quarterly citation rate assessm ents arc com plem ented w ith two
+broader, m ore subjective, and m ore m anpow er intensive view s o f custom er outcom es and
+satisfaction.
+(U //FO U O ) The first is a quarterly, m anual assessm ent o f perform ance against each NIPF “ Band
+A ” topic that includes niche interactions that d o n ’t involve E EIs as well as deliverables beyond
+serialized reporting. Perform ance is graded on the extent to w hich records show that responsive
+inform ation w as pushed to o r pulled by a custom er, and sam pling suggests that the records that
+tie deliverables to requests are accurate, a n d sam pling suggests that the inform ation delivered
+w as germ ane vice ju st tangential. Perform ance is poor i f responsiveness is w ell below average
+(relative to that for "B and A ” tasks as a whole), weak i f responsiveness is som ew hat below
+average, fa ir i f responsiveness is average or better, and good i f responsiveness overall is average
+o r better and is better still against high priorities.
+(U //FO U O ) The second is a quarterly survey o f roughly 20 intelligence consum ers, specified by
+position based on their ability to speak know ledgably and authoritatively about the SIG IN T
+contributions to key civil o r m ilitary customers. T hose solicited represent the unified com batant
+com m ands and the Joint StafT; the D epartm ents o f State. Treasury. Com m erce. Energy, and
+Hom eland Security; the C entral Intelligence and Defense Intelligence Agencies, the Federal
+Bureau o f Investigation; the D ing Enforcem ent A dm inistration; the National Counterterrorism
+C enter: the U.S. T rade Representative; and the W hite House Situation Room.
+
+
+                TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                            10
+
+
+             TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+     (U) APPENDIX B: IMMEDIATE IMPERATIVES
+
+•   (S//R E L ) Gain m ore pervasive and persistent insight into al-Qa*ida. al-Q a'ida affiliates.
+    Hezbollah, and other terrorist targets, despite their increasingly aggressive C O M SEC
+    practices.
+
+•   (S//R E L ) Infiltrate the m ost secret com m unications and data o f the leadership, m ilitary,
+    and security bureaus o f Iran, N orth Korea. China, and sim ilar targets o f high concern.
+
+•   (U ) Better define and pursue im m ediate, near-term , and strategic m ission managem ent.
+
+•   (U //FO U O ) O ptim ize SIG IN T discovery to find and follow targets, refine their
+    prosecution, and anticipate their shifts.
+
+•   (U ) Identify and plan for geopolitical and technology trends.
+
+•   (U //FO U O ) Introduce productized net-centric capabilities into m ainstream SIG IN T
+    operations on a scale that produces significant dividends in the counterterrorism arena
+    and elsewhere.
+
+
+           TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                           ll
+
+

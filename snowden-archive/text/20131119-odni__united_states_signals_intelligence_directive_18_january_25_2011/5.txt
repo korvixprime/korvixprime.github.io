@@ -1,0 +1,293 @@
+es persons that may be related to the authorized purpose of
+    the surveillance may be forwarded to analytic personnel responsible for producing intelligence information
+    fi·om the collected data. Such communications or information may be retai ned and di sseminated only in
+    accordance with Sections 4, 5, and 6 of these procedures. i€)-
+
+         (4) Magnetic tapes or other storage media that contain acquired communi cations may be processed. (S-CCO)
+
+        (5) Each communication shall be reviewed to determine whether it is a do mesti c o r foreign communication
+    to or from the targeted premises and is reasonably believed to contain foreign intelligence information or
+    evidence of a crime. Only such communications may be processed. All other communications may be retained
+    or di sseminated only in accordance with Sections 5 and 6 of these procedures. (S-C€01
+
+        (6) Magnetic tapes or other storage media containing fo reig n communications may be scanned by computer
+    to id entify and select communications for analysis. Computer selection terms used for scanning, such as
+    telephone numbers, key words or plu-ases, or other discriminators, shall not include United States erson names
+    or identifiers and shall be limited to those selection terms reasonably likely to identi                                                                                        ..··
+I                    ~hat· are·authorized....for..ir.~ter.~tional...co.llectio.n...unde.r..E.xe.c.uti.Y.~....O.t:~:I.~L..l..~}}}... I..'.!lP . ~.'~!~r.'!.'.~.~ ...................
+    procedures. (S-CCO)                                                                                                                                                (b)(1)
+
+       (7) Fmiher processing, retention and dissemination of foreign communications shall be mad e in accordance
+    with Sections 4, 6, and 7, as applicable, below. Further processing, storage and dissemination of inadvertently
+    acquired domestic communications shall be made in accordance with Sections 4 and 5 below. (S CCO~
+
+         (d) U.S. Persons Employed by the Foreign Power ~
+
+        Communi cations of or concerning U nited States persons employed by a fo reig n power may be used and
+    retained as otherwise provided in these procedures except that:
+
+       ( 1) Such United States persons shall not be identified in connection with any communication that the person
+    places or receives on behalf of another unless the identification is permitted und er Section 6 of these
+    procedures; and
+
+        (2) personal communications ofUnited States persons that could not be forei gn intelligence may only be
+    retained , used, or disseminated in accordance with Section 5 of these procedures. (S CCO).............·(b)(1)
+                                                                                                                                                     ... ..........     (b)(3)-P.L. 86-36
+         (e) Destru ction of Raw Data f€t                                                                                             ........ ··"                      (b)(3)-50 usc 3024(i)
+                                                                                                                           ..... ·"                                     (b)(3)-18 usc 798
+                                                                                                                  ······
+
+ I ~;nni~ti:n:
+   ___. -·- __•;_other i~rmat:n
+                        __ ·- inc!n~in:     re?ycedlO.i raphic or "hru·d copy" form such as
+                                   _ _thatl··shall be revtewed for retentwn   accordance wtth the                                                                 ll1
+    stan ar s set ort 1 111 t ese proce ures. om murucatwns and other information, in any form, that do not meet
+                                             SECRET//Sf//REL TO USA, FVEY
+
+
+DOCID: 4086222
+                                        SECRET//SI//REL TO USA FV-EY
+ such retention standards and that are known to contain communications of or concerning United States persons
+ shall be promptly destroyed. (8 COO}
+
+    (f) Non-pertinent Communications ({))
+
+     (1) Communications determined to fall within established categories ofnon-pertinent communications, such
+ as those set forth in subparagraph (6) ofthis section, should not be retained unless they contain information that
+ may be disseminated under Sections 5, 6, or 7 below. (U)
+
+     (2) Monitors may listen to all communications, including those that initially appear to fall within established
+ categories until they can reasonably determine that the communication cannot be disseminated under Sections
+ 5, 6, or 7 below. (8=660)
+
+    (3) Communications ofUnited States persons will be analyzed to establi sh categories of communications
+ that are not pertinent to the authorized purpose ofthe surveillance. (U)
+
+     (4) These categories should be established after a reasonable period of monitoring the communications ofthe
+ targets. (U)
+
+   (5) Information that appears to be foreign intelligence may be retained even if it is acquired as a pa1i of a
+ communication falling within a catego1y that is generally non-pertinent. (8 COO)
+
+    (6) Categories of non-pertinent communications which may be appli ed in these smvei llance include:
+
+       (A) Calls to and fi·om United States Government officials;
+
+       (B) Calls to and from children;
+
+       (C) Calls to and from students for information to aid them in academic endeavors;
+
+       (D) Calls between family members; and
+
+       (E) Calls relating solely to personal services, such as food orders, transpotiation, etc. (S COO)
+
+    (g) Chan!:!e in Tar!:!et's Location or Status (8=6601
+
+   (1) During periods ofknown extended absence by a targeted agent of a foreign power from premises under
+ smvei ll ance, only communications to which the target is a party may be retained and disseminated . (S-CCO)
+
+    (2) When there is reason to believe that the target of an electronic su 1veill ance is no longer a foreign power
+ or an agent of a foreign power, or no longer occupies the premises authorized for surveillance, that electronic
+ surveillance shall be immediately terminated , and shall not resume unless subsequently approved under the Act.
+ When any person involved in collection or processing of an electronic smveillance being conducted pursuant to
+ the Act becomes aware of information tending to indicate a material change in the status or location of a target,
+ the person shall immediately ensure that the NSA's Office of General Counsel is also made aware of such
+ information. (S-CCO)
+
+            SECTION 4 - ACQUISITION AND PROCESSING - SPECIAL PROCEDURES (U)
+
+
+                                         SECRBT//81/IRBL TO U£A, ·~v~Y
+
+
+             DOCID: 4086222                                                                                                            . . --~p)(1)
+                                                                                                                                       . (b):(3)-P.L. 86-36
+                                                      SECRE'f//Slh'REL TO USA FV-EY                                                      (b)(3}·50 usc 3024(i)
+                   (a) Collection Against Residential Premises (S-CCOj                                                                   (b)(~)\f8. ~SC 798
+~p){1}'
+' ~.               {i) ·Ari.electronic.. svr.y~_illance directed against premises located in the United_. -States and u;ed·..'(OI:·.r~sidential
+\ \.. purposes shall be conducted by 'technical. 1neans designed to limit the information ac uired to comi11tmications
+ ~' \\. that have one communicant outside the U nited · Sfates;
+  !'. ·.\]                         !The technical means emL..p-lo_y_e"""'d_s_h_a'""
+                                                                                U_c_o_n-
+                                                                                       si,...st-o.""'.------------~
+             \ eqmpment or eqmpment capable of identifying international
+                                                                                L..-~--~~-----~~-~
+       ..      . .p atiicular international communications known to be used by t e targetej:f ot'·e...,
+                                                                                                     "" t(}.-.n.......o....w
+                                                                                                                           --.
+                                                                                                                             et_· .-
+                                                                                                                                  an....;...--.....;.;o.;--.--..._...,
+        ..        ¢ ommunications to or fi·om the tar(}et residential remi ses that are rooessed
+        ··           \.                                                                   . . fa fo rL..
+                                                                                                     et...g_n_p_o_w_e_r_o_•_·a_g_e_n":'t"-o..,...-a...,...o-re_t_,gn
+        ··    po~er locate         111 a foretgn country, or on t 1e
+                                                            oretgn country or oretgn city telephone direct dialing codes (area
+              cod~\) for the areas in which such foreign powers or agents are located. tS-CCO)
+
+                   (2)1
+
+
+                                                                     1''-' '-' -''-'/
+             L..--------------~
+                  (3) Domestic communications that are incidentally acquired during collection against residential premises
+               shall be handled under Section 5 of these procedures. (8-CCO)
+
+                   (b) Attorney-Client Communications f8
+
+                 As soon as it becomes apparent that a communication is between a person who is known to be under
+              criminal indictment and an attorney who represents that individual in the matter under indictment (or someone
+              acting on behalf of the attorney), monitoring of that communication will cease and the communication shall be
+              identified as an attorney-client communication in a log maintained for that purpose. The relevant potiion ofthe
+              tape containing that conversation will be placed under seal and the Department of Ju stice, Office ofintelli gence
+              Policy and Review, shall be notified so that appropriate procedures may be established to protect such
+              communications fi·om review or use in any criminal prosecution, while preserving foreign intelligence
+              information contained therein. (S CCO)
+
+                                                    SECTION 5 - DOMESTIC COMMUNICATIONS (U)
+
+                   (a) Dissemination ClD
+
+                   Communications identified as d omestic communications shall be promptly destroyed, except that:
+
+                  (1) domestic communications that are reasonably believed to contain foreign intelligence information shall
+              be disseminated to the Federal Bureau ofinvestigation (including United States person identities) for possible
+              further dissemination by the Federal Bureau ofinvestigation in accordance with its minimization procedures;
+
+                 (2) domestic communications that do not contain foreign intelligence informati on, but that are reasonably
+              believed to contain evidence of a crime that has been, is being, or is about to be committed, shall be
+              disseminated (including United States person identities) to appropriate Federal law enforcement authorities, in
+              accordance with Section 106(b) of the Act and crimes repotiing procedures approved by the Secretary of
+              Defense and the Attorney General; and
+                                                    £!;CR');T//£1//R);L TO U£A, -~V');Y
+
+
+DOCID: 4086222
+                                        SECRET//SI//REL TO USA FVEY
+    (3) domestic communications that are reasonably believed to contain technical data base information, as
+ defined in Section 2(i), may be di sseminated to the Federal Bureau ofinvestigation and to other elements of the
+ U.S. SIGINT system. (S CCOj
+
+    (b) Retention   em
+    (1) Domestic communications disseminated to Federal law enforcement agencies may be retained by the
+ NSA for a reasonable period of time, not to exceed six months (or any shotier period set by court ord er), to
+ permit law enforcement agencies to determine whether access to origi nal recordings of such communications is
+ required for law enforcement purposes. (S CCO)
+
+     (2) Domestic communicati ons reasonably believed to contain technical data base info rmation may be
+ retained for a period sufficient to allow a thorough exploitation and to permit access to data that are, or are
+ reasonably believed likely to become, relevant to a current or future foreign intelligence requirement. Sufficient
+ duration may vaty with the nature of the exploitation. (S-CCO)
+
+      a. In the context of a cty ptanalytic effoti, mai ntenance of techni cal data bases requires retention of all
+ communicatio ns that are enciphered o r reasonably believed to contain secret meaning, and suffi cient duration
+ may consist of any period of time during which encrypted material is subject to, or of use in, cryptanalysis. ~
+ CCO)
+
+         b. In the case of communi cations that are not enciphered or otherwise thought to contain secret meaning,
+ suffi cient durati on is one year unless the Deputy Director for Operations, NSA, determines in writing that
+ retention for a longer period is req uired to respond to authorized foreign intelligence or counterintelligence
+ requirements. (S CCO)
+
+ SECTION 6 - FOREIGN COMMUNICATIONS OF OR CONCERNING UNITED STATES PERSONS
+                                                         illl
+    (a) Retention   em
+    Foreign communi cations of or concerni ng United States persons acquired by the NSA in the course of an
+ electronic surveillance subj ect to these procedures may be retained only:
+
+    ( 1) if necessary for the maintenance of teclmical data bases. Retention for this purpose is permitted for a
+ period sufficient to allow a thorough exploitation and to permit access to data that are, or are reasonably
+ believed likely to become, relevant to a current or future foreign intelligence requirement. Suffi cient duration
+ may vaty with the nature of the exploitation.
+
+      a. In the context of a cryptanalytic effoti, maintenance of teclmical data bases requires retention of all
+ communications that are enciphered or reasonably believed to contain secret meaning, and sufficient duration
+ may consist of any period of time during which enctypted material is su bject to, or of use in, ctyptanalysis.
+
+         b. In the case of communications that are not enciphered or otherwise thought to contain secret meaning,
+ suffi cient durati on is one year unless the Deputy Director for Operat ions, NSA, determines in writing that
+ retenti on fo r a longer period is required to respond to authorized foreign intelligence or cou nterintelligence
+ requirements;
+
+    (2) if dissemination of such communications with reference to such United States persons would be
+ permitted under subsection (b) bel ow; or
+                                       SECRET//81//REL TO USA, 'F V£Y
+
+
+DOCID:      4086222
+                                        3ECRE'f//3l//i\::EL 'TO U3A FV"EY
+    (3) if the information is evidence of a crime that has been, is being, or is about to be committed and is
+ provided to appropriate federal law enforcement authorities. (3-CCO)
+
+    (b) Dissemination ({))
+
+    A repo1i based on communications of or concerning a United States person may be disseminated in
+ accordance with Section 7 if the identity of the United States person is deleted and a generic term or symbol is
+ substituted so that the information catmot reasonably be connected with an identifiable United States person.
+ Otherwise dissemination of intelligence repo1is based on communications of or concerning a United States
+ person may only be made to a recipient requiring the identity of such person for the performance of official
+ duties but only if at least one of the following criteria is also met:
+
+    ( 1) the United States person has consented to dissemination or the information of or concerning the United
+ States person is available publicly;
+
+    (2) the identity of the United States person is necessary to understand foreign intelligence information or
+ assess its impo1iance, e.g ., the identity of a senior official in the Executive Branch;
+
+    (3) the conununication or information indicates that the United States person may be:
+
+       (A) an agent of a foreign power;
+
+       (B) a foreign power as defined in Section 101(a)(4) or (6) ofthe Act;
+
+        (C) residing outside the United States and holding an official position in the government or military
+ forces of a foreign power
+
+       (D) a corporation or other entity that is owned or controlled directly or indirectly by a foreign power; or
+
+        (E) acting in collaboration with an intelligence or security se1vice of a foreign power and the United
+ States person has, or has had, access to classified national security information or material.
+
+     (4) the communication or information indicates that the United States person may be the target of
+ intelligence activities of a foreign power;
+
+    (5) the conununication or information indicates that the United States person is engaged in the unauthorized
+ disclosure of classified national security information, but only after the agency that originated the information
+ certifies that it is properly classified;
+
+     (6) the communication or information indicates that the United States person may be engaging in
+ international terrorist activities;
+
+    (7) the acquisition ofthe United States person's communication was authorized by a court order issued
+ pursuant to Section 105 of the Act and the communication may relate to the foreign intelligence purpose of the
+ surveillance;
+
+    (8) the communication or information is reasonably believed to contain evidence that a crime has been, is
+ being, or is about to be committed, provided that dissemination is for law enforcement purposes and is made in
+
+
+                                        SECRET//81//REL TO US,\:, 'f \'E'l
+
+
+DOCID: 4086222
+                                      SECRET//SI//REL TO USA FVEY
+ accordance with Section 106(b) of the Act and crimes reporting procedures approved by the Secretary of
+ Defense and the Attorney General. (0)
+
+                        SECTION 7- OTHER FOREIGN COMMUNICATIONS (U)
+
+     Foreign communicati ons of or concerning a non-United States person may be retained, used, and
+ di sseminated in any form in accordance with other applicable law, regulation, and policy. (0)
+
+             SECTION 8 - COLLABORATION WITH FOREIGN GOVERNMENTS (S-CCO)
+
+     (a) The sharing or exchange of foreign communications governed by these procedures with signals
+ intelligence authorities of collaborating foreign governments (Second Parties) may be und ertaken by the NSA
+ only with the written assurance of the Second Party that the use ofthose foreign co mmunications will be subject
+ to the retention and dissemination provisions of these procedures. tS CCO)
+
+    (b) Domestic communications and communications to or fi·om United States persons shall not be shared with
+ Second Parties. (S CC01
+
+     (c) Foreign plain text communications may be shared with Second Pati ies if they are first reviewed by NSA
+ analysts, who shall remove references to United States persons that are not necessa1y to u

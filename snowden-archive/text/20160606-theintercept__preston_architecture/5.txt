@@ -1,0 +1,364 @@
+              BRIGHTON
+
+
+We have the option to use the BLACKNIGHT system in an alternative scanning
+mode, so that it performs selection, but does not perform routing. This has the
+advantage that it could be used to provide selection on data which is to be delivered
+
+                                                       37 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+as CCDF to Content Enhancement. Data could thus be delivered to SPQR after
+BLACKNIGHT scanning.
+This does not solve the bandwidth limitation problems with BLACKNIGHT.
+Pros: Established delivery path for selectors. Established business process for
+managing filtering. Sane delivery path to SPQR systems.
+Cons: BLACKNIGHT is no longer supported. BLACKNIGHT will not support the data
+rates from high-bandwidth sources (high speed DSL, BT21c).
+
+7.4.4 Option 3: Use TERRAIN for filtering and selection
+
+                                                          FARNDALE
+                                   selectors
+
+
+                                                                                 CE
+
+                                   TERRAIN
+                                    TERRAIN
+
+
+                                                                             BRIGHTON
+
+
+TERRAIN is able to apply boolean selectors to intercept for selection and filtering
+purposes. The selection engine, FAST GROK is able to apply strong selection and
+filtering in a manner which is similar to the BLACKNIGHT functionality (see ref [e]).
+FAST GROK is a low cost scanning algorithm. The FAST GROK engine was
+developed as part of TERRAIN 9 to replace use of the 6 selection engines in use,
+and the plan is to ensure that this engine deprecates all other use.
+The FAST GROK engine will happily work with any of the selector sets (TACHO,
+CORINTH, TRAFFIC MASTER) which TERRAIN receives, and thus it replaces the 6
+of selection engines in TERRAIN with a single high-speed dictionary which meets all
+requirements. The algorithm can optionally use a dictionary format (FAST GROK
+dictionary) which has never been exposed outside of TERRAIN.
+The FAST GROK dictionary format is semantically, nearly equivalent to the
+BLACKNIGHT Netlayer dictionary format, and thus a conversion from Netlayer to
+FAST GROK may be achievable.
+It is possible to have TRAFFIC MASTER distribute FAST GROK dictionaries,
+although work would be needed on TRAFFIC MASTER to achieve this.
+Pros: Selection and filtering will work at required rates. Sane delivery path to SPQR
+systems.
+Cons: No established delivery mechanism for management of the dictionary.
+
+
+                                                       38 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+7.4.5 Selected approach
+There is no clear solution to the Filtering and Selection problem. The use of
+BLACKNIGHT cannot continue in PRESTON because of the increase in data
+volumes which BT21c promises, and the increase in target coverage which CSIP
+require. The lack of support for BLACKNIGHT is a major problem with us continuing
+to use the system.
+None of the potential replacement systems (KEYCARD, X-KEYSCORE,
+COURIERSKILL) can be used to integrate with SPQR as CCDF is not on NSA’s
+roadmap for these systems.
+My recommendation is that a selector distribution mechanism be used for strong
+selectors e.g. MONKEY PUZZLE/TACHO.
+My recommendation is that FAST GROK dictionaries are maintained on TERRAIN
+for target-specific filtering terms, if they are required. This should be considered an
+initial response to the increasing rates.
+Further study work is needed to ascertain whether an appropriate selector
+management system is needed for filter terms, and what support (e.g. TRAFFIC
+MASTER management) needs to be created.
+
+7.5      Events
+The stream subsystem will be able to use TERRAIN to integrate with SAMBOK,
+SALAMANCA and HAUSTORIUM to deliver events.
+There is no offline event extraction facility, and there is no intention to build one. We
+will thus not be able to extract events from the data delivered on the Processed
+domain unless NTAC undertake to provide an events capability in the processing
+centre.
+
+
+                                                       39 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                               Sigmod/00007CPO/4502/SIG011000/05
+                                                                                           5 July 2007
+8        LOGICAL VIEW: OFFLINE PROCESSING AND STORAGE
+
+8.1         Offline processing
+I return to the diagram presented in section 5 to illustrate dataflows. This architecture
+intends to see all collection C2C delivered to Content Enhancement for delivery to
+the IIB. Survey data is intended to be delivered to FARNDALE, as at present.
+The filtering approach is required in order to be able to manage the volumes which
+are derived from the considerable input to the processing.
+
+
+HENCE
+
+                                                           TERRAIN
+       LI network                                            TERRAIN       FARNDALE
+                                                            (survey)
+      supplementary                                           (survey)
+         domain
+
+
+                                    NHIS router            TERRAIN
+       LI network                   (operational)           TERRAIN
+                                                          (collection)
+    collection domain
+
+                                                                                                       SAMDYCE
+
+
+       LI network                                                                                         B3M
+    processed domain
+
+
+                                                                                                          VSLT
+
+
+                             CESG                   SD
+                                                                                                        SAMBOK
+
+
+                                                                                                      HAUSTORIUM
+                                                           TERRAIN
+       LI network                                            TERRAIN       FARNDALE
+                                                            (survey)
+      supplementary                                           (survey)
+         domain
+
+
+                                    NHIS router            TERRAIN
+       LI network                   (operational)           TERRAIN
+                                                          (collection)
+    collection domain
+
+                                                                                                          CE       IIB
+
+
+       LI network
+    processed domain
+
+
+FUNFAIR                                                                                      Cheltenham
+
+
+                                                         40 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                            SECRET STRAP 1
+                                               UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+
+8.2      Dataflows
+The following dataflows exist for processed data:
+Source          Destination           Interface                     Description                          Estimated
+                                                                                                         volumes per
+                                                                                                         day
+Processed       PDO client            NTAC PDO                      Delivery of processed data           200MB, 1500
+domain                                                              from NTAC.                           items
+PDO client      CE                    CCDF/MIME                     For offline processing.              200MB, 1500
+                                      (GDR ICD)                                                          items
+TERRAIN         FARNDALE              CCDF/MIME                     Survey data.                         4.2GB, 40 000
+                                      (GDR ICD)                                                          items
+TERRAIN         CE                    CCDF/MIME                     Processed intercept for              2.6GB, 27 000
+                                      (GDR ICD)                     offline processing.                  items
+CE              IIB                   GDR baton                     Intercept for storage.               2.8GB, 28 500
+                                                                                                         items
+TERRAIN         SAMBOK                SAMBOK ICD                    Target location events.
+TERRAIN         SAMDYCE               SAMDYCE ICD                   SMS content.
+TERRAIN         B3M                   B3M ICD                       Voice content.                       15GB, 2500
+                                                                                                         items
+TERRAIN         VSLT                  SALAMANCA ICD                 Telephony events.
+TERRAIN         HAUSTORIUM            PILBEAM ICD                   C2C events.
+
+
+The volume estimates are derived from the volumetric model.
+The volumetric volume has no information on events or SMS. Volumes for SMS
+content and Telephony events are not expected to change significantly from what
+they are now, although analysing this information remains important to understand
+the impact from the business on deploying this architecture.
+
+
+                                                       41 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                      SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                      Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                  5 July 2007
+9         DEPLOYMENT VIEW: PROCESSING SYSTEM
+
+9.1          Deployment overview
+The deployment consists of a number of site deployments, each of which is capable
+of interfacing with the NTAC networks, and delivering data to the Cheltenham
+network repositories.
+The deployment is pictured below:
+    PRESTON site deployment                               Survey facilities
+
+                                                               NHIS
+                                                                                  TERRAIN
+                                                               router
+
+
+                          Stream diode                                            TERRAIN
+        LI network            Input       Output
+       supplementary          node         node
+          domain                                                                  TERRAIN
+
+                          Stream diode
+
+        LI network            Input       Output                                                             Cheltenham
+                              node         node
+                                                             Site network
+      collection domain                                                                                       network
+
+                          Batch diode
+                                                                                  TERRAIN
+        LI network            Input       Output
+      processed domain        node         node
+
+                                                                                  TERRAIN
+
+
+                                            Primary            NHIS
+                                                                                  TERRAIN
+                                            NHIS router        router
+
+                                                          Collection facilities
+
+
+The current proposal is to deploy two sites.
+The site deployment consists of:
+        a stream diode for each LI network stream delivery. We currently plan for two
+         stream network connections for the Supplementary domain, and the Collection
+         domain.
+        a batch diode for each LI network processed data delivery. We currently plan for
+         one for the Processed domain.
+        a collection facility consisting of a single NHIS router, and a number of
+         TERRAINs.
+        a survey facility consisting of a single NHIS router, and a number of TERRAINs.
+The PRESTON systems could use TERRAIN capability from existing deployments.
+There is an advantage of deploying specific PRESTON TERRAIN systems for
+processing in collection and survey, as this allows for more agile deployment of
+PRESTON-specific features in the future.
+
+                                                          42 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+Also, there may be a requirement in the future to provide for stricter auditing controls
+over PRESTON intercept as a result of changes to UK legislation. Separate
+PRESTON systems allow for the easier introduction of PRESTON-specific auditing
+requirements.
+
+9.2      Deployment details
+At each site, it is proposed to deploy 10 TERRAIN systems for collection purposes,
+and 5 TERRAIN systems for survey purposes.
+Purpose                        System                    Hardware                                  Software
+Supplementary                  Network                   100 Mb/s network
+domain                         connection                connection
+                               Stream diode              NHIS diode hardware                       NHIS diode
+                                                         (2 servers)
+Collection domain              Network                   100 Mb/s network
+                               connection                connection
+                                                         NHIS diode hardware                       NHIS diode
+                                                         (2 servers)
+Processed domain               Network                   100 Mb/s network
+                               connection                connection
+                               Batch diode               2 servers                                 Sybard
+                                                                                                   software,
+                                                                                                   PDO client
+Operational                    NHIS router               1 server                                  NHIS router
+collection
+                               TERRAIN                   10 servers                                TERRAIN
+Survey                         NHIS router               1 server                                  NHIS router
+                               TERRAIN                   5 servers                                 TERRAIN
+
+
+                                                       43 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+10 SIZE AND PERFORMANCE
+
+10.1     LI network
+Returning to the values from the volumetric model:
+
+   Totals                Long-term average bandwidth:                              6.3 Mb/s
+                         Max bandwidth:                                           71.7 Mb/s
+
+   Fractions             % of bandwidth which is broadband:                       50.1 %
+                         % of bandwidth which is voice:                           48.8 %
+                         % of bandwidth which is mobile:                           1.1 %
+
+
+It is clear that the delivery network must be able to sustain burst loads of around
+75Mb/s. This load is expected to be delivered across the LI network’s Collection
+Domain and Supplementary Domain. It is expected that the load will be roughly
+equally spread across Collection Domain (for broadband) and the Supplementary
+Domain (for voice).
+To deliver this architecture, a number of features must apply to the end-to-end
+system, including the LI network. The following features cannot be delivered unless
+there is support in the LI network:
+FEAT105 The MTRR of the operational LI processing                                         Highly             NEED7
+        service shall be less than 24 hours.                                              Desirable
+FEAT106 The system shall ensure the integrity of data so                                  Desirable          NEED7
+        that data loss is no worse than 0.05% by
+        volume.
+FEAT12 The system shall support processing throughput                                     Essential          NEED7
+        up to 34 Mb/s.
+FEAT103 The system shall support processing throughput                                    Highly             NEED7
+        up to 100 Mb/s.                                                                   Desirable
+
+10.2     Volume management

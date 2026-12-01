@@ -1,0 +1,113 @@
+ial in the
+       Executive Branch;
+   (3) the communication or information indicates that the United States person may be:
+       a. an agent of a foreign power:
+       b. a foreign power as defined in Section 101(a) of the Act;
+       c. residing outside the United States and holding an official position in the
+          government or military forces of a foreign power;
+       d. a corporation or other entity that is owned or controlled directly or indirectly by a
+          foreign power; or
+       e. acting in collaboration with an intelligence or security service of a foreign power
+          and the United States person has, or has had, access to classified national security
+          information or material;
+   (4) the communication or information indicates that the United States person may be the
+       target of intelligence activities of a foreign power;
+   (5) the communication or information indicates that the United States person is engaged
+       in the unauthorized disclosure of classified national security information or the
+       United States person's identity is necessary to understand or assess a communications
+       security vulnerability, but only after the agency that originated the information
+       certifies that it is properly classified;
+   (6) the communication or information indicates that the United States person may be
+       engaging in international terrorist activities;
+   (7) the acquisition of the United States person's communication was authorized by a
+       court order issued pursuant to the Act and the communication may relate to the
+       foreign intelligence purpose of the surveillance; or
+   (8) the communication or information is reasonably believed to contain evidence that a
+       crime has been, is being, or is about to be committed, provided that dissemination is
+       for law enforcement purposes and is made in accordance with 50 U.S.C. §§ 1806(b)
+       and 1825(c), Executive Order No. 12333, and, where applicable, the crimes reporting
+
+                      SECRET//COMINT//NOFORN//20320108
+                                     7
+
+
+                          SECRET//COMINT//NOFORN//20310108
+
+          procedures set out in the August 1995 "Memorandum of Understanding: Reporting of
+          Information Concerning Federal Crimes," or any successor document. (U)
+   (c) Provision of Unminimized Communications to CIA and FBI (S//NF)
+       (1) NSA may provide to the Central Intelligence Agency (CIA) unminimized
+           communications acquired pursuant to section 702 of the Act. CIA will
+           identify to NS A targets for which NSA may provide unminimized
+           communications to CIA. CIA will process any such unminimized
+           communications received from NSA in accordance with CIA minimization
+           procedures adopted by the Attorney General, in consultation with the Director
+           of National Intelligence, pursuant to subsection 702(e) of the Act. (S//SI//NF)
+       (2) NSA may provide to the FBI unminimized communications acquired pursuant to
+           section 702 of the Act. The FBI will identify to NSA targets for which NSA may
+           provide unminimized communications to the FBI. The FBI will process any such
+           unminimized communications received from NSA in accordance with FBI
+           minimization procedures adopted by the Attorney General, in consultation with the
+           Director of National Intelligence, pursuant to subsection 702(e) of the Act. (S//SI)
+Section 7 - Other Foreign Communications (U)
+   Foreign communications of or concerning a non-United States person may be retained, used,
+   and disseminated in any form in accordance with other applicable law, regulation, and policy.
+   (U)
+Section 8 - Collaboration with Foreign Governments (S//SI)
+   (a) Procedures for the dissemination of evaluated and minimized information. Pursuant to
+       Section 1.7(c)(8) of Executive Order No. 12333, as amended, NSA conducts foreign
+       cryptologie liaison relationships with certain foreign governments. Information acquired
+       pursuant to section 702 of the Act may be disseminated to a foreign government. Except
+       as provided in subsection 8(b) of these procedures, any dissemination to a foreign
+       government of information of or concerning a United States person that is acquired
+       pursuant to section 702 may only be done in a manner consistent with subsections 6(b)
+       and 7 of these NSA minimization procedures. (S)
+   (b) Procedures for technical or linguistic assistance. It is anticipated that NSA may obtain
+       information or communications that, because of their technical or linguistic content, may
+       require further analysis by foreign governments to assist NSA in determining their
+       meaning or significance. Notwithstanding other provisions of these minimization
+       procedures, NSA may disseminate computer disks, tape recordings, transcripts, or other
+       information or items containing unminimized information or communications acquired
+       pursuant to section 702 to foreign governments for further processing and analysis, under
+       the following restrictions with respect to any materials so disseminated: (S)
+
+                         SECRET//COMINT//NOFORN//20320108
+                                        8
+
+
+                          SECRET//COMINT//NOFORN//20310108
+
+       (1) Dissemination to foreign governments will be solely for translation or analysis
+           of such information or communications, and assisting foreign governments
+           will make no use of any information or any communication of or concerning
+           any person except to provide technical and linguistic assistance to NSA. (S)
+       (2) Dissemination will be only to those personnel within foreign governments
+           involved in the translation or analysis of such information or communications.
+           The number of such personnel will be restricted to the extent feasible. There
+           will be no dissemination within foreign governments of this unminimized data.
+           (S)
+       (3) Foreign governments will make no permanent agency record of information or
+           communications of or concerning any person referred to or recorded on
+           computer disks, tape recordings, transcripts, or other items disseminated by
+           NSA to foreign governments, provided that foreign governments may
+           maintain such temporary records as are necessary to enable them to assist
+           NSA with the translation or analysis of such information. Records maintained
+           by foreign governments for this purpose may not be disseminated within the
+           foreign governments, except to personnel involved in providing technical or
+           linguistic assistance to NSA. (S)
+       (4) Upon the conclusion of such technical or linguistic assistance to NSA,
+           computer disks, tape recordings, transcripts, or other items or information
+           disseminated to foreign governments will either be returned to NSA or be
+           destroyed with an accounting of such destruction made to NSA. (S)
+       (5) Any information that foreign governments provide to NSA as a result of such
+           technical or linguistic assistance may be disseminated by NSA in accordance
+           with these minimization procedures. (S)
+
+
+Date
+
+
+                         SECRET//COMINT//NOFORN//20320108
+                                        9
+
+

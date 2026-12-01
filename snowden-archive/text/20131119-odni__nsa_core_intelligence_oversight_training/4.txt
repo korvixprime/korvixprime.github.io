@@ -1,0 +1,325 @@
+ INTELLIGENCE PURPOSES
+  C5.2. PART 2. ELECTRONIC SURVEILLANCE OUTSIDE THE UNITED STATES      25
+        FOR INTELLIGENCE PURPOSES
+  C5.3. PART 3. SIGNALS INTELLIGENCE ACTIVITIES                       28
+  C5.4. PART 4. TECHNICAL SURVEILLANCE COUNTERMEASUSRES               31
+  C5.5. PART 5. DEVELOPING, TESTING AND CALIBRATION OF                32
+        ELECTRONIC EQUIPMENT
+  C5.6. PART 6. TRAINING OF PERSONNEL IN THE OPERATION AND USE        34
+        OF ELECTRONIC COMMUNICATIONS AND SURVEILLANCE EQUIPMENT
+  C5.7. PART 7. CONDUCT OF VULNERABILITY AND HEARABILITY SURVEYS       36
+CHAPTER 6 - PROCEDURE 6. CONCEALED MONITORING                          38
+  C6.1. APPLICABILITY AND SCOPE                                       38
+  C6.2. EXPLANATION OF UNDEFINED TERMS                                38
+  C6.3. PROCEDURES                                                    39
+CHAPTER 7 - PROCEDURE 7. PHYSICAL SEARCHES                            41
+  C7.1. APPLICABILITY AND SCOPE                                       41
+  C7.2. EXPLANATION OF UNDEFINED TERMS                                41
+  C7.3. PROCEDURES                                                    41
+CHAPTER 8-PROCEDURE 8. SEARCHES AND EXAMINATION OF MAIL                45
+  C8.1. APPLICABILITY                                                 45
+  C8.2. EXPLANATION OF UNDEFINED TERMS                                45
+  C8.3. PROCEDURES                                                    46
+CHAPTER 9 - PROCEDURE 9. PHYSICAL SURVEILLANCE                         47
+  C9.1. APPLICABILITY                                                 47
+  C9.2. EXPLANATION OF UNDEFINED TERMS                                47
+  C9.3. PROCEDURES                                                    47
+
+
+                                    4                          TABLE OF CONTENTS
+
+
+                                                             DoD 5240.1-R, December 1982
+
+
+                         TABLE OF CONTENTS, continued
+CHAPTER 10 - PROCEDURE 10. UNDISCLOSED PARTICIPATION IN ORGANIZATIONS      49
+  C10.1. APPLICABILITY                                                     49
+  CIO.2. EXPLANATION OF UNDEFINED TERMS                                    49
+  CIO.3. PROCEDURES FOR UNDISCLOSED PARTICIPATION                          50
+  C10.4. DISCLOSURE REQUIREMENT                                            53
+CHAPTER 11 - PROCEDURE 11. CONTRACTING FOR GOODS AND SERVICES               54
+  CI 1.1. APPLICABILITY                                                    54
+  C11.2. PROCEDURES                                                        54
+  C11.3. EFFECT OF NONCOMPLIANCE                                           55
+CHAPTER 12 - PROCEDURE 12. PROVISION OF ASSISTANCE TO LAW                  56
+            ENFORCEMENT AUTHORITIES
+  C12.1. APPLICABILITY                                                      56
+  C12.2. PROCEDURES                                                         56
+CHAPTER 13 - PROCEDURE 13. EXPERIMENTATION ON HUMAN SUBJECTS               58
+            FOR INTELLIGENCE PURPOSES
+  C13.1. APPLICABILITY                                                     58
+  C13.2. EXPLANATION OF UNDEFINED TERMS                                    58
+  C13.3. PROCEDURES                                                        58
+CHAPTER 14 - PROCEDURE 14. EMPLOYEE CONDUCT                                60
+  C14.1. APPLICABILITY                                                     60
+  C14.2. PROCEDURES                                                        60
+CHAPTER 15 - PROCEDURE 15. IDENTIFYING, INVESTIGATING, AND                  62
+            REPORTING QUESTIONABLE ACTIVITIES
+  CI5.1. APPLICABILITY                                                      62
+  CI5.2. EXPLANATION OF UNDEFINED TERMS                                     62
+  C15.3. PROCEDURES                                                         62
+
+
+                                        5                        TABLE OF CONTENTS
+
+
+                                                                     DoD 5240.1-R, December 1982
+
+
+                                      REFERENCES
+(a) Executive Order 12333, "United States Intelligence Activities,"December 4, 1981
+(b) Public Law95-511, "Foreign Intelligence Surveillance Act of 1978"
+(c) DoD Directive 5200.29, "DoD Technical Surveillance Countermeasures (TSCM)
+    Survey Program," February 12, 1975
+(d) Chapters 105 and 119 of title 18, United States Code
+(e) Public Law73-416, "Communications Act of 1934," Section 605
+(f) Sections 801-840 of title 10, United States Code, "Uniform Code of Military
+    Justice"
+(g) Agreement Between the Deputy Secretary of Defense and Attorney General, April 5,
+    1979
+(h) Executive Order 12198, "Prescribing Amendments to the Manual for
+    Courts-Martial, United States, 1969,"March 12, 1980
+(i) DoD Directive 5525.5. "DoD Cooperation with Civilian Law Enforcement Officials,"
+    March 22, 1982
+(j) DoD Directive 5000.11, "Data Elements and Data Codes Standardization Program,"
+    December 7, 1964
+(k) DoD Directive 5000.19, "Policies for the Management and Control of Information
+    Requirements," March 12, 1976
+
+
+                                            6                                      REFERENCES
+
+
+                                                                         DoD 5240.1-R, December 1982
+
+
+                                     DL1. DEFINITIONS
+     DL1.1.1. Administrative Purposes. Information is collected for "administrative
+purposes" when it is necessary for the administration of the component concerned, but
+is not collected directly in performance of the intelligence activities assigned such
+component. Examples include information relating to the past performance of
+potential contractors; information to enable such components to discharge their public
+affairs and legislative duties, including the maintenance of correspondence files; the
+maintenance of employee personnel and training records; and training materials or
+documents produced at training facilities.
+     DL1.1.2. Available Publicly. Information that has been published or broadcast for
+general public consumption, is available on request to a member of the general public,
+could lawfully be seen or heard by any casual observer, or is made available at a meeting
+open to the general public. In this context, the "general public" also means general
+availability to persons in a military community even though the military community is
+not open to the civilian general public.
+     DL1.1.3. Communications Security. Protective measures taken to deny
+unauthorized persons information derived from telecommunications of the U.S.
+Government related to national security and to ensure the authenticity of such
+telecommunications.
+     DLL 1.4. Consent. The agreement by a person or organization to permit DoD
+intelligence components to take particular actions that affect the person or
+organization. Consent may be oral or written unless a specific form of consent is
+required by a particular procedure. Consent may be implied if adequate notice is
+provided that a particular action (such as entering a building) carries with it the
+presumption of consent to an accompanying action (such as search of briefcases).
+(Questions regarding what is adequate notice in particular circumstances should be
+referred to the legal office responsible for advising the DoD intelligence component
+concerned.)
+     DL1.1.5. Counterintelligence. Information gathered and activities conducted to
+protect against espionage, other intelligence activities, sabotage, or assassinations
+conducted for or on behalf of foreign powers, organizations, or persons, or international
+terrorist activities, but not including personnel, physical, document, or communications
+security programs.
+
+
+                                               7                                      DEFINITIONS
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+
+     DL1.1.6. Counterintelligence Investigation. Includes inquiries and other activities
+undertaken to determine whether a particular United States person is acting for, or on
+behalf of, a foreign power for purposes of conducting espionage and other intelligence
+activities, sabotage, assassinations, international terrorist activities, and actions to
+neutralize such acts.
+     DL1.1.7. DoD Component. Includes the Office of the Secretary of Defense, each
+of the Military Departments, the Organization of the Joint Chiefs of Staff, the Unified
+and Specified Commands, and the Defense Agencies.
+    DL1.1.8. DoD Intelligence Components. Include the following organizations:
+           DLL 1.8.1. The National Security Agency/Central Security Service.
+           DLL 1.8.2. The Defense Intelligence Agency.
+         DL1.1.8.3. The offices within the Department of Defense for the collection
+of specialized national foreign intelligence through reconnaissance programs.
+         DLL 1.8.4. The Assistant Chief of Staff for Intelligence, Army General Staff.
+           DLL 1.8.5. The Office of Naval Intelligence.
+           DLL 1.8.6. The Assistant Chief of Staff, Intelligence, U. S. Air Force.
+           DL 1.1.8.7. The Army Intelligence and Security Command.
+           DL 1.1.8.8. The Naval Intelligence Command.
+           DLL 1.8.9. The Naval Security Group Command.
+           DL1.1.8.10. The Director of Intelligence, U.S. Marine Corps.
+           DL1.L8.11. The Air Force Intelligence Service.
+           DL1.1.8.12. The Electronic Security Command, U.S. Air Force.
+           DLL 1.8.13. The counterintelligence elements of the Naval Investigative
+Service.
+         DLL 1.8.14. The counterintelligence elements of the Air Force Office of
+Special Investigations.
+
+                                                8                                      DEFINITIONS
+
+
+                                                                           DoD 5240.1-R, December 1982
+
+
+         DL1.1.8.15. The 6 5 Oth Military Intelligence Group, SHAPE.
+          DL1.1.8.16. Other organizations, staffs, and offices, when used for foreign
+intelligence or counterintelligence activities to which part 2 of E.0.12333 (reference
+(a)), applies, provided that the heads of such organizations, staffs, and offices shall not
+be considered as heads of DoD intelligence components for purposes of this
+Regulation.
+      DL1.1.9. Electronic Surveillance. Acquisition of a nonpublic communication by
+electronic means without the consent of a person who is a party to an electronic
+communication or, in the case of a non-electronic communication, without the consent
+of a person who is visibly present at the place of communication, but not including the
+use of radio direction finding equipment solely to determine the location of a
+transmitter. (Electronic surveillance within the United States is subject to the
+definitions in the Foreign Intelligence Surveillance Act of 1978 (reference (b)).)
+     DL 1.1.10. Employee. Aperson employed by, assigned to, or acting for an agency
+within the intelligence community, including contractors and persons otherwise acting at
+the direction of such an agency.
+     DL1.1.11. Foreign Intelligence. Information relating to the capabilities, intentions,
+and activities of foreign powers, organizations, or persons, but not including
+counterintelligence except for information on international terrorist activities.
+      DL 1.1.12. Foreign Power. Any foreign government (regardless of whether
+recognized by the United States), foreign-based political party (or faction thereof),
+foreign military force, foreign-based terrorist group, or any organization composed, in
+major part, of any such entity or entities.
+      DL1.1.13. Intelligence Activities. Refers to all activities that DoD intelligence
+components are authorized to undertake pursuant to Executive Order 12333 (reference
+(a)).
+      DL1.1.14. Intelligence Community and an Agency of Or Within the Intelligence
+Community. Refers to the following organizations:
+          DL1.1.14.1. The Central Intelligence Agency (CIA).
+          DL1.1.14.2. The National Security Agency (NSA).
+          DL1.1.14.3. The Defense Intelligence Agency (DIA).
+
+                                                 9                                       DEFINITIONS
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+
+         DL1.1.14.4. The Offices within the Department of Defense for the collection
+of specialized national foreign intelligence through reconnaissance programs.
+         DLL 1.14.5. The Bureau of Intelligence and Research of the Department of
+State.
+         DLL 1.14.6. The intelligence elements of the Army, the Navy, the Air Force
+and the Marine Corps, the Federal Bureau of Investigation (FBI), the Department of the
+Treasury, and the Department of Energy.
+          DLL 1.14.7. The staff elements of the Office of the Director of Central
+Intelligence.
+     DL 1.1.15. International Narcotics Activities. Refers to activities outside the
+United States to produce, transfer or sell narcotics or other substances controlled in
+accordance with Sections 811 and 812 of title 21, United States Code.
+     DL 1.1.16. International Terrorist Activities. Activities undertaken by or in support
+of terrorists or terrorist organizations that occur totally outside the United States, or
+that transcend national boundaries in terms of the means by which they are
+accomplished, the persons they appear intended to coerce or intimidate, or the locale in
+which the perpetrators operate or seek asylum.
+     DLL 1.17. Lawful Investigation. An investigation qualifies as a lawful investigation
+if the subject of the investigation is within DoD investigative jurisdiction; if it is
+conducted by a DoD Component that has authorization to conduct the particular type of
+investigation concerned (for example, counterintelligence, personnel security, physical
+security, communications security); and if the investigation is conducted in accordance
+with applicable law and policy, including E.O. 12333 and this Regulation.
+     DLL 1.18. Personnel Security. Measures designed to insure that persons
+employed, or being considered for employment, in sensitive positions of trust are
+suitable for such employment with respect to loyalty, character, emotional stability, and
+reliability and that such employment is clearly consistent with the interests of the
+national security. It includes measures designed to ensure that persons granted access
+to classified information remain suitable for such access and that access is consistent
+with the interests of national security.
+     DLL 1.19. Personnel Security Investigation:
+
+
+                                               10                                      DEFINITIONS
+
+
+                                                                            DoD 5240.1-R, December 1982
+
+
+           DL 1.1.19.1. An inquiry into the activities of a person granted access to
+intelligence or other classified information; or a person who is being considered for
+access to intelligence or other classified information, including persons who are
+granted or may be granted access to facilities of DoD intelligence components; or a
+person to be assigned or retained in a position with sensitive duties.emsp; The
+investigation is designed to develop information pertaining to the suitability, eligibility,
+and trustworthiness of the individual with respect to loyalty, character, emotional
+stability and reliability.
+         DL1.1.19.2. Inquiries and other activities directed against DoD employees or
+members of a Military Service to determine the facts of possible voluntary or
+involuntary compromise of classified information by them.
+         DL1.1.19.3. The collection of information about or from military personnel in
+the course of tactical training exercises for security training purposes.
+     DL1.1.20. Physical Security. The physical measures taken to prevent unauthorized
+access to, and prevent the damage or loss of, equipment, facilities, materiel and
+documents; and measures undertaken to protect DoD personnel from physical threats to
+their safety.
+     DLL 1.21. Physical Security Investigation. All inquiries, inspections, or surveys
+of the effectiveness of controls and procedures designed to provide physical security;
+and all inquiries and other actions undertaken to obtain information pertaining to
+physical threats to DoD personnel or property.
+     DLL 1.22. Reasonable Belief. A reasonable belief arises when the facts and
+circumstances are such that a reasonable person would hold the belief. Reasonable
+belief must rest on facts and circumstances that can be articulated; "hunches" or
+intuitions are not sufficient. Reasonable belief can be based on experience, training,
+and knowledge in foreign intelligence or counterintelligence work applied to facts and
+circumstances at hand, so that a trained and experienced "reasonable person" might hold a
+reasonable belief sufficient to satisfy this criterion when someone unfamiliar with
+foreign intelligence or counterintelligence work might not.
+     DLL 1.23. Signals Intelligence. A category of intelligence including
+communications intelligence, electronic intelligence, and foreign instrumentation
+signals intelligence, either individually or in combination.
+     DL1.1.24. United States. When used to describe a place, the term shall include
+the territories under the sovereignty of the United States.
+                                                 11                                      DEFINITIONS
+
+
+                                                                        DoD 5240.1-R, December 1982
+
+
+    DL1.1.25. United States Person
+         DL1.1.25.1. The term "United States person"means:
+              DL1.1.25.1.1. A United States citizen;
+              DL1.1.25.1.2. An alien known by the DoD intelligence component
+concerned to be a permanent resident alien;
+              DL1.1.25.1.3. An unincorporated association substantially composed of
+United States citizens or permanent resident aliens;
+              DL1.1.25.1.4. A corporation incorporated in the United States, except for
+a corporation directed and controlled by a foreign government or governments. A
+corporation or corporate subsidiary incorporated abroad, even if partially or wholly
+owned by a corporation incorporated in the United States, is not a United States person.
+         DLL 1.25.2. Aperson or organization outside the United States shall be
+presumed not to be a United States person unless specific information to the contrary is
+obtained. An alien in the United States shall be presumed not to be a United States
+person unless specific information to the contrary is obtained.
+          DL1.1.25.3. Apermanent resident alien is aforeign national lawfully admitted
+into the United States for permanent residence.
+
+
+                                               12                                    DEFINITIONS
+
+
+                                                                         DoD 5240.1-R, December 1982
+
+
+                               CI. CHAPTER 1
+                       PROCEDURE 1. GENERAL PROVISIONS
+
+Cl.l. APPLICABILITY AND SCOPE
+     C 1.1.1. These procedures apply only to "DoD intelligence components," as defined
+in the Definitions Section. Procedures 2 through 4 provide the sole authority by which
+such components may collect, retain and disseminate information concerning United
+States persons. Procedures 5 through 10 set forth applicable guidance with respect to
+the use of certain collection techniques to obtain information for foreign intelligence
+and counterintelligence purposes. Authority to employ such techniques shall be limited
+to that necessary to perform functions assigned the DoD intelligence component
+concerned. Procedures 11 through 15 govern other aspects of DoD intelligence
+activities, including the ove

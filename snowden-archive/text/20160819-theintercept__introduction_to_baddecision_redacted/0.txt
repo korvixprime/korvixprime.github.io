@@ -1,0 +1,299 @@
+
+
+
+              TOP SECRET//COMINT//NOFORN
+
+                                           CLOSE ·t)
+                                           ACCESS
+BADDECISION Overview
+
+~ BADDECISION is an "802.11 CNE tool that
+ uses a true man-in-the-middle attack and a
+ frame injection technique to redirect a
+ target client to a FOXACID server."
+~ Takes advantage of shared open medium
+ and the HTTP protocol.
+~ Works for WPA I WPA2!
+
+
+              TOP SECRET//COMINT//NOFORN
+
+
+                 TOP SECRET//COMINT//NOFORN
+
+                                              CLOSE l,)
+                                              ACCESS
+BADDECISION Prerequisites
+
+ ~ Working    BLINDDATE Survey!
+
+ ~ Client on the Target network
+ ~ Security  Level: WPA I WPA2
+ ~ Ability to maintain a reliable connection to
+  a target network.
+
+ ~Don't forget FOXACID Tag!
+
+                 TOP SECRET//COMINT//NOFORN
+
+
+                FOXACID
+                 Server
+
+
+         Internet
+
+
+                    Access
+                     Point
+Target
+Client
+
+
+           Access Point
+Target
+Client
+
+
+         Operator
+
+
+              cess Point
+Target
+Client
+
+
+         Operator
+
+
+              cess Point
+Target
+Client
+
+
+         Operator
+
+
+                           cess Point
+Target
+Client
+
+
+                      Operator
+
+         SECONDDATE
+
+
+              cess Point
+Target
+Client
+
+
+         Operator
+
+
+                                cess Point
+    Target                      IP: 192.168.1.1
+                               { MAC : AA
+    Client
+IP: 192.168.1.2 }
+MAC : BB
+
+
+                       Operator
+                    IP: 192.168. 1.3
+                    MAC : CC
+
+
+                                cess Point
+      Target                     IP: 192. 168.1.1}
+                               { MAC: AA
+      Client
+  IP: 192.168.1.2}                  Hey Ac cess
+{ MAC : BB                          Point! Send
+                                    everything
+                                    destined for IP
+                                    192.168.1.2 to
+                                    MAC CC.
+
+                        Operator
+                     IP: 192.168.1.3
+                     MAC: CC
+
+
+                                cess Point
+      Target                     IP: 192. 168.1.1}
+                               { MAC: AA
+      Client
+  IP: 192.168.1.2}                  Hey Targe t
+{ MAC : BB                          Client! Send
+                                    everything
+                                    destined for IP
+                                    192.168.1.1 to
+                                    MAC CC.
+
+                        Operator
+                     IP: 192.168.1.3
+                     MAC: CC
+
+
+                                cess Point
+    Target                      IP: 192.168.1.1
+                               { MAC : AA
+    Client
+IP: 192.168.1.2 }
+MAC : BB
+
+
+                       Operator
+                    IP: 192.168. 1.3
+                    MAC : CC
+
+
+                                cess Point
+    Target                      IP: 192.168.1.1
+                               { MAC : AA
+    Client
+IP: 192.168.1.2 }
+MAC : BB
+
+
+                       Operator
+                    IP: 192.168. 1.3
+                    MAC : CC
+
+
+                FOXACID
+                 Server
+
+
+         Internet
+
+
+                    ccess
+                    Point
+Target
+Client
+
+
+                FOXACID
+                 Server
+
+
+         Internet
+
+
+                    ccess
+                    Point
+Target
+Client
+
+
+                FOXACID
+                 Server
+
+
+         Internet
+
+
+                    ccess
+                    Point
+Target
+Client
+
+
+                FOXACID
+                 Server
+
+
+         Internet
+
+
+                    ccess
+                    Point
+Targ
+Client
+
+
+                FOXACID
+                 Server
+
+
+         Internet
+
+
+Target
+Client
+
+
+                FOXACID
+                 Server
+
+
+         Internet
+
+
+Target
+Client
+
+
+                FOXACID
+                 Server
+
+
+         Internet
+
+
+                    ccess
+                    Point
+Tar
+Client
+
+
+         FOXACID
+          Server
+
+
+Tar
+Client
+
+
+                    FOXACID
+                     Server
+
+
+  CNN
+Web Server
+
+             Internet
+
+
+                        ccess
+                        Point
+    Target
+    Client
+
+
+                       TOP SECRET//COMINT//NOFORN
+                                                             1
+
+
+                                                    CLOSE    ·~)
+
+
+                                                    ACCESS
+BADDECISION Pros I Cons
+
+ )i..,-   Pros
+   ~ Works for WPA I WPA2 networks.
+   ~ Can reliability see all communications
+     between target and FOXACID.
+ )i..,-   Cons
+   ~ Larger signaturethan NIGHTSTAND.
+   ~ Requires higher SNR to maintain reliable
+   communications between target and FOXACID.
+
+
+                       TOP SECRET//COMINT//NOFORN
+
+

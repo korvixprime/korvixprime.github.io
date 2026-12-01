@@ -1,0 +1,315 @@
+Analytics Affecting Europe
+        and Africa
+
+
+Region: Europe, Middle East
+    (Israel), and Africa :
+                  ECC
+
+
+                The overall classification of this briefing is:
+           TOP SECRET//COMINT//REL USA, FVEYS//20291
+
+
+                  Outline
+
+• (U) Background
+• (U) Problem Definition & Challenge
+• (U)OurAOR: Europe-Africa
+• (U) Examples forEurope-Africa
+• (U) Enrichment and Data Flow
+• (U) Real-time, batch, XKEYSCORE
+• (U) Conclusions
+
+
+                                                 33
+           UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+    (U) Terrorists Transit via Europe
+                                         «aui.oui,' ^^àìSl , fffOSRJiclt
+    • (U) Communication        Brenoer 0«»J tVMstal XT
+                                        srtTEWen
+                          AWîHTefrristvaven * B r e m•Harr.
+                                                         en
+                                                             . . rV" "
+                                                             -Lübeck
+                                                                 Burg
+                                                                   BERLIN                  „ o l
+                                                                                                            NCEUR Support
+                                                                                                              to EUCOM
+                                              Hannover^                     •*•
+
+       • Transit Points                 Duisburg
+                                    /.Essen
+                                    •Düsseldorf        'Kassel
+                                                                   •f/lagcJet)urg
+                                                                Leipzig
+                                      •Cologne                        Dresden
+    • (U) Partners                     •Bonn
+                            . W i e s b a d e n . .Frankfurt
+                                                Mannheim
+                                        a r b rV
+       • Second Party     FRANCE
+                                               ücken
+                                              • KänSrunG
+                                                                'Nürnberg
+
+                                                         M u n j c h
+
+
+       • Third Party
+    • (U) Relationships                                                , i-T^rtr.
+
+                                                                       hIMi tfV'H
+
+      •   EUCOM                                                                                                UKKA1C
+
+
+      •   AFRICOM                                                               n<Ar>( r
+
+
+      •   CENTCOM                                                                                  rrXi-*
+
+
+f                                                                                                                       'S
+
+V                                                                                                                       j
+
+
+  (U) Challenge: Integrating Tactical
+        & National Collection
+• (C//FVEY) Collection with HF/
+  VHF/UHF
+  - Digital packets
+  - Analog comms
+  - Noise issues, lack of experience with
+    these types of signals
+• (C//FVEY) Tactical versus National
+  (Strategic) Collection
+  - RTRG
+  - DISTILLERY
+                                                   37
+                    CONFIDENTIAL//REL USA, FVEYS
+
+
+  (U) Analytics for Targets iri Europe
+• (C//FVEY) OPSEC Savvy Targets
+  *     .most terrorists stop thru Europe"
+• (TS//FVEY) Use advanced
+  techniques
+  * Steganography
+      * Forensics or Analytics on front end
+  * Encryption
+      * Takes time and has "black hole" issue
+• (TS//SI//FVEY) Reliance on
+  "special" collection
+  * GCHQ and FAA
+  * Problems processing w/r to TS
+                      TOP SECRET//SI//REL USA, FVEYS
+
+
+  (U) Analytics for Identity
+        Intelligence
+(U) Human        (C//FVEY)           Metadata for
+                 Operations          geolocation;
+Trafficking      from Jordan to      content for
+                 Syria in both       confirmation
+                 directions; Sahel
+
+
+(U) Weapons      (C//FVEY)           Metadata for
+                 From Libya to       geolocation;
+Smuggling        Sahel               content for
+                                     confirmation
+
+
+(U) Drug         (C//FVEY)           Metadata for
+                 Sahel and           geolocation;
+Smuggling        financing of        content for
+                 terrorism;          confirmation
+                 Balkans into
+                 Europe
+
+(U) Biometrics   (C//FVEY) Used      Need collection
+                 in Africa           assets
+& Elections
+
+                                                       41
+                     CONFIDENTIAL//REL USA, FVEYS
+
+
+     (U) Enrichment Sources
+
+(U) Air Breather, HF & UHF/VHF
+(C//FVEY) Big Pipe & FORNSAT                         QRCPackage
+(U) Military SIGINT Services
+(U//FOUO) Forensics
+(U) Third Party Sources
+(C//FVEY) Second Party                          3rd Party Partner Sharing
+
+• GCHQ is critical for mission
+
+
+                 CONFIDENTIAL//REL USA, FVEYS
+
+
+     (U) Enrichment: SIGDEV & GCHQ QFDs
+
+
+                Account Allocations by TOPI
+                                                                                      (S//FVEY) 54% of current ECC DNI
+                                               S2A S2B   S2C     S2D
+
+                                               4%^0%_io/o        3% S2E               tasking based on QFD data
+                           V23
+                    V22
+                     1%.
+                           1%          Other                    5? F 6%               (S//FVEY) QFDs provide better
+                                       12%                fc. 2%
+              FGS.                                                                    access to metadata for European &
+              5%
+                                                                                      North African targets than any other
+                           FTS                                                        access at ECC due to poor passive
+                           8%
+              FHS                                                                     collection
+              2%.
+                   SSG                                    S2I                         ( C//FVEY) Flexibility provided by
+                    1%           F22                     22%                          the use of TDIs and the first stage
+                                 17%
+                                               F6                                     query allows for better target
+                                               9%
+                                                                                      discovery and development
+ March 2012
+
+Slide taken from ECC archives.
+  /
+
+
+                                                                 SECRET//REL USA, FVEYS
+
+
+ (U) Data Flow Integration is Constant Headache
+                               Access                                               Exploitation
+    Signal            Signal              Receiver/              Signal                Signal
+Acquisition (RF   Conditioning:         Downconverter         Demodulation          Demultiplexing
+  or Optical)     Amplification,            (RF)                  (RF)
+                   Distribution
+                                                        Transport
+                                                                                  Channel Processing
+
+                                                            Data Mgmt
+
+                                                              Events
+                                                                             Tr
+                                                                       • g        ansportetadata
+                                                                                         Capture
+
+
+                                                                                    Target Selection
+
+
+                                                                                    Voice/Fax/Data
+                                                                                    Processing and
+                                                                                      Recording
+
+                                                            Whose job? S1, S3, T?
+                                                                    46
+                                   SECRET//REL USA, FVEYS
+
+
+(U) "Real Time" Analytics
+        (U) Nascent Analytics with unclear definition of "real
+       time"
+             • How fast is alerting?
+        (C//FVEY) DISTILLERY
+             • Pulled from GHOSTMACHINE stack
+        (U) NIAGARAFILES
+             • File based
+             • Starting to gain experience
+        (C//FVEY) RTRG
+             • Tools not integrated into ECC
+             • Data Sets are sparse
+             • Tactically oriented
+             • Unregulated alerts can quickly spam user
+         (C//FVEY) ECC Current Effort:
+             • Focused on NTOC and Distributed Denial of
+               Service attack alerting
+             • Uses DISTITT ERY
+
+
+                                          47
+       CONFIDENTIAL//REL USA, FVEYS
+
+
+(U) Batch: MapReduce Analytics
+                (U) Batch oriented versus streaming
+                    • Run every 15 min to once a day or so
+                    • Not streaming
+                (U) Good Data Storage
+                    • Good access outward to MDR-1, MDR-2
+                    • Days to years of storage
+                    • Promotion (?)
+                (U) Complex Analytics like "Pattern of Life"
+                    • Reasonable amount of processing cycles at the
+                       front end collection system (not yet tested)
+                 (U) Session can be quite long and still captured (not yet
+               tested)
+                (U) UUID's (identifying sessions) are workable
+                (U) No experience yet sharing with second and third
+               party partners
+                (U) Unknown level of entry training required
+                       M e n w i t h Will W WHI7BANG
+
+
+         UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+(U) Xkeyscore Fingerprints
+       (C//FVEY) Streaming
+           • Data available one hour later?
+           • Most do pulls up to yesterday
+       (U) Good Data Storage
+           • RAW content: 3 days to a couple of weeks
+           • Metadata: 90+ days
+       (U) Complex Analytics like "Pattern of Life"
+           • Reasonable amount of processing cycles at the
+             front end collection system
+       (U) Session can be quite long and still captured
+       (U) UUID's are workable
+       (U) Good for sharing with second and third party
+       (U) Relatively low level of entry training required
+
+
+                                        49
+       CONFIDENTIAL//REL USA, FVEYS
+
+
+          (U) Key Take Aways
+• (U//FOUO) Discovery in Africa is based on "we
+  do not know what we do not see"
+  - Unknown Unknown from uri: https://wiki.nsa.ic.gov/
+    wiki/NTOC-E_discovery_tradecraft
+• (U) Europe has Opsec savvy CT targets
+• (U) Analytics involve partners
+  -- 3rd Party in future
+• (U) Limited Resources: Processing Power & BW
+
+
+                                                       50
+                 UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+       NSA/CSS Europe & Africa
+
+
+mim?
+
+
+                                    QUESTIONS?
+
+
+                                                51
+          UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+

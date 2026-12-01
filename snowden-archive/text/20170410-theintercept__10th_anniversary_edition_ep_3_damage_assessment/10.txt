@@ -1,0 +1,431 @@
+assified and        Recommendation #46 (U//FOUO) Establish written procedures designating
+Sensitive Material        specific ground support personnel who will verify aircraft inventories and
+Handling                  electronic media backups prior to every mission.
+Section 8.5
+                          POC/Action: SSO Navy, SRO Units
+(U) Classified and        Recommendation #47 (C) Review and change, as required, compromised
+Sensitive Material        operational information such as radio call signs and frequencies.
+Handling
+Section 8.5               POC/Action: JCS/CINCs
+(U) Emerg Destruction     Recommendation #48 (U//FOUO) Train aircrew on emergency destruction
+Policy, Procedures, and   procedures in a formal setting prior to their operational deployment.
+Training
+Section 8.6               POC/Action: SRO units and SCEs
+(U) Emerg Destruction     Recommendation #49 (U//FOUO) Include emergency destruction training,
+Policy, Procedures, and   to include both classroom training and in-flight drills, during crew work-ups.
+Training                  Include all crew members from all commands participating in operations.
+Section 8.6
+                          POC/Action: SRO Units
+(U) Emerg Destruction     Recommendation #50 (U//FOUO) Require regular emergency destruction
+Policy, Procedures, and   drills during detachments; include situations where destruction procedures are
+Training                  impeded by simultaneous emergencies (e.g., fire of unknown origin,
+Section 8.6               preparations to bail out and/or ditch) and constrained by time limits.
+
+                          POC/Action: SRO Units
+(U) Emerg Destruction     Recommendation #51 (U//FOUO) Include emergency destruction
+Policy, Procedures, and   responsibilities and procedures in pre-mission briefings, similar to those for
+Training                  ditching, bailout, and fire of unknown origin.
+Section 8.6
+                          POC/Action: SRO Units
+(U) Emerg Destruction     Recommendation #52 (U//FOUO) Issue individualized written emergency
+Policy, Procedures, and   destruction procedures to all crew members prior to flight.
+Training
+Section 8.6               POC/Action: SRO Units
+(U) Emerg Destruction     Recommendation #53 (U//FOUO) Include emergency destruction as a sub-
+Policy, Procedures, and   area of all positional NATOPS qualifications.
+Training
+Section 8.6               POC/Action: Aircraft Model Managers
+
+
+                          TOP SECRET//COMINT//NOFORN//X1
+                                        70
+
+
+                          TOP SECRET//COMINT//NOFORN//X1
+
+Section Reference         Recommendation / POC
+(U) Emerg Destruction     Recommendation #54 (U//FOUO) Ensure sufficient type and quantity of
+Policy, Procedures, and   emergency destruction tools are onboard mission aircraft.
+Training
+Section 8.6               POC/Action: NAVAIR, other service equivalents
+(U) Emerg Destruction     Recommendation #55 (U//FOUO) Develop practical procedures for
+Policy, Procedures, and   inventorying jettisoned or destroyed materials.
+Training
+Section 8.6               POC/Action: NAVAIR, other service equivalents
+(U) Emerg Destruction     Recommendation #56 (U//FOUO) Conduct and document periodic
+Policy, Procedures, and   emergency destruction reviews to ensure procedures are current with
+Training                  technology and mission environment changes.
+Section 8.6
+                          POC/Action: SRO Units and SCEs
+(U) Emerg Destruction     Recommendation #57 (U//FOUO) For any equipment not covered by current
+Policy, Procedures, and   emergency destruction procedures, require new procedures and training before
+Training                  allowing the equipment onboard.
+Section 8.6
+                          POC/Action: SRO Units, NAVAIR
+(U) Emerg Destruction     Recommendation #58 (U//FOUO) Provide national-level guidance for
+Policy, Procedures, and   jettisoning classified materials.
+Training
+Section 8.6               POC/Action: JCS
+(U) Crew Reaction         Recommendation #59 (U//FOUO) Review and formalize crew certification
+Section 8.7               procedures for each deploying crew. Include demonstrated ability to execute
+                          all emergency procedures satisfactorily, and emergency destruction under less
+                          than optimal conditions.
+
+                          POC/Action: SRO Units
+(U) Crew Reaction         Recommendation #60 (U//FOUO) As part of individual qualification, require
+Section 8.7               trainees to exercise and demonstrate proper emergency destruction procedures
+                          during in-flight examination.
+
+                          POC/Action: SRO Units
+(U) Crew Reaction         Recommendation #61 (U//FOUO) Examine current organizations with the
+Section 8.7               objective of aligning crew training, cohesion unity, and overall experience.
+
+                          POC/Action: Cryptologic and VQ communities
+(U) Systemic Issues       Recommendation #62 (U//FOUO) Implement, track, and institutionalize the
+Section 9.3               study's recommendations.
+
+                          POC/Action: CNO, DIRNSA, and SCEs
+
+
+                          TOP SECRET//COMINT//NOFORN//X1
+                                        71
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+Appendix B
+
+       (U//FOUO) List of Cryptologic Equipment and Information
+                            Compromised
+1      (U) SIGINT Material and Equipment
+
+1.1    (U) Policy Documents – USSID Material
+
+1.1.1 (U) Hardcopy USSID Material
+
+        (S//SI) The following USSID material was determined to compromised either
+entirely or partially. Most of the hardcopy USSID material was not carried onboard in its
+entirety, but was mentioned or partially described in Job Qualification Requirements
+(JQR), Working Aids, and personal notes. The following material was not destroyed and
+was left onboard the aircraft in a storage locker.
+
+       USSID                 Title                           Level of Compromise
+      1          SIGINT Operating policy
+                                                       Excerpt
+      3          SIGINT Security Procedures
+                                                       Excerpts, including Annex A,
+                                                       Section 6 (entire)
+      9          Host Government
+                 Communications                        Excerpts and references
+      18         Legal Compliance & Minimization
+                 Procedures                            Excerpts and references
+      101        COMINT Collection Instructions        Excerpts and references
+      110        Collection Management                 Extensive, including Annex H
+                 Procedures
+      205        Standard Technical Report Using       Excerpts and references in Pos 19
+                 Modules (STRUM)                       tech
+      212        PROFORMA Signals Processing           Excerpts and references in POS
+                 and Technical Reporting               20 tech.
+      301        Handling of Critical (CRITIC)         Extensive, including Annex L
+                 Information
+      369        Time-Sensitive SIGINT Reporting       Excerpts and references in POS 4
+                                                       tech material, POS 15 Working
+                                                       Aid, POS 19 Tech
+      404        Technical Extracts from Traffic       Entire USSID, excerpts from
+                 Analysis (TEXTA)                      TEXTA manual
+      2846       SIGINT Tasking for USN-846            Extensive excerpts and references
+                                                       in POS 19 Tech
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    72
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+      5511        Advisory Support to Sensitive         Detailed description of
+                  Reconnaissance                        NICKELBACK conditions and
+                                                        terms, Annex A
+
+1.1.2 (U) Softcopy USSID Material
+
+        (S//SI) Softcopy of the following USSID material was loaded on the COMINT
+Supervisor’s laptop that was left onboard the aircraft. Measures were taken to destroy the
+laptop (and hard drive). Combining what we know about these efforts, expert testimony,
+and analysis of the returned laptop, there is a very low likelihood that sensitive
+cryptologic information could be recovered. As a result, all USSID material listed below
+is considered as a possible compromise.
+
+
+       USSID                     Title                  Annexes and Changes Included
+      3           SIGINT Security Procedures            Annex A-F
+      9           Host Government Communications
+      18          Legal Compliance and                  Annex A-K
+                  Minimization Procedures
+      107         Burst Signal Recognition &            Annex A, B
+                  Reporting Procedures
+      205         Standard Technical Report Using       Annex A, E
+                  Modules (SRUM)
+      212         PROFORMA Signals Processing           Annex A-E
+                  and Technical Reporting
+      214         Preliminary Mission Summary
+                  (PREMS)
+      223         PRC Air Communications Activity       Annex A-C
+                  Reporting
+      301         Handling of Critical (CRITIC)         Annex A-I
+                  Information
+      303         SIGINT Reporters’ Instructions        SIGINT Reporters’ Instructions
+                                                        for: N. Korea AF, Cambodia,
+                                                        Vietnam, Philippines, Thailand
+      312         SIGINT Reporters’ Instructions for
+                  the Republics of the Former Soviet
+                  Union
+      313         Reporting of Distress Signals
+      316         Non-Codeword Reporting Program        Annex D
+                                                        North Korean Forces
+      320         SIGINT Reporters' Instructions for    Annex A-F
+                  the People’s Republic of China
+      321         SIGINT Reporters’ Instructions for
+                  Southeast Asia
+      342         PROFORMA Technical Reporting
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    73
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+      369        Time Sensitive SIGINT Reporting       Annex A, B; changes 1-5
+      2846       SIGINT Tasking for USN-846
+      5511       COMINT Advisory Support to            Annex A-D
+                 Sensitive Reconnaissance
+                 Operations
+
+1.2    (U) COMINT Material
+
+        (S//SI) Hardcopy and softcopy COMINT material was carried onboard the
+aircraft. The hardcopy material listed below was intact or hand-shredded and left onboard
+the EP-3E. All material is considered to be compromised.
+
+1.2.1 (S) Hardcopy COMINT Material
+
+                     Title                                  Description
+      A.     PRC Air Tech                Compilation of tech data from multiple sources.
+                                         Includes the following
+      A.1    Air Order of Battle        - Type of aircraft assigned including
+             (AOB) for PLAAF and            transports
+             PLANAF Air Bases           - Number of each Aircraft assigned
+      A.2    Airfields                  Technical data listing document including:
+                                        - Placename and Placename abbreviation
+                                            (PNAB)
+                                        - Geographic coordinates
+                                        - Identifying data for each airfield
+                                        - Runway orientation
+                                        - Atmospheric pressure
+                                        - Ground controller callsigns
+                                        - Pilot Billet Suffix (PBS)
+                                        - Airfield-specific terminology
+                                        - Subordination
+      A.3    Maps of Airfields          - Includes current PRC deployments
+      A.4    Air Frames                 -   Capabilities
+                                        -   Armament
+      A.5    PREAMBLE Address           -   PLANAF
+             Groups (PAGS)
+      A.6    Activity Codes             -   STRUM
+                                        -   IATS
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    74
+
+
+              TOP SECRET//COMINT//NOFORN//X1
+
+
+      Sample Reports             -   KLIEGLIGHTs (KL)
+.7                               -   Mission Related Technical Summary
+                                     (MRTS)
+                                 -   STRUM
+      Civilian                   -   Type
+.8    Airliners/Transports       -   Owner/operator
+                                 -   Home base
+A.9   Military navigation call
+      signs and cover numbers
+B.    PRC Naval Tech
+B.1   PRC Navy Order of          -   PRC Navy Fleet subordination
+      Battle
+B.2   Ship weapons/sensors       -   Capabilities of weapons fits
+      fits
+B.3   Communications and
+      Observations Post/Signal
+      station listing
+      Preamble Address           -   PRC Navy
+.4    Groups (PAGS) listing
+B.5   Taiwan Navy Tech           -   Order of battle
+                                 -   Subordination
+      Tactical signals and
+.6    coverterms
+      WNP-27 strip (call sign    -   Instructions
+.7    encryption strip)          -   Historic records (5 year history)
+B.8   ELINT associated with
+      PRC Navy vessels
+      Map of Spratly Islands
+.9
+B.10 Communications Profile      -   VHF/HF Frequency List
+                                 -   Channel Numbers
+                                 -   Tactical activity scenarios/identifiers
+C.    Supervisor’s Working
+      Aid
+C.1   Collection Requirement     -   PRC
+      Number (CRN) Tasking       -   N. Korea
+                                 -   Global World
+C.2   Intercept Tasking          - PRC and Southeastern Asia
+      Database (ITDB)            - Blocks 44-52, 44-53, 44-54
+C.3   SRO Mission Track          Tracks
+      Points                     - 5Q2001
+                                 - 5Q2002
+                                 - 5Q1000
+                                 - 5Q3001
+
+
+              TOP SECRET//COMINT//NOFORN//X1
+                            75
+
+
+               TOP SECRET//COMINT//NOFORN//X1
+
+
+C.4   STRUM Codes                 -   Air Activity Codes
+                                  -   Naval Activity Codes
+C.5   Miscellaneous KL Info       -   FLAGS
+                                  -   CANS
+                                  -   PDDG
+C.6   PRC Air Surveillance        -   Reacting Airfields
+      (ASV)                       -   Tracking stations/methods/formats
+C.7   VQ-1 Mission                -   Advisory notifications summary
+      Commander’s Notebook
+C.8   Integrated Air Defense      -   Hand written notes
+      System (IADS)
+D     COMEVAL Brief
+      Binder
+D.1   Mission Brief               -   Intel Brief
+                                  -   VQ-1 Misawa daily flight schedule
+D.2   Airframes/Ships             -   PRC
+      Weapons Fits                -   Taiwan
+D.3   PRC Maps                    -   Air bases
+                                  -   SAM Locations
+                                  -   Submarine/Naval combatants
+D.4   Taiwan Maps                 -   Fighter disposition
+                                  -   Ground attack fighters
+D.5   Japanese P-3 Operations     -   Maps
+      Area
+E     Secure
+      Communications
+      Operator (POS 4)
+      Working Aid
+E.1   POS 4 Start-up
+      procedures
+E.2   Mission Log form            -   Template only
+E.3   NICKLEBACK                  -   Summary
+      Advisory Codes
+E.4   Air Force Advisory
+      Notifications Instruction
+E.5   Message Format              -   Advisory Notification
+      Samples                     -   CRITIC
+                                  -   KLIEGLIGHT
+E.6   Standard Operating          -   Callsigns
+      Procedure for Kadena        -   SIPRNET addresses
+F     Manual Morse
+      Operator (POS 19)
+      Working Aid
+F.1   SLIPSTICK                   -   Azimuth and Range tool
+
+
+               TOP SECRET//COMINT//NOFORN//X1
+                             76
+
+
+              TOP SECRET//COMINT//NOFORN//X1
+
+
+F.2   PRC/Vietnam Tech         -   Air Order of Battle
+                               -   Tracking Methods
+F.3   PRC Defensive Position   -   5Q1000
+      Reports                  -   5Q2001
+                               -   5Q2002
+F.4   Maps                     -   South China Sea
+                               -   Taiwan Strait
+F.5   PRC ASV & Air Order      -   AZ/Range, All-China Grid, Special
+      of Battle                    Reporting Grid
+                               -   Arbitrary Unit Designators
+                               -   WAJAD-9
+                               -   N-12 Cipher System
+                               -   Basic Callsign System
+F.6   Vietnamese ASV & Air     -   Arbitrary Unit Designators
+      Order of Battle
+F.7   Manual Morse Breakouts
+G     S&T Special Signals
+      Operator (POS 20)
+      Tech
+G.1   General PROFORMA         -   MARKHAM
+      Info/Descriptions        -   FOREJUDGE
+                               -   SAM HEARTBURN
+                               -   NOVELETTE
+                               -   RSBN
+G.2   Pacific Theater Top      -   PRC signals only
+      Twenty Signals Search
+      Priorities
+G.3   Air Order of Battle      -   PRC and Vietnam
+G.4   TEXSIG descriptions      -   XXS S9337
+                               -   XXS K4311
+                               -   XXS K4318
+                               -   XXS K4331
+H     Airborne Cryptologic
+      Direct Support Element
+      (CSDE) Senior
+      Operator Study
+      Module
+H.1   Mission Tracks         -     5Q2001
+                             -     5Q2002
+                             -     5Q1000
+H.2   Taiwan TACAIR          -     Air Order of Battle
+      Working Aid            -     Aircraft/Armament/ELINT
+                             -     Airfields/Coordinates/Runway orientation
+                             -     Ground Controller Recoveries
+                             -     Aircraft callsigns/prefixes, including NATO
+
+              TOP SECRET//COMINT//NOFORN//X1
+                            77
+
+
+              TOP SECRET//COMINT//NOFORN//X1
+
+
+                                 -   Top 20 Frequency lists
+                                 -   Known and recovered frequencies
+                                 -   Taiwan Air Defense Identification Zone
+H.3   Taiwan Navy Order of       -   Basic Naval tactics
+      Battle                     -   Pictures of naval entities
+I     Forms Folder
+I.1   KLIEGLIGHT Format          -   Template only
+I.2   STRUM Format               -   Template only
+I.3   PREM format                -   Template only
+I.4   Cond3/ Cond3 Summary       -   Template only
+      NICKLEBACK
+I.5   Cond 4 NICKLEBACK          -   Template only
+I.6   Morse Auto KL              -   Template only
+J     Airborne Direct            -   Signature list of training topics
+      Support Operations         -   Contains references to classified online
+      Chinese Navy                   working aids at NAIC, CTEP, and KRSOC
+      Operator– JQR              -   Some hand-written notes included
+      Signature Sheet (10 Oct
+      98)
+K     Airborne Direct            -   PLAN Mission, threat, disputes
+      Support Operations         -   PLAN Organization
+      Chinese Navy Operator      -   Shore installations
+      - Study Guide (10 Oct      -   Flotillas and squadrons
+      98)                        -   Combatant Order-of-Battle
+                                 -

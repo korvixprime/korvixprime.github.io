@@ -1,0 +1,258 @@
+VAL I ANT SURF - Wikilnfo
+
+              T h e a c c r e d i t e d s e c u r i t y l e v e l of t h i s s y s t e m Is: T O P SEC R E T / / S I - G A M M A / T A L E N T K E Y H O L E / / O R C O N / P R O P I N / R E L I D O / R E L T O U S A , EVEY »
+                                                                                               TOP SECRET//SI//ORCON/REL TO USA, FVEY
+
+
+       (U) VALIANT SURF
+       From Wikilnfo
+
+       (TS//SI//REL) VALIANTSURF is the c o v e r t e r m for t h e d e v e l o p m e n t of Data N e t w o r k C i p h e r (DNC)
+       exploitation capabilities in TURMOIL for i n t e g r a t i o n into t h e TURBULENCE DNC t h r e a d . VALIANTSURF is
+       the p r e f e r r e d r e f e r e n c e for all TURBULENCE DNC exploitation capabilities since t h e f a c t t h a t NSA does
+       work with DNC's is classified "S//REL". The TURBULENCE DNC capability exploits c o m m u n i c a t i o n s
+       e n c r y p t e d with DNC I n t e r n e t Protocols.
+
+
+        Contents
+           • 1 (U) Data N e t w o r k Cipher (DNC) Classification
+                • 1.1 (U) Official CES Classification Guide
+                • 1.2 (U) Guidelines
+           • 2 (U) DNC Protocols
+                • 2.1 (U) IPsec
+                • 2.2 (U) PPTP
+                • 2 . 3 (U) HOOKED
+                • 2.4 <U) CINDER
+                • 2.5 (U) DNSC
+           • 3 (U) TU DNC P r o d u c t s
+                • 3.1 (S//SI//REL) IPSec DNC P r o d u c t s
+                       • 3.1.1 (U) Spin History
+                       • 3.1.2 (S//SI//REL) DNC M e t a d a t a Flow
+                       • 3.1.3 (TS//SI//ORCON//REL) DNC Decryption Flow
+                       • 3.1.4 (TS//SI//REL) DNC Survey Flow
+                       • 3.1.5 (S//SI//REL) DNC Analyze Flow
+           • 4 (U) R e q u i r e m e n t s , Planning, and Reviews
+           • 5 (U) Design Details
+                • 5.1 (S//SI//REL) Architectural Taxonomy
+                • 5.2 (U//FOUO) C u r r e n t DNC Design D o c u m e n t s
+                • 5.3 (U) Design Reviews a n d Technical E x c h a n g e s
+                • 5.4 (U) Technical D o c u m e n t s
+                • 5.5 (U) DNC E n t e r p r i s e M e s s a g i n g Fabric
+                • 5.6 (S//SI//REL) DNC IKE SMG (Replaced Ike Analytic)
+                • 5.7 (S//SI//REL) DNC IKE Analytic
+           • 6 (U) CIET Tasking
+           • 7 (U) Test
+                • 7.1 (S//SI//REL) DNC M e t a d a t a
+                • 7.2 (TS//SI//REL) DNC Decrypt
+                • 7.3 (U//FOUO) LONGHAULTest
+                • 7.4 (U//FOUO) One CA S e r v e r Toggled a m o n g Multiple TURMOILs
+                       • 7.4.1 For m o r e information, C o n t a c t o n e of t h e s e POCs
+           • 8 (U) Deployments
+                • 8.1 (U//FOUO) VALIANTSURF RFC a n d DR N e e d s for TURMOIL Baseline Deliveries 2 0 1 1
+                • 8.2 (U//FOUO) VALIANTSURF RFC a n d DR N e e d s for TURMOIL Baseline Deliveries 2 0 1 0
+                • 8.3 (U//FOUO) Live Dataflow
+                • 8.4 (U//FOUO) TURMOIL Installations
+                • 8.5 (U//FOUO) IPsec/IKE M e t a d a t a Routing
+                • 8.6 (U//FOUO) IPsec/ESP M e t a d a t a Routing FALLOUT to TOYGRIPPE
+                • 8.7 (S//SI//REL) VAO STATUS
+                • 8.8 (U//FOUO) Deployments and D e v e l o p m e n t s y s t e m s
+                • 8.9 (U//FOUO) CIET Deployments
+                • 8.10 (U//FOUO) Monitoring
+           • 9 (U) G o v e r n a n c e
+                • 9.1 (U) DNC T h r e a d S c h e d u l e s
+                • 9.2 (U) VALIANTSURF T h r e a d S t a t u s Weekly M e e t i n g s 2012
+                       • 9.2.1 (U//FOUO) VALIANTSURF Activity Leads Status Review
+                • 9.3 (U) Team M e m b e r s
+                - 9.4 (U) S t a k e h o l d e r s
+           • 10 (U) VALIANTSURF Historical -
+                • 10.1 (U//FOUO) Deployment D o c u m e n t s
+                • 10.2 (U) Design Reviews and Technical E x c h a n g e s
+                • 10.3 (U//FOUO) VALIANTSURF Activity Leads S t a t u s Review
+                • 10.4 (U) VPN T h r e a d Schedules
+           • 11 (U) P a g e s of I n t e r e s t
+
+
+       (U) Data Network Cipher (DNC) Classification
+
+
+VALIANTSURF - Wikilnfo
+
+
+      (U) Officiai CES C l a s s i f i c a t i o n Guide
+
+          • ( U / / F O U O ) C E S C R Y P T A MAI Y S IS 0 2 - 1 2
+          • n W F O U O I C L A S S I F I C A T I O N G U I N F F O R E C I P I C A R E S Q U E ( P 1 Q ) 0 2 - 1 0 (I
+
+
+      (U) G u i d e l i n e s
+
+          • (U//FOUO) The fact t h a t NSA is i n t e r e s t e d in DNC is U//FOUO.
+          • (S//REL) J u s t the fact t h a t NSA d o e s w o r k with DNC is classified.
+               • (S//REL) If t h e only information given is t h a t you a r e a DNC e x p e r t or you w o r k on DNCs, t h e n t h e classification is
+                 S//REL
+               • (TS//S1//ORCON/REL) If the information given is t h a t you d e c r y p t DNCs, t h e classification is, a t a minimum TS//SI
+                 //ORCON//REL
+               • (TS//S1//ORCON/REL) If the fact of DNC exploitation is m e n t i o n e d or i n f e r r e d (with o r w i t h o u t mention of a specific
+                 t a r g e t or person), t h e classification is TS//SI//ORCON//REL
+               • (TS//S1//ORCON/REL) The decryption results a r e classified, a t a minimum, TS//S1//REL
+
+      (TS//SI//ORCON/REL) The classifications above a r e t h e m i n i m u m classifications. A h i g h e r classification may b e r e g u i r e d
+      d e p e n d i n g on the r e s t of the content. For example, m e n t i o n i n g you work on DNCs is SECRET//REL b u t if you mention you work
+      on DNCs and a r e in CES, the classification should b e TS//S1//ORCON//REL since CES deals with exploitation.
+
+      (U) DNC Protocols
+      (U) I P s e c
+
+      (U) The IPsec DNC protocol suite c o m p r i s e s t h e following protocols:
+                                                                                                                                                                   File: D N C IPSEC
+          • (U) ISAKMP - I n t e r n e t Security Association and Key M a n a g e m e n t Protocol (RFC 2407, RFC 2408)                              Operation.jpg
+            provides an a u t h e n t i c a t i o n and key e x c h a n g e f r a m e w o r k .                                                (U) I P s e u DNC
+          • (U) IKE - I n t e r n e t Key E x c h a n g e v l ( R F C 2409) a n d v2(RFC 4306) provide a n a u t h e n t i c a t i o n a n d   Operation
+            key e x c h a n g e m e c h a n i s m .
+          • (U) ESP - E n c a p s u l a t i n g Security Payload (RFC 2406) provides traffic confidentiality (via encryption) and optionally
+            provides a u t h e n t i c a t i o n and integrity protection.
+          • (U) AH - Authentication H e a d e r (RFC 2402) provides integrity a n d a u t h e n t i c a t i o n p r o t e c t i o n t h e includes i m m u t a b l e IP
+            h e a d e r fields. This differs from ESP integrity protection t h a t d o e s not include t h e IP header.
+
+      (U) PPTP
+
+      (U) The Point-to-Point Tunneling Protocol (PPTP) w a s developed in 1996 by t h e PPTP Forum, c o m p r i s e d of Ascend
+      Communications, U.S. Robotics, 3Com, C o p p e r M o u n t a i n Networks, ECI Telematics, and lead by Microsoft.
+
+      (U) The M i c r o s o f t i m p l e m e n t a t i o n of PPTP (RFC 2637) p e r m i t s the data link layer protocol, Point-to-Point Protocol (PPP) (see
+      STD-0051), to b e t u n n e l e d t h r o u g h an IP n e t w o r k , e n c a p s u l a t e d within an e n h a n c e d / m o d i f i e d Generic Routing E n c a p s u l a t i o n
+      (GRE) t r a n s p o r t protocol (IP Next Protocol 47). The c o n t e n t s of the PPP data is normally IP n e t w o r k protocol p a c k e t s for a
+      private network, b u t can also c a r r y any o t h e r Local Area N e t w o r k (LAN) protocol, like Microsoft NetBEUI or Novell IPX/SPX.
+
+      (U) Microsoft PPTP (MS-PPTP) p e r m i t s the e n c a p s u l a t e d PPP data to b e a u t h e n t i c a t e d u s i n g e i t h e r version 1 (RFC 2433) or
+      version 2 (RFC 2759) of t h e Microsoft extensions to t h e PPP Challenge H a n d s h a k e Authentication Protocol (CHAP) (RFC 1994),
+      and to be e n c r y p t e d using RC4 w i t h key lengths of 40, 56, or 128 bits (RFC 3078, RFC 3079). The m o d e of the encryption is
+      n e g o t i a t e d and key l e n g t h s a r e e x c h a n g e d using t h e PPP C o m p r e s s i o n Control Protocol (CCP) (RFC 1962).
+
+      (U) HOOKED
+
+      (TS//SI//REL) HOOKED HAND is a DNC protocol u s e d in a c o m m e r c i a l DNC product.
+
+      (U) CINDER
+
+      (TS//SI//REL) CINDERASH/TRACK a r e ESP-like protocols t h a t use non-RFC defined fields.
+
+      (U) DNSC
+      (TS//SI//REL) DNSC is ...
+
+      SCARLETFEVER SSL Brief
+
+      (U) TU DNC Products
+      (S//SI//REL) I P S e c DNC P r o d u c t s
+
+      (S//S1//REL) The TU DNC p r o d u c t s a r e t h e o u t p u t s of f o u r p r o c e s s i n g d a t a flows:
+
+          • (S//SI//REL) The TU DNC M e t a d a t a flow collects m e t a d a t a a b o u t IPsec (IKE/ISAKMP and ESP) events t h e n f o r w a r d s t h e
+            m e t a d a t a to follow-on SIGINT D e v e l o p m e n t (SIGDEV) systems.
+
+          • (TS//SI//REL) The TU DNC Decryption flow d e t e c t s IPsec communications, selects b y IP-Address, decrypts t h e traffic
+            s e l e c t e d for decryption, a n d re-injects t h e e n c a p s u l a t e d (cleartext) c o n t e n t into TURMOIL for p r o c e s s i n g .
+
+
+                                                                                                                                                                                            2 of 13
+
+
+VALIANTSURF - Wikilnfo
+
+
+           • (TS//SI//REL) T h e TU DNC S u r v e y flow f o r w a r d s to
+                                                                                                                                                     H l M l PrMMG!
+             XKEYSCORE all e n c a p s u l a t e d (cleartext) s e s s i o n s t h a t a r e                                                       IP Security <|P*M)/
+                                                                                                                                               Mir net Key E^hartya (IKE) '
+             s e l e c t e d by IP-Address f o r d e c r y p t i o n by t h e TU DNC                                         lnSctnei Sccurty AMooaUonKcy Mansgt-wri Pioto« (ISAKMPl
+
+             D e c r y p t i o n flow t h a t a r e also m a r k e d f o r SIGDEV.                                                                       ?                                            h   VPN me tafia» witrt fui-tako IKE ara nmptoa ESP
+
+                                                                                                                                                Tarow Prrtocol                                          SoVKtod application Mstions rocovomJ Irwn
+                                                                                                                                               P 5«ui<tr (PMC) 1                                      » VPN ioiiiam «ikrOMtoedoorjplori and rev«ect«-.ii
+           • (S//SI//REL) T h e DNC Analyze flow s e l e c t s by IP-Address                                                          EflcnpcuUKing Sacjitj PtyloM (ESP)                                «Tfimferm flilaftflwi
+             IKE/ISAKMP a n d E S P p a c k e t s t h a t a r e t h e n s e s s i o n i z e d
+
+
+                                                                                                                                                     •0
+                                                                                                                                                                             TURBULENCE               .. VPH l a t o M tatcctodfa*decriftion and u v « y
+                                                                                                                                                                                VPN                      Survey fUltHfrw
+             a n d f o r w a r d e d to PRESSUREWAVE f o r analysis.
+                                                                                                                                                                                                      fr E rtlyttaa VPN usiions MkKMd kn arvilyirt
+                                                                                                                                                     i                                                   lAnalyz, Dataftowj
+                                                                                                                                                Tra«! PÌÌIMS!
+      (U) Spin          History                                                                                                               IP Saeursy (IPsec |/                                      Encr^pled VPN »csaiofvii ¡Mjloeiodfc^docfypdwt
+                                                                                                                                          Aurrwwcaton lioaclw (All)/                                  ^ mat fail to docripl ui.no VAO (irowted He»
+                                                                                                                                     Erictesuaing SetuMy Paytoad (ESP)
+
+      (TS//SI//REL) Spin 9 e f f o r t s t r a n s i t i o n e d fielded DNC s o f t w a r e                                                                                         •
+      f r o m t h e Red TURMOIL (TML) a r c h i t e c t u r e to t h e Blue a n d                                                                                                 UMbn
+                                                                                                                                                                        Traratam & NoTransJoimOA
+      i m p l e m e n t e d a r e d e s i g n of t h e d e c r y p t i o n flow t h a t r e a l l o c a t e s                                                                Triinsfcxm & Surwy
+                                                                                                                                                                   Tr*ttfo<rn & Surrey & NoTramtamQA
+      s o m e f u n c t i o n a l i t y b e t w e e n TURMOIL a n d t h e DNC Attack
+                                                                                                                                                                          Trantfoirn A AttatjrHt
+      O r c h e s t r a t o r (VAO).                                                                                                                             Traratarm & AnXym A MùTramÌOfmOft
+                                                                                                                                                                      Tramlatm & Analyze A Sunry
+                                                                                                                                                              frmrtjim & AiwV» & W i n i t o n l i Q A 6 Swv»j
+      (TS//SI//REL) Spin 10 e f f o r t s s t a r t e d d e v e l o p m e n t of a
+      d e c r y p t i o n capability t h a t c a n b e d e p l o y e d to SMK, i m p r o v e d                               (TS//SI//REL) TU VPN Products
+      DNC d e t e c t i o n a n d p r o c e s s i n g capabilities, a n d d e v e l o p e d t h e
+      DNC Analyze flow.
+
+      (S//SI//REL) D N C M e t a d a t a F l o w
+
+           • (TS//SI//ORCON//REL) T h e DNC M e t a d a t a Flow collects m e t a d a t a a b o u t IKE/ISAKMP a n d AH/ESP e v e n t s a n d f o r w a r d s t h e
+             m e t a d a t a t o follow-on SIGINT D e v e l o p m e n t (SIGDEV) s y s t e m s .
+
+           • (TS//SI//ORCON//REL) All IKE/ISAKMP p a c k e t s s e e n in t h e i n c o m i n g d a t a a r e collected, b u n d l e d a n d t h e n s e s s i o n i z e d
+             within TURMOIL. T h e n t h e m e t a d a t a is e x t r a c t e d , c o n v e r t e d to ASDF a n d t h e n s e n t to t h e A S D F R e p o r t e r c o m p o n e n t within
+             TURMOIL. T h e A S D F R e p o r t e r g a t h e r s all ASDF g e n e r a t e d within TURMOIL a n d s e n d s t h e b u n d l e s to FALLOUT via TUBE.
+             FALLOUT delivers t h e m e t a d a t a r e c o r d s to t h e a p p r o p r i a t e d e s t i n a t i o n s . T h e I P S e c IKE m e t a d a t a all g o e s to TOYGRIPPE via
+             MAILORDER. TOYGRIPPE is a DNC analytic d a t a b a s e in CES u s e d by t h e c r y p t a n a l y s t s in c o n j u n c t i o n with a vulnerability
+             d a t a b a s e t o d e t e r m i n e exploitability.
+
+           • (TS//SI//ORCON//REL) S a m p l e d A H / E S P p a c k e t s s e e n in t h e i n c o m i n g d a t a a r e collected, m e t a d a t a is e x t r a c t e d p e r session,
+             a n d t h e m e t a d a t a is c o n v e r t e d to ASDF a n d s e n t to t h e A S D F R e p o r t e r within TURMOIL. T h e ASDF r e c o r d s follow t h e s a m e
+             p a t h s as t h e IKE M e t a d a t a above.
+
+                                                           SECRET//COMINT//REL TO USA, FVEY
+
+
+                                                                                        VSj.KE:MD1
+                                                                                        T SocKet Connection
+                                                                                        C iPstc/iKE ftetoras
+                                                                                                                         y      T a Tianspol I
+                                                                                                               _   _ . . _      c - content
+                                                                                        F SOTF
+                  va-we-twa                                    TUBE                                            TURMOIL          F = Format       |
+                  1 MAILORDER           |
+                  C. IPseclKE Metadata I
+                  F ASDF               1                                           ys-iKE^tn
+                                                                                   T MAILORDER
+                                         i                                     C: IPM'I /IKE Metadata
+                                                                                   F ASDF
+                                   FALLOUT
+
+
+       ( T S / / S I / / O R C O N / / R E L ) V P N IKE M e t a d a t a D a t a f l o w
+
+
+         s      V>E8P-MDa
+                T MAILORDER
+                C IPteoESP Metadata
+                                         I
+                                         I
+                                                          SECRETOCOMINT//REL TO USA, FVEY
+
+
+                                                        TUBE
+                                                                           »   u    —    »
+
+                                                                           T Socket Cwrwcticm
+                                                                           C t P w e E S P Wetaflgla Buncos
+                                                                           F ASDF in SOTF
+
+
+                                                                                   VS-ESP-MJÌ
+                F ASDF                   +                       

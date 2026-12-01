@@ -1,0 +1,296 @@
+  (TS//SI//NF) BR or PR/TT Query Results            Not Just a Line Within a Chain
+
+                      (TS//SI//NF) Examples of BR and/or PR/TT Query Results include:
+
+NEXT FRAME ID: 4105      •   A specific identifier
+                         •   "Identifier A was in contact with Identifier B"
+                         •   A .cml file (i.e. the entire contact chain/result set) that contains BR or PR/TT query
+BACK FRAME ID: 4090          results
+                         •   A written or electronic depiction of a chain (i.e., the .cml file itself) or the analysis or
+ALT TAG:
+                             partial analysis of a chain that includes BR or PR/TT results
+GRAPHIC/AV:              •   A compilation or summary of first- and second-level contacts from a RAS-approved
+                             seed
+                         •   A draft or a finished but not yet disseminated report
+                         •   Any other BR or PR/TT information returned following a RAS-approved federated
+                             query
+
+
+                               TOP SECRET//SI//NOFORN
+                                     Page 18 of 39
+
+
+                                                             TOP SECRET//SI//NOFORN
+
+
+(TS//SI//NF) (OGC Attorney): Before we discuss sharing and handling restrictions of BR- and PR/TT-unique query results, itisimportant to understand that
+a BR or PR/TT query result is not just a line within the chain that is presented to you after you run a BR or PR/TT query in                 information that
+you derive, extract, or manipulate from that particular line in the chain becomes a BR or PR/TT result. Given that a source of the result is derived from BR
+or PR/TT metadata, any adaptation of that result, including information provided orally or in writing, even a tip or a lead, remains a BR or PR/TT query
+result.
+
+(TS//SI//NF) (OGC Attorney): In addition, other examples of items that have been deemed to be BR and PR/TT query results include:
+    •    A specific identifier
+    •   "Identifier A was in contact with Identifier B"
+    •   A ^ J f i l e (for example the entire contact chain/resutset) that contains BR or PR/TT query results
+    •   A written or electronic depiction of a chain (like the ^ | f i l e itself) or the analysis or partial analysis of a chain that includes BR or PR/TT results   C o m m e n t [ S L S 1 4 ] : Note for audio recording,
+                                                                                                                                                                      the SMEs w o u l d like for this to be pronounced "the
+    •   A compilation or summary of first- and second-level contacts of a RAS-approved seed                                                                           ^ ^ ^ ^ ^ J f i l e " - I know this might sound a little odd
+    •   A draft or a finished but not yet disseminated report                                                                                                         since w e don't say things like "the dot p d f file" but
+                                                                                                                                                                      just trust m e on this one because we had a 5 minute
+    •   Any other BR or PR/TT information returned following a RAS-approved federated query                                                                           argument about it in a SME meeting. U G H !
+
+
+                                                             TOP SECRET//SI//NOFORN
+                                                                   Page 19 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                            Topic                      Page Classification                           Screen Number
+                                                (TS//SI//NF) BR or PR/TT       TOP SECRET//CO MINT//NOF ORN                            14 of 27
+                                                  Unique Query Result
+                                                          Home                Exit          Glossary                    Back                     Next
+FRAME ID: 4105
+                                                (TS//SI//NF) BR or PR/TT Query Results - Not Just a Line Within a Chain
+
+
+NEXT FRAME ID: 4110
+
+
+BACK FRAME ID: 4100
+
+ALT TAG:
+
+GRAPHIC/AV:
+
+
+(TS//SI//NF) (HMC Character): So, for example, if you run a BR or PR/TT query on a particular RAS-approved e-mail identifier and it returns information
+that depicts identifier A, the RAS-approved seed, was in direct contact with identifier B and the source of the metadata is BR or PR/TT, then just the fact
+that identifier A is communicating with identifier B is considered a BR or PR/TT query result.
+
+(TS//SI//NF) (HMC Character): In addition, any summary of that information would also be a BR or PR/TT query result. So, if you knew that identifier A
+belonged to Joe and identifier B belonged to Sam, and the fact of that contact was derived from BR or PR/TT metadata, if you communicate orally or in
+writing that Joe talked to Sam, even if you don't include the actual e-mail account or telephone numbers that were used to communicate, this is still a BR or
+PR/TT query result.
+
+(TS//SI//NF) (OGC Attorney): Remember, if these results are determined to be BR- or PR/TT-UNIQUE, they are subject to sharing and handling
+restrictions.
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 20 of 39
+
+
+TOP SECRET//SI//NOFORN
+
+
+TOP SECRET//SI//NOFORN
+      Page 21 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+        controlled, shared location that is accessible to only BR and PR/TT cleared personnel.
+    •   Query results cannot be put into any system where the results would be shared with individuals without                       ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+    •   BR- or PR/TT-unique results may not be queried in tools where user queries are visible to other analysts (who may not h a v e ^ ^ ^ ^ ^ ^ ^ ^ ^ H or
+        can be manipulated by behind the scenes analytics. If you have questions regarding which tools are acceptable to further researcnqueryresults,
+        please contact your management or technical director.
+
+(TS//SI//NF) (SV Character) However, as we've discussed, not all BR or PR/TT results are unique. If a query result indicates it was derived from another
+collection source in addition to BR or PR/TT, the rules governing the other collection authority would apply to the handling and sharing of that query result.
+For example, this result came from both BR and E.O. 12333 collection; therefore, because it is not unique to BR information, it would be ok to inform non-
+BR cleared individuals of the fact of this communication, as well as task, query, and report this information according to standard E.O. 12333 guidelines.
+
+(TS//SI//NF) (SV Character) In summary, if a query result has multiple collection authorities, analysts should source and/or report the non-BR or PR/TT
+version of that query result according to the rules governing the other authority. But if it is unique to either the BR or PR/TT authority then it is a unique
+query result with all of the applicable BR and PR/TT restrictions placed on it. In both cases, however, analysts should not share the actual chain containing
+BR or PR/TT results with analysts who do not have the credentials to receive or view B R o r P R / T T information. In such an instance, if it is necessary to
+share the chain, analysts should re-run the query in the non-BR or non-PR/TT areas o f ^ ^ ^ ^ ^ and .hare that .cml.
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 22 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                            Topic                       Page Classification                                Screen Number
+                                                (U) Retention of Metadata       TOP SECRET//COMINT//NOFORN                                  16 of 27
+                                                    and Query Results
+                                                         Home                  Exit           Glossary                      Back                        Next
+FRAME ID: 4120
+                                                (U) Retention of Metadata and Query Results
+
+NEXT FRAME ID: 4130
+                                                (TS//SI//NF) NSA must destroy BR and PR/TT metadata no later than five years (60
+                                                months) after initial collection
+
+BACK FRAME ID: 4110                             (TS//SI//NF) The FISC has not imposed any destruction requirement on BR or PR/TT
+ALT TAG:
+                                                query results
+
+GRAPHIC/AV:
+(U) Image of OGC Attorney, HMC
+Character, and SV Character sitting at a
+table
+(TS//SI,'/NF) Possible cutaway images may
+include:
+     •    image depicting notional storage of
+          bulk metadata and U.S. person
+          information and then the
+          destruction/deletion of the
+          metadata
+     •    image depicting the retention of BR
+          and PR/TT query results               ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+(TS//SI//NF) (OGC Attorney): The Court Orders mandate destruction of the metadata five years or 60 months after initial collection. NSA destroys the BR
+and PR/TT metadata no later than five years after collection. There are no exceptions to this requirement when it comes to the bulk metadata.
+
+(TS//SI//NF) (HMC Character): The destruction requirement applies to the bulk metadata; it does not apply to query results that have been generated as a
+result of queries of RAS-approved identifiers. Once we have queried the metadata we have selected metadata, or query results, and the 60-month cutoff
+does not apply.
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 23 of 39
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                          Topic                          Page Classification                                   Screen Number
+                                               (U) Knowledge Check 2             TOP SECRET//COMINT//NOFORN                                     17 of 27
+
+                                                      Home                     Exit            Glossary                        Back                         Next
+FRAME ID: 4130                               (U) Knowledge Check 2
+
+                                             3. (TS//SI//NF) Please complete the following sentence. The Emphatic Access Restriction (EAR)
+
+                                                           a) creates an automatic auditable record to allow for oversight of these authorities.
+NEXT FRAME ID: 4135
+                                                           b) alerts                 an individual without ^ ^ ^ ^ ^ M ^ ^ ^ ^ H a t t e m p t s to conduct a
+                                                              query.
+                                                           c) forwards the query request to the HMC for approval.
+BACK FRAME ID: 4120                                        d) prohibits non-RAS-approved identifiers from being queried in |
+                                                           e) None of the above.
+ALT TAG:
+                                             4. (TS//SI//NF) Assuming that the following answers d e s c r i b i u n i q u i B R o l ' P R / T T query results, which of the
+GRAPHIC/AV:                                  following could be shared with co-workers who do not
+                                                          a) Having a fellow analyst review the draft of a report that contains PR/TT-derived information
+                                                          b) A summary of direct or indirectcontactsofaRAS-approved i d ^ n t i t e ^ ^ ^ ^ ^ ^ ^ ^ ^
+                                                          c) Telling your manager that ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ c o n t a c t e d                                  as
+                                                          noted in the PR/TT query you recently performed
+                                                          d) E-mailing an electronic depiction of a BR or PR/TT contact chain or a pattern
+                                                          e) None of the above.
+
+
+                                             5. (TS//SI//NF) TRUE or FALSE: If a query result indicates that the source of information is both Executive
+                                             Order 12333 collection and PR/TT collection, then the analyst must handle the E.O. 12333 result according
+                                             to the PR/TT rules.
+                                                              a) True
+                                                              b) False
+(U) (HMC Character): Let's make a few notes in our travel journal and check to see what you remember from this topic!
+
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 24 of 39
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+
+ANSWERS:                                                                                                 ^ ^ ^ ^ ^
+Question 3. (TS//SI//NF) Correct! The EAR prohibits non-RAS-approved identifiers from being queried i n ^ ^ ^ ^ ^ H
+(TS//SI//NF) Incorrect. The correct answer is d). The EAR prohibits non-RAS-approved identifiers from being queried in
+
+Question 4. (TS//SI//NF) Correct! None of the examples listed should be shared with anyone outside of
+(TS//SI//NF) Incorrect. The correct answer is e). None of the examples listed should be shared with anyone outside of                channels.
+
+Question 5. (TS//SI//NF) Correct! If a PR/TT query result can also be sourced to Executive Order 12333, then the information is considered E.O. 12333
+collection and follows the E.O. 12333 processes and procedures.
+(TS//SI//NF) Incorrect. If a PR/TT query result can also be sourced to Executive Order 12333, then the information is considered E.O. 12333 collection and
+follows the E.O. 12333 processes and procedures.
+
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 25 of 39
+
+
+                                                  TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                    Topic                     Page Classification                          Screen Number
+                                         (U) Knowledge Check 2        TOP SECRET//COMINT//NOFORN                            18 of 27
+
+                                                 Home                Exit         Glossary                    Back                    Next
+FRAME ID: 4135                          (U) Knowledge Check 2
+
+                                        6. (TS//SI//NF) I f ^ ^ ^ ^ ^ ^ M i s your RAS-approved identifier, and he e-mails
+                                                                 |who then e-mails ^ ^ H ^ ^ H ^ ^ ^ ^ ^ ^ ^ H w h o then e-mails
+                                                                      how many                                       from your RAS-approved
+NEXT FRAME ID: 4140
+                                        identifier? Are you allowed to chain that far in the PR/TT mode o f l
+
+                                                        a)   4 hops, no, unless one of the contacts between                            is RAS
+                                                             approved.
+BACK FRAME ID: 4130                                     b)   3 hops, no (unless one of the contacts between
+                                                             RAS approved).
+ALT TAG:                                                c)   4 hops, yes.
+                                                        d)   3 hops, no.
+GRAPHIC/AV:
+                                                        e)   2 hops, yes.
+
+
+                                        7. (TS//SI//NF) If Badguyl's identifier is RAS-approved, and he calls Associatel, who then calls
+                                        Unknownguy, who then calls Unknownguy2, how many hops jgJjjkngwnguy2 from your RAS-approved
+                                        identifier? Are you allowed to chain that far in the BR mode o ^ ^ ^ ^ ^ l
+
+                                                        a)   4 hops, no, unless one of the contacts between badguyl and unknownguy2 is RAS
+                                                             approved.
+                                                        b)   3 hops, yes (with management approval).
+                                                        c)   4 hops, yes.
+                                                        d)   3 hops, no.
+                                                        e)   2 hops, yes (with management approval).
+
+
+(No audio or transcript on this page)
+
+
+                                                  TOP SECRET//SI//NOFORN
+                                                        Page 26 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+ANSWERS:
+Question 6. (TS//SI//NF) Correct! The _                             lis 3 hops from the RAS-approved identifier. You would not be permitted to chain this
+far unless one of the contacts between                                                             |is RAS approved.
+(TS//SI//NF) Incorrect. The correct answer is b). I he                                  hops i fromJJ2SR™Säß]piovSdidentifier. You would not be
+permitted to chain this far unless one of the contacts"
+                                                                                                                         is RAS approved.
+Question 7. (TS//SI//NF) Correct! The
+approval.                                             jis 3 hops from the RAS-approved identifier. You are permitted to chain this far with management
+(TS//SI//NF) Incorrect. The correct answer is b). Thel
+management approval.                                 I                i s 3 hops from the RAS-approved identifier. You are permitted to chain this far with
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 27 of 39
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                          Topic                        Page Classification                         Screen Number
+                                          (TS//SI//NF) Dissemination of BR    TOP SECRET//COMINT// NOFORN                           19 of 27
+                                           and PR/TT Derived Information
+                                                       Home                   Exit   1       Glossary         |       Back          |        Next
+FRAME ID: 4140
+                                          (TS//S!//NF) Dissemination of BR- and PR/TT-Derived Information
+
+                                          (TS//SI//NF) Dissemination of BR and PR/TT results is distributing information to external
+                          

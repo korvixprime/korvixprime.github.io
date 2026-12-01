@@ -1,0 +1,197 @@
+           CONFIDENTIAL/IREL TO USA, AUS, CAN, GBR, NZL
+
+
+        (U) Exceptionally Controlled Information (ECI) Compartments
+                                January 2013
+
+ECI Name and Trigraph          Organization   Control Authority
+AMBULANT                       NCSC
+AMB
+APERIODIC                      NCSC
+APR
+AUNTIE                         NCSC
+AUN
+BLACKANT                       TAO/S32
+BAT
+BLACKAXE                       TAO/S32
+BAX
+BLACKBALL                      TAO/S32
+BKL
+BLACKCLOUD                     TAO/S32
+BCL
+BLACKHOLE                      TAO/S32
+BLH
+BLACKJACK                      TAO/S32
+BKJ
+BLACKTIE                       TAO/S32
+BKT
+BLACKVULTURE                   TAO/S32
+BVE
+BLACKWIDOW                     TAO/S32
+BKW
+BOXWOOD                        S2H
+BXD
+CELESTIALGLOBE                 S2B
+CLG
+CHIEFDOM                       NCSC
+CFD
+
+CLICKUMBER                     S0242
+CKU
+CRIMSONREGENT                  S2B
+CSG
+CRIMSTONSTEAL                  S2B
+CSL
+CRUMPET                        TSMIIS34
+CRM
+                                                Derived From: NSA/CSSM 1-52
+                                                              Dated: 20070108
+                                                      Declassify On: 20380101
+
+           CONFIDENTIAL/IREL TO USA, AUS, CAN, GBR, NZL
+
+
+        CONFIDENTIAL/IREL TO USA, AUS, CAN, GBR, NZL
+
+
+DECKSTOP                TSMIIS34
+DKP
+DEVILFISH               TAO/S32
+DVF
+DIXIESPRING             NCSC
+DXS
+DOMINATE                GAO/S35
+DOM
+FASTIDIOUS              TAO/S32
+FDS
+FIRESCREEN              CES/S31
+FRE
+FIRSTDOWN               NCSC
+FRS
+FISSURESALUTE           TAO/S32
+FST
+FLYLEAF                 TAO/S32
+FLE
+FORBIDDEN               S2D
+FBD
+FORBORNE                S2D
+FBR
+FOXHEAT                 TSMIIS34
+FXH
+FREELUNCH               TAO/S32
+FLH
+FROTHYTWOPACK           TAO/S32
+FTP
+FURTIVERELIANCE         S2H
+FUR
+GOLDENCALF              TAO/S32
+GDC
+HELLFIRE                NCSC
+HLF
+HISTORY                 NCSC
+HST
+HYSSOP                  TAO/S32
+HYS
+INVEIGH                 TAO/S32
+INV
+KESSELRUN               CES/S31
+KES
+LIGHTNINGTIDEF          TAO/S32
+LTF
+LITTLECROWN             TAO/S32
+LCN
+
+
+        CONFIDENTIAL/IREL TO USA, AUS, CAN, GBR, NZL
+
+
+        CONFIDENTIAL/IREL TO USA, AUS, CAN, GBR, NZL
+
+
+LONGSERPENT             TAO/S32
+LGS
+MAGICSTROKE             TAO/S32
+MGK
+MERCURYTAO              GAO/S35
+MYT
+MUSICBOX                R3
+MBX
+NITEHAWK                GAO/S35
+NHK
+OCELLUS                 TAO/S32
+OCL
+PAINTEDEAGLE            CES/S31
+PEA
+PAWLEYS                 NCSC
+PAW
+
+PAWNSHOP                CES/S31
+PWN
+PENDLETON               CES/S31
+PEN
+PENDRAGON               GAO/S35
+PND
+PERKYAUTUMN             CES/S31
+PRK
+PHENYLDOUR              S0242
+PHD
+PICARESQUE              CES/S31
+
+PICAROON                CES/S31
+PCR
+PIEDMONT                CES/S31
+PIE
+PITCHFORD               CES/S31
+PIT
+PLACEBO                 CES/S31
+PLC
+POMPANO                 CES/S31
+POM
+PRESSURETWIN            TAO/S32
+PTN
+REDHARVEST              GAO/S35
+RDV
+REEFPOINT               TAO/S32
+RFT
+
+
+        CONFIDENTIAL/IREL TO USA, AUS, CAN, GBR, NZL
+
+
+        CONFIDENTIAL/IREL TO USA, AUS, CAN, GBR, NZL
+
+
+REFRACTOR               I
+RFR
+REVELRY                 NCSC
+RVL
+
+RIVERROAD               TAO/S32
+RVD
+RUBIO US                TAO/S32
+RBI
+SAILWINDS               GAO/S35
+SLD
+SCABBARD                TAO/S32
+SBD
+SILVERCLOUD             GAO/S35
+svc
+SINKGOAL                TAO/S32
+SKG
+STAIRWELL               S2E
+STA
+STARCHART               TAO/S32
+SRC
+SUITESWIVEL             TAO/S32
+STY
+TRICKSHOT               TAO/S32
+TST
+WAXOFF                  TAO/S32
+WXF
+WHIPGENIE               GAO/S35
+WPG
+
+
+        CONFIDENTIAL/IREL TO USA, AUS, CAN, GBR, NZL
+
+

@@ -1,0 +1,865 @@
+
+>50,000 World-wide © REGIONAL
+Implants a CN
+y >50.000 World-wide Implants
+iy =f LARGE CABLE
+
+20 Major Accesses
+
+FORNSAT
+
+12+40 Regional
+
+TOP SECR
+
+
+Page 120
+
+OLYMPIANS IN THE
+
+AND THEY SAID TO THE
+© TITANS: « WATCH OUT
+@ HOUSE! »
+
+e SS CSEC - Advanced Network Tradecraft
+@ SD Conference June 2012
+
+Overall Classification: TOP SECRET//SI
+
+
+Page 120
+
+OLYMPIA & THE CASE STUDY
+
+CSEC’s Network Knowledge Engine
+
+Various data sources
+Chained enrichments
+Automated analysis
+
+OLYMPIA
+
+Brazilian Ministry of Mines and Energy (MME)
+
+New target to develop
+
+Limited access/target knowledge
+
+TOP SECRET // SI
+
+
+Page 121
+
+TOP SECRET//SI//REL USA, FVEY
+
+National Security Agency/
+Central Security Service
+
+Information Paper
+
+Subject: (U//FOUO) NSA Intelligence Relationship with Canada’
+Communications Security Establishment Canada (CSEC) _
+
+TOP SECRET//SI/REL TO USA, CAN
+
+(U) What NSA provides to the partner:
+
+(S/SIREL TO USA, CAN) SIGINT. NSA and CSEC coo)
+7 jority countries
+
+NSA shares technq
+levelopments, cryptologic capabilities, software and resources for state-of-th
+processing and analytic efforts, and IA capabilities. The intelligence exchang|
+worldwide national and transnational targets. No Consolidated Cryptologic P
+
+money is allocated to CSEC, but NSA at times pays R&D and technology costs on shared
+
+projects with CSEC.
+
+(U) What the partner provides to NSA:
+
+(TS//SI//IREL TO USA, CAN) CSEC offers resources for advanced collection
+analysis, and has opened covert sites at the request of N:
+
+SA, ‘C- shares with NSA their
+unique geographic access to areas unavailable to the U.S. and
+provides cryptographic products, cryptanalysis, technology, and software. CS as increased
+
+its investment in R&D projects of mutual interest.
+
+3 April 2013
+
+imately 20
+
+logica
+e-art collection,
+
+B with CSEC cov
+‘ogram (CCP)
+
+as
+
+“processing and
+
+
+Page 122
+
+While we have invested significant analytic and collection
+effort of our own to find and exploit these communications, the difficulties we face in
+obtaining regular and reliable access to such communications impacts on our ability to detect
+and prevent terrorist acts and diminishes our capacity to protect the life and safety of
+Australian citizens and those of our close friends and allies.
+
+We have enjoyed a long and very productive partnership with NSA in obtaining minimised
+access to United States warranted collection against our highest value terrorist targets in
+Indonesia. This access has been critical to DSD’s efforts to disrupt and contain the operational
+capabilities of terrorists in our region as highlighted by the recent arrest of fugitive Bali
+bomber Umar Patek.
+
+We would very much welcome the opportunity to extend that partnership with NSA to cover
+the increasing number of Australians involved in international extremist activities — in
+particular Australians involved with AQAP.
+
+
+Page 123
+
+CONFIDENTIAL//NOFORN//20291123
+
+TIERA
+
+Comprehensive Cooperation
+
+Australia
+Canada
+
+New Zealand
+United Kingdom
+
+TIER B
+
+Focused Cooperation
+
+Austria
+Belgium
+
+Czech Republic
+Denmark
+Germany
+Greece
+
+Hungary
+
+Iceland
+Italy
+
+Japan
+Luxemberg
+Netherlands
+Norway
+Poland
+Portugal
+South Korea
+Spain
+Sweden
+Switzerland
+Turkey
+
+
+Page 123
+
+TOP SECRET// COMINT //REL USA, AUS, CAN, GBR, NZL
+
+Approved SIGINT Partners SD
+
+Second Parties
+
+Australia
+Canada
+New Zealand
+United Kingdom
+
+Coalitions/Multi-lats
+
+AFSC
+NATO
+SSEUR
+SSPAC
+
+Algeria
+Austria
+Belgium
+Croatia
+Czech Republic
+Denmark
+Ethiopia
+Finland
+France
+Germany
+Greece
+Hungary
+India
+
+Third Parties
+
+Israel
+
+Italy
+
+Japan
+Jordan
+Korea
+Macedonia
+Netherlands
+Norway
+Pakistan
+Poland
+Romania
+Saudi Arabia
+Singapore
+
+TOP SECRET// COMINT //REL USA, AUS, CAN, GBR, NZL
+
+Spain
+Sweden
+Taiwan
+Whailand
+Tunisia
+Turkey
+UAE
+
+
+Page 124
+
+TOP SECRET//COMINT//NOFORN
+
+In Thousands of USD
+
+TOP SECRET//COMINT//NOFORN
+
+
+Page 125
+
+(TS//SI//REL) There are also a few surprises... France targets the US DoD
+through technical intelligence collection, and Israel also targets us. On the
+one hand, the Israelis are extraordinarily good SIGINT partners for us, but
+on the other, they target us to learn our positions on Middle East problems.
+A NIE [National Intelligence Estimate] ranked them as the third most
+
+aggressive intelligence service against the US|
+
+
+Page 125
+
+Balancing the SIGINT exchange equally between US
+and Israeli needs has been a constant challenge in the
+last decade, it arguably tilted heavily in favor of Israeli
+security concerns. 9/11 came, and went, with NSA’s
+only true Third Party CT relationship being driven
+almost totally by the needs of the partner.
+
+
+Page 129
+
+Applications Made to the Foreign Intelligence Surveillance Court During Calendar
+ar 2012 (section 107 of the Act, 50 U.S.C. § 1807)
+
+calendar year 2012, the Government made 1,856 applications to the Foreign
+eillance Court (the “FISC”) for authority to conduct electronic surveillance
+searches for foreign intelligence purposes. The 1,856 applications include
+applications made solely for electronic surveillance, applications made solely for physical search,
+and combined applications requesting authority for electronic surveillance and physical search.
+Of these, 1,789 applications included requests for authority to conduct electronic surveillance.
+
+Of th F 1,789 applications, one was withdrawn by the Government. The FISC did not
+deny any applications in whole or in part.
+
+
+Page 132
+
+Communications Metadata Fields in 4.
+ICREACH
+
+(S//NF) NSA populates these fields in PROTON:
+Called & calling numbers, date, time & duration of call
+
+(S/SI//REL) ICREACH users will see telephony metadata’ in the following fields:
+
+DATE & TIME
+
+DURATION — Length of Call
+CALLED NUMBER
+CALLING NUMBER
+
+CALLED FAX (CSI) — Called Subscriber
+ID
+
+TRANSMITTING FAX (TSI) —
+Transmitting Subscriber ID
+
+IMSI - International Mobile Subscriber
+Identifier
+
+TMSI - Temporary Mobile Subscriber
+Identifier
+
+IMEI — International Mobile Equipment
+Identifier
+
+MSISDN — Mobile Subscriber Integrated
+Services Digital Network
+
+MDN - Mobile Dialed Number
+
+CLI - Call Line Identifier (Caller ID)
+
+DSME - Destination Short Message
+Entity
+
+OSME - Originating Short Message
+Entity
+
+VLR — Visitor Location Register
+
+SECRET//COMINT//NOFORN//20320108
+
+
+Page 135
+
+TOP SECRET//SI//REL TO USA, FVEY
+Private Networks are Important 2
+
+a Many targets use private networks.
+
+Google infrastructure SWIFT Network
+REDACTED REDACTED
+REDACTED Gazprom
+Aeroflot REDACTED
+French MFA | REDACTED
+Warid Telecom Petrobras
+REDACTED REDACTED
+
+9 Evidence in Survey: 30%-40% of traffic in
+BLACKPEARL has at least one endpoint private.
+
+TOP SECRET//SI//REL TO USA, FVEY
+
+
+Page 136
+
+SERVING OUR CUSTOMERS
+
+‘Major Finished
+Intelligence
+Producers:
+
+CIA
+
+DIA
+
+State/INR
+
+NGA
+
+National Intelligence
+Council
+
+Policymakers/
+Law Enforcement:
+
+White House
+Cabinet Officers
+Director Central Intelligence
+U.S. Ambassadors
+U.S. Trade Representative
+Congress
+Departments of:
+Agriculture
+Justice
+Treasury
+Commerce
+Energy
+State
+Homeland Security
+
+Military /Tactical:
+
+JCS
+
+CINCs
+
+Task Forces
+
+Tactical Commands
+
+All Military Services
+Department of Defense
+
+Alliances
+UN Forces
+NATO
+
+
+Page 136
+
+TOP SECRET // COMINT // NOFORN//'20291130
+
+Collection Access
+
+and Techniques
+(How)
+
+
+Page 137
+
+TOP SECRET//COMINT//NOFORN
+
+(TS//Sl) US-984 (PDDG: AX) — provides collection
+against DNR and DNI FISA Court Order authorized
+communications.
+
+(TS//SI) Key Targets: Diplomatic establishment,
+counterterrorism, Foreign Government, Economic
+
+
+Page 137
+
+TOP SECRET//SI/ORCON//NOFORN
+
+Gmail
+
+* Energy
+* Internal security
+* Political Affairs
+
++ Japan
+* Trade
++ Israel
+
++ Venezuela
++ Military procurement
+* Oil
+
+“e Hotmail
+YaHOoo!
+
+Gor
+
+gle Shesy
+
+(TS//SL/NF) A Week in the Life of PRISM Reporting
+Sampling of Reporting Topics from 2-8 Feb 2013
+
+talk™.. youl)
+AOL & mail &
+
+
+Page 138
+
+(U) NSA Washington Mission
+(U) Regional
+
+(TS//SI) ISI is responsible for 13 individual nation states in three continents. One
+significant tie that binds all these countries together is their importance to U.S.
+economic, trade, and defense concerns. The Western Europe and Strategic
+Partnerships division primarily focuses on foreign policy and trade activities of
+Belgium, France, Germany, Italy, and Spain, as well as Brazil, Japan and Mexico.
+
+(TS//SI) The Energy and Resource branch provides unique intelligence on
+worldwide energy production and development in key countries that affect the
+world economy. Targets of current emphasis are | and the
+es. Reporting has included the monitoring of
+international investment in the energy sectors of target countries, electrical and
+Supervisory Control and Data Acquisition (SCADA) upgrades, and computer
+aided designs of projected energy projects.
+
+
+Page 139
+
+The more than 100
+reports we received from the NSA gave us deep insight into the plans and
+intentions of other Summit participants] and ensured that our diplomats were well
+prepared to advise President Obama and Secretary Clinton on how to deal with
+
+contentious issues, such as Cuba, and interact with difficult counterparts, such as
+Venezuelan President Chavez.
+
+
+Page 139
+
+TOP SECRET/ /COMINT//REL TO USA, GBR, AUS, CAN, NZL
+
+(U//FOUO) S2C42 surge effort
+(U) Goal
+
+(TS//SI//REL) An increased understanding of the
+communication methods and associated selectors of
+Brazilian President Dilma Rousseff and her key advisers.
+
+TOP SECRET/ /COMINT//REL TO USA, GBR, AUS, CAN, NZL
+
+
+Page 140
+
+TOP SECRET/ /COMINT//REL TO USA, GBR, AUS, CAN, NZL
+
+(U//FOUO) S2C41 surge effort
+
+(TS//SI//REL) NSA’s Mexico Leadership Team (S2C41) conducted a
+two-week target development surge effort against one of Mexico’s
+leading presidential candidates, Enrique Pena Nieto, and nine of his
+close associates. Nieto is considered by most political pundits to be
+the likely winner of the 2012 Mexican presidential elections which are
+to be held in July 2012. SATC leveraged graph analysis in the
+development surge’s target development effort.
+
+TOP SECRET/ /COMINT//REL TO USA, GBR, AUS, CAN, NZL
+
+
+Page 140
+
+TOP SECRET/ /COMINT//REL TO USA, GBR, AUS, CAN, NZL
+
+(U) Results
+
+9 (S//SI//REL)85489 Text messages
+Interesting Messages
+
+a con Moreira no es asi? Y pues va soka salvo que le digas a alguien,,dssoc ID not
+
+0 + (TS//SV//REL) Number for Travel aaaminaiat
+
+9 (TS//SI//REL) Jorge Corona — Close associate of
+Nieto
+
+,Mi Querido Alex el nuevo titular de Com. Social es Juan Ramon Flores cel es el
+)} ¥ seguimos en co f@ 81 llego el ms}. por
+
+TOP SECRET//COMINT//REL TO USA, GBR, AUS, CAN, NZL
+
+
+Page 141
+
+TOP SECRET//COMINT//REL TO USA, GBR, AUS, CAN, NZL
+
+(U) Conclusion
+
+9 (S//REL) Contact graph-enhanced filtering is a
+simple yet effective technique, which may
+allow you to find previously unobtainable
+results and empower analytic discovery
+
+(TS//SI//REL) Teaming with S2C, SATC was
+able to successfully apply this technique
+against high-profile, OPSEC-savvy Brazilian and
+Mexican targets.
+
+TOP SECRET/ /COMINT//REL TO USA, GBR, AUS, CAN, NZL
+
+
+Page 142
+
+TOP SECRET//SI//NOFORN
+
+(U) OPERATIONAL idly
+HIGHLIGHT of
+
+(TS//SI//NF) BLARNEY Team assists
+$2C52 analysts in implementing
+Xkeyscore fingerprints that yield
+access to U.N. Secretary General
+
+talking points prior to meeting with
+POTUS.
+
+TOP SECRET//SI//NOFORN
+
+
+Page 143
+
+(S//SI) BLARNEY Team Provides Outstanding Support to Enable
+UN Security Council Collection
+
+By | NAME REDACTED on 2010-05-28 1430
+
+(TS//SI//NF) With the UN vote on sanctions against Iran
+approaching and several countries riding the fence on
+making a decision, Ambassador Rice reached out to NSA
+requesting SIGINT on those countries so that she could
+develop a strategy. With the requirement that this be done
+rapidly and within our legal authorities, the BLARNEY team
+jumped in to work with organizations and partners both
+internal and external to NSA.
+
+(TS//SI//NF) As OGC, SV and the TOPIs aggressively worked
+through the legal paperwork to expedite four new NSA FISA
+court orders for Gabon, Uganda, Nigeria and Bosnia, BLARNEY
+Operations Division personnel were behind the scenes
+gathering data determining what survey information was
+available or could be obtained via their long standing FBI
+contacts. As they worked to obtain information on both the
+UN Missions in NY and the Embassies in DC, the target
+development team greased the skids with appropriate data
+flow personnel and all preparations were made to ensure
+data could flow to the TOPIs as soon as possible. Several
+personnel, one from legal team and one from target
+development team were called in on Saturday 22 May to
+support the 24 hour drill legal paperwork exercise doing
+their part to ensure the orders were ready for the NSA
+Director’s signature early Monday morning 24 May.
+
+(S//SI) With OGC and SV pushing hard to expedite these four
+orders, they went from the NSA Director for signature to
+DoD for SECDEF signature and then to DOJ for signature by
+the FISC judge in record time. All four orders were signed
+by the judge on Wednesday 26 May! Once the orders were
+received by the BLARNEY legal team, they sprung into action
+parsing these four orders plus another “normal” renewal in
+one day. Parsing five court orders in one day — a BLARNEY
+record! As the BLARNEY legal team was busily parsing court
+orders the BLARNEY access management team was working with
+the FBI to pass tasking information and coordinate the
+engagement with telecommunications partners.
+
+
+Page 144
+
+TOP SECRET//COMINT//NOFORN
+
+August 2010
+
+(U//FOUO) Silent Success: SIGINT Synergy Helps Shape US
+Foreign Policy
+
+S
+
+Oda
+
+(TS//SI//NF) At the outset of these lengthy negotiations, NSA had sustained collection against
+
+France
+Japan, Mexico, Brazil
+
+(TS//SI//REL) In late spring 2010, eleven branches across five Product Lines teamed with NSA
+enablers to provide the most current and accurate information to USUN and other customers on how
+UNSC members would vote on the Iran Sanctions Resolution. Noting that Iran continued its non-
+compliance with previous UNSC resolutions concerning its nuclear program, the UN imposed further
+
+sanctions on 9 June 2010. SIGINT was key in keeping USUN informed of how the other members of the
+UNSC would vote.
+
+(TS//SI//REL) The resolution was adopted by twelve votes for, two against (Brazil and Turkey), and
+one abstention from Lebanon. According to USUN, SIGINT "helped me to know when the other Permreps
+[Permanent Representatives] were telling the truth.... revealed their real position on sanctions... gave us
+an upper hand in negotiations... and provided information on various countries 'red lines."
+
+
+Page 145
+
+10 Sep 2010
+CLOSE ACCESS SIGADS
+
+CLOSE ACCESS SIGADS
+
+All Close Access domestic collection uses the US-3136 SIGAD with a unique
+two-letter suffix for each target location and mission. Close Access overseas
+GENIE collection has been assigned the US-3137 SIGAD with a two-letter suf-
+fix.
+
+(Note: Targets marked with an * have either been dropped or are slated to be dropped
+in the near future. Please check with TAO/RTD/ROS (961-1578s) regarding authorities
+
+status.)
+
+SIGAD US-3136
+
+SUFFIX TARGET/COUNTRY LOCATION COVERTERM MISSION
+
+BE Brazil/Emb Wash,DC KATEEL LIFESAVER
+SI Brazil/Emb Wash,DC KATEEL HIGHLANDS,
+vQ Brazil/UN New York POCOMOKE HIGHLANDS,
+HN Brazil/UN New York POCOMOKE VAGRANT
+u Brazil/UN New York POCOMOKE LIFESAVER
+YL *  Bulgaria/Emb Wash, DC MERCED HIGHLANDS
+Qx * Colombia/Trade Bureau New York BANISTER LIFESAVER
+DJ EU/UN New York PERDIDO HIGHLANDS.
+ss EU/UN New York PERDIDO LIFESAVER
+KD EU/Emb Wash, DC MAGOTHY HIGHLANDS.
+10 EU/Emb Wash, DC MAGOTHY MINERALIZ
+xd EU/Emb Wash,DC MAGOTHY DROPMIRE
+OF France/UN New York BLACKFOOT HIGHLANDS.
+vce France/UN New York BLACKFOOT VAGRANT
+uc France/Emb Wash, DC WABASH HIGHLANDS.
+Lo France/Emb Wash, DC WABASH PBX
+
+NK * Georgia/Emb Wash, DC NAVARRO HIGHLANDS.
+BY * Georgia/Emb Wash, DC NAVARRO VAGRANT
+RX Greece/UN New York POWELL HIGHLANDS,
+HB Greece/UN New York POWELL LIFESAVER
+cD Greece/Emb Wash, DC KLONDIKE HIGHLANDS.
+
+PJ Greece/Emb Wash,DC KLONDIKE LIFESAVER
+
+
+Page 146
+
+JN Greece/Emb Wash, DC KLONDIKE
+MO* = India/UN New York NASHUA
+QL * = India/UN New York NASHUA
+ON * = India/UN New York NASHUA
+Is *  India/UN New York NASHUA
+OX *  India/Emb Wash,DC OSAGE
+
+CQ *  India/Emb Wash, DC OSAGE
+
+TQ *  India/Emb Wash, DC OSAGE
+
+CU * — India/EmbAnx Wash, DC OSWAYO
+DS * — India/EmbAnx Wash, DC OSWAYO
+SU *  Italy/Emb Wash, DC BRUNEAU
+MV *  Italy/Emb Wash, DC HEMLOCK
+IP * Japan/UN New York MULBERRY
+HF * Japan/UN New York MULBERRY
+BT * Japan/UN New York MULBERRY
+RU * Japan/UN New York MULBERRY
+LM * Mexico/UN New York ALAMITO
+UX *  Slovakia/Emb Wash, DC FLEMING
+SA *  Slovakia/Emb Wash, DC FLEMING
+
+XR * South Africa/ UN & Consulate NewYork = DOBIE
+RJ * South Africa/ UN & Consulate New York DOBIE
+
+YR * South Korea/UN New York SULPHUR
+TZ * Taiwan/TECO New York REQUETTE
+VN * Venezuela/Emb Wash, DC YUKON
+UR * Venezuela/UN New York WESTPORT
+NO * Vietnam/UN New York NAVAJO
+OU * Vietnam/UN New York NAVAJO
+GV * Vietnam/Emb Wash, DC PANTHER
+
+SIGAD US-3137
+
+GENERAL TERM DESCRIPTIONS
+
+HIGHLANDS: Collection from Implants
+
+VAGRANT: Collection of Computer Screens
+
+MAGNETIC: Sensor Collection of Magnetic Emanations
+
+MINERALIZE: Collection from LAN Implant
+
+OCEAN: Optical Collection System for Raster-Based Computer Screens
+
+PBX
+HIGHLANDS
+MAGNETIC
+VAGRANT
+LIFESAVER
+LIFESAVER
+HIGHLANDS
+VAGRANT
+VAGRANT
+HIGHLANDS
+LIFESAVER
+HIGHLANDS
+MINERALIZ
+HIGHLANDS.
+MAGNETIC
+VAGRANT
+LIFESAVER
+HIGHLANDS
+VAGRANT
+HIGHLANDS
+VAGRANT
+VAGRANT
+VAGRANT
+LIFESAVER
+LIFESAVER
+HIGHLANDS
+VAGRANT
+HIGHLANDS
+
+
+Page 147
+
+LIFESAVER: Imaging of the Hard Drive
+
+GENIE: Multi-stage operation; jumping the airgap etc.
+
+BLACKHEART: Collection from an FBI Implant
+
+PBX: Public Branch Exchange Switch
+
+CRYPTO ENABLED: Collection derived from AO's efforts to enable crypto
+
+DROPMIRE: passive collection of emanations using an antenna
+
+CUSTOMS: Customs opportunities (not LIFESAVER)
+
+DROPMIRE: Laser printer collection, purely proximal access (**NOT** implanted)
+
+DEWSWEEPER: USB (Universal Serial Bus) hardware host tap that provides COVERT
+link over USB link into a target network. Operates w/RF relay subsystem to pro-
+vide wireless Bridge into target network.
+
+RADON: Bi-directional host tap that can inject Ethernet packets onto the same tar-
+get. Allows bi-directional exploitation of Denied networks using standard on-net
+tools.
+
+
+Page 149
+
+TOP SECRET//COMINT//NOFORN
+
+June 2010
+
+(U) Stealthy Techniques Can Crack Some of SIGINT’s
+Hardest Targets
+
+By: (U//FOUO) | samereoacteo | Chief, Access and Target Development ($3261)
+
+(TS//SI//NF) Not all SIGINT tradecraft involves accessing signals and
+networks from thousands of miles away... In fact, sometimes it is very
+hands-on (literally!). Here’s how it works: shipments of computer network
+devices (servers, routers, etc.) being delivered to our targets throughout the world are
+intercepted. Next, they are redirected to a secret location where Tailored Access
+Operations/Access Operations (AO — $326) employees, with the support of the Remote
+Operations Center (S321), enable the installation of beacon implants directly into our
+targets’ electronic devices. These devices are then re-packaged and placed back into
+transit to the original destination. All of this happens with the support of Intelligence
+Community partners and the technical wizards in TAO.
+
+
+Page 149
+
+(TS//SI//NF) Such operations involving supply-chain interdiction are some of the most
+productive operations in TAO, because they pre-position access points into hard target
+networks around the world.
+
+(TS//SI//NF) Left: Intercepted packages are opened carefully; Right: A “load station”
+implants a beacon
+
+
+Page 149
+
+(TS//SI//NF) In one recent case, after several months a beacon implanted through supply-
+chain interdiction called back to the NSA covert infrastructure. This call back provided
+us access to further exploit the device and survey the network.
+
+
+Page 150
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+(Report generated 0n:4/11/2013 3:31:05PM )
+
+INewCrossProgram ActiveECP Count: [_1 ]
+
+CrossProgram-1-13
+
+Title of Change:
+Submitter:
+Site(s):
+
+System(s):
+
+Description of 

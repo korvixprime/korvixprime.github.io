@@ -1,0 +1,296 @@
+                                              ROUTING
+                TO:                 NAME AND ADDRESS              DATE    INITIALS                       (Security      Ciassificofi@n}
+                '1 "
+                     2
+                     3
+                     4
+                   ACTION                    DIRECT REPLY        PREPARE REPLY
+                   APPROVAL                  DISPATCH            RECXmCNDATlCW
+                   COMMENT                   RLE                 RETURN
+                   OONCURRENCE               INFORMATION         SIGNATURE              CONTROL    MO,
+                REMARKS:
+
+
+                         FROM: NAME, ADDRESS, AND PHONE NO.                DATE
+
+
+                                                                          i l o n d i e Via
+
+
+                                                   A c c e s s to this d o c u m e n t will b e restricted   to
+                                              t h o s e a p p r o v e d for t h e following specific, activities:
+
+
+                                                            NATIONAL SECURITY             INFORMATION
+                                                  Unauthorized Disclosure Subject to Criminal Sanctions
+
+
+                                                                  1
+                                                                  ^WaHl
+
+
+                                                                                                             »ecurify    Classification)
+                                                                                                                                            M
+                                                                                                                                           JBb
+jSBlB                                                                                                                                      ISP
+
+
+                                                                                                                                            M
+        issi«!!«®?       Ä3B0¡HEBSK5"         <5w^x-mSm»*
+
+
+                                           Business Record
+                                       - - Course Welcome
+
+  Lesson "Welcome" Slide 1 "Welcome'
+
+
+                                                             (U//FtSt(e-) Welcome to the Business
+Lesson 1 -Introduction to the                                Records (BR) FISA web-based
+                                                             training (WBT).
+Business Records (BR) FISA
+Lesson 2 -Reasonable Articulable                             (TG//GI//NO This course provides
+                                                             training for analysts who will be
+Suspicion (RAS)                                              authorized to query the raw metadata
+                                                             collected by the BR FISA.
+Lesson 3 - First Amendment
+Considerations                                               (U//rOUQ) The course is comprised of
+                                                             five Lessons.
+Lesson 4 - The BR FISC Order
+Lesson 5 - Accessing, Sharing,                               (TG//GI//Nr) The lessons contained in
+                                                             the BR FISA course are:
+Dissemination, and Retention                                       Lesson 1 -Introduction to the
+                                                                   Business Records (BR) FISA
+                                                                   Lesson 2 -Reasonable
+                                                                   Articulable Suspicion (RAS)
+                                                                   Lesson 3 - First Amendment
+                                                                   Considerations
+                                                               •   Lesson 4 - The BR FISC Order
+                                                                   Lesson 5 -Accessing, Sharing,
+                                                                   Dissemination, and Retention
+
+
+                                                              Derived From: NSA/CSSM 1-52
+                                                                           Dated: 20070108
+                                                                    Declassify On: 20341001
+
+
+                                                                 Business Records (BR) FISA
+                                                                 Course Welcome—          --
+
+Lesson "Welcome" Slide 2 "Lesson Titles and Lesson objectives1
+                                                                                                                Mil
+                                                                                      (U//FOUO) The course begins with an
+                                                                                      overview of the BR FISA authority and
+                                                                                      then moves into an overview of the
+                                                                                      Reasonable Articulable Suspicion
+                                                                                      standard. Next, students will explore
+                                                                                      First Amendment considerations
+                                                                                      before taking a closer look at the BR
+                                                                                      FISC Order. The BR Order points out
+                                                                                      special considerations that distinguish
+                                                                                      this FISA authority from other FISAs
+                                                                                      typically encountered at this Agency.
+                                                                                      The final lesson of this course
+                                                                                      provides specific rules and procedures
+                                                                                      regarding the access, sharing,
+                                                                                      dissemination, and retention of BR
+                                                                                      FISA metadata.
+
+
+    At the conclusion of this course you
+    should be able to:
+
+                                           J
+    •Identify terms and processes
+    associated with the Business Records   h
+    FISA Order                             1
+    •Identify common sources of
+    information used for determining RAS   1
+    • State limitations for targeting US
+    persons under the RAS standard
+    •Identify access, sharing,
+    dissemination, and retention
+    procedures under the BR FISA Court
+    Order
+
+
+J   W
+
+
+                                                    Business Records (B
+                                                    Course Welcon
+
+Lesson "Welcome", Slide 4 "Legal Readings Access"
+
+
+                                                                          (U//rOUO) As you progress through
+                                                                          the different course lessons you may
+                                                                          want to also access the related Legal
+                                                                          Readings. The two core readings are
+                                                                          the Reasonable Articulable Suspicion
+                                                                          (RAS^ memorandum written by OGC
+                                                                          and the BR FISC Order issued by the
+                                                                          FISA Court.
+
+                                                                          (U//r0U0) You can access these
+                                                                          documents by clicking on the Legal
+                                                                          Readings button located in eCampus.
+
+
+Lesson 1 Slide 1 Introduction and Definitions
+
+
+                                                (TO//OI//NO The Business Records (BR)
+                                                FISA is a specific authority given by the
+       BR FISA = Specific authority given by    Foreign Intelligence Surveillance Act Court
+                                                (FISC) that allows NSA to obtain metadata
+       the FISA Court (FISC) that allows NSA    from the business records of certain
+                                                specified telecommunication companies.
+
+       to obtain metadata from the business     (TO//OI//NO This data consists of telephony
+                                                metadata obtained from business records
+       records of certain specified             Dravkjed under a court order by US
+
+       telecommunication companies.             (TO//OI//NO This FISA is authorized because
+                                                the FISC recognizes there is a
+                                                counterterrorism-interest in obtaining those
+                                                business records. However, because
+                                                there is a great deal of US person
+                                                communications within those business
+                                                records, the FISC and NSA have instituted
+                                                strict guidelines on the collection,
+                                                processing, retention, and dissemination of
+                                                the metadata.
+
+                                                (TO//Ol//N[~) You can access the most
+                                                current BR Order from the links on the
+                                                Legal Readings button in this c o u r e ^
+
+                                                Mouse Over: [1] (TS//SI//NF) j ^ H
+                                                refers to electronic communications
+                                                service providers located inside of the
+                                                United States who aiulttfiGiSiUMiSi
+
+
+                                                 Derived from: NSA/CSSM 1-52
+                                                              Datod: 20070438-
+
+
+                                            you to:
+
+Lesson 1 - Introduction to the BR           •Identify the purpose of the BR FISA
+                                            •Recognize the |
+Objectives:                                 groups covered by the BR FISA Court
+                                            Order
+                                            •Define terms relevant to the BR FISA
+                                            Order: telephony metadata, telephony
+                                            identifier, hops, and Seed
+• identify the purpose of the BR
+FISA
+
+          groups covered by the
+BR FISA Order
+•Define terms relevant to the BR
+FISA Order: telephony metadata,
+telephony identifier, hops, and
+Seed
+
+                                    J   V
+
+
+                                                                            (U//rOUO) Before we begin, you will need
+                                                                            to understand some key terms. To
+                                                                            access a vocabulary list please use the
+                                                                            legal readings link on the right side of the
+                                                                            page and open the BR Glossary. Let's
+                                                                            review a few of the terms you'll use in this
+    The term associated is defined in the RAS Memo to                       course now.
+                                                                            (TO//SI//NF) The term associated is
+
+1
+    mean, "engaged in a common enterprise" with:                            defined to mean "engaged in a common
+                                                                            enterprise" with:
+
+
+                                                                                               | listed in the Order or
+                                                                                   The BR FISA Order list specific
+                                                                                   groups that
+                                                                                   affiliatec^vitl^^^^B
+                                                                                                            •These
+                                                                                   are groups designated by the
+                                                                                   National Counter Terrorism Center
+
+        One of the groups designated by the Nationa                                No other groups other than those
+                                                                                   listed in the BR FISC Order can be
+        Counter Terrorism Center (NCTC) to have allied                             used to justify access under the BR
+                                                                                   FISA authority. This list can be
+        itself with                                                                obtained from a Homeland Mission
+                                                                                   Coordinator (HMC). Because the
+                                                                                   FISC Order is typically renewed
+               Someone acting as their agent.                                      every 60-90 days, the list of terrorist
+                                                                                   groups is subject to change.
+
+
+        No other groups other than those listed in the BR                                : [ I ] The NCTC list also
+        FISC Order can be used to justify access under                      identifies known aliases for groups listed in
+                                                                            the Order
+
+        the BR FISA authority.
+
+
+                                             11 f / i g i > ! 3 » j > Hal
+
+
+                                        i <WH W b V I ûi™ 8 ff IWVnVflW'.tiîlKWI   V
+
+
+                                                       Lesson 1 - Introduction to the Business
+                                                       Records (BR) F          (T0//QI//NO Here's the definition of
+                                                                               telephony metadata which you will
+                                                                                           need throughout this course.
+
+                                                                                           (T3//3I//NO The Telephony Metadata
+                                                                                           obtained from the BR FISA is
+                                                                                           comprehensive communications
+                                                                                           routing information. Specifically it may
+                                                                                           contain::
+"Telephony Metadata and Telephony Identifers"                                                    Originating and terminating
+Telephony metadata                                                                               telephone numbers
+ Metadata collected - includes comprehensive communications routing                              International Mobile Subscriber
+                                                                                                 Identity (IMSI) numbers
+     information
+                                                                                                 Mobile Subscriber Integrated
+         Originating and terminating telephone numbers
+                                                                                                 Services Digital Network
+         International Mobile Subscriber Identity (IMSI) numbers                                 (MSISDN) numbers
+         Mobile Subscriber Integrated Services Digital Network (MSISDN)                          International Mobile station
+         numbers                                                                                 Equipment Identity (IMEI)
+         International Mobile station Equipment Identity (IMEI) numbers                          numbers
+         Trunk identifiers                                                                       Trunk identifiers
+         Telephone calling card numbers                                                          Telephone calling card numbers
+         Time and duration of calls                                                              Time and duration of calls
+
+Telephony metadata does NOT include                                                        (TS//SI//NF) The BR FISA authority
+       Substantive content of any communication                                            does not extend to the content of these
+                                                                                           communications. The BR FISA does
+       Name, address, or financial information about a subscriber or
+                                                                                           NOT include substantive content of
+       customer                                                                            any communication, or the name,
+                                                                                           address, or financial information about
+Telephony identifiers correlate to Business Records metadata collected by                  a subscriber or customer.
+     the providers, such as M S I S D ^ i ^ ^ a l l i n ^ a i ^ T u m b e r
+     identifiers are also known                                                            (S//SI//REL) T                     are
+                                                                                           also known as
+                                                                                       J               Identifiers
+
+
+      Lesson 1 Slide 5 "Seed and Hops' :
+
+
+                                                           (TS//SI//Nr) A telephony identifier
+                                                           (selector), is called a Seed when it is
+                                                           being used to search the BR
+                                                           repository. When querying the BR
+                                                           metadata repository, Business
+                                     

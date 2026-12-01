@@ -1,0 +1,110 @@
+ is currently our top priority. We are also working with GTE to
+      make the GRX collection environment more robust.
+
+      Working with TDB/NGE to schedule the IV&V (I&T) of NGE QFDs and Mobile Converged Events.
+
+      Project headline milestones include:
+            Rework of Converged Events and 10G GTP following pilot/derisk delivery.
+            7 Apps/Variants due for Experiment capability on 9 April.
+
+      OPS are working to specify their App exploit requirements.
+
+      BA and MTI are now more aware of Mobile requirements and the potential impact this has on their respective
+      programmes, e.g. GOLDENEYE. Engagement continues.
+
+      Business Changes to be finalised/agreed today. Benefits also being finalised by            .
+
+      The project's Wiki site has had a significant restruring, and is now robust enough to support higher usage. Project and
+      engineering communications continue to migrate onto the wiki.
+
+      Two weeks to Christmas!
+
+
+[edit] 30 November 2009
+Present:
+
+         Business change for Thread 4 now crystallised.
+         The report outligning the processes for engagement for new Mobile Apps into TPS now approved.
+         Customer requirements need to be base lined.
+         SIM Card exploitation - discussions progressing.
+         Target Presence data (mostly C2C) needs to be added to the convergence strand ASAP. Currently looking at adding
+         Presence capability to TERRAIN. There may have to be a trade-off against existing planned deliverables.
+         Use Case 8 (Identify Target's Mobile Communications) needs volumetrics study.
+         Need NGE planning delivery dates.
+         Timescales for Contractor delivery of Mobile Apps / IPP processing capability need to be addressed/clarified.
+         MAPL and PPL pages are being merged - the business strands stay separate.
+         Use Case Realisations have all been updated. To explore MOOD's web publishing feature for productivity gains.
+         New Use Case in hand for New Selector Types - this needs to be a sustainable business process.
+         GCWiki suggested as a viable collaborative tool for multi-disciplinary collaborative pushes.
+
+Retrieved from
+Category: Mobile Applications Project
+
+Views
+
+
+         Page
+         Discussion
+         Edit
+         History
+         Delete
+         Move
+         Watch
+         Additional Statistics
+
+Personal tools
+
+
+         My talk
+         My preferences
+         My watchlist
+         My contributions
+
+Navigation
+
+
+         Main Page
+         Help Pages
+         Wikipedia Mirror
+         Ask Me About...
+         Random page
+         Recent changes
+         Report a Problem
+         Contacts
+         GCWeb
+
+Search
+
+
+Toolbox
+
+
+         What links here
+         Related changes
+         Upload file
+
+
+                Special pages
+                Printable version
+                Permanent link
+
+           Powered by MediaWiki
+
+                This page was last modified on 1 May 2012, at 11:44.
+                This page has been accessed 64 times.
+
+                All material is UK [http://www.gchq/organisation/ck/opensource/policy_strategy/copyright/ Crown Copyright] © 2008
+                or is held under licence from third parties. This information is exempt under the Freedom of Information Act 2000
+                (FOIA) and may be exempt under other UK information legislation. Refer any FOIA queries to GCHQ on
+                                                    k
+                Privacy policy
+                About GCWiki
+                Disclaimers
+
+           TOP SECRET STRAP1 COMINT
+           The maximum classification allowed on GCWiki is TOP SECRET STRAP1 COMINT. Click to report inappropriate content.
+
+
+20 of 20                                                                                                                    17/05/2016 16:32
+
+

@@ -1,0 +1,63 @@
+                                       HfriflR L o c h ]
+
+
+    NAVIOCOM Maryland                                      Center of Excellence for Non-Kinetic Options —
+                                SECRET//REL      TO USA, AUS, CAN, GBR,     NZL                                 53
+
+
+                        SECRET//REL    TO USA, AUS, CAN, GBR,   NZL
+
+
+                                    TELNET
+
+ Discuss the following as it pertains to TELNET:
+
+  -   Use: Create a Network Virtual Terminal session on
+  -   Type of connection:    TELNET uses TCP as the
+  -   Default port number:   23
+
+
+NAVIOCOM Maryland                                Center of Excellence for Non-Kinetic Options —
+                        SECRET//REL    TO USA, AUS, CAN, GBR,   NZL                        53
+
+
+                       SECRET//REL   TO USA, AUS, CAN, GBR,   NZL
+
+
+                               References
+
+1. Authorized Self-Study Guide Interconnecting Cisco Network Devices, Part 2
+   (ICND2): (CCNA Exam 640-802 and ICND Exam 640-816) by Steve
+   McQuerry. Publisher: Cisco Press. Pub Date: February 13, 2008. Print
+   ISBN-10:1-58705-463-9.
+2. Cisco Networking Simplified, Second Edition by
+                                                   . Publisher: Cisco Press.
+   Pub Date: December 18, 2007. Print ISBN-10:1-58720-199-2.
+3. TCP/IP Guide, 1st Edition by                     . Publisher: No Starch
+   Press. Pub Date: October 4, 2005. Print ISBN-13: 978-1-593-27047-6.
+4. TCP/IP Illustrated, Volume 1: The Protocols by
+   Publisher: Addison-Wesley Professional. Pub Date: December 31, 1993.
+   Print ISBN-10: 0-201-63346-9.
+5. Buildir                                     by                      y;
+                                          . Publisher: O'Reilly Media, Inc. Pub
+   Date: 2000/06/26.
+6. Intelipedia Articles.
+7. NSA Wiki Articles.
+
+
+ NAVIOCOM Maryland                             Center of Excellence for Non-Kinetic Options —
+                       SECRET//REL   TO USA, AUS, CAN, GBR,   NZL                        53
+
+
+                    SECRET//REL   TO USA, AUS, CAN, GBR,   NZL
+
+
+                             Questions
+
+ Questions?
+
+
+NAVIOCOM Maryland                           Center of Excellence for Non-Kinetic Options —
+                    SECRET//REL   TO USA, AUS, CAN, GBR,   NZL                       53
+
+

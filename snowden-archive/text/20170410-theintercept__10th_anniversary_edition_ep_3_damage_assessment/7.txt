@@ -1,0 +1,356 @@
+y emergency destruction that renders classified
+material and systems unusable is sufficient, but provides no guidance regarding suitable
+techniques. USSID 702 promulgates NSA/CSS Manual 130-2, which provides a
+thorough and technical discussion of procedures for the routine sanitization and
+declassification of electronic media and for its end-of-life destruction, but does not
+identify suitable emergency procedures. DCID 1/21 establishes security standards for
+sensitive compartmented information (SCI). For aircraft, the DCID states that if a
+landing in unfriendly territory is anticipated, all SCI material will immediately be
+destroyed, but does not specify procedures or techniques. DCID 1/21 mandates
+emergency destruction rehearsal, but conditions requiring such rehearsal are ambiguous.
+
+        (U//FOUO) Although various Navy directives mandate the existence of
+emergency action plans, no current Navy directive or publication provides guidance
+specific to the implementation of emergency destruction procedures.
+
+      (C) There is no unifying concept underlying any of the guidance regarding
+emergency destruction. This issue is discussed in detail in Section 4.4, SIGINT
+Configuration and Materials Management.
+
+8.6.3          (U) EP-3E Procedures and Training
+
+        (C) Squadron requirements and procedures for emergency destruction are set forth
+in the instruction VQ-1 Command Emergency Action Plan (EAP). This official directive
+requires emergency destruction to take place if an aircraft is to land in hostile territory or
+ditch in less than 6000 feet of water. If the aircraft is expected to ditch in more than 6000
+feet of water, all classified materials should be permitted to go down with the aircraft.
+
+        (C) The instruction details duties for individual crew members. A separate
+checklist page, intended to be detached and referenced during emergency destruction, is
+included for each affected crew member. Other than shredding, tearing, jettisoning and
+striking with an axe, no destruction techniques are specified.
+
+        (U//FOUO) Final responsibility for emergency destruction lies with the Mission
+Commander. The instruction explicitly caveats that emergency destruction is secondary
+to aircrew safety.
+
+       (U//FOUO) The squadron emergency action plan specifies that all squadron
+personnel receive emergency action plan training. Aircrews are required to incorporate
+emergency destruction plans and practice drills into predeployment workups and to
+conduct an emergency destruction drill at least once while deployed.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     52
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+       (U//FOUO) VQ-1 crews and NSG COMINT operators train separately.
+Predeployment workups and training for VQ-1 take place in the United States, while
+NSG COMINT operators train in Japan.
+
+        (C) At the time of the incident, the EP-3E was not equipped with shredders or
+other destruction tools. The aircraft's fire axe, a dull hatchet approximately 16 inches
+long intended for cutting through bulkheads in an emergency evacuation, was used in
+destruction attempts.
+
+8.6.4          (U) Procedures Used During Incident
+
+        (C) Emergency destruction training for the aircrew was minimal. Only one crew
+member reported ever having participated in an in-flight emergency destruction drill.
+Fifteen reported having been exposed to emergency destruction procedures in the course
+of their training without the benefit of drills or walk-throughs. Eight reported no training
+whatsoever. None had trained for emergency destruction in conjunction with any aircraft
+emergency. A review of crew training records revealed no documentation other than
+individual JQR signatures of any emergency destruction training or drills. Training was
+lackadaisical, with the aircrew generally unengaged and going through the motions using
+unrealistic scenarios.
+
+        (C) The squadron emergency action plan, including crew checklists, was carried
+onboard the aircraft, but not consulted during the incident. Emergency destruction efforts
+that took place did not resemble prescribed procedures.
+
+        (C) Emergency destruction procedures did not begin until several minutes after
+the collision. The crew initially focused on preparing to bail out. Only after regaining
+control of the aircraft did the pilot instruct the crew to prepare to ditch and commence
+emergency destruction. Many crew members did not hear the PA announcement, but
+began emergency destruction based on the actions of others around them.
+
+        (C) At this point, no crew member aft of the navigation station was connected to
+the DCMS, so no one person was in a position to oversee and coordinate emergency
+destruction. As a result, crew activities divided themselves into three independent areas
+of action: the flight station, including the secure communications operator and navigator;
+the ELINT operators, including the SEVAL; and the COMINT operators, including the
+COMEVAL.
+
+        (C) The pilots, flight engineers, and navigator were immersed in recovering and
+maintaining control of the aircraft. Classified and unclassified documents were hurriedly
+grabbed and passed aft for destruction in an uncoordinated fashion, resulting in the pilots'
+emergency checklists being removed and destroyed. The navigator gathered some
+classified documentation and most cryptographic material into the CMS box before it was
+taken from her and used to batter equipment. Off-duty flight station personnel, believing
+that ditching was imminent, proceeded to their ditching stations in the galley and did not
+participate in emergency destruction in any significant way.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     53
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+       (C) ELINT personnel were unfamiliar with emergency destruction procedures, but
+proceeded using their best judgment. Operators packed classified material into satchels
+in preparation for jettisoning, zeroized installed ELINT equipment and computer systems,
+and physically battered exposed equipment.
+
+        (C) The aircraft's fire axe was aggressively employed in attempts to destroy the
+three ELINT laptop computers. This technique is estimated to have been effective in
+destroying the hard drive of one laptop, but the other two laptop hard drives are assessed
+to have survived destruction attempts due in part to operator unfamiliarity with how best
+to destroy them. Two of the three laptops, including the destroyed laptop, were
+eventually jettisoned.
+
+        (C) Operators also attempted destruction of installed ELINT equipment. Without
+guidance on how to proceed, they directed the bulk of their efforts toward the relatively
+fragile displays and controls most accessible at their consoles. While many such units
+were damaged beyond usability, critical system components such as tuners and signal
+processors went unscathed due to their rugged construction and relative inaccessibility.
+Improvised destruction tools included the aluminum CMS box, which sprung open and
+scattered cryptographic material while being used to smash equipment. Time was wasted
+gathering and repacking this material.
+
+         (C) Jettisoning took place through the starboard overwing hatch. After the hatch
+was opened, the SEVAL threw materials from the aircraft as three crew members
+restrained him from being sucked through the opening. Some ELINT documentation,
+two of the three ELINT laptops, magnetic data tapes, and miscellaneous materials such as
+binders and keyboards were jettisoned before the hatch was closed. The CMS box
+containing cryptographic keying material and miscellaneous classified documents was
+also jettisoned. The crew was unable to maintain an inventory of jettisoned materials.
+
+        (C//SI) COMINT personnel were also unfamiliar with emergency destruction
+procedures. Operators gathered classified documents and passed them forward toward
+the area of the starboard overwing hatch. At the COMINT Supervisor's station, materials
+were packed into locking leather satchels for jettisoning, but then stored in a nearby
+cabinet in anticipation of ditching.
+
+        (C//SI) COMINT portable computers were damaged to varying degrees. The
+COMINT Supervisor's laptop computer (Figure 4) was struck with an axe. The
+SCARAB computer was thrown to the deck in an unsuccessful attempt to damage the
+locked-in hard drive. The MARTES laptop was stowed undamaged in the galley in
+anticipation of ditching.
+
+        (C) As the aircraft approached land, the Mission Commander instructed the crew
+to take their seats and strap in, effectively ending destruction efforts. After landing,
+further destruction efforts were limited to tearing loose papers and tapes and scattering
+the resulting material about the aircraft.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     54
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+8.6.5          (U) Recommendations
+
+           (U//FOUO) Train aircrew in emergency destruction procedures in a formal
+            setting prior to their operational deployment.
+           (U//FOUO) Include emergency destruction classroom training and in-flight
+            drills during crew workups. Include all crew members from all commands
+            participating in operations.
+           (U//FOUO) Require regular emergency destruction drills during detachments;
+            include situations where destruction procedures are impeded by simultaneous
+            emergencies (e.g., fire of unknown origin, preparations to bail out and/or
+            ditch) and constrained by time limits.
+           (U//FOUO) Include emergency destruction responsibilities and procedures in
+            pre-mission briefings, similar to those for ditching, bailout, and fire of
+            unknown origin.
+           (U//FOUO) Issue individualized written emergency destruction procedures in
+            a quick-reference format to all crew members prior to flight.
+           (U//FOUO) Include emergency destruction as a sub-area of all positional
+            NATOPS qualifications.
+           (U//FOUO) Ensure sufficient type and quantity of emergency destruction
+            tools are onboard mission aircraft.
+           (U//FOUO) Develop practical procedures for inventorying jettisoned or
+            destroyed materials.
+           (U//FOUO) Conduct and document periodic emergency destruction reviews to
+            ensure procedures are current with technology and mission environment
+            changes.
+           (U//FOUO) For any equipment not covered by current emergency destruction
+            procedures, require new procedures and training before allowing the
+            equipment onboard.
+           (U//FOUO) Provide national-level guidance for jettisoning classified
+            materials.
+
+8.7     (U) Crew Reaction
+
+8.7.1          (U) Findings
+
+           (C) Individual crew performance during the emergency destruction activities
+            ranged from good to poor.
+           (C) Effective communication among three key officers (the Mission
+            Commander, SEVAL and COMEVAL) after the collision would have
+            improved the outcome of emergency destruction.
+           (C) A lack of cohesive and unified crew training adversely affected
+            emergency destruction.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     55
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+8.7.2          (U) Discussion
+
+        (C) The aircrew's overall performance in safeguarding classified materials under
+their charge was poor. Success where it occurred was the result of the common sense
+focus of a few individuals in an uncoordinated effort and occurred despite a general lack
+of training, practice in emergency destruction, capabilities, and sound policy.
+
+        (C) The crew's efforts should be viewed in light of the severe environmental and
+human factors they faced. In the aftermath of the collision, every crewmember suffered
+from some degree of shock. While individual performance can then be expected to
+suffer, such conditions are not insurmountable. Aggressive, repeated, and thorough
+training serves to guide the thoughts and actions of personnel in extremis. The crew's
+execution of often-drilled emergency procedures and preparations to bail out were largely
+successful. However, a lack of training and practice left the crew unprepared to execute
+emergency destruction successfully under these adverse conditions.
+
+       (C) The SEVAL did not oversee the emergency destruction efforts of the crew as
+a whole, focusing his attention on the ELINT and COMSEC materials carried onboard by
+squadron personnel. The proper disposition of COMINT materials and equipments fell to
+the COMEVAL. Citing time constraints, the SEVAL consciously decided not to retrieve
+and use the aircraft's copy of the squadron emergency action plan.
+
+         (C) The SEVAL personally wielded the fire axe to destroy laptop computers and
+then jettisoned material through the starboard overwing hatch. By actively engaging in
+this activity instead of delegating it to other personnel, he isolated himself from
+knowledge of actions taking place in the rest of the cabin. As a result, he had no
+situational awareness of the status and scope of emergency destruction and was unable to
+effectively monitor and direct the actions of the crew.
+
+        (C) Although the SEVAL learned of the Mission Commander's intent to attempt
+to land the aircraft at Lingshui through face-to-face communication, he did not
+communicate this to the rest of the crew in general or to the COMEVAL in particular.
+
+        (C) The COMEVAL did not ascertain or maintain situational awareness of the
+aircraft’s circumstances and Mission Commander’s intentions. Assuming that the aircraft
+was going to ditch, the COMEVAL elected not to jettison classified material. This
+decision was not coordinated with the SEVAL or the Mission Commander. As a result,
+the COMEVAL was unsuccessful in meeting the responsibility to ensure destruction of
+sensitive classified material.
+
+        (C) Several personnel, observing COMINT materials being packed and placed in
+a storage cabinet, were concerned that this material should instead be jettisoned. None
+took the initiative to assert their concerns to the COMEVAL.
+
+       (C) After landing, the COMEVAL did not communicate to the SEVAL or the
+Mission Commander that all COMINT materials and carry-on equipments were still
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    56
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+onboard. Several crew members, also knowing that substantial amounts of classified
+material remained onboard, similarly failed to raise the issue to their chain of command.
+
+        (C) The Mission Commander and SEVAL assumed that emergency destruction
+efforts were complete. They neither queried the crew to verify the disposition of
+classified materials nor directed or conducted any form of sweep or search of the aircraft.
+As he left the aircraft, the Mission Commander assumed that all classified materials had
+been destroyed or jettisoned and that only scraps of paper and destroyed equipment
+remained.
+
+        (C) The Mission Commander, concerned about the apparent growing impatience
+of the PRC troops surrounding the aircraft, terminated secure radio communications with
+PACROC before PACOM authorities could be summoned. He ordered the crew to
+deplane, placing the crew and the aircraft in PRC control.
+
+        (C) During debriefings, many crew members commented on the lack of training
+as a crew. There was a common view that the coordination and effortlessness that marks
+outstanding crews is difficult to achieve since training and preparation for the deployment
+occur separately, the responsibility of two different commands. Frequently, the entire
+crew for the mission aircraft does not meet as a unit until the first mission of the
+deployment.
+
+         (C) In this case, the crew was not properly organized and trained in preparation
+for executing emergency destruction of classified material as required by the squadron
+emergency action plan. Emergency destruction plans and practice drills were not
+incorporated into aircrew predeployment workups, and no emergency destruction training
+or drills had been conducted during the deployment.
+
+        (C) While required training of the crew would have improved the outcome of this
+incident, greater crew experience also would have added to the crew’s likelihood of
+success. A few of the enlisted operators had multiple tours and thousands of hours of
+experience conducting SRO missions. All of the officers in leadership positions were
+relatively inexperienced (both the Mission Commander and the SEVAL were on their
+first deployment in these positions) and all were in their first tours conducting SRO
+missions on this platform. There was one Senior Chief Petty Officer and one First Class
+Petty Officer onboard. All other enlisted personnel were E5 or junior.
+
+8.7.3          (U) Recommendations
+
+           (U//FOUO) Review and formalize crew certification procedures for each
+            deploying crew. Include demonstrated ability to execute all emergency
+            procedures satisfactorily, and emergency destruction under less than optimal
+            conditions.
+           (U//FOUO) As part of individual qualification, require trainees to exercise and
+            demonstrate proper emergency destruction procedures during in-flight
+            examination.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     57
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+          (U//FOUO) Examine current organizations with the objective of aligning crew
+           training, cohesion, unity, and overall experience.
+
+8.8    (U) Other Tactical SIGINT Platforms
+
+        (U//FOUO) Team members deployed to several locations to gather data on best
+practices in use on other tactical SIGINT collection platforms. The visits concentrated on
+gaining insights into procedures for risk management in the day-to-day conduct of
+tactical intelligence, surveillance and reconnaissance missions. Appendix G contains a
+complete list of units visited and discussion of procedures used for various platforms.
+
+       (U//FOUO) Generally, other tactical SIGINT platforms have processes and
+procedures similar to the EP-3E, including emergency destruction and training, as well as
+requirements for control of classified and sensitive equipments and documentation.
+Assuming the destruction plans are technically appropriate for the materials onboard,
+crew training and drilling will be the deciding factor in successful emergency destruction.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     58
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+9.0    (U) Systemic Issues
+9.1    (U) Key Finding
+
+          (C) The incident revealed a systemic complacency regarding policy, planning,
+           and training support to EP-3E SRO missions.
+
+9.2    (U) Discussion
+
+         (C) The detailed research, interviews, and data gathering conducted to evaluate
+this incident have brought the crew’s actions, both successful and not, into sharp focus.
+It is clear that a better-aligned and trained crew could have substantially mitigated, and
+likely completely avoided, the loss of sensitive material through better communication
+and more effective action.
+
+        (C) Less obvious, but equally as clear, is the systemic complacency of the
+organizations charged with supporting these Sensitive Reconnaissance Operations. The
+daily reconnaissance flights conducted by aircrews around the world are the final step in
+a

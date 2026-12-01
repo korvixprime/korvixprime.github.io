@@ -1,0 +1,9 @@
+In order to deploy these stains at scale across machines used by the extremist community i n ^ ^ ^ H it was
+decided to target machines where the users visited extremist web forums. Q U A N T U M was the technique used to
+deliver the stains to each target machine QUANTUM is CNE's mechanism that leverages G C H Q ' s huge passive
+SIGINT a c c e s s e s to deliver C N E payloads to targets.As this is a very new approach to tackling a tough target, it
+took 12 months for policy, collection, processing and C N E issues to be resolved, but after a lot of hard work by
+some committed individuals across Benhall. Bude and S O U N D E R successful implementation of staining at scale
+was achieved.
+
+

@@ -1,0 +1,244 @@
+                                                                                        7
+                                                                  3. Information outputs to other systems (i.e. RONIN)
+21 May 2010                                              TOP SECRET//COMINT//REL
+                                                                  4. Other??             TO USA, FVEY
+
+
+                                                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                 (TS//SI//REL TO USA, FVEY)         What Is Done Today
+                                                                             4
+                                                                                                                                                File
+                                                                                                                                               Output
+       1
+                                                           AURORAGOLD Repository                                                         Querying
+    WCIS
+                                                                         ENTITY            4c
+  (Unclassified                         Raw Data Sets                                                Analyzed
+                                                                      NORMALIZATION
+  Data Source)                               –                                                      Data Sets –
+                                        Unclassified                     Analysis By                Unclassified
+                                                                4d        Exception;
+                                                                                                                                                      5
+   ITU Ops                                                              Some Analytic
+                                               4a                                                                                       All
+    Bulletin                                                              Decisions
+                                                                                                                                       Users
+  (Unclassified                                                                                        4g
+  Data Source)
+                                                               4e
+                                                                      Exception Decision                                      VISUALIZATIO
+                                                                         Information
+                                                                                                                         6               N
+    Other                                                                                                                                                         9
+  (Unclassified                                     4f                                                                     SIGINT
+  Data Source)                                                                                                           Production
+                                                                                                                                                     All
+                                                                                                                            Chain
+                                                                                                                                                Appropriately
+                                                                      Exception Decision                                                        Cleared Users
+                            3                                            Information
+                                                                                                       4h
+     IR.21
+   (Classified                            4b
+                                                                         Analysis By
+      Data                                                                Exception;                 Analyzed
+    Source)                             Raw Data                        Some Analytic
+                                                                                                    Data Sets –
+                                                                          Decisions
+    Other                                 Sets –                                                     Classified                        SCORPIOFORE;
+   (Classified                          Classified
+                                                                         ENTITY                                                       SIGINT Reporting
+     Data                                                             NORMALIZATION
+    Source)
+                                                                                                                                                              8
+      2
+                                                                  Supplementary Outputs:                                          “AUTO”-
+                                                                  1. Strong Selector and Tasking Management                    MINIMIZATION
+Numbers in red are for reference only                             2. Some selectors back to AGR inputs for tasking
+                                                           10                                                                                             7
+                                                                  3. Information outputs to other systems (i.e. RONIN)
+21 May 2010                                              TOP SECRET//COMINT//REL
+                                                                  4. Other??             TO USA, FVEY
+
+
+                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+                   Information
+      (S//REL TO USA, FVEY)
+
+      Delivery Vehicles – At NSA
+ . (S//SI//REL TO USA, FVEY) Mobile IP Information:
+
+
+ . (S//SI//REL TO USA, FVEY) Telephony and Provider information:
+  TAPERLAY
+
+ . (S//REL TO USA, FVEY) Worldwide Wireless Market information: T3C
+   packaged for WPMO consumption
+         Drives its portfolio investment planning process
+
+         Affects ~80% of the portfolio (2009), per customer.
+
+
+ . (U) Various and sundry others …
+
+
+                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                                              TOP SECRET//COMINT//REL TO USA, FVEY
+
+                  (TS//SI//REL TO USA, FVEY)   Future Implementation
+                                                                                  4
+                                                                                                             Available to               File
+                                                                                                                                       Output
+                                                                                                                      All
+       1
+                                                                AURORAGOLD Repository                         Authorized            Querying
+    WCIS
+  (Unclassified
+                                                                              ENTITY             4c                 Users
+  Data Source)
+                                          Raw Data Sets
+                                               –
+                                                                           NORMALIZATION                  Analyzed
+                                                                                                         Data Sets –
+                                                                                                                          Available to
+                                          Unclassified               4d
+                                                                              Analysis By
+                                                                               Exception;
+                                                                                                         Unclassified          All
+                                                                                                                                             5
+   ITU Ops
+    Bulletin                                        4a
+                                                                             Some Analytic
+                                                                               Decisions
+                                                                                                                          Authorized
+                                                                                                                                   All
+  (Unclassified                                                                                            4g               UsersUsers
+
+  Data Source)
+                                                                    4e
+                                                                           Exception Decision                                      VISUALIZATIO
+                                                                              Information       Available to                  6               N
+    Other
+  (Unclassified                                          4f
+                                                                                                  SIGINT                        SIGINT
+                                                                                                                                                                9
+
+  Data Source)                                                                                   Production                   Production
+                                                                                                                                 Chain
+                                                                                                                                                     All
+                                                                                                                                                Appropriately
+                              3
+                                                                           Exception Decision
+                                                                              Information
+                                                                                                   Chain                                        Cleared Users
+                                                                                                            4h
+     IR.21
+   (Classified                                 4b
+                                                                              Analysis By
+      Data                                                                     Exception;                 Analyzed
+    Source)                                Raw Data                          Some Analytic
+                                                                                                         Data Sets –
+                                                                               Decisions
+    Other                                    Sets –                                                       Classified                        SCORPIOFORE;
+   (Classified                             Classified
+                                                                              ENTITY                                                       SIGINT Reporting
+     Data                                                                  NORMALIZATION
+    Source)
+                                                                                                                                                            8
+      2
+                                                                       Supplementary Outputs:                                          “AUTO”-
+                                                                       1. Strong Selector and Tasking Management                    MINIMIZATION
+Numbers in red are for reference only                                  2. Some selectors back to AGR inputs for tasking
+                                                                10                                                                                      7
+                                                                       3. Information outputs to other systems (i.e. RONIN)
+21 May 2010                                                   TOP SECRET//COMINT//REL
+                                                                       4. Other??             TO USA, FVEY
+
+
+                             TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+        (U)   Information – Now What?
+
+   . (S//REL TO USA, FVEY) Make the data useable
+       Available in or out of the SIGINT production chain
+       Attach flows to value-adding chains and processes
+       Deliver as a data-set
+       Recognize other data sets exist and also are part of analytic processes
+        (federation anybody?)
+
+
+   . (S//REL TO USA, FVEY) Make the data traceable
+       Includes auto-sourcing of data origin
+       Time-stamping
+
+
+ . (S//REL TO USA, FVEY) T3C will do technology trending and warning…
+ . (U) Would your analytic processes benefit from this data set?
+
+
+                             TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+      (U)   Your Invitation to Join
+
+ . (U) We are few; we welcome partnership.
+   Can you help?
+   Do you have a better way?
+   Let’s pull together!!
+
+
+ . (TS//SI//REL TO USA, FVEY) We are preparing to measure the breadth
+  of our access to IR.21 documents…
+       Goals:
+         Do we cover all 3GPP networks?
+
+         Tweak access
+
+         Tweak selectors
+
+       Indexer will provide PWID for all identified IR.21, after dedupe.
+
+                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                          TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+     (U)   What Are Your Use Cases?
+
+ . (S//REL TO USA, FVEY) This is your segment—to make the
+  notetaker’s job simpler please categorize your use case;
+  describe impact:
+
+      A) IP Network
+      B) Call Control – Switched Voice
+      C) Hardware model and software version information
+
+
+              Group Discussion….
+
+
+                          TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+             TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+ (U)   Thank you for your time and contributions
+
+              
+                     
+
+
+             TOP SECRET//COMINT//REL TO USA, FVEY
+
+

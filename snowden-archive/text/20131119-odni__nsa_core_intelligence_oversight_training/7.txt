@@ -1,0 +1,320 @@
+ined Terms. The term technical surveillance
+countermeasures refers to activities authorized pursuant to DoD Directive 5200.29
+(reference (c)), and, as used in this procedure, refers to the use of electronic
+surveillance equipment, or electronic or mechanical devices, solely for determining the
+existence and capability of electronic surveillance equipment being used by persons not
+authorized to conduct electronic surveillance, or for determining the susceptibility of
+electronic equipment to unlawful electronic surveillance.
+
+
+                                              31                                        CHAPTER 10
+
+
+                                                                         DoD 5240.1-R, December 1982
+
+
+    C5.4.3. Procedures ADoD intelligence component may use technical surveillance
+countermeasures that involve the incidental acquisition of the nonpublic
+communications of United States persons without their consent, provided:
+          C5.4.3.1. The use of such countermeasures has been authorized or consented
+to by the official in charge of the facility, organization, or installation where the
+countermeasures are to be undertaken;
+          C5.4.3.2. The use of such countermeasures is limited in that necessary to
+determine the existence and capability of such equipment; and
+          C5.4.3.3. Access to the content of communications acquired during the use of
+countermeasures is limited to persons involved directly in conducting such measures,
+and any content acquired is destroyed as soon as practical or upon completion of the
+particular use. However, if the content is acquired within the United States, only
+information that is necessary to protect against unauthorized electronic surveillance, or
+to enforce Chapter 119 of title 18, United States Code (reference (d)) and Section 605
+of the Communication Act of 1934 (reference (e)), maybe retained and disseminated
+only for these purposes. If acquired outside the United States, information that
+indicates a violation of Federal law, including the Uniform Code of Military Justice
+(reference (f)), or a clear and imminent threat to life or property, may also be
+disseminated to appropriate law enforcement authorities. Arecord of the types of
+communications and information subject to acquisition by the illegal electronic
+surveillance equipment may be retained.
+
+C5.5. PART5: DEVELOPING. TESTING. AND CALIBRATION OF ELECTRONIC
+EQUIPMENT
+     C5.5.1. Applicability This part of Procedure 5 applies to developing, testing, or
+calibrating electronic equipment that can intercept or process communications and
+non-communications signals. It also includes research and development that needs
+electronic communications as a signal source.
+     C5.5.2. Procedures
+         C5.5.2.1. Signals Authorized for Use
+              C5.5.2.1.1. The following maybe used without restriction:
+                  C5.5.2.1.1.1. Laboratory-generated signals.
+
+                                              32                                         CHAPTER 10
+
+
+                                                                            DoD 5240.1-R, December 1982
+
+
+                   C5.5.2.1.1.2. Communications signals with the consent of the
+communicator.
+                   C5.5.2.1.1.3. Communications in the commercial or public service
+broadcast bands.
+                    C5.5.2.1.1.4. Communications transmitted between terminals located
+outside of the United States not used by any known United States person.
+                    C5.5.2.1.1.5. Non-communications signals (including telemetry, and
+radar).
+               C5.5.2.1.2. Communications subject to lawful electronic surveillance
+under the provisions of Parts 1, 2, or 3, of this procedure maybe used subject to the
+minimization procedures applicable to such surveillance.
+               C5.5.2.1.3. Any of the following maybe used subject to the restrictions
+of subparagraph C5.5.2.2., below.
+                    C5.5.2.1.3.1. Communications over official Government
+communications circuits with consent from an appropriate official of the controlling
+agency.
+                     C5.5.2.1.3.2. Communications in the citizens and amateur-radio
+bands.
+               C5.5.2.1.4. Other signals may be used only when it is determined that it is
+not practical to use the signals described above and it is not reasonable to obtain the
+consent of persons incidentally subjected to the surveillance. The restrictions of
+subparagraph C5.5.2.2., below, will apply in such cases. The Attorney General must
+approve use of signals pursuant to this subsection for the purpose of development,
+testing, or calibration when the period of use exceeds 90 days. When Attorney General
+approval is required, the DoD intelligence component shall submit a test proposal to the
+General Counsel, DoD, or the NSA General Counsel for transmission to the Attorney
+ General for approval. The test proposal shall state the requirement for a period beyond
+ 90 days, the nature of the activity, the organization that will conduct the activity, and the
+proposed disposition of any signals or communications acquired during the activity.
+         C5.5.2.2. Restrictions. For signals described in subparagraphs C5.5.2.1.3. and
+C5.5.2.1.4., above, the following restrictions apply:
+
+                                                 33                                         CHAPTER 10
+
+
+                                                                         DoD 5240.1-R, December 1982
+
+
+              C5.5.2.2.1. The surveillance shall be limited in scope and duration to that
+necessary for the purposes referred to in paragraph C5.5.1., above.
+               C5.5.2.2.2. No particular United States person shall be targeted
+intentionally without consent.
+               C5.5.2.2.3. The content of any communication shall:
+                    C5.5.2.2.3.1. Be retained only when actually needed for the purposes
+referred to in paragraph C5.5.1., above;
+                    C5.5.2.2.3.2. Be disseminated only to persons conducting the
+activity; and
+                    C5.5.2.2.3.3. Be destroyed immediately upon completion of the
+activity.
+               C5.5.2.2.4. The technical parameters of a communication (such as
+frequency, modulation, bearing, signal strength, and time of activity) maybe retained and
+used for the purposes outlined in paragraph C5.5.1., above, or for collection avoidance
+purposes. Such parameters may be disseminated to other DoD intelligence components
+and other entities authorized to conduct electronic surveillance or related development,
+testing, and calibration of electronic equipment provided such dissemination and use are
+limited to the purposes outlined in paragraph C5.5.1., or collection avoidance purposes.
+No content of any communication may be retained or used other than as provided in
+subparagraph C5.5.2.2.3., above.
+
+C5.6. PART 6: TRAINING OF PERSONNEL IN THE OPERATION AND USE OF
+ELECTRONIC COMMUNICATIONS AND SURVEILLANCE EQUIPMENT
+     C5.6.1. Applicability. This part of Procedure 5 applies to the training of
+personnel by DoD intelligence components in the operation and use of electronic
+communications and surveillance equipment. It does not apply to the interception of
+communications with the consent of one of the parties to the communication or to the
+training of intelligence personnel by non-intelligence components.
+     C5.6.2. Procedures
+       C5.6.2.1. Training Guidance. The training of personnel by DoD intelligence
+components in the operation and use of electronic communications and surveillance
+
+                                               34                                        CHAPTER 10
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+equipment shall include guidance concerning the requirements and restrictions of the
+Foreign Intelligence Surveillance Act of 1978 (reference (b)), andE.O. 12333
+(reference (a)), with respect to the unauthorized acquisition and use of the content of
+communications of United States persons.
+         C5.6.2.2. Training Limitations
+              C5.6.2.2.1. Except as permitted by paragraph C5.6.2.2.2. and C5.6.2.2.3.,
+below, the use of electronic communications and surveillance equipment for training
+purposes is permitted, subject to the following limitations:
+                   C5.6.2.2.1.1. To the maximum extent practical, use of such
+equipment for training purposes shall be directed against communications that are
+subject to lawful electronic surveillance for foreign intelligence and
+counterintelligence purposes under Parts 1, 2, and 3 of this procedure.
+                   C5.6.2.2.1.2. The contents of private communications of
+non-consenting United States persons may not be acquired aurally unless the person is
+an authorized target of electronic surveillance.
+                    C5.6.2.2.1.3, The electronic surveillance will be limited in extent
+and duration to that necessary to train personnel in the use of the equipment.
+               C5.6.2.2.2. Public broadcasts, distress signals, or official U.S.
+Government communications may be monitored, provided that when Government
+Agency communications are monitored, the consent of an appropriate official is
+obtained.
+               C5.6.2.2.3. Minimal acquisition of information is permitted as required
+for calibration purposes.
+          C5.6.2.3. Retention and Dissemination. Information collected during training
+that involves communications described in subparagraph C5.6.2.2.1.1., above, shall be
+retained and disseminated in accordance with minimization procedures applicable to that
+electronic surveillance. Information collected during training that does not involve
+communications described in subparagraph C5.6.2.2.1.1., above, or that is acquired
+inadvertently, shall be destroyed as soon as practical or upon completion of the training
+and may not be disseminated for any purpose. This limitation does not apply to distress
+signals.
+
+
+                                               35                                         CHAPTER 10
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+C5.7. PART 7 : CONDUCT OF VULNERABILITY AND HEAR ABILITY SURVEYS
+    C5.7.1. Applicability and Scope This part of Procedure 5 applies to the conduct
+of vulnerability surveys and hearability surveys by DoD intelligence components.
+     C5.7.2. Explanation of Undefined Terms
+         C5.7.2.1. The term vulnerability survey refers to the acquisition of radio
+frequency propagation and its subsequent analysis to determine empirically the
+vulnerability of the transmission media to interception by foreign intelligence services.
+         C5.7.2.2. The term hearability survey refers to monitoring radio
+communications to determine whether a particular radio signal can be received at one
+or more locations and, if reception is possible, to determine the hearability of reception
+over time.
+    C5.7.3. Procedures
+          C5.7.3.1. Conduct of Vulnerability Surveys. Nonconsensual surveys may be
+conducted to determine the potential vulnerability to intelligence services of a foreign
+power of transmission facilities of communications common carriers, other private
+commercial entities, and entities of the federal government, subject of the following
+limitations :
+              C5.7.3.1.1. No vulnerability survey maybe conducted without the prior
+written approval of the Director, National Security Agency, or his designee.
+              C5.7.3.1.2. No transmission may be acquired aurally.
+              C5.7.3.1.3. No content of any transmission may be acquired by any means.
+              C5.7.3.1.4. No transmissions maybe recorded.
+               C5.7.3.1.5. No report or log may identify any United States person or
+entity except to the extent of identifying transmission facilities that are vulnerable to
+surveillance by foreign powers. If the identities of the users of such facilities are not
+identical with the identities of the owners of the facilities, the identity of such users
+maybe obtained but not from the content of the transmissions themselves, and may be
+included in such report or log. Reports may be disseminated. Logs may be
+disseminated only if required to verify results contained in reports.
+
+
+                                               36                                         CHAPTER 10
+
+
+                                                                           DoD 5240.1-R, December 1982
+
+
+         C5.7.3.2. Conduct of Hearabilitv Surveys. The Director, National Security
+Agency, may conduct, or may authorize the conduct by other Agencies, of hearability
+surveys of telecommunications that are transmitted in the United States.
+               C5.7.3.2.1. Collection. When practicable, consent will be secured from
+the owner or user of the facility against which the hearability survey is to be conducted
+prior to the commencement of the survey.
+               C5.7.3.2.2. Processing and Storage. Information collected during a
+hearability survey must processed and stored as follows:
+                    C5.7.3.2.2.1. The content of communications may not be recorded
+or included in any report.
+                    C5.7.3.2.2.2. No microwave transmission may be de-multiplexed or
+demodulated for any purpose.
+                    C5.7.3.2.2.3. No report or log may identify any person or entity
+except to the extent of identifying the transmission facility that can be intercepted from
+the intercept site. If the identities of the users of such facilities are not identical with
+the identities of the owners of the facilities, and their identities are relevant to the
+purpose for which the hearability survey has been conducted, the identity of such users
+may be obtained provided such identities may not be obtained from the contents of the
+transmissions themselves.
+              C5.7.3.2.3. Dissemination. Reports may be disseminated only within the
+U.S. Government. Logs may not be disseminated unless required to verify results
+contained in reports.
+
+
+                                                37                                         CHAPTER 10
+
+
+                                                                         DoD 5240.1-R, December 1982
+
+
+                                C6. CHAPTER 6
+                     PROCEDURE 6. CONCEALED MONITORING
+
+C6.1. APPLICABILITY AND SCOPE
+     C6.1.1. This procedure applies to concealed monitoring only for foreign
+intelligence and counterintelligence purposes conducted by a DoD intelligence
+component within the United States or directed against a United States person who is
+outside the United States where the subject of such monitoring does not have a,
+reasonable expectation of privacy, as explained in section 6.2., below, and no warrant
+would be required if undertaken for law enforcement purposes.
+     C6.1.2. Concealed monitoring in the United States for foreign intelligence and
+counterintelligence purposes where the subject of such monitoring has a reasonable
+expectation of privacy and a warrant would be required for law enforcement purposes
+shall be treated as "electronic surveillance within the United States" under Part 1 of
+Procedure 5, and processed pursuant to that procedure.
+     C6.1.3. Concealed monitoring for foreign intelligence and counterintelligence
+purposes of a United States person abroad where the subject of such monitoring has a
+reasonable expectation of privacy and a warrant would be required for law enforcement
+purposes shall be treated as "electronic surveillance outside the United States" under
+Part 2 of Procedure 5, and processed pursuant to that procedure.
+     C6.1.4. Concealed monitoring for foreign intelligence and counterintelligence
+purposes when the monitoring is a signals intelligence activity shall be conducted
+pursuant to Part 3 of Procedure 5.
+
+C6.2. EXPLANATION OF UNDEFINED TERMS
+     C6.2.1. Concealed monitoring means targeting by electronic, optical, or
+mechanical devices a particular person or a group of persons without their consent in a
+surreptitious and continuous manner. Monitoring is surreptitious when it is targeted in
+a manner designed to keep the subject of the monitoring unaware of it. Monitoring is
+continuous if it is conducted without interruption for a substantial period of time.
+     C6.2.2. Monitoring is within the United States if the monitoring device, or the
+target of the monitoring, is located within the United States.
+
+
+                                               38                                        CHAPTER 10
+
+
+                                                                       DoD 5240.1-R, December 1982
+
+
+     C6.2.3. Whether concealed monitoring is to occur where the subject has a_
+reasonable expectation of privacy is a determination that depends upon the
+circumstances of a particular case, and shall be made only after consultation with the
+legal office responsible for advising the DoD intelligence component concerned.
+Reasonable expectation of privacy is the extent to which a reasonable person in the
+particular circumstances involved is entitled to believe his or her actions are not
+subject to monitoring by electronic, optical, or mechanical devices. For example, there
+are ordinarily reasonable expectations of privacy in work spaces if a person's actions
+and papers are not subject to ready observation by others under normal working
+conditions. Conversely, a person walking out of his or her residence into a public
+street ordinarily would not have a reasonable expectation that he or she is not being
+observed or even photographed; however, such a person ordinarily would have an
+expectation of privacy within his or her residence.
+
+C6.3. PROCEDURES
+     C6.3.1. Limitations On Use of Concealed Monitoring. Use of concealed
+monitoring under circumstances when the subject of such monitoring has no reasonable
+expectation of privacy is subject to the following limitations:
+          C6.3.1.1. Within the United States, a DoD intelligence component may
+conduct concealed monitoring only on an installation or facility owned or leased by the
+Department of Defense or otherwise in the course of an investigation conducted
+pursuant to the Agreement Between the Secretary of Defense and the Attorney General
+(reference (g)).
+          C6.3.1.2. Outside the United States, such monitoring maybe conducted on
+installations and facilities owned or leased by the Department of Defense. Monitoring
+outside such facilities shall be conducted after coordination with appropriate host
+country officials, if such coordination is required by the governing Status of Forces
+Agreement, and with the Central Intelligence Agency.
+     C6.3.2. Required Determination. Concealed monitoring conducted under
+paragraph C6.3.1., requires approval by an official designated in paragraph C6.3.3.,
+below, based on a determination that such monitoring is necessary to the conduct of
+assigned foreign intelligence or counterintelligence functions, and does not constitute
+electronic surveillance under Parts 1 or 2 of Procedure 5.
+     C6.3.3. Officials Authorized to Approve Concealed Monitoring. Officials
+authorized to approve concealed monitoring under this procedure include the Deputy
+                                              39                                        CHAPTER 10
+
+
+                                                                        DoD 5240.1-R, December 1982
+
+Under Secretary of Defense (Policy); the Director, Defense Intelligence Agency; the
+Director, National Security Agency; the Assistant Chief of Staff for Intelligence,
+Department of Army; the Director, Naval Intelligence; the Director of Intelligence, U.S.
+Marine Corps; the Assistant Chief of Staff, Intelligence, U.S. Air Force; the
+Commanding General, Army Intelligence and Security Command; the Director, Naval
+Investigative Service; and the Commanding Officer, Air Force Office of Sp

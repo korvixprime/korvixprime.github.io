@@ -1,0 +1,408 @@
+curred after the
+          laptop flipped into one of the F-racks and other activities had taken place.
+     s.   Test sequence:
+               i. Hold the laptop with the keyboard side facing down. The screen will
+                  then be hit on the surface of a table top (face down) with the desired
+                  effect to crack the spine leaving the screen bent approximately
+                  25 degrees past the horizontal position.
+              ii. Replace the hard disk.
+             iii. Drop the laptop to the chair rails, face up, such that the back of the
+                  display is on one chair rail and the bottom of the laptop is on the other.
+             iv. Stomp with one foot on the keyboard until the laptop is broken into
+                  pieces. Should be performed by person weighing 180 to 200 pounds.
+              v. Remove the hard disk for analysis.
+
+V. (C) Results and Conclusions
+
+        (C) Generally, results from the re-created destruction tests revealed the difficulty
+of disabling a computer system with shock by dropping, stomping, or striking the
+equipment. For each of the three systems tested, results did not damage the computers
+enough to conclude that data recovery was impossible. This underscores the importance
+of providing clear instructions and training for how to physically destroy computers.
+
+       (C) In the end, the EP-3 Team relied on the examination of the recovered
+computers from the returned EP-3E aircraft as the primary basis for estimating the
+recoverability of data. Results from the destruction tests were used as supporting data.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     93
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+Appendix E
+
+                  (U) EP-3E Radio Equipment and Networks
+(U) Radio Equipment
+
+        (U) The EP-3E is equipped with a variety of radio transmitter/receivers
+(transceivers).
+
+       (U//FOUO) Two AN/ARC-94 HF radios are provided for long-range
+communication. One (HF-1) is configured for secure modem communications and is
+encrypted using a KG-84C encryption device. The other (HF-2) is configured for voice
+communications and can be encrypted using a KYV-5 encryption device.
+
+        (U//FOUO) Three AN/ARC-206 radios are provided for UHF line-of-sight
+communications. UHF-1 and UHF-2 are controlled by the SEVAL and are configured
+for voice communications. Both can be encrypted using KY-58 encryption devices. A
+third AN/ARC-206 radio is configured for line-of-sight datalink operations.
+
+        (U//FOUO) Two AN/ARC-182 radios are provided for VHF or UHF line-of-sight
+communications. Both are controlled from the flight station and are configured for voice
+communications. Both can be encrypted using KY-58 encryption devices. The control
+units for these radios have a switch setting allowing an easy and immediate change to the
+emergency frequency (243.0 MHz or 121.5 MHz) associated with the frequency band in
+use. A separate switch setting overrides the selected frequency band and tunes directly to
+243.0 MHz.
+
+        (U//FOUO) One LST-5 satellite radio is provided for secure UHF voice satellite
+communications. The radio can only be controlled locally at its location in an avionics
+bay inside the aircraft cabin. It is encrypted using a KY-58 encryption device.
+
+        (U//FOUO) The OL-390 Digital Communications Group and its associated UHF
+radio are used for secure satellite modem communications. The radio is controlled by the
+secure communications operator and is encrypted using a KG-84A encryption device.
+This radio shares distribution and antenna equipment with the LST-5; simultaneous
+transmission using both radios is not possible.
+
+(U) Radio Networks
+
+        (S) The Global High Frequency System (GHFS) is a worldwide network of high-
+power HF stations that provides air/ground HF command and control radio
+communications between ground agencies and U.S. military aircraft. The GHFS network
+supports SRO aircraft by passing encoded NICKELBACK advisory conditions, position
+reports and administrative traffic.
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    94
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+        (S) The Pacific Tributary Network (PTN) is a UHF secure voice satellite network
+that provides COMINT advisory support and threat warning to U.S. and allied forces in
+the theater. Net participants include the Pacific Reconnaissance Operations Center
+(PACROC), which provides coordination and flight following to SRO aircraft, KRSOC,
+and NSOC/SSA.
+
+        (S) The SENSOR PACER network is a UHF secure low data-rate digital satellite
+network that provides time-sensitive SIGINT reporting, COMINT advisory support,
+threat warning, and administrative traffic support to SRO assets worldwide. Net
+participants include KRSOC and the Tactical SIGINT Interaction Center at Kadena AB,
+Okinawa (TSIC-K).
+
+       (S) The SIERRA ONE Early Warning network is a UHF secure voice satellite
+network utilized by 5th and 7th Fleet P-3's and EP-3E 's for tactical reporting and
+coordination. Net participants include all PACOM Tactical Support Centers (TSC) and
+CTF 57/72, Kami Seya, Japan.
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    95
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+Appendix G
+
+                      (U) Other Tactical SIGINT Platforms
+        (S//SI) EP-3 Cryptologic Assessment Team members visited several locations to
+gather data from other tactical SIGINT collection platforms and activities concerning
+their material accounting and destruction procedures. The visits focused on gaining
+insights into best practices for risk mitigation in the day-to-day conduct of tactical
+intelligence, surveillance and reconnaissance (ISR) missions. Units visited included:
+U.S. Air Force RC-135 COBRA BALL/COMBAT SENT/RIVET JOINT (Offutt AFB,
+NE); U.S. Army RC-7 ARL (Ft Bliss, TX); U.S. naval surface and subsurface assets
+(Norfolk Naval Base, VA); U.S. Air Force Special Operations assets (Hurlburt Field,
+FL), U.S. Army Special Operations assets (Ft Bragg, NC); and U.S. Marine Corps assets
+(Camp Lejeune, NC).
+
+(U) RC-7 (U.S. Army)
+
+        (S) RC-7 Airborne Reconnaissance Low (ARL) mission aircraft include
+ARL Communications (ARL-C) and ARL Multifunction (ARL-M) variants. ARL
+missions are conducted in threat environment similar to that of the EP-3E. ARL mission
+crews employ Emergency Destruction Procedures (EDP) developed specifically for each
+aircraft configuration. The focus of these procedures is to mitigate potential loss of
+classified information in the event of an emergency landing.
+
+       (U//FOUO) The RC-7 Mission Supervisor (MS) is the designated authority for
+determining mission essential materials and inventories all mission materials brought
+onboard. The MS inventories the mission materials again after returning to the SCIF
+from the mission aircraft. A copy of the inventory is kept in the Mission Operations area
+IAW USSID 3.
+
+         (S) ARL collection operators are assigned consistent emergency destruction areas
+of responsibility based on assigned positions. Prior to each mission, the MS addresses
+individual rules of engagement and EDP areas of responsibility. Supervision of the EDP
+is the responsibility of the non-rated Mission Supervisor IAW the Mission Supervisors’
+Checklist for the particular mission aircraft. The MS EDP checklist is accessible at every
+position. When the EDP execution command is given, each operator complies with
+his/her responsibilities as listed in their individual checklist. When respective actions are
+completed, each operator informs the MS, who is responsible for notifying the flight
+deck.
+
+(U) RC-135 (U.S. Air Force)
+
+        (U//FOUO) RC-135 aircraft conduct operations similar to the EP-3E, on JCS-
+approved SRO tracks. There are 21 total RC-135’s in three variants: RIVET JOINT,
+with a primary SIGINT mission; COMBAT SENT, with a primary technical ELINT
+mission; and COBRA BALL, with a primary FISINT mission. All platforms carry
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     97
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+Sensitive Compartmented Information (SCI) data. Due to the proximity of these
+missions to unfriendly territory, RC-135 mission crews must carry out EDP in the event
+of aircraft loss, force down or damage. Emergency Destruction is ordered by the pilot
+(aircraft commander), lead electronic warfare officer (tactical controller (TC)), or
+airborne mission supervisor (AMS). Once destruction is initiated, aircrew members use
+their position checklists, which identify their respective responsibilities. Air Intelligence
+Agency (AIA) personnel (COMINT operators and COMINT systems maintenance)
+receive EDP familiarization during operator upgrade training. The Air Combat
+Command (ACC) personnel (pilots, navigators and electronic warfare officers) do not
+receive any standard EDP training.
+
+        (U//FOUO) Accountability for RC-135 mission materials is rigorous. For the
+COMINT compartment, the AMS verifies the inventory, signs a material receipt and files
+copies IAW USSID 3. After the mission, the materials are inventoried once by the AMS
+prior to departing the aircraft and again by the ground personnel when the materials are
+dropped off at the SCIF. CAT III materials may also be included on the mission
+inventory, but only if the AMS agrees they are required for the mission. For the ELINT
+compartment, the TC inventories and signs for the mission materials three times: prior to
+departure, before deplaning after the mission, and again when the materials are returned
+to the SCIF. ACC materials are generally non-SCI in nature.
+
+        (U//FOUO) RC-135 EDP is divided into two phases: preliminary and complete.
+During preliminary destruction, all non-essential materials (e.g., back-up discs, technical
+orders, tapes that have been recorded on) are destroyed. Hardcopy paper material is torn
+into small pieces and placed into any available containers in preparation for jettisoning.
+During complete destruction, the AMS executes a software command to initiate a disk
+overwrite process for all disks loaded in drives. Other crewmembers zeroize
+cryptographic equipment. Shredded paper material is jettisoned from the mission aircraft
+via the safest available window/hatch during complete destruction. Throughout EDP,
+crewmembers adhere to strict crew coordination standards. The AMS reports verbally
+over the aircraft intercom system to the TC and AC as each step of destruction is
+completed. Safety of the aircrew takes precedence over emergency destruction IAW Air
+Force Instruction (AFI) 11-202 Volume 3.
+
+       (C) A problem with the disk overwrite process is that it takes approximately three
+hours to complete. The goal is to decrease the time to less than 30 minutes.
+
+        (C) EDP is briefed prior to each mission. Each crewmember is directed to review
+their position checklist to become familiar with tasked responsibilities. Completion of
+survival courses, including special survival training (SV-83) geared towards unplanned
+detention situations, is mandatory for all RC-135 crewmembers. Furthermore, all
+COMINT crewmembers are tested in Advisory Support and Emergency Procedures every
+six months. EDP drills are not conducted prior to launch nor while airborne. Finally, the
+AIA has minimized classified paper holdings in favor of media storage.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     98
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+(U) U.S. Air Force Special Operations Command (AFSOC) Standard Procedures
+
+       (C) AFSOC uses a Direct Support Operator (DSO) to provide direct threat
+warning to the supported aircrew. The DSO is normally the only SCI-indoctrinated
+aircrew member on AFSOC aircraft. The DSO carries a standard complement of
+materials, which are minimized by the station commander IAW USSID 3. The DSO
+accounts for and signs for sensitive equipment, which includes one UNCLASSIFIED,
+and one SECRET laptop. Additionally, the DSO carries a crypto storage device and one
+technical working aid, which is limited to SECRET information on water-soluble paper.
+
+        (S) Although the support afforded by the DSO includes an SCI collection and
+analysis process, no SCI data is actually placed in soft or hard copy materials. Also, only
+sanitized SECRET reporting is passed from the DSO to the supported crew.
+
+        (C) In an emergency situation, the DSO zeroizes all crypto devices, clears his
+laptop computers, destroys the hard drives of both laptops using a 9MM handgun or an
+axe, and adds water to the water soluble papers of the technical working aid.
+
+(U) U.S. Army Special Operations Command (USASOC) Standard Procedures
+
+       (C) USASOC subordinated Special Forces Group (SFG) SIGINT assets deploy
+forward to provide threat warning for force protection of SFG elements. Collection
+elements deploy as a 5-person foot patrol team and all intercept equipment and associated
+materials are hauled via backpack. As such, they employ a “less is best” configuration
+and minimize crypto and technical data loads. Special Operation Team Bravo (SOT-B)
+teams establish a Tactical SCIF (T-SCIF) well behind the front line of defense. SOT-B
+T-SCIF authorities carry only the minimum crypto, tech data, and hard copy materials
+necessary for the mission at hand. Collection team leaders and T-SCIF Special Security
+Officers (SSO) are the designated authorities to monitor classified holdings and are
+responsible for minimizing classified materials.
+
+        (U//FOUO) When enemy contact is probable, team members zeroize all non-
+essential equipment (radios and crypto), destroy classified material and initiate egress
+operations. The preferred method for rapid destruction is thermite grenade.
+
+(U) U.S. Marine Corps Standard Procedures
+
+        (S) The Marine Expeditionary Forces (MEF) employ Radio Battalions (RADBN)
+to conduct SIGINT operations to provide direct threat warning for force protection.
+RADBN personnel use a variety of configurations in both vehicle- and foot-based
+operations. Radio equipment is tailored to the specific mission and technical data is
+minimized due to operations in close proximity to enemy lines. SCI used by forward
+teams is normally limited to one cheat sheet and team leaders, as the designated deployed
+authority, prefer that these sheets be sanitized to the collateral SECRET level. A copy of
+mission material inventories is left at the headquarters location. The RADBN
+commander has overall authority to determine materials brought on a deployment.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     99
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+        (U//FOUO) When High Mobility Wheeled Vehicles (HMMWVs) are used, they
+are configured for the particular mission and the teams carry minimal crypto, technical
+data and hard copy materials. Radio Reconnaissance Teams (RRTs) travel on foot and
+use backpacks for all intercept equipment and associated materials. As such, they
+employ a “less is best” configuration. During ship borne operations, the RADBN
+personnel team with U.S. Navy operators and follow the applicable EAP for the
+respective ship.
+
+       (U//FOUO) If enemy contact is probable, team members zeroize all non-essential
+equipment (radios and crypto) while executing egress operations. If enemy attack is
+imminent, then all classified equipment, to include the vehicle would be destroyed using
+thermite grenades.
+
+(U) Naval Surface Vessel Standard Procedures
+
+       (S) All SCI material aboard U.S. Navy surface assets will be confined to
+authorized areas. For augmenting cryptologic personnel, the Operations Officer of the
+supporting Naval Security Group Activity (NSGA) determines what mission materials
+can be deployed. Additionally, the ship’s Commanding Officer (CO) can place limits on
+the materials embarked.
+
+        (U//FOUO) If the situation warrants, the ship’s CO or his/her designee will direct
+activation of the EDP. The EDP is conducted in three phases: preliminary destruction,
+precautionary destruction, and total destruction. Destruction procedures are outlined on
+EDP cards, maintained at the watch officer desk. The cards are passed out to duty
+personnel, who follow the prioritized destruction guidelines.
+
+       (U//FOUO) The ship’s CMS Custodian is responsible for reviewing EDP cards
+periodically and for ensuring that appropriate emergency destruction tools are available
+and serviceable.
+
+(U) Naval Subsurface Standard Procedures
+
+         (S) U.S. Navy subsurface assets may or may not embark an NSG SIGINT
+collection contingent. When NSG personnel participate in subsurface operations, the
+Operations Officer of the supporting NSGA determines what mission materials can be
+deployed. Due to extremely limited space considerations, the submarine CO may further
+restrict materials brought onboard. Submarine operations are generally confined to a
+smaller operations area, facilitating a more condensed SCI material inventory for mission
+accomplishment. An inventory of supporting NSGA SCI materials is maintained at their
+respective units.
+
+        (U//FOUO) If the situation warrants, the Commanding Officer or his designee
+will direct activation of the EDP. NSGA personnel will destroy their materials using
+shredders, axes, and sledgehammers, where appropriate.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     100
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+Appendix H
+
+                        (U) Crisis Response Interviews
+        (U//FOUO) Team members conducted interviews with the following individuals.
+
+NSA           NSOC Chief,
+              NSOC D/Chief,
+              SSA, LtCol                USMC
+              SID/DDAP,
+              SID/Chief, Office of China,              (Crisis Manager)
+              SID/Chief, China Military Division,               (Chair, CMSG)
+              SOO,
+              NSOC C/S,               (EP-3 desk)
+              NSOC Dep C/S,             (EP-3 desk)
+              SID/DDDA -
+              SID/Reporting Policy,
+              SID/Office of China, Reporting Policy,
+              LAO,
+              PAO,
+
+PACOM         CINCPAC Dep J2,              USA
+              CINCPAC J28,
+              CINCPACFLT N2,
+              CINCPACFLT N3DC,
+              Joint Recce Center,
+              Joint Recce Center
+              J284, Collection Operations,
+              NCPAC, Charlie Meals
+              NCPAC Ops Chief,
+              NCPAC IAD Chief,
+              CSG Hawaii,
+
+KRSOC         Commander,                 USN
+              Dep C/S,
+              J3, LtCol  z, USAF
+              J3 OPS, LT
+
+State         Acting A/S for INR,
+              DAS for INR,
+              State/INR,               Asia Desk
+              State/INR,
+              State/INR,
+              NCR State,
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    101
+
+
+                    TOP SECRET//COMINT//NOFORN//X1
+
+Pentagon     JCS J2, RADM
+             JCS J2M, CAPT
+             DUSD(PS),
+             DNI, RADM P
+             NCR Defense,
+             CSG,
+             J38, Col                  USAF
+
+White House NSC Intel Director,
+            Deputy Director, Situation Room,
+
+CIA          DDCI MA, Lt Gen
+             ADCI Collection,
+             D/ADCI Anal & Prod,
+
+Congress               , SSCI
+                           , HPSCI
+                           , HPSCI
+                           HPSCI
+
+
+                    TOP SECRET//COMINT//NOFORN//X1
+                                  102
+
+
+                  TOP SECRET//COMINT//NOFORN//X1
+
+
+Appendix I
+
+         (U//FOUO) EP-3 Cryptologic Assessment Team Members
+
+Co-Leads
+
+        

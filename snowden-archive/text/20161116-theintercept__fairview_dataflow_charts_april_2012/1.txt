@@ -1,0 +1,260 @@
+            RTPP
+     Site Processing
+
+
+                                                 FSE                                                                                                   TS//SI//NF//RAGTIME
+
+                                                                                                                                                      Data Type: VoIP DNR
+                                                                              DNR Information
+                                                        Site Sending
+                                                                              Media Manager (IMM)                                                     Authority: NSA FISA
+                                                        MAILORDER
+                                                                              Distribution Box
+                                                                                                                                                                        Partner Controlled
+                                                                                                                                                                        NSA Controlled
+
+                                                                                                                       Corporate NSAW
+                                          Store & Forward
+Processing - NSAW
+
+
+                                          Distribution                 FAIRVIEW
+                                                                       MAILORDER                                                                             NUCLEON
+                                          (Storage)
+                          CMS                                                                                     CONVEYANCE
+                                                                                            CORPORATE                                                                           PINWALE
+                                                                                            MAILORDER
+Corporate
+
+
+                                       Voice                                                                                               SCISSORS
+                       BLARNEY                                         BLARNEY                                                             (Data Scanning,
+                       FISA LOPERS             BLARNEY                 MAILORDER                                                           Formatting, &
+                       (LOPERS 11)             STONEGATE/                                                          FISHWAY                 Distribution
+                                               TINSEL                                                                                      System)                     SIGAD: US-984E
+                                     Modem/Fax
+
+                                                                                                                                                                       SIGAD: US-984E
+
+                                                                              TOP SECRET//COMINT//NOFORN
+
+
+                                                                                    TOP SECRET//COMINT//NOFORN
+
+                                                                Transit Voice/Fax/Modem DNR&VoIP – FAA 704/705b
+
+                                                                                      Other Cable Access                              TITANPOINT                 SIGAD: US-990
+                                                                                                  Points          Foreign
+Access-Partner
+
+
+                                                   SAGUARO                                                        Gateway                                        PDDG: UY
+                                                   VoIP                                   MESA                    Switches
+                                                                                          Cable                                      RIMROCK
+Processing
+
+
+                                                   Access                                                                            Access                      CASE Root: SSO CASNs, XM*
+                                                                                          Access
+                                                                                                                  ATPs                                           Routing Designator: LDX,SGR,
+                                                                                                                                       CNI & Call                RDM, FTN, TYB, WLD, SGF, TBK,
+                                                    TURNSTILE                                                                          Processor                 CRH,MLD
+
+                                                                                                                                                                 Data Classification: TS//SI//NF
+                                                                                                                     PINECONE SCIF                               Data Type: Modem (CSDF), Wayland
+                                                                                                                                                                 Processed Modem files, Error Files,
+                                                                                                     CNI & Call
+     Site Processing
+
+
+                                                         FSE                   RTPP                                                                              Cadence Status Messages & Updates,
+                                                                                                     Processor
+                                                                                                                                                                 Modem File Requests & Responses
+
+                                                                                                                             DNR Information                     Authority: Transit
+                                                               Site Sending
+                        Store & Forward
+                                                                                                                             Media Manager
+                                                               MAILORDER
+                        Distribution                                                                                         Distribution Box                                   Partner Controlled
+                        (Storage)
+                                                                                                                                                                                NSA Controlled
+
+
+                                             SGF
+                                                         FAIRVIEW LAN (HIGHDECIBEL)                                                                 UYCRH,
+                       STONEGATE                                                                                                                    UYMLD        CONVEYANCE->            UYLDX
+Processing - NSAW
+
+
+                                                                                                                                            WLD                  NUCLEON
+                                          CRH, MLD, SGR, RDM, WLD                                     CORPORATE
+                                                                                                                         SGR,
+                                                                                                      MAILORDER
+                                                                                                                         RDM, FTN
+                        TINSEL                     FTN
+                                                                                                                                                                                 FISHWAY
+                                                                                         SGF                                            MIDFIELD
+                                                                        FAIRVIEW         TBK
+Corporate
+
+
+                                                                        MAILORDER        OOF05                           UYSGF                               WAYLAND/
+                       TKY       TBK                                                                                                                         DESOTO
+                                                                                                                                                                                  SCISSORS
+                                                           00F05                                                         OOF05
+                       CLEARSIGHT/                                                                                                   CADENCE
+                                             LDX, TYB                                                                    UYTYB
+                       COURIERSKILL
+                                                                                                      TBK
+                                                                                                                                                                                 PINWALE
+
+
+                                                                                    TOP SECRET//COMINT//NOFORN
+
+
+                                                                    TOP SECRET//COMINT//NOFORN
+
+                                                                    Transit DNI Metadata (IMDRs)
+
+                                                                                                            Other Cable Access        SIGAD: US-990
+                           Peering
+                           Partners                                                                                     Points
+Access-Partner
+
+
+                                                                                           OC-48                                      PDDG: UY
+                                                        Common             Routers
+                           Saguaro Access               Back Bone
+Processing
+
+
+                                                                           (Foreign IP
+                                                                           Filtering)                           MESA
+                                                                                                                                      CASE Root: SSO CASNs
+                                   Points               (CBB)
+                                                                                                                Cable
+                                                                                                                Access                Routing Designator: KLG
+                           Access
+                           Links                                                                                                      Data Classification: TS//SI//NF
+
+                                                                                                                                      Data Type: ASDF
+
+                       PINECONE SCIF                                                                                                  Authority: Transit
+                                                                                  IP Router                       IP Processors
+     Site Processing
+
+
+                                                                                  (IPRs)                          (IPPs)
+
+
+                                                 Site Sending
+                                                 MAILORDER                        DNI Information Media                                              Partner Controlled
+                                                                                  Manager Distribution
+                                                                                  Box                                                                NSA Controlled
+
+
+                                       FAIRVIEW LAN(Site C)                                                 Corporate NSAW
+Processing - NSAW
+
+
+                                                                                                                                  MAINWAY
+                                                                               CORPORATE
+                                            FAIRVIEW
+                                                                               MAILORDER
+                                            MAILORDER                                              UYKLG*
+Corporate
+
+
+                                                                                                                FALLOUT
+
+                                                                                                                                            MARINA
+
+
+                                                                    TOP SECRET//COMINT//NOFORN
+
+
+                                                                       TOP SECRET//COMINT//NOFORN
+
+                                                                       Transit DNR Metadata & SMS
+
+                                                                        Other Cable Access           TOPROCK                                  SIGAD: US-990
+                                                                                    Points          Foreign
+Access-Partner
+
+
+                                                                                                    Gateway                                   PDDG: UY
+                                                                            MESA                    Switches
+                                                                            Cable                                      RIMROCK
+Processing
+
+
+                                                                            Access
+                                                                                                                       Access                 CASE Root: SSO CASNs
+
+                                                                                                    ATPs                                      Routing Designator:
+                                                                                                                        CNI & Call            CERFC (CDRs)
+                                                                                                                        Processor             CERFG (GTRs & SMS)
+                                                                                                                                              CERUA (VoIP)
+
+                                                                                                                                              Data Classification: TS//SI//NF
+                                                                                                    PINECONE SCIF
+                                                                                                                                              Data Type: Call Metadata in
+                                                                                       CNI & Call
+                                                                                                                                              CERF format & targeted SMS
+     Site Processing
+
+
+                                                                                       Processor
+
+                                                                                                                                              Authority: Transit
+                                                  Site Sending                         NGTPD
+                                                  MAILORDER
+                                                                                                               DNR Information                             Partner Controlled
+                                                                                                               Media Manager                               NSA Controlled
+                                                                                                               Distribution Box
+
+
+                                         FAIRVIEW LAN(HIGHDECIBEL)                                                                   Corporate NSAW
+Processing - NSAW
+
+
+                       FAIRVIEW
+                       Store & Forward                     FAIRVIEW                                     UYCERFC
+                       Distribution                        MAILORDER                 CORPORATE
+                       (storage)                                                                        UYCERFG
+Corporate
+
+
+                                                                                     MAILORDER
+                                                                                                        UYCERUA            FASCIA       SMS
+
+                                                                                                                                                  DISHFIRE
+
+
+                                                                       TOP SECRET//COMINT//NOFORN
+
+
+                                                                   TOP SECRET//COMINT//NOFORN
+
+                                                            ICDR Metadata flow (aka HAVASU)
+
+                                                                                     PINECONE SCIF                                     SIGAD: US-990
+                    PSTN
+Access-Partner
+
+
+                                        Router           Router                                                                        PDDG: UY
+                                                                          SEAGULL                    HAVASU
+                                                                          Littledipper               Server
+Processing
+
+
+                                                                          Server                                                       CASE Root: XGH2*
+
+                       Various                                                                                                         Routing Designator: CERVA
+                       corporate
+                       servers                                                                                                         Data Classification: TS//SI//NF
+                                                                                                               UYCERVA*
+                                                                                                                                       Data Type: Filtered and
+                                                     

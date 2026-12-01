@@ -1,0 +1,317 @@
+N 1 - (U) PURPOSE
+
+
+ (U) Forms   H1.1. (U) The forms set forth in this Annex have been approved by the National
+             Security Agency ' s Office ofGeneral Counsel (NSA OGC) to obtain and record
+             the express consent of a U.S. person for elements ofthe United States SIGINT
+             System (USSS) to collect and disseminate communications of or concerning that
+             person for foreign intelligence purposes, to include but not limited to force
+             protection, hostage recovety, and other like purposes.
+
+             Hl.2. (U/fFOUO) Forms 1 and 2 can be used to obtain and record consent to
+             collect and disseminate aU. S. person's communications as well as references to
+             the U.S. person in communications. Forms 3 and 4 only provide consent to collect
+             and disseminate references to the U.S. person but neither Form 3 nor Form 4
+             provides consent to co llect communications to or fi·om the U.S. person who has
+             executed the form. Each form contained in this Annex may be reproduced ,
+             provided the security classifications (top and bottom) are removed. It is the
+             responsibility of the user to properly reclassify the consent form that is suitable to
+             the user's purposes in accordance with requisite security guidelines and
+             operational considerations ofthe customer whom the USSS is supporting.
+
+             Hl. 3. (U) Section 4.l.c. of United States Signals Intelligence Directive SP0018
+             states that the Director ofNSA {DIRNSA) has authority to approve the consensual
+             coll ection of communications to, from, or about U.S. perso ns. Elements of the
+             USSS proposing to conduct consensual collection should forward a copy of the
+             executed consent form and any petiinent information to the DIRNSA (or to the
+             Senior Operations Officer of the National Security Operations Center) for
+             approval of the proposed consensua I collection activity. NSA OGC mu st also be
+             notified promptl y of the proposed collection activity.
+
+             H1.4. (U) If operational circumstances dictate, consent may be obtained orally or
+             may be recorded on a form other than one of the forms contained in tllis Annex.
+             However, any other form or method that is used to obtain and record a U.S.
+             perso n' s consent for elements ofthe USSS to coll ect and disseminate
+             communications of or concerning that person must be reviewed and approved by
+             NSA OGC.
+
+
+ CONSENT FORM 1
+
+
+                                 SEC1tE'f//Sf/7'REL 'fO USA, 'P rnY
+
+
+DOCID:       4086222
+                            SECR:E'f//Slh':REL 'fO USA FVT:Y
+ NSA SIGNALS INTELLIGENCE CONSENT AGREEMENT
+
+ I,                                                hereby consent to the National Security Agency or other
+ elements ofthe United States Signals Intelligence System undetiaking to seek and disseminate communications
+ to , fi·om, or referencing me for the purpose of:
+
+
+ I understand that, unless specified otherwise in the purpose above, communications to, from, or referencing me
+ may be sought and disseminated while I am in the U.S. during the effective peri od of my consent. This consent
+ applies to administrative messages alerting elements ofthe United States Signals Intelligence System to tllis
+ consent, as well as to any signals intelligence reports that may relate to the purpose stated above.
+
+ Except as otherwise provided by law, to include procedures under Executive Order 12333, tllis consent covers
+ onl y information that relates to the purpose stated above and is effective for the period:
+
+                                          to _____________________________
+
+ Signals intelligence reports containing information derived from communications to, fi·om, or referencing me
+ may only be disseminated to me and to                                                              , and to
+ others as specified by the U.S. Government as otherwise permitted by law, to include procedures under
+ Executive Order 12333.
+
+
+ Signature                                                         Date
+
+
+ Title
+
+
+ PRIVACY ACT STATEMENT: Authority for collecting information is contained in Section 6 of the National
+ Security Agency Act of 1959, Public Law 86-36, codified at 50 U.S. C. 402 note; Executive Order (E.O.) 12333,
+ as amended; and E.O. 13526. NSA's Blanket Routine Uses found at 58 Fed. Reg. 10,53 1 (1993) and the specific
+ uses found in GNSA 18 apply to this information. Discl osure of requested information is volunta1y but refusal
+ to provide requested information may prevent NSA from effecting this consent form.
+
+
+                                      SECRET//81//REL TO US,\:, 'f \'E'l
+
+
+DOCID:       4086222
+                                        SECRET//81//REL TO USA FVEY
+
+ CONSENT FORM 2
+
+ CONSENT AGREEMENT
+
+ I,                                            , hereby consent to the U.S. Government undertaking to seek and
+ disseminate communications to, from, or referencing me for the purpose of
+
+
+ I understand that, unless specified otherwise in the purpose above, communications to, from, or referencing me
+ may be sought and disseminated while I am in the U.S. during the effective peri od of my consent. This consent
+ applies to administrative messages alerting elements of the U.S. Govenunent to tllis consent, as well as to any
+ reports that may relate to the purpose stated above.
+
+ Except as otherwise provided by law, to include applicable U.S. Government procedures, tllis consent covers
+ onl y information that relates to the purpose stated above and is effective for the period :
+
+                                            to _____________________________
+
+ Reports containing information derived from communications to, from, or referencing me may only be
+ disseminated to me and to                                                            , and to others as
+ specified by the U.S. government as otherwise permitted by law, to include applicable U.S. Govenunent
+ procedures.
+
+
+ Signature                                                           Date
+
+
+ Title
+
+
+ PRIVACY ACT STATEMENT: Authority for collecting information is contained in Executive Order 12333 , as
+ amended ; and procedures issued thereto. The Department ofDefense Blanket Routine Uses found at:
+
+ http ://privacy.defense.gov/blank et uses.shtml
+
+ apply to this information. Disclosure of requested information is voluntaty but refusal to provide requested
+ information may prevent comp letion of actions to effect this consent form.
+
+
+                                        SECRET//Sf//REL TO USA, FVEY
+
+
+DOCID:       4086222
+                                       8:ECRE1'//8INREL 1'0 USA FV-EY
+
+
+ CONSENT FORM 3
+
+ NSA SIGNALS INTELLIGENCE CONSENT AGREEMENT
+
+ I,                                             , hereby consent to the National Security Agency or other
+ elements ofthe United States Signals Intelligence System undertaking to seek and disseminate communications
+ referencing me for the purpose of:
+
+
+ I understand that, unless specified otherwise in the purpose above, communications referencing me may be
+ sought and disseminated while I am in the U.S. during the effective period of my consent. This consent applies
+ to administrative messages alet1ing elements ofthe United States Signals Intelligence System to tllis consent, as
+ well as to any signals intelligence reports that may relate to the purpose stated above.
+
+ Except as otherwise provided by law, to include procedures under Executive Order 12333, this consent covers
+ onl y references to me in foreign communications and information therefrom that relates to the purpose stated
+ above and is effective for the period:
+
+                                           to _____________________________
+
+
+ Signals intelligence reports containing information derived from foreign communications referencing me may
+ onl y be disseminated to me and to                                                            and to others as
+ specified by the U.S. Government as otherwise permitted by law, to include procedures under Executive Order
+ 12333.
+
+
+ Signature                                                           Date
+
+
+ Title
+
+
+ PRIVACY ACT STATEMENT: Authority for collecting information is contained in Section 6 ofthe National
+
+                                       SECRET//81//REL TO US,\:, 'f \'E'l
+
+
+DOCID:       4086222
+                                      SECRET//81//REL TO USA FVEY
+ Security Agency Act of 1959, Public Law 86-36, codified at 50 U.S. C. 402 note; Executive Order (E.O.) 12333,
+ as amended; and E.O. 13526. NSA's Blanket Routine Uses found at 58 Fed. Reg. 10,531 (1993) and the specific
+ uses found in GNSA 18 apply to this information. Disclosure of requested information is voluntary but refusal
+ to provide requested information may prevent NSA from effecting this consent form.
+
+
+ CONSENT FORM 4
+
+ CONSENT AGREEMENT
+
+ I,                                            hereby consent to the U.S. Government undertaking to seek and
+ disseminate communications referencing me for the purpose of
+
+
+ I understand that, unless specified otherwise in the purpose above, communications referencing me may be
+ sought and disseminated whi le I am in the U.S. during the effective period of my consent. This consent applies
+ to administrative messages ale1iing elements ofthe U.S. Government to this consent, as well as to any repo1is
+ that may relate to the purpose stated above.
+
+ Except as otherwise provided by law, to include applicable U.S. Government procedures, tllis consent covers
+ only references to me in foreign communications and information therefrom that relates to the purpose stated
+ above and is effective for the period:
+
+                                          to _ _ _ _ _ _ _ _ _ _ _ _ _ _ __
+
+ Reports containing information derived from foreign communications referencing me may only be disseminated
+ to me and to                                                          , and to others as specified by the U.S.
+ government as otherwise permitted by law, to include applicable U.S. Government procedures.
+
+
+ Signature                                                          Date
+
+
+ Title
+
+ PRIVACY ACT STATEMENT: Authority for collecting information is contained in Executive Order 12333, as
+
+
+                                       SECRET//81//REL TO USA, 'P rnY
+
+
+DOCID: 4086222
+                                      SECRE'f//SII/REL 'fO USA FVfi:Y
+ amend ed; and procedures issued thereto. The Department ofDefense Blanket Routine Uses found at:
+
+ http://privacv.defense.2ov/blank et uses.sbtml
+
+ apply to this info rmat ion. Di sclosure of requested informatio n is voluntaty but refusal to provide requ ested
+ information may prevent completion of actions to effect this consent fo rm.
+
+
+                                                        USSID SP0018
+       ANNEX I- (U) FORM FOR CERTIFICATION OF OPENLY
+                   ACKNOWLEDGED ENTITIES
+
+
+                                         SECTION 1 -CERTIFICATION FORM
+
+
+ (U) Certification     I 1.1. (U) The fo rm below should be used fo r Director approvals for the
+ Form                  coll ection of communi cations of entities that are openly acknowledged to be
+                       directed and controlled by a foreign power as specified in Section 4 of this
+                       US SID.
+
+                       DIRECTOR, NSA/CHIEF, CSS
+
+                       Certifi catio n fo r Openly Acknowledged Entities Und er
+                       Section 4. A. l. (b) ofthe Classified Annex
+                       to DOD 5240.IR                            ........ ···{b)(1)
+                                                                       ........   (b)"(-3)-P.L. 86-36
+                       Certification to the Attorney ~.: 9eraf:                   (b)(3)".~.o usc 3024(i)
+
+                        SHSIHR:EL The Dire9to(··N"sA, hereby certifies th~f"-L..I-----~-....JI
+                                              Tocated in the United States and openly acknowledged to
+                      .................____,"""'T'"-~__.,..
+                         e trecte an controll ed by (Government                   ID-
+                                                                            is a new target of collection.
+                       The purpose of the sutveillance is (to collecL                        l) ntelligenc e
+                       regarding Govenunent X) in accordance with valid intelligence requirements.
+                       The surveillance will entail intentional interception or deliberate seH~9tio n of
+                       the target's international communi cations. Stand ard minimization proce~ures
+                       will be appli ed to an y info rmation coll ected that relates to U.S. persons. ······...
+                                                                                                            (b)(1)
+                                                                                                            (b)(3)-P.L. 86-36
+                                                                                                            (b)(3)-50 usc 3024(i)
+                                                                                                            (b)(3)-18 usc 798
+                       Director, NSA/Chief, CSS
+
+                       Copy to: Depu ty Secretary of Defense
+
+
+                                                    3EC1tE'f//3f/7'REL 'fO USA, 'P rnY
+
+
+DOCID:                 4086222
+                                                              SECRET//SI//REL TO USA FVEY
+
+                                                               USSID SPOOlS
+
+    AN~XK-~~E~~r~=========~~~~~-----.-.-._
+                                         -_-_-__-.. -~----~-~--· · 1                               (b)(1)
+   -------------------------~}(3)...F.2.J••••c86~6-
+                                                                                                   (b)(3)-50 usc 3024(i)
+                                                                                                   (b)(3)-18 usc 798
+~~~~~)::: ?~:3~                 SEGCJ'ION 1- (H~L-------------__j
+           ····.••.              .
+
+ \ (till              · · · ·· ·. . ~~~ii:MI
+
+
+                                                                                            (1;>)(1)
+                                                                                            (b)(3)-P.L. 86-36
+                                                                                            (b)(3)-50 usc 3024(i)
+                                                                                                    18 usc 798
+                                                                                            (b)(3)-._
+
+
+                                     /0 . r m~~T _\ ~r----------------~~
+                                     ur   uL/ r .L'-L.Li' J
+
+
+                               \\1
+
+
+                                                              SECRET//Sf//REL TO USA FVEY
+                                                                                   '
+
+
+DOCID: 4086222
+
+
+ Proceed To:
+ NSA I Director I SIGINT I SIGINT Staff I SIGINT Policy Staff I USSID Index
+
+
+                                                                   Derived From: NSA/CSSM 1-52
+                                                                                  Dated : 8 January 2007
+                                                                   Declassify On: 20360 125
+
+
+                                   SECRET//81//REL TO USA, FVEY
+
+

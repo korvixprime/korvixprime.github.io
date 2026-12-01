@@ -1,0 +1,140 @@
+                     Expert User:
+
+                         customer needs.
+
+                                                                                                                                                                                                               [Tech Lead:
+JILES                    is a J T R I G b e s p o k e w e b b r o w s e r .
+                                                                                                                                                                                                               ^ ^ H E x p e r t         User:]
+
+                         is a d i s t r i b u t e d r e a l - t i m e event a g g r e g a t i o n , t i p - o f f a n d t a s k i n g p l a t f o r m u t i l i s e d b y J T R I G as a m i d d l e w a r e   JTRIG Software
+MIDDLEMAN
+                         layer.                                                                                                                                                                                Developers E3
+
+                                                                                                                                                                                                               JTRIG Software
+OUTWARD                  is a c o l l e c t i o n of D N S l o o k u p , W H O I S L o o k u p a n d o t h e r n e t w o r k t o o l s .
+                                                                                                                                                                                                               D e v e l o p e r s H3
+
+                         is a b u l k s e a r c h t o o l w h i c h q u e r i e s a s e t of o n l i n e r e s o u r c e s . T h i s a l l o w s a n a l y s t s t o q u i c k l y c h e c k t h e             JTRIG Software
+TANGLEFOOT
+                         online p r e s e n c e of a t a r g e t .                                                                                                                                             Developers I O
+
+
+                             a t o o l t h a t p r o c e s s e s k i s m e t d a t a into g e o l o c a t i o n i n f o r m a t i o n
+
+
+                                                                                                                                                                                                               JTRIG Software
+                         is a d a t a i n d e x a n d r e p o s i t o r y t h a t provides a n a l y s t s w i t h t h e a b i l i t y t o q u e r y d a t a c o l l e c t e d f r o m t h e
+                                                                                                                                                                                                               D e v e l o p e r s H3
+SLAMMER                  Internet from various JTRIG s o u r c e s , s u c h a s E A R T H L I N G , H A C I E N D A , w e b pages saved by a n a l y s t s
+                         etc.
+
+
+  [edit]        Databases
+Tool                   Description                                                                                                                              Contacts
+
+B Y S T A N D E R is a c a t e g o r i s a t i o n d a t a b a s e a c c e s s e d v i a w e b s e n / i c e .                                                  JTRIG Software Developers
+
+                      is a d a t a b a s e of C 2 C identifiers for I n t e l l i g e n c e C o m m u n i t y a s s e t s a c t i n g o n l i n e ,
+CONDUIT                                                                                                                                                         JTRIG Software Developers                        S
+                      e i t h e r u n d e r alias or in real n a m e .
+
+                      is a d a t a b a s e of C 2 C identifiers o b t a i n e d f r o m a v a r i e t y of u n i q u e s o u r c e s , a n d a
+NEWPIN                                                                                                                                                          J T R I G S o f t w a r e D e v e l o p e r s 113
+                      s u i t e of t o o l s for e x p l o r i n g t h i s d a t a .
+
+                                                                                                                                                                [Tech L e a d E x p e r t                              Users:
+
+QUINCY                is an e n t e r p r i s e level s u i t e of t o o l s for t h e e x p l o i t a t i o n of s e i z e d m e d i a .
+
+
+  [edit]       Forensic Exploitation
+Tool                     Description                                                                                                                                                   Contacts
+
+                         c a n e x t r a c t W i F i c o n n e c t i o n h i s t o r y ( M A C a n d t i m i n g ) w h e n s u p p l i e d w i t h a c o p y of t h e                 [Tech Lead
+BEARSCRAPE
+                         r e g i s t r y s t r u c t u r e or run on t h e b o x .                                                                                                     User:]
+
+                                                                                                                                                                                       [Tech Lead
+SFL                      T h e S i g i n t F o r e n s i c s L a b o r a t o r y w a s d e v e l o p e d w i t h i n N S A . It h a s b e e n a d a p t e d b y J T R I G
+                         as its e m a i l e x t r a c t i o n a n d f i r s t - p a s s a n a l y s i s of s e i z e d m e d i a s o l u t i o n .
+
+                         is a t o o l t o e x t r a c t m o b i l e p h o n e d a t a f r o m a c o p y of t h e p h o n e ' s m e m o r y ( u s u a l l y s u p p l i e d
+Snoopy
+                         as an i m a g e file e x t r a c t e d t h r o u g h F T K .
+
+                         is a t o o l t o e x t r a c t d a t a f r o m field f o r e n s i c s ' r e p o r t s c r e a t e d b y C e l l d e k , C e l l e b r i t e , X R Y ,
+
+M o b i l e H o o v e r S n o o p y a n d U S I M d e t e c t i v e . T h e s e r e p o r t s a r e t r a n s p o s e d into a N e w p i n X M L f o r m a t t o
+
+                         upload to Newpin.
+
+                         is a t o o l d e v e l o p e d b y N T A C t o s e a r c h d i s k i m a g e s for s i g n s of p o s s i b l e E n c r y p t i o n
+Nevis
+                         p r o d u c t s . C M A have f u r t h e r d e v e l o p e d t h i s t o o l t o l o o k for s i g n s of S t e g a n o g r a p h y .
+
+
+                                                                  [edit]           Techniques
+                                                              Tool                           Description                                                                                                                                                                       Contacts
+
+                                                              C H A N G E L I N G Ability to spoof a n y email address and send email under that identity                                                                                                                      JTRIG    OSOH3
+
+                                                              HAVOK                         Real-time w e b s i t e cloning t e c h n i q u e allowing on-the-fly alterations                                                                                                  JTRIG    OSOH3
+
+                                                              MIRAGE                                                                                                                                                                                                           JTRIG    OSOH3
+
+                                                              S H A D O W C A T E n d - t o E n d e n c r y p t e d a c c e s s t o a V P S ever S S H u s i n g t h e T O R                                network                                                            JTRIG    OSOH3
+
+                                                                                                                                                                                                                                                                               Tech    L e a d : | ^ ^ |
+                                                              SPACE                         is a p r o g r a m m e c o v e r i n g i n s e r t i o n of m e d i a i n t o t a r g e t n e t w o r k s . C R I N K L E C U T is a t o o l d e v e l o p e d b y I C T R -
+                                                                                                                                                                                                                                                                                        BExpert
+                                                              ROCKET                        C I S A t o e n a b l e J T R I G t r a c k i m a g e s a s part of S P A C E                         ROCKET.
+                                                                                                                                                                                                                                                                               User:
+
+                                                                                            is a s y s t e m d e v e l o p e d b y I C T R - C I S A p r o v i d i n g C A P T C H A - s o l v i n g v i a a w e b s e r v i c e o n C E R B E R U S . T h i s i s             Tech Lead:
+                                                              RANA
+                                                                                            i n t e n d e d for u s e b y B U M P E R C A R + a n d p o s s i b l y in f u t u r e b y S H O R T F A L L b u t a n y o n e is w e l c o m e t o u s e i t .                                x p e r t Us*
+
+                                                                                                                                                                                                                                                                               JTRIG Software
+                                                              LUMP                          A s y s t e m t h a t finds the avatar n a m e from a S e c o n d L i f e A g e n t I D
+                                                                                                                                                                                                                                                                               Developers I O
+
+                                                                                                                                                                                                                                                                               JTRIG Software
+                                                              GURKHAS                                                                                                                                                                                                          Developers I O
+                                                                                            B e a c o n e d M i c r o s o f t O f f i c e D o c u m e n t s to e l i c i t e a t a r g e t s IP a d d r e s s .
+                                                              SWORD
+
+
+                                                                  [edit]          Shaping and Honeypots
+                                                              Tool                                      Description                                                                                                                                    Contacts
+
+                                                              DEADPOOL                                  URL shortening service                                                                                                                         JTRIG       O S O a
+
+                                                              HUSK                                      Secure one-to-one w e b based dead-drop m e s s a g i n g platform                                                                             JTRIG O S O I O
+
+                                                              LONGSHOT                                  File-upload and sharing website                                                                                                                JTRIG       O S O O
+
+                                                              MOLTEN-MAGMA                              C G I H T T P P r o x y w i t h a b i l i t y t o l o g all t r a f f i c a n d p e r f o r m H T T P S M a n i n t h e M i d d l e .          JTRIG Software Developers                     O
+
+                                                              NIGHTCRAWLER                              Public online group against d o d g y w e b s i t e s                                                                                          JTRIG       O S O O
+
+                                                              PISTRIX                                   Image hosting and sharing website                                                                                                              JTRIG       O S O O
+
+
+                                                              WURLITZER                                 D i s t r i b u t e a file t o m u l t i p l e file h o s t i n g w e b s i t e s .
+
+
+                                                                                                                                                                                    JTRIG Logo.png
+
+
+                                                           Category: JTRIG
+
+
+                                                                                                                        J C r o w n Copyright] © 2008 or is held under licence from third parties. This information is exempt under the Freedom of Information Act
+                                                                 and may be exempt under other UK information legislation. Refer any FOIA queries to GCHQ o n W                                                                                                            |
+                                                                                                                                                Privacy policy                     About GCWiki       Disclaimers
+
+
+TOP SECRET S T R A P 1 COMIIIT
+T h e m a x i m u m c l a s s i f i c a t i o n a l l o w e d o n G C W i k i is T O P S E C R E T S T R A P 1 C O M I N T . C l i c k t o r e p o r t i n a p p r o p r i a t e   content.
+
+

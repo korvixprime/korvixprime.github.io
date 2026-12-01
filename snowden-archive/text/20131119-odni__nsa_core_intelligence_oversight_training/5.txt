@@ -1,0 +1,348 @@
+rsight of such activities.
+     CI. 1.2. The functions of DoD intelligence components not specifically addressed
+herein shall be carried out in accordance with applicable policy and procedure.
+     CI. 1.3. These procedures do not apply to law enforcement activities, including
+civil disturbance activities, that may be undertaken by DoD intelligence components.
+When an investigation or inquiry undertaken pursuant to these procedures establishes
+reasonable belief that a crime has been committed, the DoD intelligence component
+concerned shall refer the matter to the appropriate law enforcement agency in
+accordance with procedures 12 and 15 or, if the DoD intelligence component is
+otherwise authorized to conduct law enforcement activities, shall continue such
+investigation under appropriate law enforcement procedures.
+    CI. 1.4. DoD intelligence components shall not request any person or entity to
+undertake any activity forbidden by Executive Order 12333 (reference (a)).
+
+CI.2. PURPOSE
+The purpose of these procedures is to enable DoD intelligence components to carry out
+effectively their authorized functions while ensuring their activities that affect U.S.
+persons are carried out in a manner that protects the constitutional rights and privacy of
+such persons.
+
+
+                                               13                                       CHAPTER 1
+
+
+                                                                        DoD 5240.1-R, December 1982
+
+CI.3. INTERPRETATION
+    CI.3.1. These procedures shall be interpreted in accordance with their stated
+purpose.
+    CI .3.2. All defined terms appear in the Definitions Section. Additional terms, not
+otherwise defined, are explained in the text of each procedure, as appropriate.
+     CI.3.3. All questions of interpretation shall be referred to the legal office
+responsible for advising the DoD intelligence component concerned. Questions that
+cannot be resolved in this manner shall be referred to the General Counsel of the
+Military Department concerned, or, as appropriate, the General Counsel of the
+Department of Defense for resolution.
+
+CI.4. EXCEPTIONS TO POLICY
+Requests for exception to the policies and procedures established herein shall be made
+in writing to the Deputy Under Secretary of Defense (Policy), who shall obtain the
+written approval of the Secretary of Defense and, if required, the Attorney General for
+any such exception.
+
+CI.5. AMENDMENT
+Requests for amendment of these procedures shall be made to the Deputy Under
+Secretary of Defense (Policy), who shall obtain the written approval of the Secretary of
+Defense, and, if required, the Attorney General, for any such amendment.
+
+
+                                              14                                       CHAPTER 1
+
+
+                                                                          DoD 5240.1-R, December 1982
+
+
+                               C2. CHAPTER 2
+                        PROCEDURE 2. COLLECTION OF
+                  INFORMATION ABOUT UNITED STATES PERSONS
+
+C2.1. APPLICABILITY AND SCOPE
+This procedure specifies the kinds of information about United States persons that may
+be collected by DoD intelligence components and sets forth general criteria governing
+the means used to collect such information. Additional limitations are imposed in
+Procedures 5 through 10 on the use of specific collection techniques.
+
+C2.2. EXPLANATION OF UNDEFINED TERMS
+     C2.2.1. Collection. Information shall be considered as "collected" only when it has
+been received for use by an employee of a DoD intelligence component in the course of
+his official duties. Thus, information volunteered to a DoD intelligence component by a
+cooperating source would be "collected" under this procedure when an employee of such
+component officially accepts, in some manner, such information for use within that
+component. Data acquired by electronic means is "collected" only when it has been
+processed into intelligible form.
+     C2.2.2. Cooperating sources means persons or organizations that knowingly and
+voluntarily provide information to DoD intelligence components, or access to
+information, at the request of such components or on their own initiative. These
+include Government Agencies, law enforcement authorities, credit agencies, academic
+institutions, employers, and foreign governments.
+     C2.2.3. Domestic activities refers to activities that take place within the United
+States that do not involve a significant connection with a foreign power, organization, or
+person.
+     C2.2.4. Overt means refers to methods of collection whereby the source of the
+information being collected is advised, or is otherwise aware, that he is providing such
+information to the Department of Defense or a component thereof.
+
+
+                                               15                                         CHAPTER 1
+
+
+                                                                            DoD 5240.1-R, December 1982
+
+C2.3. TYPES OF INFORMATION THAT MAY BE COLLECTED ABOUT UNITED
+STATES PERSONS
+Information that identifies a United States person may be collected by a DoD
+intelligence component only if it is necessary to the conduct of a function assigned the
+collecting component, and only if it falls within one of the following categories:
+    C2.3.1. Information Obtained With Consent. Information may be collected about a
+United States person who consents to such collection.
+    C2.3.2. Publicly Available Information. Information may be collected about a
+United States person if it is publicly available.
+     C2.3.3. Foreign Intelligence. Subject to the special limitation contained in section
+C2.5., below, information maybe collected about a United States person if the
+information constitutes foreign intelligence, provided the intentional collection of
+foreign intelligence about United States persons shall be limited to persons who are:
+          C2.3.3.1. Individuals reasonably believed to be officers or employees, or
+otherwise acting for or on behalf, of a foreign power;
+          C2.3.3.2. An organization reasonably believed to be owned or controlled,
+directly or indirectly, by a foreign power;
+         C2.3.3.3. Persons or organizations reasonably believed to be engaged or about
+to engage, in international terrorist or international narcotics activities;
+          C2.3.3.4. Persons who are reasonably believed to be prisoners of war; missing
+in action; or are the targets, the hostages, or victims of international terrorist
+organizations; or
+         C2.3.3.5. Corporations or other commercial organizations believed to have
+some relationship with foreign powers, organizations, or persons.
+     C2.3.4. Counterintelligence. Information may be collected about a United States
+person if the information constitutes counterintelligence, provided the intentional
+collection of counterintelligence about United States persons must be limited to:
+           C2.3.4.1. Persons who are reasonably believed to be engaged in, or about to
+engage in, intelligence activities on behalf of a foreign power, or international terrorist
+activities.
+
+
+                                                16                                         CHAPTER 1
+
+
+                                                                           DoD 5240.1-R, December 1982
+
+
+         C2.3.4.2. Persons in contact with persons described in subparagraph C2.3.4.1.,
+above, for the purpose of identifying such person and assessing their relationship with
+persons described in subparagraph C2.3.4.1., above.
+     C2.3.5. Potential Sources of Assistance to Intelligence Activities. Information
+may be collected about United States persons reasonably believed to be potential
+sources of intelligence, or potential sources of assistance to intelligence activities, for
+the purpose of assessing their suitability or credibility. This category does not include
+investigations undertaken for personnel security purposes.
+     C2.3.6. Protection of Intelligence Sources and Methods. Information may be
+collected about a United States person who has access to, had access to, or is otherwise
+in possession of, information that reveals foreign intelligence and counterintelligence
+sources or methods, when collection is reasonably believed necessary to protect against
+the unauthorized disclosure of such information; provided that within the United States,
+intentional collection of such information shall be limited to persons who are:
+         C2.3.6.1. Present and former DoD employees;
+         C2.3.6.2. Present or former employees of a present or former DoD
+contractor; and
+         C2.3.6.3. Applicants for employment at the Department of Defense or at a
+contractor of the Department of Defense.
+     C2.3.7. Physical Security. Information may be collected about a United States
+person who is reasonably believed to threaten the physical security of DoD employees,
+installations, operations, or official visitors. Information may also be collected in the
+course of a lawful physical security investigation.
+     C2.3.8. Personnel Security. Information may be collected about a United States
+person that arises out of a lawful personnel security investigation.
+     C2.3.9. Communications Security. Information may be collected about a United
+States person that arises out of a lawful communications security investigation.
+    C2.3.10. Narcotics. Information maybe collected about aUnited States person
+who is reasonably believed to be engaged in international narcotics activities.
+     C2.3.11. Threats to Safety. Information may be collected about a United States
+person when the information is needed to protect the safety of any person or
+
+                                                17                                        CHAPTER 1
+
+
+                                                                           DoD 5240.1-R, December 1982
+
+organization, including those who are targets, victims, or hostages of international
+terrorist organizations.
+     C2.3.12. Overhead Reconnaissance. Information may be collected from overhead
+reconnaissance not directed at specific United States persons.
+     C2.3.13. Administrative Purposes. Information may be collected about a United
+States person that is necessary for administrative purposes.
+
+C2.4. GENERAL CRITERIA GOVERNING THE MEANS USED TO COLLECT
+INFORMATION ABOUT UNITED STATES PERSONS
+      C2.4.1. Means of Collection. DoD intelligence components are authorized to
+collect information about United States persons by any lawful means, provided that all
+such collection activities shall be carried out in accordance withE.O. 12333 (reference
+(a)), and this Regulation, as appropriate.
+     C2.4.2. Least Intrusive Means. The collection of information about United States
+persons shall be accomplished by the least intrusive means. In general, this means the
+following:
+          C2.4.2.1. To the extent feasible, such information shall be collected from
+publicly available information or with the consent of the person concerned;
+          C2.4.2.2. If collection from these sources is not feasible or sufficient, such
+information maybe collected from cooperating sources;
+         C2.4.2.3. If collection from cooperating sources is not feasible or sufficient,
+such information may be collected, as appropriate, using other lawful investigative
+techniques that do not require a judicial warrant or the approval of the Attorney
+General; then
+          C2,4.2.4. If collection through use of these techniques is not feasible or
+sufficient, approval for use of investigative techniques that do require a judicial warrant
+or the approval of the Attorney General may be sought.
+
+C2.5. SPECIAL LIMITATION ON THE COLLECTION OF FOREIGN INTELLIGENCE
+WITHIN THE UNITED STATES
+Within the United States, foreign intelligence concerning United States persons may be
+collected only by overt means unless all the following conditions are met:
+                                                18                                         CHAPTER 1
+
+
+                                                                       DoD 5240.1-R, December 1982
+
+
+     C2.5.1. The foreign intelligence sought is significant and collection is not
+undertaken for the purpose of acquiring information concerning the domestic activities
+of any United States person;
+    C2.5.2. Such foreign intelligence cannot be reasonably obtained by overt means;
+     C2.5.3. The collection of such foreign intelligence has been coordinated with the
+Federal Bureau of Investigation (FBI); and
+     C2.5.4. The use of other than overt means has been approved in writing by the head
+of the DoD intelligence component concerned, or his single designee, as being
+consistent with these procedures. A copy of any approval made pursuant to this section
+shall be provided the Deputy Under Secretary of Defense (Policy).
+
+
+                                              19                                      CHAPTER 10
+
+
+                                                                            DoD 5240.1-R, December 1982
+
+
+                                C3. CHAPTER 3
+                    PROCEDURE 3. RETENTION OF INFORMATION
+                         ABOUT UNITED STATES PERSONS
+
+C3.1. APPLICABILITY
+This procedure governs the kinds of information about United States persons that may
+knowingly be retained by a DoD intelligence component without the consent of the
+person whom the information concerns. It does not apply when the information in
+question is retained solely for administrative purposes or is required by lawto be
+maintained.
+
+C3.2. EXPLANATION OF UNDEFINED TERMS
+The term "retention," as used in this procedure, refers only to the maintenance of
+information about United States persons that can be retrieved by reference to the
+person's name or other identifying data.
+
+C3.3. CRITERIA FOR RETENTION
+    C3.3.1. Retention of Information Collected Under Procedure 2. Information about
+United States persons maybe retained if it was collected pursuant to Procedure 2.
+     C3.3.2. Retention of Information Acquired Incidentally. Information about United
+States persons collected incidentally to authorized collection may be retained if:
+        C3.3.2.1. Such information could have been collected intentionally under
+Procedure 2;
+          C3.3.2.2. Such information is necessary to understand or assess foreign
+intelligence or counterintelligence;
+         C3.3.2.3. The information is foreign intelligence or counterintelligence
+collected from electronic surveillance conducted in compliance with this Regulation; or
+          C3.3.2.4. Such information is incidental to authorized collection and may
+indicate involvement in activities that may violate Federal, State, local, or foreign law.
+
+
+                                                20                                         CHAPTER 1
+
+
+                                                                        DoD 5240.1-R, December 1982
+
+
+     C3.3.3. Retention of Information Relating to Functions of Other DoD Components
+or non-DoD Agencies. Information about United States persons that pertains solely to
+the functions of other DoD Components or Agencies outside the Department of
+Defense shall be retained only as necessary to transmit or deliver such information to
+the appropriate recipients.
+     C3.3.4. Temporary Retention. Information about United States persons may be
+retained temporarily, for a period not to exceed 90 days, solely for the purpose of
+determining whether that information may be permanently retained under these
+procedures.
+     C3.3.5. Retention of Other Information. Information about United States persons
+other than that covered by paragraphs C3.3.1. through C3.3.4., above, shall be retained
+only for purposes of reporting such collection for oversight purposes and for any
+subsequent proceedings that may be necessary.
+
+C3.4. ACCESS AND RETENTION
+     C3.4.1. Controls On Access to Retained Information. Access within a DoD
+intelligence component to information about United States persons retained pursuant to
+this procedure shall be limited to those with a need to know.
+    C3.4.2. Duration of Retention. Disposition of information about United States
+Persons retained in the files of DoD intelligence components will comply with the
+disposition schedules approved by the Archivist of the United States for the files or
+records in which the information is retained.
+     C3.4.3. Information Acquired Prior to Effective Date. Information acquired prior
+to the effective date of this procedure may be retained by DoD intelligence components
+without being screened for compliance with this procedure or Executive Order 12333
+(reference (a)), so long as retention was in compliance with applicable law and previous
+Executive orders.
+
+
+                                              21                                        CHAPTER 10
+
+
+                                                                        DoD 5240.1-R, December 1982
+
+
+                              C4. CHAPTER 4
+                PROCEDURE 4. DISSEMINATION OF INFORMATION
+                      ABOUT UNITED STATES PERSONS
+
+C4.1. APPLICABILITY AND SCOPE
+This procedure governs the kinds of information about United States persons that may
+be disseminated, without their consent, outside the DoD intelligence component that
+collected and retained the information. It does not apply to information collected
+solely for administrative purposes; or disseminated pursuant to law; or pursuant to a
+court order that otherwise imposes controls upon such dissemination.
+
+C4.2. CRITERIA FOR DISSEMINATION
+Except as provided in section C4.3., below, information about United States persons that
+identifies those persons may be disseminated without the consent of those persons only
+under the following conditions:
+     C4.2.1. The information was collected or retained or both under Procedures 2 and
+3;
+     C4.2.2. The recipient is reasonably believed to have a need to receive such
+information for the performance of a lawful governmental function, and is one of the
+following:
+         C4.2.2.1. An employee of the Department of Defense, or an employee of a
+contractor of the Department of Defense, and has a need for such information in the
+course of his or her official duties;
+          C4.2.2.2. A law enforcement entity of Federal, State, or local government, and
+the information may indicate involvement in activities that may violate laws that the
+recipient is responsible to enforce;
+          C4.2.2.3. An Agency within the intelligence community; provided that within
+the intelligence community, information other than information derived from signals
+intelligence, may be disseminated to each appropriate Agency for the purpose of
+allowing the recipient Agency to determine whether the information is relevant to its
+responsibilities without such a determination being required of the disseminating DoD
+intelligence component;
+
+                                              22                                        CHAPTER 4
+
+
+                                                                      DoD 5240.1-R, December 1982
+
+
+         C4.2.2.4. An Agency of the Federal Government authorized to receive such
+information in the performance of a lawful governmental function; or
+        C4.2.2.5. Aforeign government, and dissemination is undertaken pursuant to an
+agreement or other understanding with such government.
+
+C4.3. OTHER DISSEMINATION
+Any dissemination that does not conform to the conditions set forth in section C4.2.,
+above, must be approved by the legal office responsible for advising the DoD
+Component concerned after consultation with the Department of Justice and General
+Counsel of the Department of Defense. Such approval shall be based on determination
+that the proposed dissemination complies with applicable laws, Executive orders, and
+regulations.
+
+
+                                             23                

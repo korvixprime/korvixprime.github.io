@@ -1,0 +1,355 @@
+   Auxiliaries, numbering system, prefixes
+                                 -   VHF communications procedures
+                                 -   Tactical Maneuvering Communications
+                                     Procedures
+                                 -   Tactical Activities (submarine, anti-
+                                     surface/anti-air,
+                                 -   HF communications (HF voice/manual
+                                     Morse, RIBBED (COZY III), National/fleet
+                                     support broadcast
+                                 -   Geography
+                                 -   Missile systems
+L     Airborne Fleet             -   Signature list of training topics
+      Operations Chinese         -   Contains references to classified online
+      Intermediate JQR               working aids at NSA
+
+L.1   Target Training Package: -     Organization, launch platforms, missile
+      Submarine Launched             system, Areas of Operation, past SLBM
+      Ballistic Missile Activity     launches
+                                 -   Missile testing operations
+                                 -   Communications
+                                 -   Vocabulary
+
+              TOP SECRET//COMINT//NOFORN//X1
+                            78
+
+
+              TOP SECRET//COMINT//NOFORN//X1
+
+
+L.2   Target Training Package: -   PRC Aircraft (fighters and helicopters)
+      Air-to-Surface Attack        description and armament
+                               -   Range communications
+                               -   Attack Phase
+                               -   Vocabulary
+L.3   Map of PRC airfields
+M     Airborne Direct          -   USN-846 overview (including supported
+      Support Operations           Aircraft, SRO missions, Track numbers,
+      CHILING TAC AIR              fleet support missions)
+      Operator – JQR           -   EP-3E organization (positions, relationships)
+      Signature Sheet &        -   Tasking and associated activities
+      Study Guide (15 Sept     -   Reporting (internal, external, CRITIC)
+      97)                      -   COMINT Advisory Support and conditions
+                               -   USSID descriptions (3, 18, 101, 150, 313,
+                                   320)
+                               -   PRC Air Defense (Mission, Air surveillance)
+                               -   PRC Air Order of Battle (TEXTA Manual,
+                                   Units & locations, Geography)
+                               -   PRC Aircraft including indicators
+                               -   Activity (local airfield, basic flight, combat
+                                   training, reactions, live intercept, defensive
+                                   patrols, navigation training and inter-airfield
+                                   flights, bomber activity)
+                               -   Transcription requirements
+N     Manual Morse             -   JQR Signature sheet
+      Refresher (POS 19)
+N.1   Advisory Support       -     Includes ground sites who can issue external
+      Operations Information       conditions
+      (NICKELBACK)
+N.2   Mission Covernames and -     BEGGAR HAWK
+      descriptions           -     BEGGAR SHADOW
+                             -     CAPSULE JACK
+                             -     DISTANT WIND
+                             -     DISTANT SENT
+O     COMEVAL JQR            -     Signature list of training topics with detailed
+      SIGNATURE SHEET              notes on items (listed below)
+O.1   Airborne Reconnaissance -    USCINCPAC Manual 5157 notes
+      Fundamentals            -    Advisory Support (NICKELBACK)
+                                   terminology
+                               -   Ground Unit ADSO support
+                               -   SRO platforms and mission descriptions
+                               -   Mission numbers and operating areas
+                               -   Squadron locations and collection
+                                   capabilities
+
+
+              TOP SECRET//COMINT//NOFORN//X1
+                            79
+
+
+              TOP SECRET//COMINT//NOFORN//X1
+
+
+O.2   North Korea Tech        -   NKAF Air Order of Battle
+      Material                -   NKAF Fighter/Bomber characteristics
+                              -   SAM indications and sites
+                              -   Map of NKAF significant placenames
+O.3   Hand-written notes in   -   USSID identification
+      JQR                     -   Radio/telephone procedures
+                              -   U.S. Fleet organization
+                              -   Command/MCOC organization
+                              -   Warfighter Communications paths (TRE,
+                                  TRAP, TDDS, TOPS, TIBS)
+                              -   COMINT releasability caveats (SEABOOT,
+                                  SETTEE, KAMPUS, DRUID, RORIPA,
+                                  NOFORN, ORCON)
+                              -   Callsign definitions
+                              -   NK Air Defense System
+                              -   NK SAM force
+                              -   UNACCENTED description (not in detail)
+                              -   NK MRBM Launch indicators
+                              -   NK Reacting Airfields
+                              -   NK Infiltration Operations
+                              -   PRC Airfields and aircraft locations
+                              -   PRC Reacting Airfields
+                              -   PRC Naval Auxiliary vessel classes
+                              -   PRC ASV Tracking Stations
+                              -   Russian PACOFAF, PVO/TAF, and SAF
+                                  Airfields
+                              -   Russian Naval Base missions and orders of
+                                  battle
+                              -   Russian weapons range activities
+                              -   Russian aircraft, weapons and associated
+                                  ELINT /PROFORMA
+                              -   Russian Surface Order of Battle
+                              -   Russian missiles, platforms, ELINT, ranges
+                              -   Russian SA-10B Group of Battalions
+                                  reactions and associated ELINT
+                              -   Russian Case notation break-out
+                              -   ONAZN-004 System, CER break-out
+                              -   Russian reaction/exercise scenarios
+                              -   Taiwan aircraft/combatants including
+                                  mission, weapons, associated ELINT
+                              -   Vietnam airfields/naval bases including
+                                  mission and order of battle
+                              -   Vietnam aircraft including mission,
+                                  weapons, and associated ELINT
+                              -   Vietnam threat airfields
+                              -   Spratley Islands re-supply operations
+
+              TOP SECRET//COMINT//NOFORN//X1
+                            80
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+      O.4    Special Signals Guide      -   Signals terminology
+                                        -   POS 20 equipment descriptions
+                                        -   Publications descriptions (RASIN manual,
+                                            COTS manual, COMINT Parameters List,
+                                            Search Environment List, PROFORMA
+                                            Signals index)
+                                        -   References to enciphered and scrambled
+                                            speech, cellular, short duration signal, ALE,
+                                            low probability of intercept
+                                        -   PROFORMA signal descriptions,
+                                            coverterms and associated target countries.
+
+1.2.2 (U) Softcopy COMINT Material
+
+        (S//SI) The COMINT Supervisor’s laptop contained softcopy COMINT material
+(as well as USSID material detailed previously). The material listed below is considered
+as a possible compromise, given our assessment that there is a very low likelihood of
+recovering data from the laptop.
+
+      A   COMINT Supervisor’s Laptop                  Description
+      A.1 Various Classified Webpages  Classified Webpages from internal NSA
+                                       web
+                                      - Includes numerous names of
+                                          individuals
+                                      - Internal web address information
+                                      - Extensive information about KRSOC
+      A.2 North Korean Tech Material  - N. Korean grid key/SPC page
+                                          recoveries (Apr 99)
+                                      - DSA Technical Information Report
+                                          (32-1-99)
+                                      - N. Korean East and West Coast Voice
+                                          (Case, Callsign, Class, AUD)
+                                      - N. Korean East and West Coast Morse
+                                          (Case, Callsign, ID, AUD)
+                                      - N. Korean ELINT notations
+      A.3 Floppy Disk                         -   STRUMS (previous 24 months)
+                                              -   Partial PREMS (previous 6 months)
+
+
+1.3    (U) COMINT Systems
+
+             (S) The COMINT equipment onboard the aircraft was generally unclassified
+       with the exception of two carry-on computers, a SCARAB computer containing
+       the LUNCHBOX PROFORMA processor and a laptop containing MARTES
+       analysis tools. All data resident on these two systems is considered compromised.
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    81
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+                         Item                                      Description
+      A       SCARAB Computer                -       LUNCHBOX PROFORMA Processor
+                                             -       XBIT Signals Analysis software (bit
+                                                     manipulation)
+                                             -       BLACKMAGIC Demodulation software
+      B       MARTES Laptop                  -       MARTES (COMINT version 1999.0.2)
+                                             -       RASIN Manual
+                                             -       RASIN Manual Working Aid
+                                             -       Telegraphic Codes Manual
+
+1.4       (U) ELINT Material
+
+       (S) Hardcopy and softcopy ELINT material was carried onboard the aircraft. The
+list of materials below was left onboard the EP-3E, either intact or hand-shredded, and is
+considered compromised.
+
+1.4.1 (S) Hardcopy ELINT Material
+
+                           Item                                   Description
+      A       NRO Radar Fingerprinting           -    Australian MoD draft report on
+              document                                AN/ULQ-16 employment
+                                                 -    AN/ULQ-16 wiring diagrams
+                                                 -    Radar fingerprinting techniques and
+                                                      procedures
+                                                 -    Precise radar parametric data for
+                                                      USCGC Jarvis
+      B       Lab Operator Standard
+              Notebook
+      B.1     Standard ELINT operating           -    Signal logging and reporting procedures
+              procedures                         -    TACELINT message format
+                                                 -    Standard location and signal annotation
+                                                      abbreviations
+      B.2     ELINT recording procedures         -    Procedures for recording, annotating,
+                                                      and forwarding recorded wideband
+                                                      signals
+      B.3     EOB downloading procedures         -    Downloading and formatting
+                                                      procedures for MIDB EOB data at
+                                                      http://luna.diac.dia.ic.gov/DBAinfonet/
+                                                      DOWNLOAD/Files/help.html
+      B.4     Sonobuoy exploitation notes        -    Russian sonobuoy interrogation data
+                                                      formats and audio frequencies
+      B.5     Surface-to-Air Missile (SAM) -          Association of ELNOTs with missile
+              and Surface-to-Surface Missile          fire control radars, beacons, seekers,
+              (SSM) notes                             and illuminators
+                                             -        Missile guidance signal format notes
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     82
+
+
+               TOP SECRET//COMINT//NOFORN//X1
+
+
+                                     -   Association of PROFORMA signals
+                                         with missile systems
+C     Lab Operator Trainee Study
+      Notes (POS 10)
+C.1   Russian Far East Military      -   Association of fighter and bomber
+      District (FEMD) Air Order of       aircraft with airfields
+      Battle                         -   Standard aircraft weapon and radar fits
+                                     -   Association of ELNOTs with NATO
+                                         names and standard parametric bands of
+                                         radars
+C.2   Russian FEMD Naval Order of -      Standard combatant surface vessel
+      Battle                             weapon fits
+                                  -      Standard submarine ballistic and cruise
+                                         missile fits
+                                     -   Association of ELNOTs with NATO
+                                         names and standard parametric bands of
+                                         radars
+C.3   Russian SAM notes              -   U.S. doctrinal ranges of Russian SAM
+                                         systems
+                                     -   Association of ELNOTs with NATO
+                                         names and standard parametric bands of
+                                         SAM associated radars.
+C.4   PRC Air Order of Battle        -   Association of fighter and bomber
+                                         aircraft with major airfields in the
+                                         Shenyang, Beijing, Jinan, Nanjing, and
+                                         Guangzhou Military Regions
+                                     -   Standard aircraft weapon and radar fits
+                                     -   Association of ELNOTs with NATO
+                                         and commercial names and standard
+                                         parametric bands of radars
+C.5   PRC Naval Order of Battle      -   Surface vessel weapon fits for
+                                         combatant vessels of frigate size and
+                                         larger, by hull
+                                     -   Association of submarines, by hull, to
+                                         operational bases
+                                     -   Association of ELNOTs with NATO
+                                         and commercial names and PRC
+                                         military designations of maritime radars
+                                     -   Standard parametric bands of PRC
+                                         maritime radars
+D     SEVAL and Mission              -   Identical to COMEVAL Brief Binder
+      Commander Brief Binders
+D.1   Mission Brief                  -   Intel Brief
+                                     -   VQ-1 Misawa daily flight schedule
+D.2   Airframes/Ships Weapons Fits   -   PRC
+                                     -   Taiwan
+
+               TOP SECRET//COMINT//NOFORN//X1
+                             83
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+     D.3    PRC Maps                        -    Air bases
+                                            -    SAM Locations
+                                            -    Submarine/Naval combatants
+     D.4    Taiwan Maps                     -    Fighter disposition
+                                            -    Ground attack fighters
+     D.5    Japanese P-3 Operations Area    -    Maps
+     E      Mission Chart                   -    SRO Track 5Q2002 coordinates
+     F      ELINT Parameter Limits          -    September 2000 Yellow EPL
+            (EPL)                           -    March 1999 Blue EPL
+                                            -    Both manually updated through Feb
+                                                 2001
+
+1.4.2 (U) Softcopy ELINT Material
+
+        (S) The ELINT Evaluator's laptop computer was destroyed by the crew and left
+onboard the aircraft. The laptop hard drive was recovered, though not found with the
+laptop. Both were analyzed by NSA experts and it was determined that the hard drive
+probably survived crew destruction attempts only to be copied and then destroyed by the
+PRC. All data resident on this system is considered compromised. A zip disk and floppy
+disk from the Lab Operator's position were also compromised.
+
+                         Item                               Description
+     A      ELINT Evaluator's Laptop
+            Computer
+     A.1    Electronic Order of Battle       -    Derived from EOB-LITE in late 2000.
+            (EOB)                                 Contained worldwide radar location
+                                                  data.
+     A.2    VQ-1 Mission Commander          -    Squadron specific guidance for
+            Notebook                             implementation of USSID 5511 and
+                                                 CINCPACINST 5157 SRO
+                                                 requirements
+                                            -    SRO Track coordinates for all VQ-1
+                                                 tracks
+                                            -    Misc. message templates
+                                            -    COMINT Sanitization Primer
+                                            -    AN/ALQ-108 OPSEC and employment
+                                                 guidance
+                                            -    PREMS (previous 6 months)
+     B      Lab Operator Zip Disk
+     B.1    Collector Technical ELINT       -    Version dated 28 February 2000
+            Guidance Manual (CTEGM)
+     B.2    HULTEC Database                 -  Pacific HULTEC database derived from
+                                               JICPAC database
+     B.3    Electronic Order of Battle       - Derived from DIA EOB-LITE in
+            (EOB)                               February 2001. Contained worldwide
+                                                radar location data.
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    84
+
+
+                          TOP SECRET//COMINT//NOFORN//X1
+
+
+          C      Lab Operator Floppy Disk
+          C.1    TACELINT Reports            -    Misc. VQ-1 TACELINT reports for
+                                                  February - March 2001 from PACOM
+                                                  AOR
+                                             -    Mis

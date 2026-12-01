@@ -1,0 +1,293 @@
+                customers in any form to include oral or written form
+NEXT FRAME ID: 4150
+
+                                          (TS//SI//NF) Topics covered:
+                                             • Information of foreign intelligence value which contains only foreign person information
+BACK FRAME ID: 4135                              that IS NOT unique to BR or PR/TT
+                                             • Information on U.S. persons (minimized) or foreign target activity unique to BR or PR/TT
+ALT TAG:
+                                                 metadata
+GRAPHIC/AV:                                  • Information on U.S. persons (unminimized) unique to BR or PR/TT
+(U) Image of OGC Attorney, HMC
+Character, and SV Character sitting at
+a table
+(U) Possible cutaway images may
+include:
+     •   Sharing of information outside
+         of NSA (perhaps with FBI or
+         other customer)
+(TS//SI//NF) (OGC Attorney): Now let's focus our attention on the dissemination of BR and PR/TT results. We define dissemination of BR and PR/TT
+results as distributing information to external customers in any form to include oral or written form. Let's say you perform a BR or PR/TT query using a
+RAS-approved identifier, and the query returns good foreign intelligence information based on unique BR or PR/TT metadata that you would like to report
+to Intelligence Community customers. What should you do? In this topic we will discuss to what extent we can use standard processes and procedures for
+the dissemination of this information and to what extent we must use special processes and procedures for the dissemination of this special foreign
+intelligence information. Given the sensitive nature of this Program, you will not be surprised to hear that there are special rules that apply to the
+dissemination of this information.
+
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 28 of 39
+
+
+                                                             TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                                Topic                               Page Classification                        Screen Number
+                                             (TS//SI//NF) Dissemination of BR- and                     TOP                                      20 of 27
+                                                   PR/TT-Derived Information                SECRET//CO MINT//NOFORN
+                                                             Home                           Exit        Glossary                     Back                     Next
+FRAME ID: 4150
+                                           (TS//S!//NF) Information Derived Exclusively from BR or PR/TT - Additional Requirements
+
+                                           (TS//SI//NF) Standard reporting practices and policies (including sourcing requirements and
+NEXT FRAME ID: 4160                        procedures and USSID SP0018 minimization) apply to BR and PR/TT query results
+
+                                           (TS//SI//NF) Two additional, BR- and PR/TT-specific requirements:
+
+BACK FRAME ID: 4140                                The Counterterrorism (CT) nexus requirement applies to BR- and PR/TT-derived
+ALT TAG:                                           unminimized U.S. person information, but does not apply to BR- or PR/TT-derived non-
+                                                   U.S. person information or BR- or PR/TT-derived minimized U.S. person information
+GRAPHIC/AV:
+(U) Image of OGC Attorney, HMC                     The dissemination tracking requirement applies to all BR- and PR/TT-derived
+Character, and SV Character sitting                information
+at a table
+
+
+(TS//SI//NF) (OGC Attorney): First of all, every disseminated report from NSA must include sourcing information so that we know where the information
+came from, as well as follow all USSID SP0018 minimization requirements and procedures. For BR- and PR/TT-derived information, the analyst or reporte C o m m e n t [ S L S 1 8 ] : U P D A T E 7/13/11 from the
+needs to make sure that the information included in that report is properly sourced to the appropriate BR or PR/TT authority.                         SMEs: Please record at USSID 18 (do not say SPEW
+                                                                                                                                                                      or SPOW, just "USSID 18"
+(TS//SI//NF) In addition, the Court Orders for both the BR and PR/TT authorities have imposed two unique, stringent requirements with respect to
+disseminating information from these authorities. The first is the Counterterrorism, or CT, nexus requirement, and the second is the dissemination tracking
+requirement.
+
+
+                                                             TOP SECRET//SI//NOFORN
+                                                                   Page 29 of 39
+
+
+TOP SECRET//SI//NOFORN
+
+
+TOP SECRET//SI//NOFORN
+      Page 30 of 39
+
+
+                                                           TOP SECRET//SI//NOFORN
+
+
+(TS//SI//NF) (HMC Character): Recall the RAS process and how you derived this information. The identifier you used to i lenerate this information was
+approved based upon the RAS standard. It was found to be an identifier reasonably believed to be used by someone I
+
+
+(TS//SI//NF) (HMC Character): It might seem as though the information would most certainly be counterterrorism-related since, due to the RAS approval
+process, you wouldn't have this U.S. person information from a query of BR or PR/TT if it weren't related to counterterrorism. In the majority of cases, it will
+be counterterrorism-related; however, the nature of the counterterrorism target is that it often overlaps with several other areas that include
+counternarcotics, counterintelligence, money laundering, document forging, people and weapons trafficking, and other topics that are not CT-centric. Thus,
+due to the fact that these authorities provide NSA access to a high volume of U.S. person information for counterterrorism purposes, the Court Order
+requires an explicit finding that the information is in fact related to counterterrorism prior to dissemination. Therefore, one of the approved decision makers
+must document the finding using the proper terminology. It must state that the information is related to counterterrorism and that it is necessary to
+understand the counterterrorism information.
+
+(TS//SI//NF) (OGC Attorney): While the USSID SP0018 process is the most familiar method of governing the dissemination of unminimized U.S. person
+information obtained from traditional SIGINT means, the CT nexus requirement is an additional protection for U.S. person information being disseminated
+when the BR or PR/TT authorities, and metadata obtained by virtue of those authorities, is the source of the information. The FISC wants to ensure that the
+authorities are being used for counterterrorism purposes as intended, so consider the CT nexus requirement a step above justifying a foreign intelligence
+requirement.
+
+
+                                                           TOP SECRET//SI//NOFORN
+                                                                 Page 31 of 39
+
+
+TOP SECRET//SI//NOFORN
+
+
+TOP SECRET//SI//NOFORN
+      Page 32 of 39
+
+
+                                                        TOP SECRET//SI//NOFORN
+
+
+(TS//SI//NF) (OGC Attorney): It is important to note that the authority to approve the dissemination of U.S. person information cannot be delegated. This
+responsibility is assigned only to the positions named in the BR and PR/TT Court Orders. Let's say, for example, that the Chief and Deputy Chief of
+Information Sharing Services Office, the two individuals who on a normal daily basis would be making the decision, are both on vacation on the same day.
+In this instance, someone else within their office may be the acting chief on that day; however, the acting chief cannot make the decision to disseminate
+U.S. person information.
+
+(TS//SI//NF) (HMC Character): Under these circumstances, if information about a U.S. person must be disseminated on that day, then you should send
+your dissemination request to one of the other positions named in the Orders. This would logically be the NSOC SOO.
+
+(TS//SI//NF) (OGC Attorney): With respect to non-U.S. person information, standard NSA practices and policies (such as proper sourcing information)
+a
+    pp l y.
+
+
+                                                        TOP SECRET//SI//NOFORN
+                                                              Page 33 of 39
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                           Topic                       Page Classification                          Screen Number
+                                                   (U) Dissemination          TOP SECRET//CO MI NT// NOF ORN                         23 of 27
+                                                     Requirements
+                                                        Home                 Exit         Glossary                    Back                     Next
+FRAME ID: 4180
+                                              (U) Dissemination Tracking
+
+NEXT FRAME ID: 4190
+                                              (TS//SI//NF) NSA must report to the FISC every 30 days the number of instances since the
+BACK FRAME ID: 4170
+                                              preceding report in which NSA disseminated BR- or PR/TT-derived information, in any
+                                              form (oral, written, formal, or informal), with anyone outside of NSA
+ALT TAG:
+GRAPHIC/AV:                                   (U) For more information, please contact
+(U) Image of OGC Attorney, HMC
+Character, and SV Character sitting at a
+table
+(U) Possible cutaway images may include:
+    •   Image demonstrating the preparing
+        and delivering of a report to the
+        FJSC
+(TS//SI//NF) (OGC Attorney): The other requirement, which applies to both U.S. person information as well as foreign person information, is the
+dissemination tracking requirement regarding the dissemination of BR- and PR/TT-derived information. The Orders require NSA to track and report to the
+FISC every instance in which NSA disseminates any information derived from either of these two authorities.
+
+(TS//SI//NF) (HMC Character): This refers to information disseminated in a formal report as well as information disseminated informally such as written or
+oral collaboration with the FBI. We need to count every instance in which we take a piece of information derived from either of these two authorities and
+disseminate it outside of NSA.
+
+(TS//SI//NF) (HMC Character): Normally an NSA product report is the record of a formal dissemination. In the context of the BR and PR/TT Programs, an
+official RFI response or Analyst Collaboration Record will also be viewed as dissemination. Because this FISC requirement goes beyond the more standard
+NSA procedures, additional diligence must be given to this requirement. NSA is required to report disseminations formal or informal to the FISC every 30
+days.
+
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 34 of 39
+
+
+                                                               TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                                 Topic                       Page Classification                                 Screen Number
+                                                        (U) Dissemination            TOP SECRET//COMINT//NOFORN                                  24 of 27
+                                                          Requirements
+                                                              Home                  Exit           Glossary                       Back                       Next
+FRAME ID: 4190
+                                                   (U) Post-Dissemination Restrictions? No, Restrictions lifted once Disseminated
+
+
+                                                   (TS/ZSIZ/NF) Once approved for dissemination, BR- or PR/TT-derived information can be
+NEXT FRAME ID: 4200
+                                                   used within NSA for any lawful purpose, and the sharing restrictions no longer apply
+
+
+BACK FRAME ID: 4180
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Image of OGC Attorney, HMC
+Character, and SV Character sitting at a
+table
+(U) Possible cutaway images may include:
+    •   Image that portrays the lifting of the
+        sharing restriction once information
+        is approved for dissemination
+(TS//SI//NF) (OGC Attorney): Once BR and PR/TT information has been disseminated (such as in a product report, RFI, or briefing), generally speaking,
+there are no follow-on restrictions that either NSA or our customers need to follow regarding the sharing or dissemination of that information contained in
+the report. The Orders do not impose any restrictions on the use of formally reported information from the BR or PR/TT authorities; therefore, this
+information can be used for any lawful purpose.
+
+(TS//SI//NF) If BR- or PR/TT-derived information is disseminated outside of NSA, then the restricionsoninternal sharing of that same information at NSA
+no longer apply. For e x ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ j s s e m i n a t e d can be shared outside of ^ ^ ^ ^ ^ ^ ^ H c h a n n e l s , and the identifiers can be used in
+other tools such as the
+
+
+                                                               TOP SECRET//SI//NOFORN
+                                                                     Page 35 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                       Topic                  Page Classification                                   Screen Number
+                                                (U) Knowledge        TOP SECRET//CO MINT//NOFORN                                    25 of 27
+                                                   Check 3
+                                                    Home            Exit    1      Glossary    |                      Back           |         Next
+FRAME ID: 4200                                 (U) Knowledge Check 3
+
+                                               8. (TS//SI//NF) Identify the additional requirements regarding the dissemination of unminimized U.S. person
+NEXT FRAME ID: 4210
+                                               information derived from BR or PR/TT information:
+                                                            a. The Counterterrorism nexus check
+                                                            b. The Counterintelligence nexus check
+BACK FRAME ID: 4190                                         c. The dissemination tracking requirement
+ALT TAG:                                                    d. The sourcing requirement
+                                                            e. Both a) and c)
+GRAPHIC/AV:
+                                               9. (TS//SI//NF) TRUE or FALSE: the dissemination tracking requirement applies to only U.S. person BR- or
+                                               PR/TT-derived information.
+                                                            a. TRUE
+                                                            b. FALSE
+
+
+(U) (OGC Attorney): Before we move on to the next part of our trip, let's make a few notes in our travel journal.
+
+ANSWERS:
+Question 8. (TS//SI//NF) Correct! The Court Orders for both the BR and PR/TT authorities have imposed two unique requirements with respect to
+disseminating information from these authorities. The first is the Counterterrorism, or CT, nexus check (which applies only to U.S. person information), and
+the second is the dissemination tracking requirement.
+(TS//SI//NF) Incorrect, the correct answer is e). The Court Orders for both the BR and PR/TT authorities have imposed two unique requirements with
+respect to disseminating information from these authorities. The first is the Counterterrorism, or CT, nexus check (which applies only to U.S. person
+information), and the second is the dissemination tracking requirement.
+
+Question 9. (TS//SI//NF) Correct! The dissemination tracking requirement applies to both U.S. person and non-U.S. person BR- and PR/TT-derived
+information.
+(TS//SI//NF) Incorrect. The dissemination tracking requirement applies to both U.S. person and non-U.S. person BR- and PR/TT-derived information.
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 36 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                       Topic                  Page Classification                                     Screen Number
+                                                  Knowledge          TOP SECRET//CO MINT//NOFORN                                      26 of 27
+                                                   Check 3
+                                                    Home            Exit           Glossary                             Back                     Next
+FRAME ID: 4210                                 (U) Knowledge Check 3
+
+                                               10. (TS//SI//NF) For the purpose of the BR and PR/TT Programs              refers to the distribution of
+                                               information to customers in any form.          is the provision of BR and PR/TT FISA query results with
+NEXT FRAME ID: 4220                            others inside of NSA authorized to receive BR and PR/TT query results.
+                                                        a) Dissemination, Distribution
+                                                        b) Sharing, Dissemination
+                                                        c) Dissemination, Sharing
+BACK FRAME ID: 4200                                     d) Sharing, Distributing
+
+ALT TAG:                                       11. (TS//SI//NF) Which one of the following NSA positions does not have the authority to approve the
+                                               dissemination of BR- or PR/TT-derived unminimized U.S. person information?
+GRAPHIC/AV:                                            a) The SOOs in the NSOC
+                                                       b) The Director and Deputy Director of the Signals Intelligence Directorate
+                                                       c) The Director and Deputy Director of NSA
+                                                       d) The Office of General Counsel (OGC)
+                                                       e) The Chief and Deputy Chief of Information Sharing Services
+
+(No audio or transcript on this page)
+
+ANSWERS:
+Question 10. (TS//SI//NF) Correct! Dissemination is the more formal distribution of information to customers in either oral or written form. Sharing is the
+provision of BR and PR/TT FISA query results with others inside of NSA authorized to receive BR and PR/TT query results.
+(TS//SI//NF) Incorrect. The correct answer is c) Dissemination is the more formal distribution of information to external customers in either oral or written
+form. Sharing is the provision of BR and PR/TT FISA query results with others inside of NSA authorized to receive BR and PR/TT query results.
+
+Question 11. (TS//SI//NF) Correct! The answer is d) The OGC does not have the authority to approve the dissemination of BR- or PR/TT-derived unminized
+U.S. person information.
+(TS//SI//NF) Incorrect. The answer is d) Th

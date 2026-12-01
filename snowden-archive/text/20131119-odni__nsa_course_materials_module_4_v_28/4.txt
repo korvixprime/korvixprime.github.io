@@ -1,0 +1,67 @@
+e OGC does not have the authority to approve the dissemination of BR- or PR/TT-derived unminized U.S.
+person information.
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 37 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                        Topic                    Page Classification                                   Screen Number
+                                                 (U) Summary             TOP SECRET//COMINT//NOFORN                                    27 of 27
+
+                                                       Home             Exit              Glossary                    Back                     Next
+FRAME ID: 4220
+                                              (U) Now that we have completed this part of your trip you should be able to:
+                                                 • (TS/ZSIZ/NF) Distinguish between the analysts authorized to query BR and PR/TT
+                                                    metadata and those authorized to view query results
+NEXT FRAME ID: N/A                                 •    (TS//SI//NF) Recognize the contact chaining restrictions for RAS-approved
+                                                        identifiers
+                                                   •    (TS//SI//NF) Recognize what constitutes unique BR and PR/TT query results
+BACK FRAME ID: 4210                                •    (TS//SI//NF) Identify limitations that impact access, sharing, dissemination and
+                                                        retention of BR and PR/TT query results
+ALT TAG:
+                                                   •    (TS//SI//NF) Recognize the BR and PR/TT dissemination tracking requirement and
+GRAPHIC/AV:                                             the additional CT nexus requirement for U.S. person identifiers
+(U) Image of OGC Attorney, HMC
+Character, and SV Character sitting at a
+table
+
+
+(TS//SI//NF) (OGC Attorney): Remember, you are responsible for ensuring that the recipient of query results is authorized to receive these results. Also,
+you must be mindful of the special restrictions for dissemination, either oral or written, of the BR- and PR/TT-derived information.
+
+(U) (OGC Attorney): Now that we have completed this part of the trip you should be able to:
+        (TS//SI//NF) Distinguish between the analysts authorized to query BR and PR/TT metadata and those authorized to view query results
+        (TS//SI//NF) Recognize the contact chaining restrictions for RAS-approved identifiers
+        (TS/,'SI,'/NF) Recognize what constitutes unique BR and PR/TT query results
+        (TS//SI//NF) Identify limitations that impact access, sharing, dissemination, and retention of BR and PR/TT query results
+        (TS//SI//NF) Recognize the BR and PR/TT dissemination tracking requirement and the additional CT nexus requirement for U.S. person identifiers
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 38 of 39
+
+
+                             TOP SECRET//SI//NOFORN
+
+
+                                   CT Nexus           Dissemination Tracking
+
+
+       U.S. person                     X                        X
+
+
+Minimized U.S. person Info                                      X
+     "U.S. Person #1"
+
+     Foreign Person                                             X
+       "John Doe"
+
+
+                             TOP SECRET//SI//NOFORN
+                                   Page 39 of 39
+
+

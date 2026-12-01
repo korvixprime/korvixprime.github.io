@@ -1,0 +1,357 @@
+                                  SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                              DEITYBOUNCE
+                                                                                         ANT Product Data
+
+(TS//SI//REL) DEITYBOUNCE provides software application persistence on Dell
+PowerEdge servers by exploiting the motherboard BIOS and utilizing System
+Management Mode (SMM) to gain periodic execution while the Operating System
+loads. _________________        _________________________________________
+
+
+                                                                                                TUMIKG FORK
+
+
+                                                                              Post Proc*t*ftg
+
+
+                                                                                                        Target
+                                                                                                       System s
+
+
+               (TS//SM/REL) D E ITY B O U N C E E x te n d e d C o n c e p t o t O p e ra tio n s
+
+
+(TS//SI//REL) This technique supports multi-processor systems with RAID hardware
+and Microsoft Windows 2000. 2003. and XP. It currently targets Dell PowerEdge                                           A A
+1850/2850/1950/2950 RAID servers, using BIOS versions A02. A05. A 0 6 .1.1.0.                                           " "
+1.2.0. or 1.3.7.
+(TS//SI//REL) Through remote access or interdiction. ARKSTREAM is used to re­
+flash the BIOS on a target machine to implant DEITYBOUNCE and its payload (the
+implant installer). Implantation via interdiction may be accomplished by non­
+technical operator though use of a USB thumb drive. Once implanted.
+DEITYBOUNCE's frequency of execution (dropping the payload) is configurable and
+will occur when the target machine powers on.
+
+Status: Released / Deployed. Ready for                               U nit C ost: $0
+Immediate Delivery
+
+POC:                       S32221.                      |                                              Oenverl From: NSAfCSSM1-52
+                                                                                                                          D ated: 20070108
+                                                                                                              O e c la is ify O n : 20320108
+
+
+                                  SECRET//COMINT//REL TO USA. FVEY
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                                IRONCHEF
+                                                                                             ANT Product Data
+
+(TS//SI//REL) IRONCHEF provides access persistence to target systems by
+exploiting the motherboard BIOS and utilizing System Management Mode (SMM) to                                                        07/14/08
+communicate with a hardware implant that provides two-way RF communication.
+
+                                                 C R U M PET COVERT                                      CLOSED
+                                                       NETWORK                                         NETW ORK
+                                                         (C C N )                                    (T e fg e f S o * c o l
+
+
+                                                 CCN                                                  STRAITBIZAKRE
+                                                   N ode                                              C o m p u te * N o d e
+                                                                         r -\—
+                                                                   - j
+                                                     0-
+                                                 CCN S e rv e r                                       STRAITBIZARRE
+                                                   Node
+
+
+                                                 C C N C o m p u te r                                 UNITCORAKt
+                                                                                                     C o m p u te r N o d e
+
+                                                                                                                                                      I
+                                                    Futoie
+                                                     Nodoe                                             UNITE O RA KE
+                                                                                                        S erv er N ode
+
+
+                 (TS //S I//R E L) IR O N C H EF E x te n d e d C o n c e p t o f O p e ra tio n s
+                                                                                                                                                      I
+
+(TS//SI/REL) This technique supports the HP Proliant 380DL G5 server, onto which
+a hardware implant has been installed that communicates over the l?C Interface
+(WAGONBED).
+(TS//SI//REL) Through interdiction. IRONCHEF. a software CNE implant and the
+hardware implant are installed onto the system. If the software CNE implant is
+removed from the target machine. IRONCHEF is used to access the machine,
+determine the reason for removal of the software, and then reinstall the software
+from a listening post to the target system.
+
+Status: Ready for Immediate Delivery                                         U nit C ost: SO
+
+POC:                       S32221.I
+
+                                                                                                               O t f iv t d F ro m : NSAJCSSM 1-S2
+                                                                                                                                       D ated: 20070108
+                                                                                                                          O e c la s s tfy O n : 20320108
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                        TOP SECRET//COMINT//REL USA. FVEY
+
+
+                                                                                      FEEDTROUGH
+                                                                                                      ANT Product Data
+
+(TS//SI//REL) FEEDTROUGH is a persistence technique lor two software implants. DNT's
+BANANAGLEE and CES's ZESTYLEAK used against Juniper Netscreen firewalls.
+                                                                                                                                            06/24/08
+
+
+  Command Control, and Data Exfttrafton using                                           NSA
+  OUT implant Communcacons Protocol (typical)                           R e m o te O p e ra tio n s C e n te r
+
+
+                      T y p ic a l T arg et
+
+
+                T a rg e t N e tw o rk
+                                                                                                                                                          I
+                               (S //S I//R E L) P e rs is te n c e O p e ra tio n a l S c e n a rio
+
+
+(TS//SI//REL) FEEDTROUGH can be used to persist two implants. ZESTYLEAK and/or
+BANANAGLEE across reboots and software upgrades on know n and covered O S’s for the                                                                       I
+following Netscreen firewalls. ns5xt, ns25, ns50. ns200. ns500 and ISG 1000. There is no
+direct communication to or from FEEDTROUGH. but if present, the BANANAGLEE implant
+can receive and transmit covert channel comms. and for certain platforms. BANANAGLEE
+can also update FEEDTROUGH. FEEDTROUGH however can only persist O S’s included
+in it's databases. Therefore this is best employed with known OS's and if a new OS comes
+out. then the customer would need to add this OS to the FEEDTROUGH database for that
+particular firewall.
+(TS//SI//REL) FEEDTROUGH operates every time the particular Juniper firewall boots. The
+first hook takes it to the code which checks to see if the OS is in the database, if it is. then a
+chain of events ensures the installation of either one or both implants. Otherwise the firewall
+boots normally. If the OS is one modified by DNT. it is not recognized, which gives the
+customer freedom to field new software.
+
+Status: (S//SI//REL) FEEDTROUGH has on the shelf solutions for all of the listed platforms.
+It has been deployed on many target platforms
+
+POC:                      S32222.                         ,                          ic qov
+                                                                                                                 D e rive d F ro m : NSA/CSSM 1-52
+                                                                                                                                      O afcd 20070108
+                                                                                                                         D e c la s s ify O n: 20320108
+
+
+                                        TOP SECRET//COMINT//REL USA. FVEY
+
+
+                                     TOP//SECRET//COMINT//REL TO USA, FVEY
+     stCU#/
+
+                                                         GOURMETTROUGH
+                                                                                                   ANT Product Data
+
+ (TS//SI//REL) GOURMETTROUGH is a user configurable persistence implant for
+ certain Juniper firewalls. It persists DNT's BANANAGLEE implant across reboots
+                                                                                                                                          06/24/08
+ and OS upgrades. For some platforms, it supports a minimal implant with
+ beaconing for OS's unsupported by BANANAGLEE.
+
+
+    Command. Control, and Data ExflKration uamg                                                  NSA
+    0NT Implant Communication* Protocol (typical}                                  R e m o te O p e ra tio n s C e n te r
+
+
+                            Typical T a rg e t
+                          F irew all o r R o u te r
+                            MPU
+
+
+                                                                                                                                                        I
+                    Target Network
+
+
+          (TS //S I//R E L) G O U R M ETTR O U G H P e rs is te n c e Im p la n t C o n c e p t o f O p e ra tio n s
+                                                                                                                                                        I
+(TS//SI//REL)For supported platforms. DNT may configure BANANAGLEE without
+ANT involvement. Except for limited platforms, they may also configure PBD for
+minimal implant in the case where an OS unsupported by BANANAGLEE is booted.
+Status: GOURMETTROUGH is on the shelf and has been deployed on many
+target platforms. It supports nsg5t. ns50. ns25. isglOOO(limited). Soon- ssgl40.
+ssg5.ssg20
+
+                                                                               U nit C ost: $0
+
+
+POC: I                   S32222,
+
+
+                                                                                                               D e rive d F ro m : NSA/CSSM 1 5 2
+                                                                                                                                    O ared 20070108
+                                                                                                                       D e c la s s ify O n: 20320108
+
+
+                                     TOP//SECRET//COMINT//REL TO USA. FVEY
+
+
+                                    TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                           HALLUXWATER
+                                                                                                   ANT Product Data
+(TS//SI//REL) The HALLUXWATER Persistence Back Door implant is installed on a
+target Huawei Eudemon firewall as a boot ROM upgrade. When the target reboots,
+the PBD installer software will find the needed patch points and install the back door                                                      06/24/08
+in the inbound packet processing routine.
+
+
+                                                                                                                                                          I
+          (TS //S I/fR E L) H A L LU X W A T E R P e rs is te n c e Im p la n t C o n c e p t o f O p e ra tio n s
+
+
+                                                                                                                                                          I
+(TS//SI//REL) Once installed. HALLUXWATER communicates with an NSA operator
+via the TURBOPANDA Insertion Tool (PIT), giving the operator covert access to
+read and write memory, execute an address, or execute a packet.
+
+(TS//SI//REL) HALLUXWATER provides a persistence capability on the Eudemon
+200, 500. and 1000 series firewalls. The HALLUXWATER back door survives OS
+upgrades and automatic bootROM upgrades.
+
+
+S tatus: (U//FOUO) On the shelf, and has been deployed.
+
+POC:                      S32222.                                       g)nsa.ic.qov
+
+
+                                                                                                                D e rive d P ro m : NSA/CSSM 1 5 2
+                                                                                                                                     O afcd 20070108
+                                                                                                                        D e c la s s ify O n : 20320108
+
+
+                                    TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                JETPLOW
+                                                                          ANT Product Data
+
+(TS//SI//REL) JETPLOW is a firmware persistence implant for Cisco PIX Series and
+ASA (Adaptive Security Appliance) firewalls. It persists DNT's BANANAGLEE                                       06/24/08
+software implant. JETPLOW also has a persistent back-door capability.
+
+
+  Command, Control, and Data Exfiltration using                         NSA
+  DNT Implant Communications Protocol (Typical)           R e m o te O p e ra tio n s C e n te r
+
+
+                       Typical T a rg e t
+                     F irew all o r R o u te r
+                       M P U /C P U
+                              Op«r»Uf«j SyvUai
+                                 Srxt«— bios
+                                     MRSlSriNCI
+
+                         (            IMPLANT
+                                     0NT »«>*•*«
+
+
+                Target Network
+                                                                                                                              I
+               (TS//SI//REL) JETPLOW Persistence implant Concept of Operations
+
+
+(TS//SI//REL) JETPLOW is a firmware persistence implant for Cisco PIX Series and
+ASA (Adaptive Security Appliance) firewalls. It persists DNT's BANANAGLEE                                                     I
+software implant and modifies the Cisco firewall’s operating system (OS) at boot
+time. If BANANAGLEE support is not available for the booting operating system, it
+can install a Persistent Backdoor (PBD) designed to work with BANANAGLEE's
+communications structure, so that full access can be reacquired at a later time.
+JETPLOW works on Cisco's 500-series PIX firewalls, as well as most ASA firewalls
+(5505, 5510, 5520. 5540. 5550).
+
+(TS//SI//REL) A typical JETPLOW deployment on a target firewall with an exfiltration
+path to the Remote Operations Center (ROC) is shown above. JETPLOW is
+remotely upgradeable and is also remotely installable provided BANANAGLEE is
+already on the firewall of interest.
+
+
+Status: (C//REL) Released. Has been widely deployed. Current                    U nit Cost: SO
+availability restncted based on OS version (inquire for details).
+POC: I                  S32222.1                   ltg n s a ic.gov                  D e rive d F ro m : NSA/CSSM 1-52
+                                                                                                          O ated: 20070108
+                                                                                             D e c la s s ify O n: 20320108
+
+
+                                TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                   TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                              SOUFFLETROUGH
+                                                                                              ANT Product Data
+
+(TS//SI//REL) SOUFFLETROUGH is a BIOS persistence implant for Juniper SSG
+500 and SSG 300 series firewalls. It persists DNT's BANANAGLEE software                                                             06/24/08
+implant. SOUFFLETROUGH also has an advanced persistent back-door capability.
+
+
+  Command, Control, and Data Exfiltration using                                            NSA
+  DNT Implant Communications Protocol (Typical)                              R e m o te O p e ra tio n s C e n te r
+
+
+                         Typical T a rg e t
+                       F irew all o r R o u te r
+                        M P U /C P U
+                                O p * r » lin g S y s U a i
+
+                                     5 rxt« — s i o s
+                                          M R S lS riN C I
+                                            IMPLANT
+                                          0N T »«>*•*«
+                           (
+
+
+                 Target Network
+                                                                                                                                                  I
+          (TS//SIMREL) S O U FFLE TR O U G H P e rs is te n c e Im p la n t C o n c e p t o f O p e ra tio n s
+
+
+(TS//SI//REL) SOUFFLETROUGH is a BIOS persistence implant for Juniper SSG
+500 and SSG 300 series firewalls {320M. 350M, 520. 550. 520M. 550M}. It persists                                                                  I
+DNT's BANANAGLEE software implant and modifies the Juniper firewall's operating
+system (ScreenOS) at boot time. If BANANAGLEE support is not available for the
+booting operating system, it can install a Persistent Backdoor (PBD) designed to
+work with BANANAGLEE's communications structure, so that full access can be
+reacquired at a later time. It takes advantage of Intel's System Management Mode
+for enhanced reliability and covertness. The PBD is also able to beacon home, and
+is fully configurable.
+
+(TS//SI//REL) A typical SOUFFLETROUGH deployment on a target firewall with an
+exfiltration path to the Remote Operations Center (ROC) is shown above.
+SOUFFLETROUGH is remotely upgradeable and is also remotely installable
+provided BANANAGLEE is already on the firewall of interest.
+
+Status: (C//REL) Released. Has been deployed. There are no                                          U nit C ost: SO
+availability restrictions preventing ongoing deployments.
+
+POC:                    , S32222.                                    cpnsa.ic                            D e rive d F ro m : NSA/CSSM 1-52
+                                                                                                                              O oied: 20070108
+                                                                                                                 D e c la s s ify O n: 20320108
+
+
+                                   TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                        TOP SECRET//COMINT//REL TO USA. FVEY
+      stCU#/

@@ -1,0 +1,340 @@
+ Description
+                Addendum B to the Memorandum of Understanding on the Integration
+                and Use of Screening Information to Protect Against Terrorism, Signed
+                by The Secretary of State, the Secretary of the Treasury, the Secretary
+ Addendum B     of Defense, the Attorney General, the Secretary of Homeland Security,
+                the Director of National Intelligence, the Director of the Central
+                Intelligence Agency, the Director of the National Counterterrorism
+                Center, the Director of the Terrorist Screening Center
+ A-File         Alien Registration File (DHS)
+ AIS            Automated Identification System
+ ALA            Airport Liaison Agents and Attaches (FBI)
+ API            Advanced Passenger Information
+ ATM            Automated Teller Machine
+ ATS            Automated Targeting System (DHS)
+ CBP            U.S. Customs and Border Protection (DHS)
+ CBRN           Chemical, Biological, Radiological, or Nuclear
+ CCD            Consular Consolidated Database (DOS)
+ CIA            Central Intelligence Agency
+ CJIS           Criminal Justice Information Services Division (FBI)
+ CLASS          Consular Lookout And Support System (DOS)
+ CTD            Counterterrorism Division (FBI)
+ DC             Deputies Committee
+ DC I           Director of Central Intelligence (now the DNI)
+ DHS            Department of Homeland Security
+ DIA            Defense Intelligence Agency (DoD)
+ DoD            Department of Defense
+ DOJ            Department of Justice
+ DOMEX          Document and Media Exploitation
+ DOS            Department of State
+ DSR            Daily Summary Reports (TSC)
+ DTO            Designated Terrorist Organization
+ EFPs           Explosively Formed Projectiles/Penetrators
+ EMA            Encounter Management Application (TSC)
+ ERO            Enforcement and Removal Operations (DHS/ICE)
+ ESEL           Expanded Selectee List
+ ESTA           Electronic System for Travel Authorization
+ FBI            Federal Bureau of Investigation
+ FIN            Fingerprint Identification Number (DHS)
+ FISA           Foreign Intelligence Surveillance Act
+ FGI            Foreign Government Information
+ FTO            Foreign Terrorist Organization
+ FTTTF          Foreign Terrorist Tracking Task Force (FBI)
+ HAZMAT         Hazardous Materials
+                Homeland Security Presidential Directive - 11, Comprehensive
+ HSPD-11
+                 Terrorist-Related Screening Procedures
+
+UNCLASS1FIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURI TY INFORMATION
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURI TY INFORMATION
+
+
+ Acronym        Description
+                Homeland Security Presidential Directive-24, Biometrics for
+ HSPD-24
+                Identification and Screening to Enhancc National Security
+                1 lomeland Security Presidential Directive-6, Integration and Use of
+ HSPD-6
+                Screening Information to Protect Against Terrorism
+ I&A            Office of Intelligence & Analysis (DHS)
+ IAFIS          Integrated Automatic Fingerprint Identification System (FBI/CJIS)
+ 1AP            Immigration Advisory Program
+ ICE            U.S. Immigration and Customs Enforcement (DHS)
+ IED            Improvised Explosive Device
+ HR             Intelligence Information Report
+ INA            Immigration and Nationality Act
+                Memorandum of Understanding between the Intelligence Community,
+ Information
+                Federal Law Enforcement Agencies, and the Department of Homeland
+ Sharing MOU
+                Security Concerning Information Sharing, dated March 4, 2003
+ IP             Internet Protocol
+                Interagency Policy Committee (IPC) is an interagency group led by the
+ IPC            White House National Security Staff to establish Administration
+                policies
+ IRTPA          Intelligence Reform and Prevention Act
+                The Information Sharing and Access Interagency Policy Committee
+ ISA            (ISA IPC) is the While House led group that specifically addresses
+                watchiisting policies for the U.S. Government
+ ISE            Information Sharing Environment
+ JTTF           Joint Terrorist Task Force
+ JWICS          Joint Worldwide Intelligence Communications System
+                Known or Suspected Terrorist File (Federal Bureau of Investigation,
+ KSTF           National Crime Information Center, formerly Violent Gang and
+                Terrorist Organization File (VGTOF))
+ LEGAT          Legal Attachés (FBI)
+ LEO            Law Enforcement Online
+ LPR            Lawful Permanent Resident
+ MOU            Memorandum of Understanding
+ NCIC           National Crime Information Center (FBI)
+ NCTC           National Counterterrorism Center
+ NDIU           Nominations and Data Integrity Unit ( TSC)
+ NICS           National Instant Criminal Background Check System
+ NIPF           National Intelligence Priorities Framework
+ NIPF-CT        National Intelligence Priorities Framework - Counterterrorism
+ NIV            Non-Immigrant Visa
+ NMEC           National Media Exploitation Center
+ NORTHCOM       Northern Command (DoD)
+ NTC-C          National Targeting Center-Cargo (DHS/CBP)
+ NTC-P          National Targeting Center - Passenger (DHS/CBP)
+ NVMC           National Vessel Movement Center (DHS)
+
+UNCLASS1FIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURI TY INFORMATION
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURI TY INFORMATION
+
+
+ Acronym        Description
+ OIA            Office of Intelligence and Analysis (DHS/TSA)
+ OTW            One Time Waiver
+ PIERS          Passport Information Electronic Records System
+ PNR            Passenger Name Records
+ POE            Port of Entry
+ RDD            Radioactive/Radiation Dispersal Device
+                Memorandum of Understanding on Terrorist Watchlist Redress
+ Redress MOU
+                Procedures
+ SDGT           Specially Designated Global Terrorist
+ SDT            Specially Designated Terrorist
+ SIPRNET        Secret Internet Protocol Router Network
+ SME            Subjcct Matter Expert
+ SDNL           Specially Designated Nationals List
+ SRQ            Single Review Queue (TSC)
+ TACTICS        TipofT Australia Counterterrorism information Control System
+ TBU            Threat-based expedited upgrade
+                No longer an acronym. Previously Treasury Enforcement
+ TECS
+                Communications System.
+ TIDE           Terrorist Identities Datamart Environment
+ TIPOFF         Not an acronym. Also seen as Tipoff
+ TREX           Terrorist Review and Examination Unit (TSC)
+ TRIP           'fraveler Redress Inquiry Program (DI IS)
+ TSA            Transportation Security Administration (DllS)
+ TSC            Terrorist Screening Center
+                Memorandum of Understanding on the Integration and Use of
+ TSCMOU
+                Screening Information to Protect Against Terrorism
+ TSDB           Terrorist Screening Database
+                'Terrorist Screening Operations Center (formerly Terrorist Screening
+ TSOC
+                Tactical Operations Center (TSTOC))(JSC)
+ TSOU           Terrorist Screening Operations Unit (TSC)
+ TTIC           Terrorist Threat Integration Center (now NCTC)
+ TUSCAN         Tipoff United States Canada
+ TWIC           Transportation Worker Identification Credential (DHS/TSA)
+ U.S.           United States
+ U//FOUO        Unclassified, for official use only
+ UN SCR         United Nations Security Council Resolution
+ URL            Uniform Resource Locator
+ USAID          United States Agency for International Development
+ USCG           United States Coast Guard (DHS)
+ USC1S          U.S. Citizenship and Immigration Services (DHS)
+ USSS           United States Secret Service (DHS)
+ VIN            Vchicic Identification Number
+ WLS            Watchlist Service (DHS)
+
+UNCLASS1FIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURI TY INFORMATION
+
+
+             UNCLASSIFIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURITY INFORMATION
+
+
+                           Summary of Changes and Updates from the
+  __                            2010 Watchlisting Guidance
+r - •%
+ :isc : •/•.'
+
+ *...W(tJ^FOLIO) The Watchlisting Guidance is a comprehensive document detailing the U.S.
+     Government's terrorist watchlisting policies and procedures. It was originally developed to help
+     standardize the watchlisting community's nomination and screening processes. Since approval of
+     the Watchlisting Guidance in July of 2010, the guidance and its related appendices have
+     undergone a thorough interagency review as a result of a May 2010 Deputy's Committee tasking
+     to the White House National Security Staff Information Sharing and Access Interagency Policy
+     Committee (IPC) that any significant issues or required changes be brought back to the Deputies
+     for discussion. The Information Sharing and Access IPC identified a number of changes in
+     Department and Agency watchlisting practices that had evolved since dissemination of the
+     guidance in 2010. In order to reflect these changes, the 2013 Watchlisting Guidance was
+     developed over a period of several months by an IPC under the auspices of the Presidential Policy
+     Directive -One (PPD 1) process with representatives from the Departments of State, Treasury,
+     Defense, Justice and Homeland Security, the Office of the Director of National Intelligence, the
+     Central Intelligence Agency, the National Security Agency, the Defense Intelligence Agency, the
+     National Counterterrorism Center, the Federal Bureau of Investigation, and the Terrorist
+     Screening Center. The Deputies Committee adopted the recommendation of the IPC to approve
+     the 2013 Watchlisting Guidance on March 12, 2013.
+
+    (U//FOUO) The 2013 Watchlisting Guidance has a new structure and is organized in a way that
+    mirrors the watchlisting cycle. It is now a single document divided as follows into fives chapters,
+    with significant watchlisting foundational documents for reference, and a list of definitions,
+    acronyms, and abbreviations:
+
+         •      Chapter 1: Watchlisting Process and Procedures;
+         •      Chapter 2: Minimum Identifying Criteria;
+         •      Chapter 3: Minimum Substantive Derogatory Criteria;
+         •      Chapter 4: No Fly, Selectee and Expanded Selectee Lists Implementation Guidance;
+         •      Chapter 5; Encounter Management and Analysis;
+         •      Appendix 1: Definitions;
+         •      Appendix 2: Homeland Security Presidential Directive 6;
+         •      Appendix 3; Memorandum of Understanding on the Integration and Use of Screening
+                Information to Protect Against Terrorism (TSC MOD);
+         •      Appendix 4; Addendum B to the TSC MOU;
+
+
+             UNCLASSIFIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURITY INFORMATION
+
+     WARNING: This record contains Sensitive Security Information that is controlled under 49 C F R parts 15 and 1520.
+    N o part of this record may be disclosed to persons without a "need to know", as defined in 4 9 CFR parts 15 and 1520,
+         except with the written permission of the Administrator of the Transportation Security Administration or the
+      Secretary of Transportation. Unauthorized release may result in civil penalty or other action. For U.S. Government
+                     Agencies, public disclosure is governed by 5 U.S.C. 552 and 49 CFR parts 15 and 1520.
+
+
+        UNCLASSIFIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURI TY INFORMATION
+
+
+    •    Appendix 5: Memorandum of Understanding between the Intelligence Community,
+         Federal Law Enforcement Agencies, and the Department of Homeland Security
+         Concerning Information Sharing (Information Sharing MOU);
+    •    Appendix 6: Executive Order 13388, Further Strengthening the Sharing of Terrorism
+         Information to Protect Americans;
+    •    Appendix 7: Department of Justice Protocol on Terrorist Nominations;
+    •    Appendix 8: Memorandum of Understanding on Terrorist Redress Procedures (TSC
+         Redress MOU);
+    •    Appendix 9: Presidential Memorandum Regarding 12/25/2009 Terrorist Attack;
+    •    Appendix 10: Acronyms and Abbreviations;
+    •    Appendix 11: Summary of Changes and Updates from the 2012 Watehlisting Guidance.
+
+(U//FOUO) The 2013 Watehlisting Guidance includes the following substantive policy changes
+and updates:
+
+   •    New, amended, or clarified definitions are included for the terms "aggregator,"
+        "derogatory information," "encounter," "enhancement," "foreign fighters," "fragmentary
+        information," "known terrorist," "lone wolf," "operationally capable," "particularized
+        derogatory information," "reasonable suspicion," "terrorism screening information,"
+        "terrorism and/or terrorist activities," and "U.S. Person" (Appendix 1);
+
+   •    Nominators are instructed to send available information to the National Counterterrorism
+        Center for consideration and additional review where reasonable minds could disagree on
+        a record (Chapter 1);
+
+   •    Nominating Departments and Agencies are instructed to prioritize the identification of
+        new Known or Suspected Terrorists who meet the reasonable suspicion standard, along
+        with the identifying and derogatory information most useful to the watehlisting and
+        screening effort (Chapter 1);
+
+   •    Nominating Agencies are to conduct periodic reviews of their nominations of U.S.
+        Persons, at minimum on an annual basis (Chapter I);
+
+   •    Detailed instructions are described for handling U.S. Person information and ensuring that
+        proper coordination processes are implemented (Chapters 1 and 3);
+
+   •    The guidance regarding minimum identifying criteria has been revamped and exceptions
+        clarified (Chapter 2);
+
+   •    The guidance has been revised to provide Nominators with more flexibility regarding
+        nominations of individuals based on fragmentary information (Chapter 2);
+
+   •    The minimum substantive derogatory criteria guidance has been restructured to elaborate
+        on instances of where particularized derogatory information is required to meet the
+        reasonable suspicion standard, and when reasonable suspicion is established by other
+        authority (Chapter 3);
+
+        UNCLASS1FIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURI TY INFORMATION
+
+
+       UNCLASSIFIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURI TY INFORMATION
+
+
+   •   The minimum substantive derogatory criteria has been restructured to enable the
+       watchlisting community to more clearly distinguish between watchlisting based on
+       substantive derogatory criteria that meets the reasonable suspicion standard from
+       watchlisting for purposes that support immigration and visa screening activities of the
+       Department of Homeland Security and the Department of State (Chapter 3);
+
+   •    Revised guidance is provided regarding the watchlisting of individuals based on
+        information provided by a foreign government (Chapter 3);
+
+   •    The guidance contains two additional categories of alien non-terrorists in the databases
+       maintained by the National Counterterrorism Center and the Terrorist Screening Center to
+       support immigration and visa screening activities of the Department of Homeland Security
+       and the Department of State (e.g., individuals who have a defined relationship with the
+       Known or Suspected Terrorist, but whose involvement with the Known or Suspected
+       Terrorist's activities is unknown (TIDE Category Code 50) and aliens for whom
+       additional intelligence is required (TIDE Category Code 99)) (Chapter 3);
+
+   •   The Implementing Guidelines regarding the No Fly and Selectee List criteria have been
+       updated and clarified (e.g., Guantanamo Bay detainees arc now included on the No Fly
+       List, as required by 49 U.S.C. Section 44903(j)(2)(C)(v)) (Chapter 4);
+
+   •   Use of the One Time Waiver Policy is addressed to facilitate travel under controlled
+       conditions of certain U.S. Citizen Known or Suspected Terrorists (Chapter 4);
+
+   •   The guidance reflects the creation of the Expanded Selectee List, an export to the
+        Transportation Security Administration of Known and Suspected Terrorist records within
+       the Terrorist Screening Database that contain a full name and complete date of birth to
+       support airline passenger screening (Chapter 4); and
+
+   •   The guidance reflects the authority of the Terrorist Screening Center Director to make
+       individual watchlist determinations (i.e., placement on the No Fly, Selectee and Expanded
+       Selectee Lists) during exigent circumstanccs (Chapter 4).
+
+(U//FOUO) These changes to the Watchlisting Guidance are intended to make the watchlisting
+process more flexible, agile, and inclusive in order to respond to additional terrorism threats while
+providing the watchlisting community detailed guidance concerning the watchlisting policy of the
+U.S. Government.
+
+(U//FOUO) The 2013 Watchlisting Guidance describes the U.S. Government's comprehensive
+watchlisting policies and process and includes Sensitive Security Information. Accordingly,
+Departments and Agencies who received copies of the 2013 Watchlisting Guidance arc instructed
+to carefully control and share the guidance with only those individuals who are directly involved
+in the terrorist watchlisting and screening process.
+
+
+       UNCLASS1FIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURI TY INFORMATION
+
+
+      UNCLASSIFIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURI TY INFORMATION
+
+
+(U) Nothing in the 2013 Watchiisting Guidance is intended to restrict the authority of any
+Department or Agency to act as provided by law, statute, or regulation, or to restrict any Agency
+from enforcing any laws within its authority or jurisdiction.
+
+
+      UNCLASS1FIED//FOR OFFICIAL USE ONLY/ SENSITIVE SECURI TY INFORMATION
+
+
+U N C L A S S I F I E D / / F O R OFFICIAL USE ONLY/ SENSITIVE SECURITY I N F O R M A T I O N
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMAITON
+   WARNING: This record contains Sensitive Security Information that is controlled under 49 CFR
+     parts 15 and 1520. No part of this record may be disclosed to persons without a "need to
+     know", as defined in 49 CFR parts 15 and 1520, except with the written permission of the
+   Administrator of the Transportation Security Administration or the Secretary of Transportation.
+   Unauthorized release may result in civil penalty or other action. For U.S. government agencies,
+           public disclosure is governed by 5 U.S.C. 552 and 49 CFR parts 15 and 1520.
+
+

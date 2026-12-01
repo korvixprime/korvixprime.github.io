@@ -1,0 +1,352 @@
+roach to identification and screening of individuals, as no single mechanism is
+sufficient.
+
+The relevant TERRORISM screening Presidential Directives use words and phrases to describe a
+KNOWN or SUSPECTED TERRORIST subject to TERRORIST screening without defining them:
+“TERRORIST INFORMATION” (HSPD-6), “TERRORISM” (HSPD-6), “appropriately suspected”
+(HSPD-6), “reasonably suspected” (HSPD-1 1), and “articulable and reasonable basis for
+suspicion” (HSPD-24). Thus, previous watchlisting guidance supplied definitions of key
+terms and the standard that would apply to terrorist watchlisting decisions.
+
+Neither HSPD-6 nor HSPD-11 defines “TERRORISM and/or TERRORIST ACTIVITIES.” While
+federal law contains numerous definitions of “terrorism” '', for watchlisting purposes under
+this Guidance, “TERRORISM and/or TERRORIST ACTIVITIES” combine elements from various
+federal definitions and are considered to:
+
+1.14.1 involve violent acts or acts dangerous to human life, property, or infrastructure
+
+"© See Appendix 6, Executive Order 13388.
+
+"' See 50 U.S.C. 1801(c) (Foreign Intelligence Surveillance Act (FISA) definition of “international terrorism”);
+Immigration and Nationality Act (INA) § 212(a)(3)(B)iii) [8 U.S.C. 1182(a)(3(B\iii)] (defining “terrorist activity”);
+INA § 212(a)(3)(BXiv) [8 U.S.C, 1182(a)(3\B)iv)] (defining to “engage in terrorist activity”); 18 U.S.C. 2331(1)
+(defining “international terrorism”); 18 U.S.C. 2332(b) (defining “federal crime of terrorism”); Executive Order 13224,
+66 Fed. Reg. 49079 (September 23, 2001) (defining “terrorism”).
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page| 8
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+1.15
+
+1.16
+
+1.17
+
+1.18
+
+which may be a violation of U.S. law, or may have been, if those acts were committed in
+the United States; and,
+
+1.14.2 appear to be intended—
+1.14.2.1 to intimidate or coerce a civilian population;
+1.14.2.2 to influence the policy of a government by intimidation or coercion; or,
+
+1.14.23 _ to affect the conduct of a government by mass destruction, assassination,
+kidnapping, or hostage-taking.
+
+This includes activities that facilitate or support TERRORISM and/or TERRORIST ACTIVITIES such
+as providing a safe house, transportation, communications, funds, transfer of funds or other
+material benefit, false documentation or identification, weapons (including chemical,
+biological, or radiological weapons), explosives, or training for the commission of an act of
+TERRORISM and/or TERRORIST ACTIVITY.
+
+HSPD-24 speaks in terms of “articulable and reasonable basis for suspicion” to describe a
+KNOWN or SUSPECTED TERRORIST who should be watchlisted and represents the President's
+most recent explanation concerning U.S. policy regarding the individuals who pose a threat to
+national security and should be screened to better protect the American people. Accordingly,
+that standard has been adopted and is clarified in this Watchlisting Guidance in Chapter 3,
+Section Il.
+
+On December 16, 2005, in accordance with section 1016 of IRTPA, the President issued a
+Memorandum for the Heads of Executive Departments and Agencies prescribing the
+guidelines and requirements in support of the creation and implementation of the Information
+Sharing Environment (ISE). In Guideline 5 of that Memorandum, the President directed, as
+he had earlier in Executive Order 13353", that the information privacy rights and other legal
+rights of Americans must be protected and that guidelines be developed and approved to
+ensure that “such rights are protected in the development and use of the ISE.” In December
+2006, the President approved for issuance the ISE Privacy Guidelines by the Program
+Manager. .
+
+A second addendum to the TSC MOU, Addendum B"*, which supplements and incorporates
+by reference all provisions of the TSC MOU, superseded Addendum A and became effective
+on January 18, 2007. The Directors of National Intelligence, NCTC, and the TSC joined as
+signatories in Addendum B. Paragraph 7 of Addendum B introduces the term TERRORIST
+IDENTIFIERS to more clearly describe the type of TERRORIST identity elements that are deemed
+
+"2 See Executive Order 13353, Establishing the President's Board on Safeguarding Americans’ Civil Liberties (August
+27, 2004).
+
+'? See Guidelines to Ensure that Information Privacy and other Legal Rights of Americans are Protected in the
+Development and Use of the Information Sharing Environment (December, 2006).
+
+' See Appendix 4, Addendum B to the TSC MOU.
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 9
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+U//FOUO, without regard to the classification of the source material from which it is drawn.
+TERRORIST IDENTIFIERS include those listed in Addendum B (i.e., names and aliases; dates of
+birth; places of birth; unique identifying numbers; passport information; countries of origin
+and nationality; physical identifiers; known locations; photographs or renderings; fingerprints
+or other biometric data; employment data; license plate numbers; and any other TERRORIST
+IDENTIFIERS that ORIGINATORS specifically provide for passage to the TSC). For example,
+email addresses and phone numbers are increasingly useful for screening purposes.
+ORIGINATORS should mark email addresses and phone numbers as U//FOUO whenever
+possible and pass these TERRORIST IDENTIFIERS to NCTC to forward to the TSC for inclusion
+in TSDB. ORIGINATORS are encouraged to provide all relevant and unclassified information,
+to include social media information when appropriate.
+
+Il. CONSTITUTIONALLY PROTECTED ACTIVITIES
+
+1.19 First Amendment. First Amendment protected activity alone shall not be the basis for
+nominating an individual for inclusion on the Terrorist Watchlist.'° The following are
+examples of protected Constitutional activities:
+
+1.19.1 Free Speech. The exercise of free speech, guaranteed by the U.S. Constitution,
+includes more than simply speaking on a controversial topic in the town square. It
+includes such symbolic or other written, oral and expressive activities as carrying
+placards in a parade, sending letters to a newspaper editor, wearing a tee shirt with a
+political message, placing a bumper sticker critical of the President on one’s car, and
+publishing books or articles. ‘The common thread in these examples is conveying a
+public message or an idea through words or deeds. Speech that may be repugnant to
+ideas of the majority may still be protected by the U.S. Constitution. For the purpose of
+this Watchlisting Guidance, the right of protected free speech under the U.S.
+Constitution applies to U.S. PERSONS wherever they are located and to non- U.S. PERSONS
+located inside the United States. The right of protected free speech, however, is not
+unlimited and may not extend to some lawless action.
+
+1.19.2 Exercise of Religion. The free exercise of religion covers any form of worship of a
+deity — even forms that are not widely known or practiced — as well as the right not to
+worship any deity, Protected religious exercise also extends to dress that is worn or food
+that is eaten for a religious purpose, attendance at a facility used for religious practice,
+observance of the Sabbath, raising money for evangelical or missionary purposes, and
+proselytizing.
+
+1.19.3. Freedom of the Press. Freedom of the press includes such matters as reasonable
+access to news-making events, the making of documentaries, and the posting of “blogs.”
+
+'S The First Amendment does not apply to non-U.S. PERSONS outside the United States. Before submitting nominations,
+NOMINATORS may consult with their Department or Agency counsel to determine whether a specific person is a U.S.
+PERSON and whether the questioned activity is entitled to First Amendment protection.
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 10
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+1.20
+
+1.19.4 Freedom of Peaceful Assembly. Freedom of peaceful assembly, often called the
+right to freedom of association, includes gathering with others to protest government
+action, or to rally or demonstrate in favor of, or in opposition to, a social cause. The
+right to peaceful assembly includes more than just public demonstrations — it includes,
+as well, the posting of group websites on the Internet, recruiting others to a lawful cause,
+marketing a message, and fundraising, which all are protected First Amendment
+activities if they are conducted in support of an organizational, political, religious, or
+social cause.
+
+1.19.5 Petition the Government for Redress of Grievances. The right to petition the
+government for redress of grievances includes, for example, writing letters to Congress,
+carrying a placard outside the city hall that delivers a political message, recruiting others
+to one’s cause, and lobbying Congress or an Executive Agency for a particular result,
+
+Equal Protection. ‘The Equal Protection Clause of the U.S. Constitution provides in part that:
+“No State shall make or enforce any law which shall ... deny to any person within its
+jurisdiction the equal protection of the laws.” The U.S. Supreme Court has made it clear that
+this applies as well to the official acts of U.S. Government personnel. Nominations, therefore,
+shall not be based solely on race, ethnicity, national origin, or religious affiliation, Any
+activities relating to this Guidance that are based solely on such considerations are invidious
+by definition, and therefore, unconstitutional.
+
+IV. WATCHLISTING POLICIES
+
+1.21
+
+1.22
+
+Watchlisting Disclosures. The general policy of the U.S. Government is to neither confirm
+nor deny an individual's watchlist status. In addition to the provisions in Addendum B to the
+TSC MOU, which require NOMINATOR approval before TSDB information can be used in any
+process that might result in public disclosure, the 2007 Memorandum of Understanding on
+Terrorist Watchlist Redress Procedures (Redress mou)'® requires SCREENERS to contact the
+TSC if it receives a request for information or records that might reveal an individual's
+watchlist status. Approval would also be required from any entity which provided
+information used by a NOMINATOR during a nomination. Per the Redress MOU, ORIGINATING
+and NOMINATING AGENCIES are obligated to support SCREENER determinations — both at the
+administrative level and in litigation — and provide appropriate information, including
+unclassified substitutes as necessary. TSC, in conjunction with NCTC, the NOMINATORS, and
+the Department of Justice (DOJ), as appropriate, will ensure that representations regarding an
+individual's potential watchlist status are properly coordinated and approved.
+
+Legal or Use Restrictions, Because information in the TSDB comes overwhelmingly from
+intelligence sources and methods or sensitive law enforcement techniques, Paragraph 12 of
+
+‘© See Appendix 8, Redress MOU.
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 11
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Addendum B to the TSC MOU" requires that any recipient of information from the TSDB
+seeking to use TERRORIST identity information in any legal or administrative process or
+proceeding obtain NOMINATOR approval before doing so. Approval from the entity which
+provided the information, if other than the NOMINATOR, is also required. Additionally,
+information from Foreign Intelligence Surveillance Act (FISA) collections may only be used
+in a proceeding with the advance authorization of the Attorney General. Therefore, any
+SCREENER seeking to use TSDB information in any process or proceeding must contact TSC
+so that TSC can assist in obtaining approval from the NOMINATOR, owner of the information,
+or Attorney General, as required.
+
+1.23 In addition to the foregoing restrictions, there are restrictions on sharing information with
+foreign governments. Any TERRORIST IDENTIFIER (as described in Addendum B to the TSC
+MOU) will be deemed U//FOUO and shared with the watchlisting community and foreign
+governments for watchlisting purposes pursuant to the terms of the 7SC MOU. Accordingly,
+NOMINATORS should include, as appropriate, TERRORIST IDENTIFIERS in documents that contain
+non-releasable warnings (e.g., a report is not releasable to xxx/yyy/zzz countries), unless the
+TERRORIST IDENTIFIERS are restricted by some other authority that limits dissemination. If U.S.
+PERSON information is otherwise authorized for release to the foreign government, the non-
+releasable warning is disabled to allow dissemination of the information.
+
+V. WATCHLISTING STANDARD: IDENTIFYING AND SUBSTANTIVE
+DEROGATORY CRITERIA
+
+1.24 Before a KNOWN or SUSPECTED TERRORIST is added to the Terrorist Watchlist, TSC reviews
+the nomination to determine whether it meets the following minimum identifying criteria and
+minimum substantive derogatory criteria for inclusion in the TSDB.
+
+1.24.1 Minimum Identifying Criteria. Each nomination must contain minimum
+identifying criteria for inclusion into the TSDB. Without this minimum identifying data,
+the nomination is not eligible for inclusion into the TSDB, or any of the TSC’s
+supported systems. Chapter 2 sets forth guidance regarding both the minimum
+identifying biometric and biographic criteria for inclusion into the TSDB. Although
+TIDE accepts records containing less than these minimum criteria, such records will not
+be exported either to the TSDB for watchlisting or to the various supported systems used
+by the SCREENERs absent an exception described in the Watchlisting Guidance.
+
+1.24.2 Minimum Substantive Derogatory Criteria. In addition to the minimum
+identifying criteria, nominations to the TSDB are accepted based on a REASONABLE
+SUSPICION that the individual is a KNOWN or SUSPECTED TERRORIST derived from the
+
+"7 See Appendix 4, Addendum B to the TSC MOU.
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 12
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+totality of the information reviewed for nomination.'® To demonstrate that the
+nomination has sufficient indicia of reliability to support this REASONABLE SUSPICION
+determination, NOMINATING AGENCIES should implement processes designed to ensure
+that nominations are free from errors, that recalled or revised information is reviewed
+regularly, and that necessary corrections to nominations based on those
+revisions/retractions are made. NOMINATING AGENCIES should, to the extent possible
+given the nature of the reporting, verify the accuracy and reliability of the information
+included in nominations. In some cases, the NOMINATING AGENCY may not be able to
+evaluate the reliability of the information received; however, in such situations, the
+NOMINATING AGENCY can ensure that the information provided is an accurate
+representation of the information obtained. Chapter 3 sets forth further guidance
+regarding the application of the REASONABLE SUSPICION standard to TSDB nominations.
+
+VI. WATCHLISTING PROCESS OVERVIEW
+
+1.25
+
+1.26
+
+1.27
+
+The authorities referenced in Section II of this Chapter created the framework for the
+watchlisting enterprise by combining various functions of existing government entities and
+joining them to new organizations with counterterrorism responsibilities. The resulting
+watchlisting enterprise consists of ORIGINATORS, NOMINATORS, AGGREGATORS, SCREENERS
+and encountering agencies that are supported by the community-wide collection, nomination,
+and consolidation processes.
+
+ORIGINATORS, NOMINATORS, AGGREGATORS, and SCREENERS. All Executive Departments
+and Agencies have responsibility for collecting, collating, and sharing TERRORISM
+INFORMATION to support the watchlisting process. They are called ORIGINATORS because they
+initially collect and identify information supporting the conclusion that an individual is a
+KNOWN Or SUSPECTED TERRORIST. An ORIGINATOR is the Department or Agency that has
+appropriate subject matter interest and classification authority and collects TERRORISM
+INFORMATION (i.e., raw information) and disseminates it or TERRORIST IDENTIFIERS to other
+U.S. Government entities via an intelligence report (/.¢., finished intelligence) or other
+mechanism. In general, when an ORIGINATOR has identified international TERRORISM
+INFORMATION and determines that information should be provided to NCTC, the ORIGINATOR
+takes on the NOMINATOR role. A NOMINATOR is a Federal Department or Agency that has
+information to indicate that an individual meets the criteria for a KNOWN or SUSPECTED
+TERRORIST and nominates that individual to TIDE and the TSDB based on information that
+originated with that Agency.
+
+While all NOMINATORS have the duty of upholding informational standards, the NCTC and
+TSC are distinctly responsible for ensuring data quality and the integrity of their respective
+repositories. NCTC and TSC are themselves potential NOMINATORS. Analysts from the
+
+"* Please note that there are also certain exceptions to the minimum biographic information and minimum substantive
+derogatory criteria required for Terrorist Watchlist nominations that support immigration and visa screening activities
+conducted by DHS and DOS. See Chapter 2, Section II] and Chapter 3, Section V.
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 13
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+1.28
+
+1.29
+
+1.30
+
+1.31
+
+NCTC may discover an individual who is eligible for watchlisting while reviewing all-source
+information. In these cases, NCTC analysts will request that the ORIGINATOR submit a
+nomination for inclusion into TIDE; or, on a limited basis or during exigent circumstances,
+NCTC analysts may update TIDE directly with a disseminated report and notice to the
+ORIGINATOR(S). In instances where disseminated reporting is used to enhance TIDE, NCTC
+will provide notice back to the collecting agency via TIDE. TSC may also nominate
+TERRORISM INFORMATION received pursuant to TERRORISM screening conducted by foreign
+governments.
+
+NCTC and TSC are responsible for reviewing both newly nominated individuals, as well as
+subsets of existing records, to determine if additional and/or enhancement (research) is
+required to locate missing information critical to the watchlisting process. In some cases, this
+will require research to locate additional DEROGATORY INFORMATION to meet the minimum
+substantive derogatory criteria for watchlisting. In other cases, this will require research to
+locate additional biographic or biometric identifiers, in order to provide a comprehensive
+record maximizing the probability of confirming a POSITIVE MATCH to an identity contained in
+the TSDB.
+
+AGGREGATORS are those who receive and hold TERRORISM INFORMATION and certain other
+non-TERRORISM INFORMATION they are authorized to receive and retain. For example, two of
+NCTC’s main statutory missions are to serve as the (1) central and shared knowledge bank on
+KNOWN or SUSPECTED TERRORISTS and (2) primary organization in the U.S. Government for
+analyzing and integrating all intelligence information possessed or acquired by the U.S.
+Government pertaining to TERRORISM and counterterrorism.”
+
+TSC takes on the role of an AGGREGATOR When a KNOWN Or SUSPECTED TERRORIST is
+encountered and the individual’s record is enhanced or updated with ENCOUNTER-related
+information. As noted in Paragraphs 1.1 and 1.7, the TSC manages the watchlisting process
+and plays a key role in helping Departments and Agencies determine whether an ENCOUNTER
+with a member of the public is one with a KNOWN or SUSPECTED TERRORIST. Additional
+TERRORISM INFORMATION or TERRORIST IDENTIFIERS are generated during ENCOUNTERS and the
+Encounter Management Application (EMA)”” uses that information to update records of
+KNOWN or SUSPECTED TERRORISTS.
+
+SCREENERS vet against the TSDB to determine if an individual is a possible match to a KNOWN
+or SUSPECTED TERRORIST in th

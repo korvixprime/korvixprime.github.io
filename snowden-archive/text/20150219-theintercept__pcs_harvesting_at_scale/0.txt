@@ -1,0 +1,382 @@
+                                          TOP SECRET STRAP 1
+                                                                          Reference:            OPC-TDSD/TECH/21
+                                                                          Date:                 27th April 2010
+
+
+PCS Harvesting at Scale
+                    (OPC-TDSD)
+                     (OPC-TDSD)
+                (OPC-CAP)
+                   (OPC-TDSD)
+
+
+Summary
+
+This report explores the introduction of an automated approach to Ki harvesting in OPC-
+TDSD with the aim of increasing the volume of keys that can be collected. Methods are also
+explored to use data from the automated system to assess the effectiveness of current
+techniques and improve TDSD's knowledge of mobile network operations. Work was carried
+out between January and April 2010 in OPC-TDSD and OPC-CAP.
+
+
+Distribution (all softcopies, via email)
+
+OPC-TDSD (I
+
+OPC-HQ ( I
+OPC-CDP ( I
+OPC-MCR ( I
+ICTR
+OPC-CAP ( •
+OPD-GTAC (I
+NSA i ^ ^ m
+TDB (I
+OPD-SDH (I
+TEA i
+
+
+                                                              l o f 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+          information legislation. Refer disclosure requests to GCHQ on       (non-sec)       or         email                       |
+
+
+                                          TOP SECRET STRAP 1
+
+
+                                          TOP SECRET STRAP 1
+                                                                                                     OPC-TDSD/TECH/21
+
+
+          PCS Harvesting at Scale
+
+
+                  Introducing Automation to Ki Harvesting Efforts in TDSD
+
+
+                                                         Summary
+    Individual Subscriber Authentication Keys, or Ki values, are required to decrypt GSM
+communications. They are stored both on the mobile user's SIM card and at a Home Location
+Register operated by the provider. TDSD has developed a methodology for intercepting these
+keys as they are transferred between various network operators and SIM card providers. This
+     is now a core part of TDSD's business carried out by analysts in the team. This report
+ explores the introduction of an automated technique with the aim of increasing the volume of
+keys that can be harvested. Methods are also explored to use data from the automated system
+  to assess the effectiveness of current techniques and improve TDSD's knowledge of mobile
+                                       network operations.
+
+
+                                                             2 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+          information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                          TOP SECRET STRAP 1
+
+
+                                            TOP SECRET STRAP 1
+Table of Contents
+
+1        INTRODUCTION                                                                                                                 4
+
+2        APPROACH                                                                                                                     6
+
+2.1      Automated Technique                                                                                                          7
+   2.1.1     Bulk Data Retrieval                                                                                                      7
+   2.1.2     Identifying Content                                                                                                      8
+   2.1.3     Processing / storing                                                                                                     8
+
+2.2         Possible improvements                                                                                                     9
+
+3        RUNNING TRIALS                                                                                                             10
+
+3.1         Activity of Networks                                                                                                     11
+
+3.2         Target Discovery                                                                                                         11
+
+3.3         Measuring Targeting Effectiveness                                                                                        12
+
+3.4      Comparison with present efforts                                                                                             13
+   3.4.1    Manually collected Kis                                                                                                   13
+   3.4.2    Overall harvesting efforts                                                                                               15
+
+4        CONCLUSIONS                                                                                                                17
+
+4.1         Future Work                                                                                                              17
+
+REFERENCES                                                                                                                          19
+
+APPENDIX                                                                                                                            20
+
+
+                                                                3 of 24
+    This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+             information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                             TOP SECRET STRAP 1
+
+
+                                             TOP SECRET STRAP 1
+
+
+1             Introduction
+TDSD's key harvesting methodology centres around collecting Ki values in transit between
+mobile network operators and SIM card personalisation centres. Provisioning information is
+often sent between these organisations by email or FTP with simple encryption methods that
+can be broken out by OPC-CAP, or occasionally with no encryption at all1. With targeting in
+place, a large volume of IMSI and associated Ki values can be harvested from UDAQ -
+GCHQ's corporate C2C data repository.
+
+With known individuals and operators targeted, items of interest can often be returned from
+bulk C2C data using a simple search for the terms 'Ki' and 'IMSI' in close proximity. Results
+will often contain a large number of unrelated items, however an analyst with good
+knowledge of the operators involved can perform this trawl regularly and spot the transfer of
+large batches of Kis.
+
+Work has already been carried out to automate this sifting of bulk data; reference 1 describes
+techniques successfully trialled so far. This work builds upon these techniques introducing a
+system to bulk query UDAQ itself, perform the sifting operation on data to identify items of
+interest, packaging these up in a form that can usefully be interpreted by researchers in OPC-
+CAP. Summary information is also produced for the use of analysts in TDSD.
+
+The main desired outcomes from this work are to:
+
+       •     Improve TDSD's effectiveness at finding Kis in C2C content repositories. By
+             automating the approach it should be possible to perform a more thorough search than
+             TDSD has had the manpower to do at present. This is likely to bring higher volumes
+             of Kis and IMSIs to light in addition to spotting interesting items that would not have
+             come to the attention of analysts previously.
+       •     Improve TDSD's target knowledge. A more complete picture of IMSI/Ki data in C2C
+             repositories will allow TDSD to view the effectiveness of current targeting, spot
+             trends as target behaviour changes and also spot any obvious gaps in coverage - for
+             example providers for whom this type of harvesting is ineffective.
+       •     Develop and enhance TDSD's harvesting methodology. This methodology is based
+             around knowledge of how network operators, SIM suppliers and hardware providers
+             co-operate to share cryptographic data. By looking at the types of organisations
+             associated with traffic seen in the wild we can test assumptions about communication
+             patterns we expect to take place, improving our knowledge of relationships between
+             these companies.
+
+
+1
+  It should also be noted that TDSD have observed the use of strong encryption products being used
+(eg. PGP products). These have become increasingly common and used as standard for large SIM
+suppliers/personalisation centres to exchange SIM output and input data with mobile network
+operators.
+                                                                4 of 24
+    This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+             information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                             TOP SECRET STRAP 1
+
+
+                                          TOP SECRET STRAP 1
+Additionally it is likely that similar opportunities exist to introduce this type of automation to
+other analyst tasks. This work will help develop requirements for such services and bring
+more automation opportunities to light.
+
+
+                                                             5 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+          information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                          TOP SECRET STRAP 1
+
+
+                                          TOP SECRET STRAP 1
+
+
+2 Approach
+Figure 1 shows a high level overview of TDSD's current manual harvesting methodology.
+
+                                                       Perform bulk
+                                                     Intercept queries
+
+
+                                                       Harvest results
+                                                         manually
+
+
+                                                      Perform further
+                                                     data manipulation
+
+
+                                                       Forward on to
+                                                       system owners
+
+
+                                                     Figure 1 - Manual Ki
+                                                     Harvesting Process
+
+
+Analysts in the team regularly perform queries on targeted C2C intercept using UDAQ. A
+number of queries exist designed to return results likely to contain IMSI and Ki values.
+Queries often return results with a high noise threshold - of several thousand results perhaps a
+few hundred will contain items of value. The next stage is to trawl these results for items of
+value. If a list of IMSI and Ki values is found this can be copied from the tool and sent on to
+OPC-CAP for further processing. In the best case lists of several hundred thousand Kis
+associated with IMSI values can be found. However, a large number of messages each contain
+only a few associated Ki values. The responsibility of converting IMSI/Ki lists into a storable
+form lies with OPC-CAP; TDSD analysts can only spend limited time manipulating the
+layout of data before forwarding.
+
+
+                                                             6 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+          information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                          TOP SECRET STRAP 1
+
+
+                                             TOP SECRET STRAP 1
+
+2.1 Automated Technique
+Figure 2 describes 3 stages of the automated method developed.
+
+                                             Automated pulling of
+                                                data from bulk
+                                                 repositories
+
+
+                                                Analytics identify
+                                               Interesting content
+
+
+                                              Data made available
+                                               to other systems
+
+
+                                               Figure 2 - Automated Ki Harvesting
+                                                             Process
+
+Details of each stage is provided below:
+
+2.1.1 Bulk Data Retrieval
+ICTR provide a bulk data download capability using the research server
+LLANDARCYPARK. This was used to automate the querying of C2C content in UDAQ.
+Given a standard SQL query wrapped in an XML form this will return a package containing
+all matching C2C intercept.
+
+A base query, a proximity search for the strings 'IMSF and 'Ki', was used for this experiment.
+This can be seen in Appendix 1. Date fields are marked with placeholders so these can be
+automatically filled out using regular expressions at run time.
+
+Results are returned as a compressed file containing a CCDF 2 mesh. A routine was then
+written to unpack this mesh, allowing results to be treated from then on as a set of plain text
+files.
+
+Scripts were developed to perform all steps of the operation automatically, retrieving
+packaged data to be interpreted by the user (reference 6). This operates as follows:
+
+The script JrunRemoteQuery.sh is used to launch the process. This:
+
+       •     Requests a date range to query
+       •     Rewrites the query XML file with required dates
+
+
+!
+    Cryptologic Common Data Format. Details are described in reference 4.
+                                                                7 of 24
+    This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+             information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                             TOP SECRET STRAP 1
+
+
+                                          TOP SECRET STRAP 1
+    •    Transfers all required files onto the LLANDARCYPARK                                                server, including
+         pulludaq.sh
+
+pulludaq.sh is then executed on LLANDARCYPARK. This:
+
+     •     Executes the bulk IIB query (can take 5-10 mins)
+     •     Retrieves query results as compressed CCDF files
+     •     Unpacks the CCDF contents into a directory as plain text for processing.
+
+The next stage is to identify content of interest in the processed files.
+
+2.1.2 Identifying Content
+Once plain text is retrieved from IIB this is parsed to identify items containing IMSI and Ki
+values. A previously proven rule based approach is used to identify content of interest.
+
+The routine scrapes the plain text identifying lines containing IMSI and Ki values, which may
+appear in intercept in any conceivable format. The technique also attempts to identify header
+information describing the contents, as well as associating results with a UDAQ identifier that
+can be later researched. Further technical discussion on this technique is available in reference
+1, TDSD Technical Note 11: What Makes a Good PCS Key Harvester?.
+
+A final stage generates statistics and additional information linked to the results, developed in
+consultation with TDSD analysts. This includes:
+
+    •     A list of unique UDAQ item identifiers resulting in valid Ki / IMSI data. This allows
+          analysts to conduct further research into these traffic sources. These are ranked
+          according to the number of sections of IMSI data seen in each UDAQ item.
+    •     A list of network and country codes identified. These are derived from the first 6
+          characters of an IMSI and used to provide an overview of countries and networks
+          identified.
+    •     A list of associated email addresses. This is generated by scraping all email addresses
+          from results found to contain valid Ki data. These are then ranked by the number of
+          occurrences of each address.
+
+Care should be taken when interpreting ranking positions. In the case of email addresses a
+higher score does not necessarily indicate association with more Kis, however they can
+provide an indication of how active an address is.
+
+An example set of statistics produced is shown in Appendix 2.
+
+2.1.3 Processing I storing
+Output files generated by the previous step typically take the form shown in Appendix 3 -
+section markers separate the UDAQ item reference, potential header information and IMSI/Ki
+content. This format was developed alongside OPC-CAP. It should be noted that although the
+content will contain IMSI and Ki data it could take any conceivable form - it is presented as
+found in raw intercept. It is the task of OPC-CAP to interpret any additional data in any
+recognised header section, decoding as necessary. Ki values may still be encrypted at this
+stage.
+                                                             8 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+          information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                          TOP SECRET STRAP 1
+
+
+                                          TOP SECRET STRAP 1
+
+OPC-CAP have developed and successfully trialled techniques to speed up the task of
+importing these scripts, indentifying expected column header names and mapping these to
+data fields, and even automating the final decryption stage.
+
+Once properly interpreted these Ki values can be stored, encrypted or clear, in relevant
+databases and shared with partners as necessary.
+
+
+2.2 Possible improvements
+A number of improvements have been identified for the above technique. These are described
+below:
+
+    •     Improved access rights for bulk data retrieval
+           Access to ICTR's bulk access capability runs on research prototype hardware and is
+           supported only on a best endeavours basis. Making use of a processing user to obtain
+           data, the maximum classification that can be returned is TOP SECRET STRAP2 UK
+           Eyes Only. This means that some data currently retrieved using the manual method,
+           such as password-recovered items, is not available to the automated system. An
+           improved system would allow bulk access to more intercept data.
+    •     Processing performance
+           Performance of queries on LLANDARCYPARK is comparable to that of UDAQ,
+           however when large numbers of items are retrieved the generation of statistics can
+           take some time (sometimes hours for large sets). Some simple code optimisations
+           could significantly improve this performance.
+    •     Improvements to summary information scores and ranking
+           The value of using rani« to assess the usefulness of an email or UDAQ item
+           identified is limited, since the score used relates to the number of sections of Ki data
+           in a given file. This means where a very large number of IMSIs are identified, but
+           they appear in a single block, a low score is awarded. A value relating to the number
+           of IMSI items would be more useful to identify the most important results.
+
+
+                                                             9 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may b

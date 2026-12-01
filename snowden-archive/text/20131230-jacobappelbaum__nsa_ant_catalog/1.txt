@@ -1,0 +1,383 @@
+
+
+                                                                                            HEADWATER
+                                                                                                       ANT Product Data
+
+ (TS//SI//REL) HEADWATER is a Persistent Backdoor (PBD) software implant for
+ selected Huawei routers. The implant will enable covert functions to be remotely
+                                                                                                                                                 06/24/08
+ executed within the router via an Internet connection.
+
+
+    Command, Control, and Data Exfiltrabon using                                                  NSA
+    DffT Implant Communication* Protocol (typical)                                   R e m o te O p e ra tio n s C e n t e r              |
+
+
+                              Typical T a rg e t
+
+
+                     Target Network
+
+               (TS //S I//R E L) H E A O W A TE R P e rs is te n c e Im p la n t C o n c e p t o f O p e ra tio n s                             ■ H ft
+
+
+(T S //S I//R E L ) HEADWATER PBD im p la n t w ill be tra n s fe rre d re m o te ly o v e r                                                    9 9 9
+th e In te rn e t to th e selected ta rg e t ro u te r by R em ote O p e ra tio n s C en ter
+(ROC) p e rso n n e l. A fte r th e tra n s fe r process is c o m p le te , th e PBD w ill be                                                  1 11
+in sta lle d in th e ro u te r's b o o t ROM via an u p g ra d e c o m m a n d . T h e PBD w ill
+th e n be a c tiv a te d a fte r a sy s te m re b o o t. Once a c tiv a te d , th e ROC                                                        a A
+o p e ra to rs w ill be able to use DNT's HAMMERMILL In s e rtio n Tool (H IT ) to                                                             ™™
+c o n tro l th e PBD as it c a p tu re s and e x a m in e s all IP pa cke ts passing th ro u g h
+th e h o st ro u te r.
+
+(T S //S I//R E L ) HEADWATER is th e c o v e r te rm fo r th e PBD fo r H uaw ei
+T echno logie s ro u te rs . PBD has been a d o p te d fo r use in th e jo in t N S A/C IA
+e ffo rt to e x p lo it H uaw ei n e tw o rk e q u ip m e n t. (The c o v e r n a m e fo r th is jo in t
+p ro je c t is TURBOPANDA.)
+
+ Status: (U//FOUO) On the shelf ready for deployment.
+
+ POC:                         S32222.                                       g)nsa ic.gov
+                                                                                                                      D e rive d F ro m : NSA/CSSM 1-52
+                                                                                                                                           O aied: 20070108
+                                                                                                                              D e c la s s ify O n: 20320108
+
+
+                                        TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                  TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                     SCHOOLMONTANA
+                                                                                               ANT Product Data
+
+(TS//SI//REL) SCHOOLMONTANA provides persistence tor DNT implants. The DNT
+implant will survive an upgrade or replacement of the operating system - including
+physically replacing the router’s compact flash card.
+
+
+  Command, Control, and Data Exfiltration using                                             NSA
+  DNT Implant Communication* Protocol (typical)                               R e m o te O p e ra tio n s C e n te r
+
+
+                        Typical T a rg e t
+
+                       MPU
+
+
+                 Target Network
+
+                      (S //S I//R E L) S C H O O LM O N T A N A C o n c e p t o f O p e ra tio n s
+
+
+(T S //S I//R E L ) C u rre n tly , th e in te n d e d DNT Im p la n t to p e rs is t is
+VALIDATOR, w h ich m u s t be run as a u se r process on th e ta rg e t                                                                          I
+o p e ra tin g s yste m . The v e c to r o f a tta c k is th e m o d ific a tio n o f th e ta rg e t's
+BIOS. The m o d ific a tio n w ill add th e necessary s o ftw a re to th e BIOS and
+m o d ify its s o ftw a re to e x e c u te th e SCHOOLMONTANA im p la n t a t th e end
+o f its n a tiv e S yste m M a nag em e nt Mode (S M M ) h a n d le r.
+(T S //S I//R E L ) SCHOOLMONTANA m u s t s u p p o rt all m o d e rn ve rs io n s o f
+JUNOS, w h ich is a ve rsio n o f FreeBSD cu sto m ize d by Ju n ip e r. Upon
+s yste m b o o t, th e JUNOS o p e ra tin g s y s te m is m o d ifie d in m e m o ry to run
+th e im p la n t, and p ro v id e p e rs is te n t ke rn e l m o d ific a tio n s to s u p p o rt
+im p la n t e xe cu tio n .
+(TS//SI//REL) SCHOOLMONTANA is the cover term for the persistence technique
+to deploy a DNT implant to Jumper J-Series routers.
+
+Status: (U//FOUO) SCHOOLMONTANA completed and released by ANT May 30.
+2008. It is ready for deployment.
+
+POC:|                   S32222.1                                    l@ n sa.ic.gov                            O e five d Tcom: NSA/CSSM 1-52
+                                                                                                                                  D ated: 20070108
+                                                                                                                      O e c !a * s .fy O i* 20320108
+
+
+                                  TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                     TOP SECRET//COMINT//REL TO USA. FVEY
+    stCU#/
+
+
+                                                                  SIERRAMONTANA
+                                                                                                   ANT Product Data
+(TS//SI//REL) SIERRAMONTANA provides persistence for DNT implants. The DNT
+implant will survive an upgrade or replacement of the operating system - including                                                        06/24/08
+physically replacing the router's compact flash card.
+
+
+              Com m and C o r*/c l. and Data E x f Bratton using                                        NSA
+              DNT Implant Communication! Protocol (typical)                            R e m o te O p e ra tio n s C e n te r
+
+
+                                       T y p ic a l T a rg e t
+                                    F ire w a ll o r R o u te r
+                                      MPU* CPU
+
+
+                              T a rg e t N e tw o r k
+
+                         (S //S I//R E L) S IE R R A M O N T A N A C o n c e p t o f O p e ra tio n s
+                                                                                                                                                          I
+ (T S //S I//R E L ) C u rre n tly , th e in te n d e d DNT Im p la n t to p e rs is t is
+ VALIDATOR, w hich m u s t be ru n as a u se r process on th e ta rg e t
+ o p e ra tin g s yste m . The v e c to r o f a tta c k is th e m o d ific a tio n o f th e ta rg e t's
+ BIOS. The m o d ific a tio n w ill add th e necessary s o ftw a re to th e BIOS and                                                                      I
+ m o d ify its s o ftw a re to e x e c u te th e SIERRAMONTANA im p la n t a t th e end
+ o f its n a tiv e S yste m M a nag em e nt Mode (SM M ) h a ndle r.
+ (T S //S I//R E L ) SIERRAMONTANA m u s t s u p p o rt all m o d e rn versio ns o f
+ JUNOS, w h ich is a ve rsio n o f FreeBSD cu sto m ize d by Ju n ip e r. Upon
+ s y s te m b o o t, th e JUNOS o p e ra tin g s yste m is m o d ifie d in m e m o ry to run
+ th e im p la n t, and p ro v id e p e rs is te n t ke rn e l m o d ific a tio n s to s u p p o rt
+ im p la n t e xe cu tio n .
+ (TS//SI//REL) SIERRAMONTANA is the cover term for the persistence technique to
+ deploy a DNT implant to Juniper M-Series routers.
+
+
+U nit C ost: S
+
+Status: (U//FOUO) SIERRAMONTANA under development and is expected to be
+released by 30 November 2008.
+POC: U//FOUOI                              S32222.                                        nsa.gov                     O e five d F ro m : NSA/CSSM 1-S2
+                                                                                                                                           D ated: 20070108
+                                                                                                                              D e c la s s ify O n : 20320108
+
+
+                                     TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                     TOP SECRET//COMINT//REL TO USA. FVEY
+      stCU#/
+
+
+                                                                   STUCCOMONTANA
+                                                                                 ANT Product Data
+ (TS//SI//REL) STUCCOMONTANA provides persistence for DNT implants. The
+ DNT implant will survive an upgrade or replacement of the operating system -                                       06/24/08
+ including physically replacing the router’s compact flash card.
+
+
+         Command. Control, and Data Exfittratoon using                           NSA
+         DNT Implant Communications Protocol (typical)                R em ote O perations C en ter
+
+
+                              Typical Target
+                            Firew all o r Router
+                              M PU       CPU
+                                         O p * r» « n t| Sy% U m
+
+
+                               c
+                                              *         » io s
+
+                                                  M M lfT lM C I
+                                                    IM » 1 A N ?
+                                                   C NT » •> ! •> «
+
+
+                       Target Network
+
+                         (S//SI//REL) STUCCOMONTANA Concept of Operations
+                                                                                                                                    I
+(T S //S I//R E L ) C u rre n tly , th e in te n d e d DNT Im p la n t to p e rs is t is
+VALIDATOR, w hich m u s t be ru n as a u se r process on th e ta rg e t o p e ra tin g
+s y s te m . The v e c to r o f a tta c k is th e m o d ific a tio n o f th e ta rg e t's BIOS. The                                 I
+m o d ific a tio n w ill add th e necessary s o ftw a re to th e BIO S and m o d ify its
+s o ftw a re to e xe cute th e STUCCOMONTANA im p la n t a t th e end o f its n a tiv e
+S yste m M a nag em e nt Mode (S M M ) h a n d le r.
+(T S //S I//R E L ) STUCCOMONTANA m u s t s u p p o rt all m o d e rn ve rs io n s o f
+JUNOS, w h ich is a ve rsio n o f FreeBSD cu s to m iz e d by Ju n ip e r. Upon s yste m
+b o o t, th e JUNOS o p e ra tin g syste m is m o d ifie d in m e m o ry to ru n th e
+im p la n t, and p ro v id e p e rs is te n t ke rn e l m o d ific a tio n s to s u p p o rt im p la n t
+exe cu tio n .
+(TS//SI//REL) STUCCOMONTANA is the cover term for the persistence technique to
+deploy a DNT implant to Juniper T-Series routers.
+
+ U nit C ost: S
+ Status: (U//FOUO) STUCCOMONTANA under development and is expected to be
+ released by 30 November 2008.
+
+ POC: U //F O U O I                  |       S32222                          a oov              O e n ved F ro m : NSA/CSSM 1-S2
+                                                                                                                     D ated: 20070108
+                                                                                                        D e c la s s ify O n : 20320108
+
+
+                                     TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                  CTX4000
+                                                                         ANT Product Data
+
+ (TS//SI//R EL TO U SA.FVEY) The C TX 4000 is a portable continuous w a ve (CW )
+ radar unit. It can be used to illum inate a target system to recover different off net                    8 Jul 2008
+ inform ation. P rim ary uses include V A G R A N T and D R O P M IR E collection.
+
+
+(TS//SI//R EL TO U SA.FVEY) The C TX 4000 provides the m eans to collect signals
+  that otherw ise w ould not be collectable, or w ould be extrem ely difficult to collect
+  and process. It provides the follow ing features:
+   F requency Range: 1 - 2 GHz.
+                                                                                                                          I
+   Bandw idth: Up to 4 5 MHz
+   O utput Pow er: U ser adjustable up to 2 W using the internal am plifier; external
+   am plifiers m ake it possible to go up to 1 kW.
+   Phase adjustm ent w ith front panel knob
+                                                                                                                          I
+   U ser-selectable high- and low -pass filters.
+   R em ote controllable
+   O utputs:
+   Transm it antenna
+   I & Q vide o outputs
+   DC bias for an external pre-am p on the R eceive input connector
+   Inputs:
+       • External oscillator
+       • R eceive antenna
+
+  U nit Cost: N/A
+
+  Status: unit is operational. However, it is reaching the end of its service life. It is
+  scheduled to be replaced by PHOTOANGLO starting in September 2008.
+  POC: I               I. S32243.                      |Q»nsa ic.gov                  D ef ive d f r o m : NSAJCSSM 1-52
+                                                                                                           Bailed: 20070108
+                                                                                              D e c la s s ify O n : 20320108
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                          TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                             LOUDAUTO
+                                                               ANT Product Data
+
+(TS//SI//R EL TO U SA.FVEY) A udio-based RF retro-reflector. P rovides room                    07 A p r 2009
+audio from targeted space using radar and basic post-processing.
+
+(U ) C a p a b ilitie s
+(TS //S I//R E L TO U S A ,FV E Y ) LOUDAUTO'S                         32NDS
+current design m axim izes the gain o f the
+m icrophone. T h is m akes it extrem ely useful for
+                                                                           16 20
+picking up room audio. It can pick up speech at
+a standard, office volum e from over 20' away.
+(N O TE: C oncealm ents m ay reduce this distance.)
+It uses very little pow er (- 1 5 uA at 3.0 V D C ). so
+little, in fact, that battery self-discharge is m ore of
+an issue for serviceable lifetim e than the pow er
+draw from this unit. The sim plicity of the design
+allow s the form factor to be tailored for specific
+operational requirem ents. All com pon ents at
+C O TS and so are non-attributable to NSA.
+                                                                                                              I
+(U ) C o n c e p t o f O p e ra tio n
+TS //S I//R E L TO U SA.FVEY) R oom audio is picked up by the m icrophone and
+converted into a n analog electrical signal. This signal is used to pulse position
+m odulate (PPM ) a square w ave signal running at a pre-set frequency. This
+square w ave is used to turn a FE T (field effect transistor) on and off. W hen
+                                                                                                              I
+the unit is illum inated w ith a C W signal from a nearby radar unit, the
+illum inating signal is am plitude-m odulated w ith the PPM square w ave. This
+signal is re-radiated, w here it is picked up by the radar, then processed to
+recover the room audio. P rocessing is currently perform ed by C O TS
+equipm ent w ith FM dem odulation capability (R ohde & S chw arz FSH -series
+portable spectrum analyzers, etc.) LO U D A U TO is part of the
+A N G R Y N E IG H B O R fam ily of radar retro-refiectors.
+
+
+U nit Cost: S30
+
+Status: End processing still in development
+
+POC: |               | . S32243.           .I
+                                                                           O e five d £com : NSA/CSSM 1-S2
+                                                                                               D ated: 20070108
+                                                                                   O e c la * s .fy O i* 20320108
+
+
+                          TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                             TOP SECRET//COMINT//REL TO USA. FVEY
+     stCU#/
+
+                                                            NIGHTSTAND
+                                          W ireless Exploitation I Injection Tool
+
+
+    (TS//SI//REL) An active 802.11 wireless exploitation and injection tool for
+    payload/exploit delivery into otherwise denied target space. NIGHTSTAND is
+                                                                                                    07/25/08
+    typically used in operations where wired access to the target is not possible.
+
+
+  (TS//SI//REL) N IG H T S T A N D - Close Access Operations •
+  Battlefield Tested • Windows Exploitation • Standalone System
+
+                 S y s te m D e ta ils
+
+  > (U//FOUO) Standalone tool currently
+  running on an x86 laptop loaded with
+  Linux Fedora Core 3.
+
+  > (TS//SI//REL) Exploitable Targets
+ include Win2k, WinXP, W inXPSPl.
+ WINXPSP2 running internet Explorer
+ versions 5.0-6.0.
+                                                                                                                   I
+ > (TS//SI//REL) NS packet injection can
+ target one client or multiple targets on a
+ wireless network.
+
+ > (TS//SI//REL) Attack is undetectable by                                                                         I
+ the user.
+
+                                                       NIGHTSTAND Hardware
+ (TS//SI//REL) Use of external amplifiers and antennas in both
+ experimental and operational scenarios have resulted in successful
+ NIGHTSTAND attacks from as far away as eight miles under ideal
+ environmental conditions.
+
+
+U nit Cost: Varies from platform to platform
+
+Status: Product has been deployed in the field. Upgrades to the system continue to
+be developed.
+POC: I          S32242. |          1 .1     pSnsa.ic.Qov                        O e five d £com : NSA/CSSM 1-52
+                                                                                                    D ated: 20070108
+                                                                                        O e c la * s .fy O i* 20320108
+
+                             TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                           TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                         NIGHTWATCH
+                                                                  ANT Product Data
+
+ (TS//SI//R EL TO U SA,FVEY) N IG H TW A TC H is a portable com puter with
+ specialized, internal hardw are designed to process progressive-scan (n on­                     24 J u l2008
+ interlaced) V A G R A N T signals.
+
+ (U ) C a p a b ility S u m m a ry
+ (TS //S I//R E L TO U SA.FVEY) The current
+ im plem entation of N IG H TW A TC H consists of
+ a ge neral-purpose PC inside o f a shielded
+ case. The PC has PCI digitizing and clock
+ cards to provide the needed interface and
+ accurate clocking required for video
+ reconstruction. It also has:
+ • horizontal sync, vertical sync and video
+ outputs to drive an external, m ulti-sync
+ m onitor.
+ • vide o input
+ • spectral analysis up to 150 kHz to provide for indications o f horizontal and
+ vertical sync frequencies
+ • fram e capture and forw arding                                                                                I
+ • P C M C IA cards for program and data storage
+ • horizo

@@ -1,0 +1,280 @@
+utes BR and PR/TT results and how to tell if they are unique. Since BR and PR/TT unique results may only be shared with individuals who
+have the proper credentials, being able to identify unique BR and PR/TT query results will help you comply with the sharing and handling restrictions.
+
+(TS//SI//NF) (Technical Character): While this section may appear to be more focused on analytic-specific tools, certain technical personnel also query
+these datasets to provide reasonable assurance of data integrity or to make the metadata usable for intelligence analysis. Therefore, technical personnel
+and their managers should also be aware of guidelines related to queries, handling instructions for query results, in any form, and the requirements related
+to sharing of unique query results, in any form.
+
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 9 of 39
+
+
+                                                                TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                                Topic                         Page Classification                                Screen Number
+                                                    (TS//SI//NF) Querying the         TOP SECRET//CO MINT//NOF ORN                                 8 of 27
+                                                     BR and PR/TT Metadata
+                                                              Home                  Exit            Glossary                       Back                        Next
+FRAME ID: 4070
+                                                    (TS//SI//NF) How are Analyst Queries of the BR and PR/TT Metadata Conducted?
+
+NEXT FRAME ID: 4075
+                                                    (TS//SI//NF) Queries of BR and PR/TT metadata are conducted t h r o u g h u s e r
+                                                    interface t o ^ ^ ^ ^ ^ ^ A s a default, queries are federated with data from other collection
+                                                    sources.
+BACK FRAME ID: 4060
+
+ALT TAG:
+
+GRAPHIC/AV:
+
+
+(TS//SI//NF) (HMC C h m f i t i i l ^ r i c e RAS approvedanidentifier can be used to query the BR and/or PR/TT metadata via authorized versions of
+the user interface t o ^ ^ ^ ^ ^ l When launching               analysts with the appropriate BR or PR/TT credentials have the option to check a box if^he
+wish to include BR or PR/TT metadata in their queries. If an analyst checks the "FISABR Mode" or "PENREGISTRY Mode" box when logging into                       o m m e n t [ S L S 3 ] : Note for audio recording, this
+^ M w i l l perform a federated query. This means that in addition to either BR or PR/TT metadata ^ ^ ^ ^ H w i l l also query data collected under           should be pronounced as the word FISA then the
+additional collection authorities, depending on the analyst's credentials. Therefore, when performing a                                                       letters B R, so simply "FISA B R "
+                                                                                                               of the BR or PR/TT metadata, analysts will
+potentially receive results from all of the above collection sources. Users of more recent versions of            o have the option, however, to "unfederate"
+the query, and pick and choose amongst the collection sources that they would like to query.                                                                  Comment [a4]: See Screenshot 1.
+
+
+                                                                TOP SECRET//SI//NOFORN
+                                                                      Page 10 of 39
+
+
+TOP SECRET//SI//NOFORN
+
+
+TOP SECRET//SI//NOFORN
+      Page 11 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                           Topic                       Page Classification                            Screen Number
+                                               (TS//SI//NF) Querying the       TOP SECRET//CO MINT//NOF ORN                             9 of 27
+                                                BR and PR/TT Metadata
+                                                         Home                Exit |         Glossary           |         Back           |         Next
+FRAME ID: 4075
+                                               (TS//S!//NF) How are Analyst Queries of the BR and PR/TT Metadata Conducted?
+
+
+NEXT FRAME ID: 4077
+
+
+BACK FRAME ID: 4070
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Look at Annie's notes and match
+transcript to screen shots.
+
+
+(TS//SI//NF) (HMC Character): Once you are operating within the BR or PR/TT mode of                  remember that you may only use a RAS-approved
+identifier to query the metadata. A RAS-approved identifier that is used to initiate a query of BR or PR/TT metadata is referred to as a "seed" since it is
+being used to produce a "chain" of metadata contacts, known as contact chaining.
+
+(TS//SI//NF) ^ ^ ^ ^ | s m p l o y s the EAR software to provide reasonable assurance that only RAS-approved identifiers are queried by analysts. Before
+executing a query on an identifier, the EAR verifies that the identifier is RAS-approved. If an analyst attempts to query a non-RAS-approved identifier while
+still in BR or PR/TT query mode, the EAR will provide reasonable assurance that no results are returned for that query; this includes data not derived from
+BR or PR/TT. This query will, howeverbereflected in SV's auditing and a justification for the query attempt may be requested. If you are unsure whether
+an identifier is RAS-approved, u s e ^ ^ ^ ^ ^ l t o determine the identifier's approval status.
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 12 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                            Topic                    Page Classification                          Screen Number
+                                                (TS//SI//NF) Querying the    TOP SECRET//CO MINT//NOF ORN                           10 of 27
+                                                 BR and PR/TT Metadata
+                                                          Home              Exit          Glossary                   Back                     Next
+FRAME ID: 4077
+                                                (TS//SI//NF) Contact Chaining with BR and PR/TT metadata
+NEXT FRAME ID: 4080
+
+
+BACK FRAME ID: 4075
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Image of OGC Attorney, HMC
+Character, and SV Character sitting at a
+table
+(U) Look at           notes and match
+transcript to screen shots.
+(TS//SI//NF) Create animation to explain
+the following: While the BR Order permits
+contact chaining for up to three hops, NSA
+has decided to limit contact chaining to only
+two hops away from the RAS-approved
+identifier without prior approval from your
+Division management to chain the third
+hop. Under PR/TT, the FISC limits the
+number of hops for internet
+communications to only two, and the hop
+counter will not permit these FISC-
+mandated levels to be exceeded
+
+
+(TS//SI//NF) (HMC Character): Once the EAR verifies that the seed that the analyst has requested to query is RAS approved, it will allow the analyst to
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 13 of 39
+
+
+                                                               TOP SECRET//SI//NOFORN
+
+
+ 'chain" on that identifier. In the BR and PR/TT Orders, the FISC sets limits on how extensive this chaining may be. We refer to this as the number of hops
+from a RAS-approved identifier. For example, let's say your target calls an a s s o c i a t e ^ I ^ I ^ H ^ ^ ^ m ^ H T h a t associate then calls s e v e r a l ^ ^ ^ ^ l In
+this example it is one hop from your RAS-approvedidentifier to the associate and anotnernopTromtneassociate to a recruit. In other words, the associate
+is a "first hop" contact of your target, and the           "second hop" contacts.
+
+(TS//SI//NF) (OGC Attorney): While the BR Order permits contact chaining for up to three hops, NSA has decided to limit contact chaining to only two hops C o m m e n t [ a 5 ] : W e can probably use some of the
+away from the RAS-approved identifier without prior approval from your Division management to chain the third hop. Under PR/TT, the FISC limits the       existing screenshots w e made to also illustrate the
+                                                                                                                                                          hops.
+number of hops for internet communications to only two. Technical controls will not permit these FISC-mandated hop levels to be exceeded.
+
+(TS//SI//NF) (HMC Character): If another RAS-approved identifier is encountered within the authorized number of hops from the previous RAS-approved
+identifier, the number of hops resets to allow a contact chain to be generated out the authorized number of hops from the newly encountered RAS-
+approved identifier.
+
+
+                                                               TOP SECRET//SI//NOFORN
+                                                                     Page 14 of 39
+
+
+                                                                TOP SECRET//SI//NOFORN
+
+
+                                                               Topic                        Page Classification                                 Screen Number
+DATE/PREPARER:                                       (TS//SI//NF) Querying the         TOP SECRET//COMINT//NOFORN                                   11 of 27
+                                                      BR and PR/TT Metadata
+                                                               Home                  Exit            Glossary                       Back                        Next
+FRAME ID: 4080
+                                                    (TS//S!//NF) What is a Query Result and how do I know if it is a BR or PR/TT Query
+                                                    Result?
+
+                                                    (TS//SI//NF) Query Result: Queries produce results in the form of a contact chain
+NEXT FRAME ID: 4090
+                                                    presented i ^ ^ ^ ^ o r m a t ; each chain is comprised of individual contacts derived from data
+                                                    returned from the multiple collection sources queried. Each contact/line within a chain
+                                                    represents an individual result.                                                                 C o m m e n t [ a 6 ] : This is illustrated by Screenshot 2
+
+BACK FRAME ID: 4077
+
+ALT TAG:
+
+GRAPHIC/AV^^
+(U) Look at          notes and match
+transcript to screen shots.
+
+
+(TS//SI//NF) (HMC Character): When you query a RAS-approved identifier in ^ ^ ^ H n BR or PR/TT modes, ^ ^ ^ ^ w i l l return a ^ | f i l e , usually
+referred to as a chain, which is made up of the individual first hop contacts of the seed. Bearing in mind the hop restrictions just discussed, analysts may do
+further chaining on those contacts. Each of these contacts, or line within the chain, represents an individual result. Remember, unless you choose to          C o m m e n t [ a 7 ] : This is illustrated by screenshot 2 J
+unfederate your query as we described earlier, these results may have been obtained under a variety of collection authorities.
+
+(TS//SI//NF) It is possible to determine the collection source or sources of each result within the chain by examining the Producer Designator Digraph
+(PDDG)/SIGINT Activity Designator (SIGAD) and collection source(s) at the end of the line.                                                                                     C o m m e n t [ S L S 8 ] : Note for audio recording, this
+                                                                                                                                                                               should be pronounced as a word " S I G A D " (not
+                                                                                                                                                                               spelled out in letters as S I G A D )
+(TS//SI//NF) If at least one source of a result is BR or PR/TT metadata, the classification at the beginning of the line will contain the phrases FISABR or
+PR/TT, respectively. In addition, in the source information at the end of the line, the SIGAD                                               BR data can be      C o m m e n t [ a 9 ] : I really think we need some
+recognized by SIGADs beginning with                                                                                                             For PR/TT, data pictures to illustrate.
+collected after October 2010 is found                                                                                                             For a
+comprehensive listing of all the BR and PR/TT SIGADs as well as information on PR/TT data collected prior to November of 2009, contact your
+
+
+                                                                TOP SECRET//SI//NOFORN
+                                                                      Page 15 of 39
+
+
+                                                                 TOP SECRET//SI//NOFORN
+
+
+organization's management or subject matter expert.
+
+(TS//SI//NF) Since it is possible that one communication event will be collected under multiple collection authorities (and multiple collection sources), not all
+of the results will be unique to one collection authority (or collection source). Keep in mind that the classification at the beginning of each result only
+indicates the highest level classification of that result, and does not necessarily reflect whether a result was unique to one collection authority (or collection
+source). If a result was obtained under multiple authorities (or sources), you will see                                                                            | C o m m e n t [ S L S 1 0 ] : Note for audio recording,
+                             Here are examples of results originating from multiple collection sources. None of these results are considered BR- or PR/TT- the acronym P D D G should be spelled out in letters
+                                                                                                                                                                                 "P D D G " followed by the word "SIGAD" -- so this
+                                                                                                                                                                                 phrase will be recorded as "Producer Designator
+                                                                                                                                                                                 Digraph, or P D D G or SIGAD"
+
+                                                                                                                                                                                 C o m m e n t [ a l l ] : Screenshot
+
+
+                                                                 TOP SECRET//SI//NOFORN
+                                                                       Page 16 of 39
+
+
+                                                              TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                               Topic                       Page Classification                               Screen Number
+                                                   (TS//SI//NF) BR or PR/TT         TOP SECRET//COMINT//NOFORN                                 12 of 27
+                                                     Unique Query Result
+                                                             Home                 Exit           Glossary                       Back                       Next
+FRAME ID: 4090
+                                                  (TS//S!//NF) What is a BR- or PR/TT-Unique Query Result?
+
+                                                  (U) (Insert image of OGC Attorney and HMC Character sitting at a table discussing the
+                                                  talking points below shown on a white board)
+NEXT FRAME ID: 4100
+
+                                                  (TS//S!//NF) BR- or PRlTT-"unique" query results are those contacts within a chain
+                                                  solely derived from the BR or PR/TT metadata and not duplicated in the results originating
+BACK FRAME ID: 4080
+                                                  from any other authorities.
+
+ALT TAG:
+
+GRAPHIC/AV^^
+(U) Look a t ^ ^ ^ J notes and match
+transcript to screen shots.
+
+
+(TS//SI//NF) (HMC Character): In the examples we just discussed, none of the results were unique to any one collection authority. Frequently, however,
+you'll find that some of the results within the chain are unique to one particular collection authority. A BR- or PR/TT-unique query result is any piece of
+information that NSA would not have had but for the BR or PR/TT metadata from which it was drawn. In other words, BR or PR/TT was the ONLY source of
+that individual contact/query result.
+
+(TS//SI//NF) Here are some examples: example A is "E.O. 12333-unique," while B is "PR/TT-unique," and C is "BR-unique."                                                  C o m m e n t [ a 1 2 ] : Again show previous examples.
+
+(TS//SI//NF) Sharing restrictions in the FISC Orders only apply to unique BR or PR/TT query results. If query results are derived from multiple sources anc C o m m e n t [ S L S 1 3 ] : Note for audio recording:
+                                                                                                                                                            we will want some time in between saying example
+are not unique to BR and PR/TT alone, the rules governing the other collection authority would apply. We will discuss these sharing and handling            A is "E.O. 12333-unique," and while B is
+restrictions in greater depth shortly.                                                                                                                      "PR/TT-unique," and and C is "BR-unique."
+                                                                                                                                                                        to allow learner to look at the examples. Please
+                                                                                                                                                                        allow some "quiet" space that can be duplicated
+                                                                                                                                                                        to the amount of time needed. THANKS! ©
+
+
+                                                              TOP SECRET//SI//NOFORN
+                                                                    Page 17 of 39
+
+
+                               TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                  Topic                   Page Classification                     Screen Number
+                      (TS//SI//NF) BR or PR/TT    TOP SECRET//CO MINT//NOF ORN                      13 of 27
+                        Unique Query Result
+                                Home             Exit |      Glossary        |        Back          |        Next
+FRAME ID: 4100
+                    

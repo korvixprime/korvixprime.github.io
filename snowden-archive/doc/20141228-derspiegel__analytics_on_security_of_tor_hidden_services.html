@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analytics On Security Of Tor Hidden Services · Snowden Archive · Korvix Prime</title>
+  <meta name="description" content="Full-text search of the Snowden documents published by news outlets from 2013 to 2018, with dates, outlets and classification markings.">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="Analytics On Security Of Tor Hidden Services · Snowden Archive · Korvix Prime">
+  <meta property="og:description" content="Full-text search of the Snowden documents published by news outlets, 2013 to 2018.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../snowden-archive/archive.css">
+</head>
+<body class="page-graph page-archive">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html" aria-label="Korvix Prime home">
+        <img src="../../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../../index.html#cover">What we cover</a>
+        <a href="../../index.html#latest">Latest</a>
+        <a href="../../index.html#about">About</a>
+        <a href="../../usaid-files-graph.html">USAID Files</a>
+        <a href="../../snowden-archive.html">Snowden Archive</a>
+        <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="d-title">
+      <div class="wrap">
+        <p class="muted"><a href="../../snowden-archive.html">← Back to search</a></p>
+        <div class="page-hero">
+          <span class="section-label">Snowden Archive · Der Spiegel · 2014-12-28</span>
+          <h1 id="d-title">Analytics On Security Of Tor Hidden Services</h1>
+        </div>
+        <p><a class="btn btn-ghost arc-pdf" href="../pdfs/2014/20141228-derspiegel__analytics_on_security_of_tor_hidden_services.pdf" rel="noopener">Open the original PDF</a></p>
+        <dl class="arc-meta"><dt>Published</dt><dd>2014-12-28 by Der Spiegel</dd><dt>Pages</dt><dd>26</dd><dt>File size</dt><dd>3.6 MB</dd><dt>Text source</dt><dd>Embedded PDF text</dd><dt>Highest marking found</dt><dd>TOP SECRET</dd><dt>Markings found</dt><dd>TOP SECRET STRAP1 COMINT</dd><dt>Declassify on</dt><dd>None found</dd><dt>Dates mentioned</dt><dd>None found</dd><dt>File name</dt><dd>20141228-derspiegel__analytics_on_security_of_tor_hidden_services.pdf</dd></dl>
+        <p class="arc-nav"><a data-prev href="20141228-derspiegel__analytic_challenges_from_active_passive_integration_when_nsa_attacks_ipsec_vpns.html">← Previous document</a> <a data-next href="20141228-derspiegel__bluesnort_program_on_net_defense_from_encrypted_communications.html">Next document →</a></p>
+        <details class="arc-text" open><summary>Extracted text</summary><pre id="t">Tor Hidden Services
+                              How Hidden is &#x27;Hidden&#x27;?
+
+
+                                                                   - ICTR Network Expl
+
+
+© This information is exempt under the Freedom of Information Act 2000 {FOIA) and may be exempt under other UK
+n  information legislation. Refer any FOIA queries to GCHQ on
+
+
+                                                                    UK TOP SECRET STRAP1 COMINT
+
+
+        •       Tor is an implementation of 2nd generation onion routing
+
+        •       Originally sponsored by the US Naval Research Laboratory
+
+        •       Later became an Electronic Frontier Foundation project
+
+        •       Helps to prevent network traffic analysis &amp; surveillance
+
+        •       Open network with over 2000 nodes
+
+        •      Anonymity tool
+
+        •       Uses multiple layers of encryption
+
+        •       Multi-hop proxy
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+    2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+             Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide       2 throughout the recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must^ f j f f c ^ ^ j f l f t f l v j f fdissemination outside the
+
+
+                                                                    UK TOP SECRET STRAP1 COMINT
+
+
+        •       General Tor research
+
+        •       HOMING TROLL
+
+                  -     Bridge discovery capability
+
+        •       Hidden Services
+
+        •       Helped with a few deanonymisation techniques
+
+        •       Worked with JTRIG &amp; MCR (Maths &amp; Crypt research)
+
+        •       Provided support to OP SUPERIORITY
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+    2000 and may be subject to exerrmtion under other UK information leaislation. Refer disclosure requests to GCHQ on
+
+             Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide       3 throughout the recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must^ f j f f c ^ ^ j f l f t f l v j f fdissemination outside the
+
+
+                                                                                                                   m
+                                                            TOR
+
+
+       Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+2000 and may be subject to exemntion under other UK information leoislation. Refer disclosure requests to GCHQ on
+
+
+                                                         UK TOP SECRET STRAP1 COMINT
+
+
+                                                                                                  is       ah
+                                                                                                                 Ltn
+
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act                 S^^B
+    2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+          Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 5    throughout the recipient organisation,b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ;must^fjffc^^jflftflvjffdissemination outside the
+
+
+                                                      UK TOP SECRET STRAP1 COMINT
+
+
+ •     The Good
+         -     People living in oppressive countries (circumvent firewalls)
+         -    Access to free media instead of state propaganda
+         -     People can say what they want without it being linked to their public profile
+
+
+ •     The Bad
+         -     Bot herders use Tor to give instructions to their bots
+         -    Allows paedophiles access content without linking themselves to it
+         -     State actors can launch attacks without being attributable
+         -     &quot;Anonymous&quot; &amp; LULZSec
+
+
+© Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+ 2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+     Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+      throughout the recipient organisation, b i ^ ^ C y g p a g ç ^ s . ^ o r ; m u s t ^ ^ t ^ t j ^ i ^ ^ r dissemination outside the
+
+
+                                                     UK TOP SECRET STRAP1 COMINT
+
+
+ •     Any traffic between the client &amp; tor is heavily encrypted.
+
+ •     We can only really see traffic from an exit node to a website
+         -    But we don&#x27;t know where this traffic originated from
+
+ •     Still could link up aliases though                                                                                 ^^^m
+         -    &#x27;Somebody&#x27; could still visit a dodgy forum and log in with an alias, or even
+              send an email using a known target email address (Assuming they don&#x27;t
+              use SSL).                                                   ^ ^ ^ ^ ^ ^ ^
+
+ •     Phew... at least there is some intelligence gain.... Right?
+
+
+© Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+ 2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+     Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+      throughout the recipient organisation, b i ^ ^ c y g p a f j ^ ^ o r ; m u s t ^ ^ t ^ t j ^ i ^ ^ r dissemination outside the
+
+
+                                                         UK TOP SECRET STRAP1 COMINT
+
+
+    .       Hides the IP address of a web service
+
+    .       Protects content providers by anonymously hosting content
+
+    .       Publication of undesirable content
+
+    .       Both client and server are anonymous to an observer and to each other
+
+
+                          Normal Tor                                                          Hidden Services
+                User                                    Website                           User                             Website
+
+
+                               Clear text                                                               Encrypted
+
+
+            Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+        g    throughout the recipient organisation, bi^^Cljtgjpermis^&#x27;or; must j ^ j ^ t ^ t j ^ i ^ ^ r dissemination outside the
+olluë O                     rti-rt-i               rt                 ic-irt n
+
+
+                                                              UK TOP SECRET STRAP1 COMINT
+
+
+        •      Not much...
+
+
+        •      All Hidden Service traffic is heavily encrypted.
+
+
+        •      Most we can gather is that one Tor node talks to another (IP level)
+
+
+        •      Hiding in the crowd at its best!
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+    2000 and may be subject to exerrmtion under other UK information leaislation. Refer disclosure requests to GCHQ on
+
+             Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide       9 throughout the recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must ^fjffc^^jflftflvjff dissemination outside the
+
+
+ •     What&#x27;s this .onion business?
+         -    TLD Tor uses to initiate a connection to a hidden service
+
+ •     Example onion domain                                                                                                                w
+         -     16 characters in base32 (few characters are actually missing)
+         -     oqznfi3tdo6nwg3f.onion
+
+ •     DNS?                                                                                                                     ^ ^ ^ L
+         -    Tor uses something similar to DNS to resolve an onion domain
+         -    Onion domains &#x27;resolve&#x27; to 3+ IP addresses called Introduction Points (IPT)
+
+
+© Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+ 2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+     Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+      throughout the recipient organisation, b i ^ ^ C y g p a g ç ^ s . ^ o r ; m u s t ^ ^ t ^ t j ^ i ^ ^ r dissemination outside the
+
+
+                                                  UK TOP SECRET STRAP1 COMINT
+
+
+                                   Pieces of the Jig-Saw
+          The actual Hidden Service (HS)
+           -    Where the service actually originates from
+
+          User
+           -    The user who wishes to access the Hidden Service
+
+          Hidden Service Directory (HSDir)
+           - A directory server that hold information on a Hidden Service
+
+          Introduction Point (IPT)                                                                           j
+           -    Hidden Service&#x27;s &#x27;front door&#x27; / relay
+
+          Rendezvous Point (RP)
+           -    Client&#x27;s &#x27;front door&#x27; / relay
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act   Sp&amp;tl
+    2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 11 throughout the recipient organisation, bi^^CljtgjP^^jsr^or; must ^fjffc^^jflftflvjff dissemination outside the
+
+
+                                                              UK TOP SECRET STRAP1 COMINT
+
+
+    1.      HS selects random IPTs
+
+    2.      HS uploads descriptor to HSDir
+
+    3.      Client finds out about HS
+
+    4.     Client requests descriptor from HSDir
+
+    5.     Client selects a random RP
+
+    6.     Client contacts one IPT
+
+    7.      HS replies to RP
+
+    8.      RP relays between client and HS
+
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+    2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 12 t h r o u g h o u t the recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must ^fjffc^^jflftflvjff dissemination outside the
+
+
+                                                              UK TOP SECRET STRAP1 COMINT
+
+
+    1.      HS selects random IPTs
+
+    2.      HS uploads descriptor to HSDir
+
+    3.      Client finds out about HS
+
+    4.      Client requests descriptor from HSDir
+
+    5.      Client selects a random RP                                                     HSDir
+                                                                                                                               IPT
+    6.      Client contacts one IPT
+
+    7.      HS replies to RP
+                                                                                                                              t
+    8.      RP relays between client and HS
+                                                                                                                               HS
+
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+    2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 13 t h r o u g h o u t the recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must ^fjffc^^jflftflvjff dissemination outside the
+
+
+                                                                      UK TOP SECRET STRAP1 COMINT
+
+
+                                                            Fitting it together
+     1.      HS selects random IPTs
+                                                                                                                                               Client
+     2.      HS uploads descriptor to HSDir
+                                                                                                                                        ^nj^gr
+     3.      Client finds out about HS
+
+     4.      Client requests descriptor from HSDir
+
+     5.      Client selects a random RP                                                                 HSDir
+                                                                                                                                                 IPT
+     6.      Client contacts one IPT
+
+     7.      HS replies to RP
+
+     8.      RP relays between client and HS
+                                                                                                                                                HS
+
+
+    © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+     2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 14 t h r o u g h o u t t h e recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must ^ f j f f c ^ ^ j f l f t f l v j f f dissemination outside the
+
+
+                                                       UK TOP SECRET STRAP1 COMINT
+
+
+                                               Fitting it together
+    1.    HS selects random IPTs
+                                                                                                               Client
+    2.    HS uploads descriptor to HSDir
+
+    3.    Client finds out about HS
+
+   4.     Client requests descriptor from HSDir
+
+    5.    Client selects a random RP                                                                            IPT
+    6.    Client contacts one IPT
+
+    7.    HS replies to RP
+
+   8.     RP relays between client and HS
+                                                                                                                HS
+
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+    2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 15 t h r o u g h o u t t h e recipient organisation, bi^^CljtgjP^^jsr^or; must ^fjffc^^jflftflvjff dissemination outside the
+
+
+                                                               UK TOP SECRET STRAP1 COMINT
+
+
+                                                      Fitting it together
+    1.      HS selects random IPTs
+                                                                                                                                Client
+    2.      HS uploads descriptor to HSDir
+                                                                                                                        l 3 l
+    3.      Client finds out about HS
+
+    4.      Client requests descriptor from HSDir
+
+    5.      Client selects a random RP                                                                                           IPT
+    6.      Client contacts one IPT
+
+    7.      HS replies to RP
+
+    8.      RP relays between client and HS
+                                                                                                                                HS
+
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act                              SjO
+    2000 and may be subject to exemDtion under other UK information leaislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 16 t h r o u g h o u t t h e recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must ^fjffc^^jflftflvjff dissemination outside the
+
+
+                                                       UK TOP SECRET STRAP1 COMINT
+
+
+                                               Fitting it together
+    1.    HS selects random IPTs
+                                                                                                                Client
+    2.    HS uploads descriptor to HSDir                                                                  «HP
+    3.    Client finds out about HS
+
+   4.     Client requests descriptor from HSDir
+
+    5.    Client selects a random RP                                                                             IPT                       RP
+    6.    Client contacts one IPT
+
+    7.    HS replies to RP
+
+   8.     RP relays between client and HS
+                                                                                                                HS
+
+
+    © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+     2000 and may be subject to e X P m n 1 &quot; i n n I i n r l p r nfhpr UK infnrmatinn Ipriklatinn Rpfpr riidrlosure requests to GCHQ on
+                                              I
+        Contains Intellectual Property ownea ana/or managea oy uwnersnip uui-ig. i ne material may be disseminated
+Slide 17 t h r o u 9 h o u t t h e recipient organisation, bi^^C^@|perm:5&#x27;-/on m u s ^ ^ t ^ t j ^ ^ l ^ r dissemination outside the
+
+
+                                                            UK TOP SECRET STRAP1 COMINT
+
+
+                                                   Fitting it together
+    1.     HS selects random I PTs
+                                                                                                                           Client
+    2.     HS uploads descriptor to HSDir                                                                           •HI
+    3.     Client finds out about HS
+
+    4.     Client requests descriptor from HSDir
+
+    5.     Client selects a random RP                                                    HSDir
+                                                                                                                            IPT
+    6.     Client contacts one IPT
+
+    7.     HS replies to RP
+
+    8.     RP relays between client and HS
+                                                                                                                           HS
+
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+    2000 and may be subject to exemDtion under other UK information leaislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 18 t h r o u g h o u t the recipient organisation,b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ;must^fjffc^^jflftflvjffdissemination outside the
+
+
+                                                UK TOP SECRET STRAP1 COMINT
+
+
+   1.    HS selects random IPTs
+                                                                                                   Clien
+   2.    HS uploads descriptor to HSDir
+
+   3.    Client finds out about HS
+
+   4.    Client requests descriptor from HSDir
+
+   5.    Client selects a random RP
+                                                                       HSDir
+                                                                                                    IPT                     RP
+   6.    Client contacts one IPT
+
+   7.    HS replies to RP
+
+   8.    RP relays between client and HS
+                                                                                                    HS
+
+
+  © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+   2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 19 t h r o u 9 h o u t ^ e recipient organisation, bi|tj£0|l@|paj;|3{s^on must dissemination outside the
+                                                       omanicatinri
+
+
+                                              UK TOP SECRET STRAP1 COMINT
+
+
+          Rendezvous Point (RP)
+      -       What if we owned the RP?
+      -       Traffic still encrypted, although only a single layer of encryption
+      -       Still only content, don&#x27;t know who the user is or where the HS is located
+      -       Clients randomly select their RP so unlikely to be picked anyway
+
+
+          Hidden Service Directory (HSDir)
+      -       If we take a HSDir down, there are still many left
+      -       Could potentially collect onion domains if we acted as a HSDir
+
+
+          Client                                                                                        ^
+      -       No real way to distinguish between a Tor user accessing the web or a HS
+
+
+© Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+ 2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+    Contains Intellectual Property ownea ana/or managea Dy uwnersnip &lt;jL.hu. i ne material may be disseminated
+     throughout the recipient organisation, b i ^ ^ C y g p ^ B ^ o n musthj^jfjl^tj^flvJ^r dissemination outside the
+
+
+                                                     UK TOP SECRET STRAP1 COMINT
+
+
+ •      Introduction Points (IPT)
+         -    All Hidden Service IPTs are listed on its descriptor (the thing that&#x27;s stored
+              on a HSDir)
+         -    Potential for an attack on IPTs to stop them accepting connections for the
+              HS
+         -    This could be done using a &#x27;Coil Attack&#x27;
+
+
+         -     Doesn&#x27;t stop a HS selecting another set of IPTs
+         -     HS can encrypt their IPTs in their descriptor (but not many do)
+
+
+© Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+ 2000 and may be subject to exerrmtion under other UK information leaislation. Refer disclosure requests to GCHQ on
+
+     Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+      throughout the recipient organisation, b i ^ ^ c y g p a f j ^ ^ o r ; m u s t ^ ^ t ^ t j ^ i ^ ^ r dissemination outside the
+
+
+                                                        UK TOP SECRET STRAP1 COMINT
+
+
+           Hidden Service (HS)
+             -    What about exploiting the HS directly?
+
+
+             -    Potential to identify the IP addresses hidden services
+                     •    But cant really say which one
+
+
+             -    Identified a beaconing pattern from HS
+
+
+             -    Dependant on collection posture
+
+
+             -    Great for PRESTON
+
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act              fë*
+    2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 22 throughout the recipient organisation,bi^^CljtgjP^^jsr^or;must^ f j f f c ^ ^ j f l f t f l v j f fdissemination outside the
+
+
+                                                                 UK TOP SECRET STRAP1 COMINT
+
+
+    © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+     2000 and may be subject to exprnntïnn unrlpr nthpr I IK infnrmat-inn Ipnklatinn Rpfpr disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+                                                                                                                                                             IMWJititi
+                                                                                                                                                             ÉÉMH
+Slide 23 throughout the recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must^ f j f f c ^ ^ j f l f t f l v j f fdissemination outside the
+
+
+                                                                                                                                  0
+
+
+                                                                                                                                  0
+
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+    2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 24 throughout the recipient organisation, bi^£0|fg|paf;£9(Sjvori must l ^ j ^ t ^ t j ^ i ^ ^ r dissemination outside the
+
+
+                                                          UK TOP SECRET STRAP1 COMINT
+
+
+           Tor helps people become anonymous
+
+           Very naughty people use Tor
+
+            Hidden Services hide the fact web content even exits!
+
+            Near impossible to figure out who is talking to who
+
+            Its complicated
+
+           Some areas for further research
+
+            Until then... Doesn&#x27;t stop us from using them
+
+    ) Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+     2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to GCHQ on
+
+        Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+Slide 25 throughout the recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must ^fjffc^^jflftflvjff dissemination outside the
+
+
+                                                               UK TOP SECRET STRAP1 COMINT
+
+
+                                                   Questions?
+
+
+   © Crown Copyright. All rights reserved. This information is exempt from disclosure under the Freedom of Information Act
+    2000 and may be subject to exerrmtion under other UK information leaislation. Refer disclosure requests to GCHQ on
+
+           Contains Intellectual Property owned and/or managed by Ownership GCHQ. The material may be disseminated
+            throu
+Slide 26          g h o u t t h e recipient organisation, b i ^ ^ C l j t g j P ^ ^ j s r ^ o r ; must ^fjffc^^jflftflvjff dissemination outside the</pre></details>
+        <p class="graph-note">Text, markings and dates were extracted automatically and may contain errors. The PDF is the authoritative copy.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../../index.html">
+            <img src="../../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../../index.html#cover">What we cover</a>
+          <a href="../../index.html#latest">Latest</a>
+          <a href="../../index.html#about">About</a>
+          <a href="../../usaid-files-graph.html">USAID Files</a>
+          <a href="../../snowden-archive.html">Snowden Archive</a>
+          <a href="../../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+          <!-- PENDING counsel/terms confirmation: include this Grok credit only if counsel confirms SpaceXSI/Grok terms apply to these portraits. Exact tool, prompt, and commercial-use terms are currently UNCONFIRMED. -->
+          <!-- <p class="footer-meta">Team portraits created with Grok. These images are AI-generated and are not photographs of real people.</p> -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../snowden-archive/doc.js" defer></script>
+  <script src="../../js/follow-card.js?v=2" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,416 @@
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+
+
+                         PRESTON Business Processes
+
+
+                                                     Version 1.0
+
+
+                                                      Synopsis
+
+                The purpose of this document is to present a brief study of the
+                             PRESTON Business Processes.
+
+
+                                                                             Signature                       Date
+
+Creator:
+                       (TPS)
+
+Approver(s):
+                       (OPA-SSOS)
+
+                       (OPA-SSOS)
+
+                       (TFE)
+
+
+                                                        1 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+
+Distribution
+            (H/OPA-SSOS)                                                          (OPP-LEG)
+                 (OPA-SSOS)                                                      (H/GSOC)
+           (OPA-SSOS)                                                        (GSOC)
+                        (OPA-SSOS)                                                  (GSOC)
+             (OPA-SSOS)                                                        (GSOC)
+            (OPA-SSOS)                                                       (GSOC)
+                 (OPA-SSOS)                                                    (GSOC)
+                  (TFE)                                                               (R41)
+                          (TFE)                                             (OPD-GTE)
+                (TFE)                                                        (OPA-BUDE SSO)
+                 (TPM)                                                      (OPA-SCAR)
+               (NTAC)                                                        (ITSERV)
+                (NTAC)                                                       (ITSERV)
+                    (NTAC)                                                 (ITSERV)
+                    (OPA-ACD SMT)                                             (OPA-ACD)
+                (OPA-ACD Dataflow)                                          (OPA-ACD)
+            (OPI-BROK)
+
+
+Document Amendment History
+ Version                     Date                        R&A                           Amendments
+
+     0.5               17 April 2007                        -            Updated following review with
+                                                                         PRESTON Ops.
+
+     0.6                8 May 2007                       Yes             Updated following formal review
+                                                                         (reference PRR
+                                                                         Sigmod/00184CPO/4502/SIG006
+                                                                         400/16)
+
+     1.0                8 May 2007                          -            First formal issue
+
+
+Soft Copy References
+File References for this document when issued:
+       vob:/preston/tech/analysis/preston-business-analysis.doc
+
+                                                        2 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+
+Contents
+1      INTRODUCTION.................................................................................................5
+
+1.1 Objectives ..........................................................................................................5
+1.2 Glossary.............................................................................................................5
+
+2      USE CASES .......................................................................................................6
+
+2.1 Use-Case Model Overview................................................................................6
+2.2 Actors.................................................................................................................6
+2.3 Use cases ..........................................................................................................6
+
+3      USE CASE: ENABLE INTERCEPTION .............................................................7
+
+3.1 Brief description................................................................................................7
+3.2 Basic flow ..........................................................................................................8
+3.3 Alternate flows ..................................................................................................8
+
+4      USE CASE: DISABLE INTERCEPTION ..........................................................10
+
+4.1 Brief description..............................................................................................10
+4.2 Preconditions ..................................................................................................10
+4.3 Basic flow ........................................................................................................10
+4.4 Further detail ...................................................................................................10
+
+5      USE CASE: PRODUCE INTELLIGENCE ........................................................11
+
+5.1 Brief description..............................................................................................11
+5.2 Preconditions ..................................................................................................12
+5.3 Basic flow ........................................................................................................12
+5.4 Alternate flows ................................................................................................12
+
+6      USE CASE ANALYSIS.....................................................................................13
+
+6.1 Enable interception.........................................................................................13
+6.2 Produce intelligence .......................................................................................17
+6.3 Business Workers and Business Actors ......................................................18
+6.4 Business Entities ............................................................................................19
+
+                                                        3 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+6.5 Organisational responsibilities......................................................................21
+
+7      DERIVED USE CASES ....................................................................................22
+
+7.1 Collection system ...........................................................................................22
+7.2 Stream routing.................................................................................................23
+
+
+                                                        4 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+1       INTRODUCTION
+
+1.1 Objectives
+This document presents analysis on the PRESTON business processes. This
+analysis can be used:
+    •    To understand how business change affects the system.
+    •    To derive requirements for the development.
+    •    To derive test cases to verify the correctness of the development.
+The objectives of this document are:
+    •    To present the PRESTON business processes.
+    •    To describe how the business processes are implemented using the
+         PRESTON systems.
+    •    To derive use cases from the business processes.
+
+1.2 Glossary
+GCHQ           Government Communications Headquarters.
+NTAC           National Technical Assistance Centre.
+
+
+                                                        5 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                          Sigmod/00003CPO/4502/SIG010900/23
+                                                                                           8 May 2007
+2      USE CASES
+
+2.1      Use-Case Model Overview
+The Business Use Case Model for PRESTON is presented in the diagram below.
+
+
+                                                   Enable interception
+            Interception authority
+
+
+                                                   Disable interception
+                                                                                               Intelligence analyst
+
+
+                                                   Produce intelligence
+                     Target
+
+
+2.2 Actors
+The Use Case Model describes the following actors:
+ Interception authority                   The interception authority is responsible for approving
+                                          the interception warrants placed on targets.
+ Target                                   The target is a potential source of intelligence.
+ Intelligence analyst                     The intelligence analyst is responsible for delivering
+                                          intelligence from intercepted target communications.
+
+
+2.3 Use cases
+The Use Case Model describes the following Use Cases:
+ Enable interception                      This use case describes how the Intelligence analyst
+                                          enables an interception service.
+ Disable interception                     This use case describes how the Intelligence analyst
+                                          terminates use of an interception service.
+ Produce intelligence                     This use case describes how an Intelligence analyst
+                                          produces intelligence from a Target's intercept.
+
+                                                         6 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                                     SECRET STRAP 1
+PRESTON Business Processes                                              Sigmod/00003CPO/4502/SIG010900/23
+                                                                                               8 May 2007
+3      USE CASE: ENABLE INTERCEPTION
+
+
+                                                          Enable interception
+            Interception authority                                                                    Intelligence analyst
+
+
+                        : Intelligence analyst            : Interception authority       : Inter ception capa bil ity
+
+
+                      Identify communication
+                               address
+
+                Intention to               no
+                target?
+                                        yes
+
+                                Request
+                                feasibi li ty
+
+
+                             Draft warrant                                              Conduct
+                                                                                     feas ibi li ty check
+
+
+                                                no
+                 Feasi b le ?
+
+
+                                 Add to
+                                schedule
+
+
+                                Comp lete                          Consider
+                                 warrant                            warrant
+
+
+                                                        Approval                no
+                                                        granted?
+                                                                         yes
+
+
+                          Prepare collection                        Advise
+                               request
+
+
+                                                                                      Provisi on communi catio n
+                                                                                               address
+
+
+3.1      Brief description
+This use case describes how the Intelligence analyst enables an interception service.
+
+
+                                                            7 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                     SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+3.2      Basic flow
+The use case begins when an intelligence analyst wishes to place a target on cover.
+{Identify communication address}
+The analyst identifies the target's communication address. For some types of
+communication, it will be necessary to check the subscriber's identity with the
+Tasking manager, to verify that the communication address is indeed the property of
+the target.
+[Should this include a subscriber check use case?]
+The analyst requests a feasibility study describing the communication address.
+The analyst initiates drafting of a warrant application in conjunction with the OPP-
+LEG.
+{Conduct feasibility check}
+A feasibility check is performed, in conjunction with the data provider.
+The communication address is added to the warrant schedule.
+The warrant is completed, and sent to OPP-LEG.
+The warrant is sent to the FCO WLD for approval.
+{Consider warrant}
+FCO WLD considers the case for the warrant.
+The WLD apartment advises GCHQ and the interception capability that interception
+is approved.
+A collection request form [MIDDLESEX GREEN] is prepared for submission.
+The communication address is advised to the interception capability and interception
+begins.
+The use case ends.
+
+3.3 Alternate flows
+
+3.3.1 No intention to target
+At {Identify communication address}, if there is no intention to target based on
+information gained.
+The use case ends.
+
+3.3.2 Not feasible to intercept
+At {Conduct feasibility check} if the interception is not feasible.
+
+
+                                                        8 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+The use case ends.
+
+3.3.3 Warrant not approved
+At {Consider warrant}, if the case for warrantry is not strong enough.
+The use case ends.
+
+
+                                                        9 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                             SECRET STRAP 1
+PRESTON Business Processes                                          Sigmod/00003CPO/4502/SIG010900/23
+                                                                                           8 May 2007
+4         USE CASE: DISABLE INTERCEPTION
+
+
+                                                                           Disable interception
+                               Intelligence analyst
+
+
+                                           : Intelligence analyst   : I nterce ption capabi lity
+
+
+                                                Request                     Term inate
+                                               termination                 interception
+
+
+4.1       Brief description
+This use case describes how the Intelligence analyst terminates use of an
+interception service.
+
+4.2       Preconditions
+      •   Target intercept has been enabled.
+
+4.3       Basic flow
+The use case begins when an Intelligence analyst wishes to terminate use of an
+interception warrant.
+The Intelligence Analyst notifies the tasking authority that the interception is to be
+terminated.
+The interception capability is de-tasked, and intercept ceases.
+The use case ends.
+
+4.4 Further detail
+There is a follow-up legal process involving OPP-LEG and FCO/WLD where the
+number(s) are formally removed from the warrant schedule (or the whole warrant is
+cancelled).
+                                       10 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                             SECRET STRAP 1
+
+
+                                                SECRET STRAP 1
+PRESTON Business Processes                                            Sigmod/00003CPO/4502/SIG010900/23
+                                                                                             8 May 2007
+5      USE CASE: PRODUCE INTELLIGENCE
+
+
+                                                  Produce intelligence
+                  Target                                                                            Intelligence analyst
+
+
+                       : Intelligence analyst      : Interception capability             : Target
+
+
+                                                                                        Communicate
+
+
+                                                           D

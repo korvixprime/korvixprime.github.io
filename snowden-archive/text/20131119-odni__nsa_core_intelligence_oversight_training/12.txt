@@ -1,0 +1,279 @@
+ 11 March 2004
+                                                A-4
+      SECRETY/COMINT/^
+
+
+     SECRETV/COMINTVJ
+
+   * Signals collected during the search of the signals environment for foreign communications
+that may be developed into sources of signals intelligence;
+   * Signals collected during the monitoring of foreign electronic surveillance activities directed
+at United States communications consistent with the Foreign Intelligence Surveillance Act of
+1978;and
+    * Signals collected during the testing and training of personnel in the use of signals
+intelligence collection equipment in the United States consistent with the Foreign Intelligence
+Surveillance Act of 1978.
+Sec. 4: Procedures (U)
+        A.-fë^Signals Intelligence: Communications of, or concerning. United States persons.
+The United States Signals Intelligence System may collect, process, retain and disseminate
+foreign communications that are also communications of, or concerning, United States persons.
+Communications of, or concerning, United States will be treated in the following manner.
+           1. Collection
+                (a) (S//SI) Communications of or concerning a United States person may be
+intercepted intentionally or selected deliberately through use of a selection term or otherwise
+only:
+                     ( 1 ) with the consent of such United States person. Where a United States
+person has consented, by completion of the appropriate Consent Agreement appended hereto, to
+the use of a selection term intended to intercept communications originating by or referencing
+that person, the National Security Agency may use such selection term to select foreign
+communications; or
+                     (2) with specific prior court order pursuant to the Foreign Intelligence
+Surveillance Act of 1978 where applicable. All United States Signals Intelligence System
+requests for such court orders or approvals shall be forwarded by the Director, National Security
+Agency for certification by the Secretary of Defense or the Deputy Secretary of Defense (in case
+of the unavailability of both of these officials and in emergency situations, certification may be
+granted by another official authorized by executive order to certify such requests), and thence to
+the Attorney General; or
+                     (3) with the specific prior approval of the Director, National Security Agency,
+in any case in which the United States person is reasonably believed to be held captive by a
+foreign power or by a group engaged in international terrorist activities. The Attorney General
+will be notified when the Director authorizes selection of communications concerning a United
+ States person pursuant to this provision; or
+                                                                                Annex to Policy 1-23
+                                                                               Dated: 11 March 2004
+                                                   A-5
+
+
+      SECRET//COMINTA
+
+                   (4) with specific prior approval by the Attorney General based on a finding by
+the Attorney General that there is probable cause to believe the United States person is an agent
+of a foreign power and that the purpose of the interception or selection is to collect significant
+foreign intelligence. Such approvals shall be limited to a period of time not to exceed ninety
+days for individuals and one year for entities.
+               (b) (0//0I) Communications of, or concerning (1)1
+
+                                                             lay be intercepted intentionally, or
+selected deliberately (through the use of a selection term or otherwise), upon certification in
+writing by the Director, NSA to the Attorney General. Such certification shall take the form of
+the Certification Notice appended hereto. An information copy shall be forwarded to the Deputy
+Secretary of Defense. Collection may commence upon the Director, NSA's certification. In
+addition, the Director, NSA shall advise the Attorney General and the Deputy Secretary of
+Defense on an annual basis of all such collection.
+                ( ) (G)-For purposes of the application of Parts 1, 2 and 3 of Procedure 5 (and
+                c
+
+subsection 4.A.1 (a) of this annex) to the activities of the United States Signals Intelligence
+System, any deliberate interception, selection or use of a selection term shall be deemed to
+constitute electronic surveillance; and "significant foreign intelligence" shall mean not only those
+items of information that are in themselves significant, but also items that are reasonably
+believed, based on the experience of the United States Signals Intelligence System, when
+analyzed together with other items, to make a contribution to the discovery of "significant
+foreign intelligence.",
+
+
+                    (1) The emergency provision in Section D of Part 2, Procedure 5, of DoD
+5240.1-R, may be employed to authorize deliberate selection of communications of, or
+concerning, a United States persons defined in the Appendix to DoD Regulation 5240.1-R, when
+that person is outside the United States.
+                    (2) If the United States Signals Intelligence System is intentionally collecting
+the communications of or concerning a non-resident alien abroad who enters the United States in
+circumstances that suggest that the alien is an agent of a foreign power, collection of the
+communications of that alien may continue for a period not to exceed seventy-two hours after it
+is learned that the alien is in the United States while the United States Signals Intelligence
+
+
+                                                                             Annex to Policy 1-23
+                                                                            Dated: 11 March 2004
+                                                A-6
+
+
+                                                  Communications acquired after the target
+known to be in the United States, and that are not solely of, or concerning, U.S. citizens or
+permanent resident aliens, may be disseminated for foreign intelligence purposes until such time
+as diplomatic status is established or Attorney General approval is obtained. In those instances
+in which the diplomatic status of the alien is established, or Attorney General approval for
+continued surveillance is obtained, communications of, or concerning, the alien may be
+disseminated in accordance with subsection 4.A.4 of these procedures.
+                    (3) If the United States Signals Intelligence System is intentionally collecting
+communications of, or concerning, a United States citizen or permanent resident alien abroad, it
+must terminate the surveillance promptly upon learning that person is in the United States.
+Electronic surveillance may be reinstituted only in accordance with FISA. In the event
+communications of, or concerning, the target continue to be collected before termination can be
+effected, processing and use of information derived from such communications shall be
+restricted to the greatest extent possible and special care shall be taken to ensure that such
+information is not disseminated for any purpose unless authorized in accordance with the
+provisions of FISA.
+                 (e) ffi/ZGI) -Communications transmitted on ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ H w i t h a
+terminal in the United States that services a U.S. person ma^^a^etecnoMnterception upon
+certification in writing by the Director, NSA to the Attorney General that the target of the
+collection is a foreign entity and that the purpose of the collection is to obtain foreign
+intelligence. The certification shall take the form of the Certification Notice appended hereto.
+Collection may commence upon the Director, NSA's certification^i^dditiorMh^Director, NSA
+will advise the Attorney General on an annual basis of all s u c h ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ H collection.
+The Deputy Secretary of Defense will be provided information copies of all certifications sent to
+the Attorney General.
+                (f) (S//SI) Provided the proposed monitoring is not otherwise regulated by Section
+4.A.1 (a)-(e), voice and facsimile communications with one communicant in the United States
+may be targeted for intercept only with the prior approval of the Attorney General or the
+Director, National Security Agency, as set forth below, unless those communications occur over
+channels used exclusively by a foreign power. The Director, National Security Agency, ma\
+apnrov^h^argeting of such communications if technical devices
+                         employed that limit acquisition by the National Security Agency to
+ communications where the target is a non-U.S. person located outside the United States.^!
+                                          ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ or to specific forms of
+communications used by those targets,f~
+communications. In those cases in which it is not possible to use such technical devices, the
+Attorney General must approve the targeting. Approvals granted by the Director, NSA under
+this provision shall be available for review by the Attorney General.
+               (ë)m                                     lay be intercepted in accordance with Section
+3 of this Annex.
+                                                                                Annex to Policy 1-23
+                                                                               Dated: 11 March 2004
+                                                  A-7
+      SECRET//COMINT/M
+
+
+      SECRET//COIMINT//
+
+
+                (h) (0//DI)Use of direction finding solely to determine the location of a
+transmitter does not constitute electronic surveillance or collection even if directed at
+transmitters believed to be used by United States persons. Unless collection of the
+communications is otherwise authorized pursuant to this annex, the contents of communications
+to which a United States person is a party monitored in the course of direction finding shall be
+used solely to identify the transmitter.
+           2. Retention (U)
+       • (0//0I) Foreign communications of, or concerning, United States persons that are
+intercepted by the United States Signals Intelligence System may be retained in their original
+form or as transcribed only:
+               (a) if processed so as to eliminate any reference to United States persons;
+                 (b) if necessary to the maintenance of technical data bases. Retention for this
+purpose is permitted for a period sufficient to allow a thorough exploitation and to permit access
+to data that are, or are reasonably believed likely to become, relevant to a current or future
+intelligent requirement. Sufficient duration may vary with the nature of the exploitation. In the
+context of a cryptanalytic effort, sufficient duration may consist of a period of time during which
+encrypted material is subject to, or of use in, cryptanalysis. In the case of international
+commercial communications that may contain the identity of United States persons and that are
+not enciphered or otherwise thought to contain secret meaning, sufficient duration is one year
+unless the Deputy Director for Operations, National Security Agency, determines in writing that
+retention for a longer period is required to respond to authorized foreign intelligence or
+counterintelligence requirements; or
+              (c) if dissemination of such communications without elimination of references to
+such United States persons would be permitted under section 4.A.4 below.
+           3. Processing (U)
+               (a) (S//SI) Foreign communications of, or concerning, United States persons must
+be processed in accordance with the following limitations:
+                  (1) When a selection term is intended to intercept a communication on the
+basis of encipherment or some other aspect of the content of the communication, rather than the
+identity of a communicant or the fact that the communication mentions a particular individual:
+                       (a) No selection term may be used that is based on content and that is
+reasonably likely to result in the interception of communications to or from a United States
+person, or which has in the past resulted in the interception of a significant number of such
+                                                                            Annex to Policy 1-23
+                                                                           Dated: 11 March 2004
+                                               A-8
+
+
+     SECRET//COMINTA
+
+communications, unless there is reasonable cause to believe that foreign intelligence or
+counterintelligence will be obtained by use of such a selection term.
+                        (b) All such selection terms shall be reviewed annually by the Deputy
+Director for Operations, National Security Agency, or his designee to determine whether there is
+reasonable cause to believe that foreign intelligence or counterintelligence will be obtained by
+the use of these selection terms. The review of such selection terms shall include an examination
+of whether such selection terms have in the past resulted in the acquisition of foreign
+intelligence.
+                        (c) Selection terms based on content that have resulted or that are
+reasonably likely to result in the interception of communications to or from a United States
+person shall be designed to defeat, to the extent practicable under the circumstances, the
+interception of such communications not containing foreign intelligence.
+                    (2) Foreign communications collected by the United States Signals
+Intelligence System or other authorized entities may be forwarded to the National Security
+Agency as intercepted. This applies to forwarding to intermediate processing facilities, including
+those of authorized collaborating centers pursuant to written agreements, provided such
+forwarding does not result in the production by the United States Signals Intelligence System of
+information in violation of these procedures.
+                (b) (S//SI) Except as provided in (b)(1), radio communications that pass over
+channels with a terminal within the United States must be processed by use of selection terms,
+unless these communications occur over channels used exclusively by a foreign power.
+                    (1) Radio communications that pass over channels with a terminal in the
+United States may be processed without the use of selection terms only when necessary to
+determine whether a channel contains communications of foreign intelligence interest which the
+National Security Agency wishes to collect. Processing under this section may not exceed two
+hours without approval of the Deputy Director for Operations, National Security Agency, and
+shall in any event be limited to the minimum amount of time necessary to determine the nature
+of communications on the channel and the amount of such communications that include foreign
+intelligence. Once it is determined that the channel contains a sufficient amount of
+communications of foreign intelligence interest to warrant collection and exploitation to produce
+foreign intelligence, additional processing of the channel must utilize selection terms.
+           4. Dissemination (U)
+      • (C//0I) Dissemination of signals intelligence derived from foreign communications of, or
+concerning, United States persons is governed by Procedure 4 of DoD Regulation 5240.1-R.
+Dissemination of signals intelligence shall be limited to authorized signals intelligence
+consumers in accordance with requirements and tasking established pursuant to Executive Order
+12333. Dissemination of information that is not pursuant to such requirements or tasking that
+                                                                              Annex to Policy 1-23
+                                                                            Dated: 11 March 2004
+                                                A-9
+      S EC RET//COMI NT/,
+
+
+      SECRETV/COMINTVJ
+
+constitutes foreign intelligence or counterintelligence or that is otherwise authorized under
+Procedure 4 shall be limited to those departments or agencies that have subject matter
+responsibility. Dissemination of the identity of a United Stated person is authorized if it meets
+one of the following criteria, each of which is also deemed to meet the standard of "necessary to
+understand or assess" the importance of foreign intelligence information (otherwise, the identity
+of the United States person must be replaced by a generic term, e.g., United States citizen or
+United States corporation):
+          (a) The United States person has consented to the use of communications of or
+concerning him or her and has executed the applicable consent form;
+           (b) the information is available publicly;
+           (c) the identity of the United States person is that of a senior official in the Executive
+Branch. When this exemption is applied, the Deputy Director for Operations, National Security
+Agency, will ensure that domestic political or personal information is not retained or
+disseminated;
+           (d) the communication or information indicates that the United States person may be
+an agent of a foreign power;
+           (e) the communication or information indicates that the United States person may be:
+                (1) a foreign power as defined in Section 101 (a)(4) or (6) of FISA;
+               (2) residing outside the United States and holding an official position in the
+government or military forces of a foreign power such that information about his or her activities
+would constitute foreign intelligence;
+               (3) a corporation or other entity that is owned or controlled directly or indirectly
+by a foreign power; or
+              (4) acting in collaboration with an intelligence or security service of a foreign
+power and the United States person has, or has had, access to information or material classified
+by the United States;
+            (f) the communication or information indicates that the United States person may be
+the target of intelligence activities of a foreign power;
+           (g) the communication or information indicates that the United States person is
+engaged in the unauthorized disclosure of classified national security information;
+           (h) the communication or information indicates that the United States person may be
+engaging in international terrorist activities;
+                                                                           Annex to Policy 1-23
+                                                                         Dated: 11 March 2004
+                                                A-10
+
+
+      SECRET//COMINTA
+
+
+            (i) the interception of the United States person's communications was authorized by a
+court order issued pursuant to Section 105 of FISA or by Attorney General approval issued
+pursuant to Section 4.A.1 of this annex and the communication may relate to the foreign
+intelligence or counterintelligence purpose of the surveillance;
+            (j) the communication or information indicates a possible threat to the safety of a
+person or organization, including those who are targets, victims, or hostages of international
+terrorist organizations;
+           (k) the communication or information indicates that the United States person may be
+engaged in international narcotics trafficking activities;
+           (1) the communication or information is evidence that a crime has been, is being, or is
+about to be committed, provided that dissemination is for law enforcement purposes; or
+            (m) the identity of the United States person is otherwise necessary to understand
+foreign intelligence or counterintelligence or assess its importance. Access to technical data
+bases will be restricted to signals intelligence collection and analytic personnel. Requests for
+access from other personnel or entitie

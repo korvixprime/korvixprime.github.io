@@ -1,0 +1,397 @@
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                   D R A F T
+
+              NATIONAL SECURITY AGENCY
+              CENTRAL SECURITY SERVICE
+
+            FORT GEORGE G. MEADE, MARYLAND
+
+
+                  FOXACID SOP
+
+                        FOR
+
+        OPERATIONAL MANAGEMENT
+
+
+                         OF
+
+
+         FOXACID INFRASTRUCTURE
+
+
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                   D R A F T
+
+
+____________________________   ____________________________
+Prepared By:                   Reviewed By:
+
+
+____________________________   ____________________________
+Reviewed By:                   Reviewed By:
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                         D R A F T
+
+
+TABLE OF CONTENTS
+
+1.0      (S//SI) BACKGROUND/PURPOSE ...................................................................................4
+2.      (TS//SI) BILLET DESCRIPTION/ACE OBJECTIVES ......................................................5
+3.      GENERAL FOXACID SERVER INFORMATION .............................................................8
+   3.1. (TS//SI) FOXACID SERVER BACKGROUND .................................................................8
+   3.2. (TS//SI) FOXACID SERVER INTERACTION WITH CDR AND DATA FLOW ............8
+   3.3. (TS//SI) FOXACID SERVERS AND SUPPORTED MISSIONS ........................................8
+      3.4.(TS//SI) Exploits ................................................................................................................9
+      3.5.(TS//SI) Wrappers ............................................................................................................10
+      3.6.(TS//SI) PAYLOADS .......................................................................................................10
+4.      (TS//SI) ...............................................................................................................................11
+8.0      (TS//SI) SERVER IMMEDIATE ACTIONS .....................................................................13
+When a server goes down there are many possible issues and many possible solutions. The
+easiest and most common issue is a CDR back up. Initially you will see one or two servers go
+down. Soon after you will see a few more go down or all depending on how backed up CDR is.
+Occasionally, CDR will fix itself pretty quickly and other times will stay down for quite some
+time. Normally if CDR is down for more than half an hour, a ROC help ticket would be put in. ...
+13
+9.0      (TS//SI) UNDERSTANDING FOXACID SERVER INPUT TO FOXSEARCH .............13
+10.0 (TS//SI) LOADING SERVER SOFTWARE, FILTERS AND TESTING ........................14
+11. (TS//SI) LOADING FOXACID PLUGINS AND TESTING .............................................18
+12.0 (TS//SI) LOADING FOXACID PAYLOADS AND TESTING........................................19
+      Payload TEST TLNs                 20
+13.0 (TS//SI) FOXACID SERVER JQR ...................................................................................20
+14. (TS//SI) SPECIAL CASES .................................................................................................20
+15. (TS//SI) FOXACID Tools ...................................................................................................27
+
+
+                                                                                                                                                     3
+   TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                        D R A F T
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                         D R A F T
+
+
+1.0    (S//SI) BACKGROUND/PURPOSE
+
+Background.
+
+Purpose. To publish procedures for checking XSS viability of all tasked domains used by the
+FOXACID team. This SOP should also contain checks for potential exposure of XSS in actions
+that can be taken after viewing.
+
+
+                                                                                              4
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                         D R A F T
+2.     (TS//SI) BILLET DESCRIPTION/ACE OBJECTIVES
+
+
+                                                           5
+     TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                          D R A F T
+
+
+ TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                    D R A F T
+Number                                          Objective
+         Computer Network Exploitation Operations Support
+
+         Description: (TS//SI//REL) As a new member of the Production Operations Division's
+         FOXACID mission, your primary objective is the following:
+
+         - Learn the basics of the core FOXACID capabilities (Servers, Crafting, Deploying, Tags
+         and Cross-Site Scripting)
+         - Understand the purpose and functionality of your new TAO, Unix, FOXACID, WAITAUTO,
+         RAISEBED, FORRESTPLACE, FOXHelp and PUZZLECUBE accesses.
+         - Demonstrate an understanding of the TAO classification guide as it relates to the
+         FOXACID mission.
+  1      - Demonstrate an understanding of all key entities of TAO and how each corresponds to the
+         FOXACID mission.
+         - Receive FOXACID briefing from FOXACID team leader.
+         - Demonstrate understanding of the FOXACID deployment categories and the various
+         missions supported by the FOXACID team.
+         - Demonstrate understanding between FOXACID deployment categories, special
+         deployment process and deployment techniques.
+         - Sit in at least one ROC stand up meeting.
+         - Understand the roles and differences between FOXACID customer support and technical
+         stewardship of TAO's primary initial CNE access capability.
+         - Be assigned a FOXACID coach and mentor.
+
+
+         CNE Operator, responsible for TAO exploitation infrastructure
+
+         Description: (U//FOUO) Responsible for the operational posture of the FOXACID
+         infrastructure. Work with senior FOXACID team members to understand all aspects of the
+         FOXACID servers, to include knowing the fundamental basics and operations specific to
+         FOXACID.
+
+         Fundamental basics include:
+         - Server OS basics
+         - System Administration Functions
+         - XML.
+
+  2      Specific FOXACID operations:
+         - Missions supported by each FOXACID server
+         - Filter management
+         - Payload configurations
+         - Tool testing procedures
+         - Differences between exploit, wrappers and payload and the purpose for each one
+         - FOXACID server timing integration
+         - Data flow and server integration with CDR
+         - Server checklist familiarization
+         - Demonstrate understanding of FOXSEARCH applications
+         - Understand the FOXACID scripts and how they pertain to the FOXACID servers
+         - Immediate actions on servers for trouble shooting efforts.
+
+
+                                                                                                     6
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                     D R A F T
+
+
+ TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                    D R A F T
+        CNE Operator, responsible for unique mission support
+
+        Description: In addition to understanding how the FOXACID servers support traditional
+        FOXACID missions, be able to identify the infrastructure, filters and processes to
+        supporting the following:
+
+        - YACHTSHOP (Targeted)
+        - YACHTSHOP (Untargeted)
+  3     - Man In The Middle (SECONDDATE, MAGIC SQUIRREL and MAGICBEAN)
+        - FINKCOAT
+        - FRUGALSHOT
+        - Web Forum sessions
+        - QUANTUM missions
+        - FERRETCANNON (JSOC and CIA tools - i.e. BEACHHEAD)
+        - OLYMPUS/UNITERAKE Team capabilities.
+
+
+        CNE Operator, responsible for tool testing and implementation
+
+        Description: As a FOXACID team member responsible for the FOXACID servers, you are
+        responsible for maintenance and functionality of the of FOXACID server Plugins, Exploits,
+        Wrapper and Payloads. You are responsible for the following:
+
+  4     Demonstrate an understanding of the exploitation process, capabilities and limitations and
+        abilities to add, modify and update as it pertains to:
+        - FOXACID Server Plugins
+        - Exploits
+        - Wrappers
+        - Payloads
+
+
+        Pursue Professional Development as an CNE operator
+
+        Description: As a CNE operator within TAO and the ROC, your knowledge will be tested
+        and needed to troubleshoot systems, operations and potential exploitation errors. Being a
+        constant student of your profession to improve the CNE Tactics, Techniques and
+        Procedures (TTPs) currently used as well as growing you Knowledge, Skills and Abilities
+  5     (KSAs) is a continuous process.
+
+        You are highly encouraged to work with your Coach and Mentor to identify a professional
+        plan for the next year that will include a mix of individual training and courses to increase
+        your technical knowledge.
+
+
+                                                                                                        7
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                     D R A F T
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                         D R A F T
+3.     GENERAL FOXACID SERVER INFORMATION
+
+  3.1. (TS//SI) FOXACID SERVER BACKGROUND
+        The Foxacid server is a Microsoft Windows 2003 server that has the FA server software,
+FA plugins, and payloads installed. A series of filters, modrewrite, prefilter, and postfilter (in that
+order) are used to provide logic to the server. This logic determines whether a tag coming in
+might be changed, what payload a target might get, or a 404 or 200 if it is a blocked IP.
+
+   3.2. (TS//SI) FOXACID SERVER INTERACTION WITH CDR AND DATA FLOW
+        CDR is the method of data transfer used by the Foxacid servers. Data on the low side is
+transferred in an encrypted format to a receiving computer. The data is then transferred to the
+high side, decrypted, and placed in its appropriate file location. This includes the data that
+populates Foxsearch and our heartbeat files.
+
+        Sometimes CDR goes down and/or becomes backed up with an excess amount of data.
+There are many projects beyond Foxacid that use CDR and an error in any one of these projects
+can affect CDR. Depending on how long there is a problem with CDR will affect just how
+current the data is. The greater the backlog in data, the greater the amount of time it will take for
+everything to get back up to date.
+
+     3.3.(TS//SI) FOXACID SERVERS AND SUPPORTED MISSIONS
+
+                       Server                                             Mission
+                       XS10                                              YachtShop
+                       XS11                                            GCHQ MITM
+                    FOX00-6000                                       Test Server (Spam)
+                    FOX00-6001                                           CT Spam
+                    FOX00-6002                                           ME Spam
+                    FOX00-6003                                           AA Spam
+                    FOX00-6004                                           RU Spam
+                    FOX00-6005                                           EU Spam
+                    FOX00-6100                                       Test Server (MITM)
+                    FOX00-6101                                           CT MITM
+                    FOX00-6102                                           ME MITM
+                    FOX00-6103                                           AA MITM
+                    FOX00-6104                                           RU MITM
+
+
+                                                                                                          8
+     TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                          D R A F T
+
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+                    FOX00-6105                                            EU MITM
+                    FOX00-6106                                             CT-MAC
+                    FOX00-6300                                      Test Server (Enchanted)
+                    FOX00-6401                                           CCNE China
+                    FOX00-6402                                           CCNE Russia
+                    FOX00-6403                                           CCNE Other
+
+         ****ENCHANTED Operations have been ceased as of week of 20100118****
+
+
+     3.4.(TS//SI) Exploits
+Exploitation is the process gaining control of a target's computer. The Foxacid server decides
+exploitation, but it can be influenced by the Foxacid Exploitation Tag and by the Modrewrite
+filter. Exploitation can fail at any point after the first contact. The first contact is a success in
+XSS. After that the process is in the arena of exploitation.
+What is a success in exploitation?
+  • Payload delivered.
+    •   404 bad process or 404 already deployed or self deleted.
+            o Not deploying a payload is a success in exploitation because to get to this point to
+              make these determinations the server has to have a successful exploitation.
+    •   404 not vulnerable
+            o Even though the server did not try to exploit the target this is still a success. The
+              server stopped the process for a known reason, not the target for an unknown
+              reason.
+What is a failure?
+  • There is a failure in exploitation if there are contacts after the initial contact but there is
+       not a well-defined end to the process by the Foxacid server. This means no Payload, 404,
+       or 200 message.
+What can cause exploitation failure?
+  • JavaScript turned off.
+    •   Target has a slow connection.
+    •   Target surfs off the page before the process can complete.
+    •   Browser has extensions loaded. This causes certain exploits to fail.
+
+
+                                                                                                        9
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+     3.5.(TS//SI) Wrappers
+
+DireScallop- enables payload persistence against targets that are using the DeepFreeze products.
+
+           DeepFreeze is used in many Internet cafes to prevent changes to a computer's
+           operating system and software applications. It is designed such that when a machine
+           with DeepFreeze boots it always starts in the same state. DIRESCALLOP disables
+           DeepFreeze without the need for a reboot. Implants can then immediately execute and
+           re-enable DeepFreeze after gaining persistence. Automated deployment of
+           DIRESCALLOP through FOXACID is supported.
+
+           DIRESCALLOP 2.0.0.2 emits executables. It does not emit DLL's. The payload
+           passed to FINKDIFFERENT will be written to disk and then executed. That is why
+           only -FD1 will work when wrapping it. Failures for -FD2 and -FD3 are expected and
+           normal. To make DIRESCALLOP an executable, you have to edit the VAL payload
+           file (config_dv.xml) that it's being thrown with. Open the file and change the wrapper
+           name of “Disablevalor_SelfDelete_IncludePriv_CheckFirewalls.dll” to
+           “Disablevalor_SelfDelete_IncludePriv_CheckFirewalls.exe” Make sure to save file
+           and restart the service.
+
+DisableValor- Exploitation can fail at any point after the first contact. The first contact is a
+            success in XSS. After that the process is in the arena of exploitation.
+
+     3.6.(TS//SI) PAYLOADS
+Payloads are the backdoors that are delivered when exploitation is successful. Requesting
+different payloads DOES NOT HELP EXPLOITATION.
+
+Requesting a payload other than the default should be done with care and sound reasoning. Each
+change deviating from the default payload is a new line in a configuration file. Each new line in
+a configuration file is a new check for the Foxacid server to perform. Each check the server
+performs slows the exploitation process. Slowing down exploitation hurts you and other analysts.
+
+Current Payloads
+
+Validator 8.2.1.1 (default)
+
+
+MistyVeal 11.0.4.3- This payload is only used for special request. It’s used only when targets
+           have authenticated proxies, PSP Evation, and or special coordination with Interactive
+           Op.
+                                                                                                    10
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                         D R A F T
+
+            MistyVeal is a larger implant than Validator. It has a configurable call back time that
+            can be changed with a granularity of increments in Days, Hours, or Minutes.
+
+            MistyVeal cannot call out on the network on its own. It piggybacks on Internet
+            Explorer to call out on the network. If Internet Explorer is configured to use a proxy,
+            MistyVeal will be able to use the proxy. This is the major strength that MistyVeal has
+            over Validator.
+
+            If a target is using FireFox and has MistyVeal on the box, MistyVeal does nothing.
+
+            If a target is reading emails and Validator is not deploying, requesting MistyVeal for
+            the target will not help. Requesting MistyVeal payloads DOES NOT HELP
+            EXPLOITATION.
+
+            Special Configuration: For MV 11.0.4.3, change the config.xml file on the servers so
+            that the overt site check reads http://search.yahoo.com instead of http://
+            www.yahoo.com
+
+Ferret Cannon- This is a “payload” that can throw any executable that is not normally thrown
+               from a FOXACID Server, such as, United Rake, Peddle Cheap, PktWench, and
+               Beach Head. Can throw both a .dll and an .exe. DLLs must use the –FD3 flag,
+               but always test to be sure.
+
+4.     (TS//SI)
+         When a request is made to throw a payload other than the default, a change must be made
+in the filters on that specific server. If a filter type for that request is not present on the server, a
+filter must be created. All the filters are in XML format.
+
+
+                                                                                                            11
+     TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                          D R A F T
+
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+        When a new exploit or an update of an old exploit comes out, the newest versions of the
+plugins must be loaded on to the servers. Since the different plugin versions just add on top of
+each other, all the previous ones must be installed on the server. All software that needs to be
+installed should be done by MIT. Submit a RocHelp ticket if software needs to be loaded.
+
+        Payloads are updated as they are released from DNT and tested. We simply create a test
+tag using that payload and try to exploit one of our test images on our FORESTPLACE node.
+Occasionally certain payloads are considered too “dangerous” to be used globally so they
+become used for CT targets only.
+
+        We do not build a server from scratch, we receive a bare bones server that will run and
+MIT loads the FA software for us. This includes our server software, payloads, and plugins. MIT
+also uploads the VAL IDs, and installs the CDR keys. The FA team is respo

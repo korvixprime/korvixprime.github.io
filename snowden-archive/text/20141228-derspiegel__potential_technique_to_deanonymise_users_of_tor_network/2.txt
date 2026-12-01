@@ -1,0 +1,127 @@
+e only
+ miss one true positive whilst having no false positives. The one circuit we miss is "2a11
+ where the session is short (the main activity is only over 33 seconds). The ROC curve
+ looks very good, figure 6.
+
+                                                               15
+    T h i s information is exempt under the Freedom of Information A c t 2000 ( F O I A ) and may be exempt under other U K
+         information legislation. Refer any F O I A queries to G C H Q on
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+                                                                                                          OPC-M/TECH.B/61
+
+
+                                  Client to server                                                    Client to server
+
+
+                                        1       1—
+                   0.0      0.2       0.4       0.6                1.0                   1e-06
+
+
+                                   False positive rate                                                 False positive rate
+
+
+ Figure 7: The ROC curve for the clicnt-to-server direction (false-positive rate shown on
+ a linear axis in the left plot and on a logarithmic axis in the right plot).
+
+
+     In the clicnt-to-server direction, the true and false cases are not so well separated, see
+ figure 7. We arc not able to detect any true positives without some false hits. This poor
+ separation is probably due to there being less distinctive structure in the clicnt-to-server
+ direction; HTTP requests share a similar size.
+     In the scrver-to-client direction a threshold of 0.998 finds the true cases (except
+ "2a11) without any false hits. We can try to extrapolate what this false hit rate means to
+ SIGINT collection. It is likely that one would restrict the time slide; we would imagine a
+ maximum of 5 seconds may be sensible as opposed to the 2 hours in each bearer we have
+ allowed. If we imagine rcstacking our 5 circuits x 4 bearers x 120 minutes of collection
+ into 288 circuits x 100 bearers x 10 seconds you could imagine it is possible we could run
+ 288 test circuits against an aperture of 100 bearers without false hitting when allowing
+ ourselves to slide the time window by 5 seconds. With our current test data we can't
+ promise a lower false positive rate and further experimentation with sustained collection
+ would be required to better evaluate a false positive rate.
+
+
+ 8       Software
+ We provide a reference implementation of the algorithm as an R package "flowcomparc"
+ Three functions arc provided:
+
+ formatflowdata Formats data to that used internally in the algorithm.
+
+
+                                                                            16
+     T h i s information is e x e m p t under t h e F r e e d o m of Information A c t 2 0 0 0   fFOIA}andmavbeexemrt
+          information legislation. Refer any F O I A queries to GCHQ on H
+
+
+UK TOP S E C R E T S T R A P 1 COMINT
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+                                                                                             OPC-M/TECH.B/61
+
+ scoreflowpair Scores a pair of flows at all time offsets or at a limited range of time
+      offsets.
+
+ fmdbestmatchingflow Find the guard flow that best matches an exit flow.
+ We also include our truth data as a data frame callcd tortruth. This package is available
+ from
+
+
+ 9         Conclusion
+ We have a shown a technique that can deanonymisc TOR web-browsing given packet
+ times between the client and guard node and packet times from the exit node filtered to
+ a single circuit. The false positive rate looks low enough to suggest this technique should
+ be carried forward.
+     The required data is not collected at present. For this technique to work the following
+ additional data feeds will be required:
+       • Second-accurate packet logging at TOR exit nodes we control with packets labelled
+         by a unique circuit identifier.
+
+       • Second-accurate packet logging of sessions between TOR clients and TOR guard
+         nodes. This data could be obtained by SIGINT or by running guard nodes. The
+         SIGINT solution would require an up-to-date feed of TOR "consensus" documents;
+         TOR IP addresses could then be extracted from the "consensus" documents for
+         filtering by the SIGINT system.
+ At the time of writing JTRIG are investigating the collection of the exit node data and
+ ICTR.-FSP arc trialling a feed of guard node data from research bearers.
+     Wider testing is recommended to better characterise the false positive rate. A first
+ test case (both because we have truth data and for InfoSec purposes) may be to try and
+ deanonymisc JTRIG TOR usage.
+
+
+ References
+ [1] Various TOR resources linked off
+
+ [2] NSA TOR capability reported by
+
+ [3]             Options for further research into the Tor network. B/7694BA/5001/3/104.
+       2 February 2010. DISCOVER 6722909.
+
+
+                                                                 17
+       T h i s information is exempt under the Freedom of Information A c t 2000 ( F O I A ) and may be exempt under other U K
+            information legislation. Refer any F O I A queries to G C H Q on
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+                                                                                         OPC-M/TECH.B/61
+
+
+  T H I S P A G E IS I N T E N T I O N A L L Y L E F T B L A N K
+
+
+                                                             18
+   T h i s information is exempt under the Freedom of Information A c t 2000 ( F O I A ) and may be exempt under other U K
+        information legislation. Refer any F O I A queries to G C H Q on|
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+
+

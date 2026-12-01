@@ -1,0 +1,374 @@
+                                                           16 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                               SECRET STRAP 1
+                                                  UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                  Sigmod/00007CPO/4502/SIG011000/05
+                                                                                              5 July 2007
+
+4.4      Stream routing
+The use case model for the Stream routing is pictured below:
+
+
+                                                Add stream route
+
+
+       Taski ng mana ger
+                                               Delete stream route
+
+
+                                                Modify stream route
+
+
+                                                   Route intercept
+       Interception                                                                      Coll ection system
+         capabi lity
+
+
+The detail of the use cases is not significant at an architectural level, and won’t be
+discussed further in this document, although the use cases will be used to drive the
+development and testing.
+
+4.5      Analysis model
+The architecture is derived from an analysis model which captures the concepts of
+behaviour and responsibility in the system. The first diagram presents the use cases
+mapped to logical components which deliver a stream processing functionality.
+
+
+                                                        17 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                        SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                                Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                            5 July 2007
+
+
+   The stream management
+   boundary allows users to interact
+                                                                                            This boundary allows
+   with the system to manage
+                                                                                            the system to deliver
+   delivery of intercept streams
+                                                                                            intercept items for
+   within or out of the system.
+                                                                                            further processing
+                                                                                            and/or storage.
+
+
+                                       manages
+
+
+                                                          Stream routing
+          Stream management
+                                                           configuration
+                                                                                                    Intercept items receiver
+          Add stream route()
+         Delete stream route()
+                             ...
+         Modify s tream route()                                                                       delivers
+                                                                     routes
+           Route intercept()                                                                         inte rcep t
+                                                                      using
+                                                                                                      items to
+                                                                                                                              delivers
+                                                                                                                              events to
+                                                                                                                                               Events receiver
+
+                                                                                 routes stream to
+
+
+                                                                                                                                          processes
+                                      delivers            Stream routing                              Colle ction sys tem                    using
+                                      stream to
+                                                                      routes
+                                                                     stream to                                     mana ges
+
+
+                                                                                                                                             Collection tasking
+                                                                                                                                manages
+
+
+                      Stream i nput
+                                                    External stream recei ver                       Coll ection m anagement
+
+                                                                                                Begin stre am processi ng()
+                                                                                                                         ...
+                                                                                                 End stream processing()
+  The strea m in put boun dary         Th is bound ary all ows streams to be                       Process intercept()
+  allo ws interce pt streams to        de li vered to external stream recei vers
+  be delivere d into the               un der the control o f th e system's rou ti ng
+  system.                              configuration. Thi s en sures that there is
+                                       a si ngl e p oint of m anagement o f stream                    This bo undary
+                                       routing .                                                      all ows ma nagement
+                                                                                                      of the Co llectio n
+                                                                                                      system.
+
+
+ Stream management                                  The stream management boundary allows users to
+                                                    interact with the system to manage delivery of intercept
+                                                    streams within or out of the system.
+ Stream routing                                     This entity represents the current routing table - the
+ configuration                                      instructions for the routing which should be applied to
+                                                    each stream.
+
+
+                                                                       18 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                                      SECRET STRAP 1
+                                                         UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+ Stream routing                           This control accepts intercept streams and implements
+                                          the route which has been requested for the stream.
+ Stream input                             The stream input boundary allows intercept streams to
+                                          be delivered into the system.
+ External stream                          This boundary allows streams to be delivered to
+ receiver                                 external stream receivers under the control of the
+                                          system's routing configuration. This ensures that there
+                                          is a single point of management of stream routing.
+ Collection system                        This control processes intercept streams and delivers
+                                          intercept items.
+ Intercept items receiver                 This boundary allows the system to deliver intercept
+                                          items for further processing and/or storage.
+ Events receiver                          This boundary allows the system to deliver events for
+                                          query and/or storage.
+ Collection tasking                       The collection tasking information specifies the
+                                          processing which should be applied to each stream by
+                                          the collection system.
+ Collection management                    This boundary allows management of the Collection
+                                          system.
+
+
+The system requirements (ref [c]) articulate the need for the handling of processed
+data. The diagram below shows the components which deliver this functionality. The
+two diagrams have Collection management and Collection tasking in common. The
+functionality embodied in these concepts will be common in both processing
+systems.
+
+
+                                                       19 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                    SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                Sigmod/00007CPO/4502/SIG011000/05
+                                                                                            5 July 2007
+
+           This bo undary a llows                                                  delivery of intercept
+           processed data                                                          items for further
+           in tercept to be                                                        processing and/or
+           pres ente d to the                                                      storage.
+           system.
+
+
+                                                                     deli vers
+                                                                    in tercept
+            Processed data input               Processed data        items to        Intercept items receiver
+                                                  mediation
+
+
+                                                        medi ates
+                                                         using
+
+
+                                                                    manages
+
+
+                                               Collection tasking          Collection management
+                                                                                                                This boundary
+                                                                                                                allows management
+                                                                         Begin stream processing()
+                                                                                                ...             of the Collection
+                                                                          End stream processing()               system.
+                                                                            Process intercept()
+
+
+ Processed data input                     This boundary allows processed data intercept to be
+                                          presented to the system.
+ Processed data                           The processed data mediation applies any conversion
+ mediation                                required to be able to deliver processed data to the
+                                          Intercept item receiver.
+
+
+                                                          20 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                               Sigmod/00007CPO/4502/SIG011000/05
+                                                                                           5 July 2007
+5        LOGICAL VIEW: OVERVIEW
+The diagram below presents an overview of the complete system.
+HENCE
+
+                                                           TERRAIN
+       LI network                                            TERRAIN       FARNDALE
+                                                            (survey)
+      supplementary                                           (survey)
+         domain
+
+
+                                    NHIS router            TERRAIN
+       LI network                   (operational)           TERRAIN
+                                                          (collection)
+    collection domain
+
+                                                                                                       SAMDYCE
+
+
+       LI network                                                                                         B3M
+    processed domain
+
+
+                                                                                                          VSLT
+
+
+                             CESG                   SD
+                                                                                                        SAMBOK
+
+
+                                                                                                      HAUSTORIUM
+                                                           TERRAIN
+       LI network                                            TERRAIN       FARNDALE
+                                                            (survey)
+      supplementary                                           (survey)
+         domain
+
+
+                                    NHIS router            TERRAIN
+       LI network                   (operational)           TERRAIN
+                                                          (collection)
+    collection domain
+
+                                                                                                          CE       IIB
+
+
+       LI network
+    processed domain
+
+
+FUNFAIR                                                                                      Cheltenham
+
+The system consists of two processing centres deployed across two geographically
+separate sites.
+
+5.1         Delivery
+Delivery to GCHQ’s processing occurs on 3 domains. Streamed data is presented on
+the Supplementary and Collection domains. Processed data is delivered on the
+Processed domain. All domains are connected to GCHQ’s networks via data diodes
+for security reasons.
+
+5.2         Streamed data
+Data from the Supplementary and Collection domains is presented to the NHIS
+router which can route individual intercept streams. Streams can be delivered to
+TERRAIN for collection processing, or to non-operational areas such as SD or
+CESG.
+A separate NHIS router and TERRAIN cluster are provided for survey processing at
+each site.
+                                                         21 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                            SECRET STRAP 1
+                                               UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+The TERRAIN system can deliver to all repositories.
+
+5.3      Processed data
+Processed data is delivered to Content Enhancement for processing prior to delivery
+to the IIB.
+
+5.4      Offline processing and storage
+The TERRAIN system can deliver events:
+     VoIP events in telephony form to SALAMANCA.
+     Geo events to SAMBOK.
+     C2C events to HAUSTORIUM.
+The TERRAIN system can deliver content:
+     Operational collect data to Content Enhancement for processing prior to sending
+      to the IIB.
+     VoIP call data to B3M.
+     Survey or target development data to FARNDALE for analysis by SD analysts.
+     SMS content to SAMDYCE.
+
+
+                                                       22 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                  SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                     Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                 5 July 2007
+6      LOGICAL VIEW: INTERCEPTION
+
+6.1      Overview
+The lawful intercept capability is currently managed and provided by NTAC. GCHQ
+fully supports NTAC’s mandate, and there is no intention of changing this
+arrangement.
+As well as the set of obvious set of benefits it offers HMG (e.g. pool the costs to get a
+better system) there are benefits in having NTAC as the organisation which
+approaches and manages the relationship with CSPs, which reduces GCHQ’s
+association with CSPs.
+For completeness, the following sections describe the parts of the system which
+comprise the LI capability.
+
+6.2      Collection domain
+                     mobile                                      The mobile networks
+                                     mediation
+                      CSP                                       are currently mediated
+                                                                 by HMGCC systems.
+
+                     mobile
+                                     mediation
+                      CSP
+
+                     mobile
+                                     mediation
+                      CSP
+
+
+                     accredited                                                     LI network
+                       CSP                                                       collection domain
+
+
+                                                                                                 Point of delivery for raw
+                   unaccredited                                                                      intercept data.
+                      CSP
+
+
+                                                  Unaccredited CSPs
+                                                 connect to the domain
+                                                    using a diode.
+
+
+The LI collection domain provides a network domain for CSPs to deliver intercept
+data. CSPs whi

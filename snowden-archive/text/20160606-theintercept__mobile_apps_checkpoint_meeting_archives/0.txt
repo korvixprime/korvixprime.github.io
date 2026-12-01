@@ -1,0 +1,352 @@
+TOP SECRET STRAP1 COMINT
+The maximum classification allowed on GCWiki is TOP SECRET STRAP1 COMINT. Click to report inappropriate content.
+                                      For GCWiki help contact: webteam            . Support page
+
+
+Mobile Apps - Checkpoint meeting Archives
+From GCWiki
+Jump to: navigation, search
+
+    MOBILE APPLICATIONS PROJECT — DELIVERING                                                THE     MOBILE ADVANTA
+GE
+
+    Mobile       Project          Phase     Ops &                                New         Network
+|          |                  |         |               | Geo | Convergence |         |                     | Design | Reference |
+    Apps        planning            2       Change                               Apps       Exploitation
+
+                                                Mobile Theme
+                                                                    This page                               Project
+                                                                    holds the       Mobiletarget.svg
+                                                    Mobile                                                 planning
+                                                    Theme           archived
+                                                                                    Project pages
+                                                    4colour         notes from
+                                                   logo.png         the Mobile             Mobile Applications Project planning
+                                                                    Apps -                 Mobile Apps Project - Phase 2
+                                                 Iphone.png         Checkpoint             Newswatch
+                                                                    meetings.              Popular pages
+                                                                                           Who's Who
+                                                                                           Mobile Apps from 50,000 feet
+                                                                                           Capability map
+                                                                                           Documents and diagrams
+                                                                                           Integration and Testing
+
+                                                                                                                           [edit]
+
+
+ Contents
+       1 22 Feb 2011
+       2 8 Feb 2011 Project Checkpoint
+       3 25 Jan 2011 Project Checkpoint
+       4 11 Jan 2011 Project Checkpoint
+       5 30 Nov 2010 Project Checkpoint
+       6 2 Nov 2010 Project Checkpoint
+       7 18 Oct 2010 Project Checkpoint
+       8 5 Oct 2010 Project Checkpoint
+       9 21 Sept 2010 Project Checkpoint
+       10 7 Sept 2010 Project Checkpoint
+       11 24 August 2010 Project
+       Checkpoint
+       12 10 August 2010 Project
+       Checkpoint
+       13 27 July 2010 Project
+       Checkpoint
+       14 13 July 2010 Project
+       Checkpoint
+       15 22 June 2010 Project
+       Checkpoint
+       16 8 June 2010 Project Checkpoint
+       - Status Summary (Updated 14
+       June)
+       17 25 May Project Checkpoint
+       18 11 May 2010 Project
+       Checkpoint
+       19 27 April 2010 Project
+       Checkpoint
+       20 30 March 2010 Project
+       Checkpoint
+       21 16 March 2010 Project
+       Checkpoint
+       22 1 March 2010 Project
+       Checkpoint
+       23 16 February 2010 Project
+       Checkpoint
+       24 2 February 2010 Project
+       Checkpoint
+       25 14 December 2009
+       26 7 December 2009
+       27 30 November 2009
+
+
+[edit] 22 Feb 2011
+Present:
+
+
+Mobile TERRAIN
+
+      Yahoo protocol change confirmed - App no longer able to process it.
+      Tunnel timeout fix unproven. Evaluation awaiting restoration of service.
+      Survey enhancement - in TERRAIN 10.5, comprises additional logging.                      to evaluate.
+      Feedback mechanism for issues found during Mobile IV&V was discussed. Feedback to TPS to be informal: TPS will
+      raise internal tasks as necessary,       will then track via weekly internal reports. Service Desk will not be necessary.
+      The recent security incident, in which PDDGs, SIGADs and protective markings were wrongly configured, highlights the
+
+
+       need for formal system ownership and support. Current MVR HB planning indicates that Mobile TERRAIN will be
+       needed for at least 8 months and probably longer. The PRESTON rollout process by TFE was discussed, using a test
+       system, local file storage and check sheets before rolling out live. Training on Mobile TERRAIN config/support is being
+       updated and will be rolled out to COMSAT sites by end of March.
+       10.5 build finalised today - last of the backports from 10.6.
+       10.6 includes App IDs as used by XKEYSCORE. Being upgraded to 64-bit RHEL5. APPId did not make it into 10.6.
+       Problems with it crashing when ran on Redhat 5. We will be putting this into the first 10.8 build (mid March). [Updated]
+       Flexilogs are showing performance & complexity issues.                                 following up.
+       TDIs also included in 10.6, except they have just changed to a different format, so capability for 10.6 is to be revisited
+       (old, new, or none) -           to follow up. TDI's in Begal in 10.6. We decided to go with the latest Begal engine and
+       therefore this will work with the latest GTE TDI's no issue. [Updated]
+       Question raised as to whether GRX tunnels might enhance TDI convergence.                 to investigate as a quick win for
+       Surge Phase 1.
+
+New Apps
+
+       Orkut, Bebo first drops and MySpace final drops now on Agility trial. A problem with MySpace is being investigated.
+       Orkut, Bebo: Events PC currently cutting code around delivered App, in the absence of any defined requirement. Feature
+       requirements still need defining.      to progress.
+       Final drops now on for facebook, eBuddy, MySpace, ICQ, LinkedIn.          to verify/validate - starting with LinkedIn
+       Nimbuzz, Whatsapp still awaiting XMPP progress.            to chase task via         .
+       Legals still to be chased down.
+              to own OPS Explore phase of MVR rollout.       to advise        when apps move across to Explore.
+
+TDIs
+
+       TDIs for HB15:         has a list of ca. 20. These may need to be prioritised, typically for those which give
+       Convergence. Currently GTE prioritise TDIs. Theme need to take over prioritisation of Mobile.
+                   aking over TDI work from                    , in April.
+
+[edit] 8 Feb 2011 Project Checkpoint
+Present:
+
+Mobile TERRAIN
+
+       Content is only being seen for BlackBerry. Gmail is known to be encrypted, Yahoo has a suspected protocol change
+       (being investigated), lack of Hotmail content remains unaccounted for.          suggested that the fix would hopefully
+       require only a patch to TAMING PASTRIES.
+       Tunnel timeout fix is expected to increase convergence rates to ca. 50%. Rolled out to Benhall.       to pursue rollout at
+       other sites.
+       Survey enhancement.             to clarify usage.
+       Coco01 (Bude) protective markings incorrectly configured.            suggested the signal provider should provide the
+       classification at the same time as providing the signal.       said that the Mobile Access Lead (               ) could
+       take on this responsibility.         to talk to    .
+
+New Apps
+
+       Facebook: TERRAIN 10.5 should produce about 50% of traffic types.           to clarify whether any of these are
+       Content.
+       Fring: expected to be ready for Experiment in ca. 1 wk (15 Feb).
+       Feature elaboration should be taken to the same level on both MVR and Mobile TERRAIN. Testing to the full level of
+       detail, e.g. comparing the two platforms, is a big overhead.
+
+Business benefits
+
+               reported that Convergence from a Bebo hit had allowed discovery of the PSTN for a Priority 1 target. Further
+       C2C selectors had followed.
+             explained the urgent need to demonstrate further value to the business, and requested collection statistics.     to
+       follow up.
+       The focus for the demonstration was discussed.       requested TDIs.            explained the recent Project need to focus
+       on MILKWHITE apps in MVR Experiment.
+
+
+TDIs
+
+            reported that the low volume of Mobile TDIs seen in Survey was due to GTE rolling them out to only four probes.
+       Although Project does not have the resources to hand-hold the TDI business,   is pushing for wider deployment. This
+       should resolve our inability to test/approve/deploy them to MVR.
+
+QFDs
+
+       SOC ANTH: Gb context: awaiting decision from OPS on how to handle bearer type display – may be sufficient to
+       display the SIGAD.
+       SOC ANTH: GTP CAID issue. Events from Mobile TERRAIN are OK, so it is an MVR issue. Workaround should be in
+       place to allow re-enabling in SOC ANTH tomorrow (9 Nov).
+       3 x GMM event types being promoted to INTEGER SPIN. This should bring a Convergence benefit.
+       OpEval availability - 2 weeks’ time (22 Feb) suggested but unconfirmed.
+
+[edit] 25 Jan 2011 Project Checkpoint
+Present:
+
+
+The meeting covered a lot of ground. Points are grouped by topic, not in order discussed.
+
+General
+
+       OpEval is awaiting return of the upgraded Evolved MUTANT BROTH (This will not include the Context store which
+       provides GTP convergence capability)
+       Important that the Opeval is used to demonstrate business realisation against Mobile Network traffic.
+
+Traffic and survey
+
+       Currently approx 12 bearers on cover, two more expected at Bude when coco02 is commissioned.
+       Early reports from analysts suggest that significant quality traffic is being collected from Leckwith.
+       Reference data from GMM on MVR is providing millions of hits into INTEGER SPIN (the QFD formerly known as
+       Evolved GEO FUSION), with thousands of new cells identified. Geo GMM capability destined for Marbled Geko is
+       being built as a demonstrator within Blackhole. Project to monitor.
+       OPSD survey work is ongoing, led by                   The PPF Survey module is to be installed in MVR Experiment.
+       Surveys indicate that 10% of traffic is BlackBerry, yet our intercept is 80% BB. The shortfall in expected webmail could
+       have may causes. Investigations are being led by                         . May need to call on TPS to conduct tests,
+       although processing is not a strong suspect.
+
+Convergence
+
+       Main problem at the moment is poor ratio of convergence, at 5% of tunnel setups being identified. Experiments indicate
+       that a tunnel timeout fix in TERRAIN will improve this to 50%. Scheduled for TERRAIN 10.5.             asked if this can
+       be pulled forward in time for OpEval, possibly via an update to TERRAIN 10.5.           to follow up.
+       Further improvement would need a more complex tipping architecture.            to follow up.
+       QFD convergence upgrade - HA, eMB + Context store, has slipped to March. Plan is being agreed with NGE SU.
+
+MVR processing
+
+       GTP in-tunnel processing on MVR due in Experiment shortly.           to provide update. Op rollout tentatively suggested
+       for HB18, i.e. Autumn 2011.This would represent a substantial delay over previous estimates and would have
+       consequences for supporting SA Terrain.               to follow up.
+
+New Apps
+
+       Theme reported that Events they had seen in databases did not fully match the Events they had expected. Theme and TPS
+       are working together to ensure alignment.
+       Currently we cannot identify Mobile source for webmail (except Yahoo). Actor-Action ICD Version 2 will improve our
+       ability to recognise traffic originating from a mobile device.
+       Legal assurance for new Event types - now believed to be good.                is setting up a meeting between Events PC
+       and OPP-LEG to confirm legalities.
+       MES apps on target for Experiment - risks with mail.ru, XMPP (Nimbuzz & Whatsapp): these are not expected to differ
+
+
+       from the non-mobile versions, but confirmation is coming too late to fix them if anything does show up.      is
+       following up with the Suppliers.
+       Mail.ru delayed by lack of a linguist. Now sorted.
+       Nimbuzz delayed by service account setup complications.
+       Orkut, Bebo feature lists being developed by GTE Tracking team. Due to overlapping timeframes, there is no guarantee
+       of delivered feature alignment.         to update feature list.
+
+TDIs
+
+       13 now operational, 8 due in HB13, 8 more failed HB13 testing - to be investigated.
+                explained concerns that suitable bearers for TDI validation are not being chosen, leading to high rejection rate
+       (not just a Mobile problem).        is pursuing.
+                stressed the importance of TDIs in informing new app selection.
+                reported that TDI rollout has been much streamlined.           felt that the benefits will not be felt immediately,
+       until GTE can develop fast enough.
+       New TDIs are expected to exploit the leaky app/gateway capability currently being built into the QFDs.
+       TDI capability in Mobile TERRAIN is due in TERRAIN 10.6.
+       Need to evaluate Terrain Ident Capability - separate to TDIs.
+
+FY2011-12 reorganisation
+
+       The business is recognising the scale and complexity of Mobile app development.             stressed the need to
+       demonstrate associated benefits, and the need for it to become BAU: this will support an increase in business priority for
+       Mobile. The wiki is an important tool in communicating process and progress.          to follow up.
+       The business is looking at overlaps between Mobile and MTI work. A key difference has been Mobile's need for more
+       rigorous testing. The relative states of Mobile vs. MTI test regimes were discussed. Agreement between Mobile and MTI
+       is needed.
+       The Mobile Surge arises from a FTCG finding that the business needs to do more Mobile. It will choose a specific piece
+       of work across the business and focus on delivering a specific outcome, without putting additional pressure on known
+       bottleneck areas. The aim is to prove the business benefits of Mobile.
+
+[edit] 11 Jan 2011 Project Checkpoint
+Present:
+
+MVR
+
+       HB13 MVR testing currently unable to verify some mobile TDIs due to lack of traffic. Need to ensure that suitable
+       Mobile bearers are tasked for these tests.                is progressing.
+       Value of getting TRAFFICMASTER into MVR Agility experiment was stressed.                                 to gain agreement
+       from TPS and raise RFCs as necessary.
+       Fring is last remaining app from July'10 tranche still to go on Agility trial. It requires promotion to TERRAIN:
+       discussing with TPS later today.
+       Operational-standard GTP module is needed for the Survey MVR system.                    has raised this with
+
+QFDs
+
+       HARD ASSOC and Evolved MUTANT BROTH both now risk slipping to February.
+
+[edit] 30 Nov 2010 Project Checkpoint
+Present:
+
+
+Agility and development
+
+       All required handsets are now available.
+       EAP (MIRTF) back on course: both PPF Apps and TERRAIN prefer this over Lawful Intercept as the strategic solution
+       to app characterisation.
+       Approach continues to be OPS led for requirements and technically informed. New apps ( bebo & Orkut) to satisfy MES
+       deadlines not ideal pragmatic in circumstance.
+       GTE will be doing more up front analysis in the future to support feature requirements.
+
+
+Testing, IV&V
+
+      Tunnel timeouts: experiment running on bostrom - timeout extended to 1hr.
+      1 webmail hit seen to date. TND unpacking still being checked.
+      It will be useful to compare MVR output with Mobile TERRAIN, to validate processing once MVR has GTP processing.
+      Agility Trial needs to draw in OPS engagement for evaluating new app exploits. This should help provide leverage for
+      getting the apps into HBs as well as supporting the Business change aspects.
+
+New Apps delivery
+
+      HB 12 is delivering MMS & GMM Content as well as Events
+      GMMaps: unselected content needs viewing restrictions in place downstream (being done). Two formats for Lat/Long
+      have been found, which may mean that the HB 12 delivery will be incomplete.                        to check whether
+      individual content types can be turned off.
+      MMS is now tested and proven.
+      Nimbuzz and Whatssapp use XMPP protocol, already being delivered under SINO Theme. These apps will be included
+      in the XMPP delivery. Funding for Oct '10 tranche will transferred to SINO reducing MES forecast. Orkut and Bebo late
+      replacements for Shmessenger and to increase funding profile. Suppliers can do the feature analysis. We will still need to
+      capture details of the Event and Content types to be generated once PRDs have been provided.
+      TPS will be moving their app feature records from VDD to a new system based on XML schemas. This is not scheduled
+      but is expected to be in place by the end of 2010.
+      App delivery timescales between MIP-3 vs. 4 into HBs and Terrain builds are subject to change.
+      Critical to get July'10 and Oct'10 apps onto Agility Trial by end of the FY (March 2011).
+
+MIP-3 & 4
+
+      MVR GTP expected in experiment space in Jan 11
+      TERRAIN 10.4: no benefit to Mobile for MIP-3. 10.5 will deliver benefits for MIP-4.
+      Content delivery will focus on content we can already visualise.
+      Also need to develop new content types along with refining the approach (e.g. to make better use of Open Source file
+      viewers).
+      Unselected content issues need better visibility to developers: New Traffic Types needed.
+      Mobile TDIs deployed for MIP-4 unlikely to hit the 100 mark.
+      P6 to be updated for MIPs 3 & 4
+
+[edit] 2 Nov 2010 Project Checkpoint
+Present:
+
+Focus of the meeting was on the MVR Heartbeat 12 release and New App capability.
+
+Initial apps
+
+      GMMaps: HB12 expected to process all 12 traffic features ( Terrain 10.3 restricted to 2 features). All will be promoted to
+      BLACK HOLE and SILVER LINING. Downstream design pending legal decision on what can be passed to which
+      QFDs.
+      MMS: HB12 is providing events although suggestion that content promotion should be also be available. Action
+                to clarify.
+      Hotmail: HB12 will include the protocol update. Such updates do not normally add new features. This one doesn't.
+
+July 10 apps (MES)
+
+      None of these will include Windows based Mobile Phones by design, though some may be compatible.
+      Facebook: 1st drop (Login only) received. 2nd drop also, but unconfirmed. 3rd drop expected 3/11.            to follow up.
+      Project will seek to update Agility trial with latest available. From drop 2 on, the implementation rolls desktop and
+      mobile into a single app, so it is unlikely that we will be able to tell which user client was used.
+      ICQ: PRD-2 outstanding. Action            to chase.
+      MySpace: PRD2 just arrived.
+      Fring: due to need for TERRAIN session processing, this is being developed in-house. Awaiting TERRAIN capability -
+      may be available to install onto Experiment agility. Action             to check.
+      eBuddy. This release to exploit IM only. To be delivered in a single drop, due 3 Dec.
+
+Oct 10 apps (MES)
+
+
+        Nimbuzz: PRD-2 due mid-Nov.
+        WhatsApp: PRD-2 due mid-Nov.
+        LinkedIn: PRD-2 due 3rd Dec.
+        Mail.ru: complex delivery which hooks into two other tasks.
+        Shmessenge

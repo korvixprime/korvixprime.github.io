@@ -1,0 +1,254 @@
+                      TOP SECRET//SI//REL TO USA, FVEY
+
+         CLASSIFICATION GUIDE TITLE/NUMBER: (U//FOUO) PROJECT
+         BULLRUN/2-16
+
+         PUBLICATION DATE: 16 June 2010
+
+         OFFICE OF ORIGIN: (U) Cryptanalysis and Exploitation Services
+
+         POC: (U) Cryptanalysis and Exploitation Services (CES) Classification
+         Advisory Officer
+
+
+         1. (TS//SI//REL) Project BULLRUN deals with NSA's abilities to defeat the encryption
+         used in specific network communication technologies. BULLRUN involves multiple
+         sources, all of which are extremely sensitive. They include CNE, interdiction, industry
+         relationships, collaboration with other IC entities, and advanced mathematical techniques.
+         Several ECIs apply to the specific sources, methods, and techniques involved. Because
+         of the multiple sources involved in BULLRUN activities, "capabilities against a
+         technology" does not necessarily equate to decryption.
+
+         2. (U//FOUO) The BULLRUN data label (for use in databases) and marking (for use in
+         hard- or softcopy documents) are for internal NSA/CSS use only. It will appear in the
+         classification line and corresponding portion markings after all applicable ODNI-
+         approved markings are in place. The format is:
+         Classification//SCI Control System Markings//CAPCO-approved Dissemination Control
+         Markings/BULLRUN. Examples include:
+             • TOP SECRET//SI//REL TO USA, F VE Y/B ULLRUN
+             • TOP SECRET//SI-ECIPIQ//ORCON/NOFORN/BULLRUN
+
+         3. (U//FOUO) Appendix A lists specific BULLRUN capabilities. Details may be
+         protected by one or more ECI. Contact CES CAO for access to the appendix or further
+         guidance.
+
+  Description of Information     Classification/Markings    Reason      Declass               Remarks
+A. (U) General
+A. 1. (U) The coverterm        UNCLASSIFIED                N/A        N/A
+BULLRUN standing alone
+A.2. (U//FOUO) The coverterm   UNCLASSIFIED//              N/A        N/A         (U//FOUO) Related ECIs
+BULLRUN in association with    FOR OFFICIAL USE ONLY                              include, but are not limited to:
+
+                                                       1
+
+                      TOP SECRET//SI//REL TO USA, FVEY
+
+
+                            TOP SECRET//SI//REL TO USA, FVEY
+   Description of Information               Classification/Markings     Reason    Declass             Remarks
+NSA/CSS, SIGINT, IC, or any of                                                               APERIODIC, AMBULANT,
+the related ECIs                                                                             AUNTIE, PAINTEDEAGLE,
+                                                                                             PAWLEYS, PITCHFORD,
+                                                                                             PENDLETON, PICARESQUE,
+                                                                                             PIEDMONT
+B. (U) Partnering/Collaboration
+B . l . ( U ) The fact that               UNCLASSIFIED                 N/A       N/A
+Cryptanalysis and Exploitation
+Services (CES) works with:
+•       NSA/CSS Commercial
+        Solutions Center (NCSC)
+•       Tailored Access Operations
+        (TAO)
+•        Second Party partners
+B.2. (U//FOUO) The fact that              TOP SECRET//SI//             1.4 (c)   25 years*   (U//FOUO) Details may be
+Cryptanalysis and Exploitation            R E L T O U S A , FVEY                             protected by one or more ECIs
+Services (CES) works with:                                                                   and/or the secure BULLRUN
+•       NSA/CSS Commercial                See Remarks.                                       COI. In addition, details may
+        Solutions Center (NCSC) to                                                           need to be marked with the
+        leverage sensitive,                                                                  BULLRUN data label.
+        cooperative relationships with
+        specific industry partners                                                           (U//FOUO) See paragraph #2 at
+•       Tailored Access Operations                                                           the beginning of this guide for
+        (TAO) to leverage specific                                                           details on how to mark
+        computer network                                                                     BULLRUN information.
+        exploitation activities
+•        specific U.S. Government/IC                                                         (U//FOUO) Appendix A lists
+        entities                                                                             specific BULLRUN capabilities.
+to further NSA/CSS capabilities
+against encryption used in                                                                   (U) Contact CES CAO for
+network communication                                                                        further information.
+technologies
+B.3. (TS//SI//REL) Details of the         TOP SECRET//SI//             1.4 (c)   25 years*   (U//FOUO) Details may be
+CES collaboration with:                   R E L T O U S A , FVEY                             protected by one or more ECIs
+•       NSA/CSS Commercial                at a minimum                                       and/or the secure BULLRUN
+        Solutions Center (NCSC) to                                                           COL In addition, details may
+        leverage sensitive,               See Remarks.                                       need to be marked with the
+        cooperative relationships with                                                       BULLRUN data label.
+        industry partners
+•         Tailored Access Operations                                                         (U//FOUO) See paragraph #2 at
+        (TAO) to leverage computer                                                           the beginning of this guide for
+        network exploitation activities                                                      details on how to mark
+•        Second Party partners                                                               BULLRUN information.
+•        specific U.S. Government/IC
+        entities                                                                             (U//FOUO) Appendix A lists
+to further NSA/CSS capabilities                                                              specific BULLRUN capabilities.
+against encryption used in
+network communication                                                                        (U) Contact CES CAO for
+technologies                                                                                 further information.
+
+
+                                                                   2
+
+                            TOP SECRET//SI//REL TO USA, FVEY
+
+
+                           TOP SECRET//SI//REL TO USA, FVEY
+   Description of Information            Classification/Markings    Reason    Declass                Remarks
+C. (U) Capabilities & Targeting
+C. 1. (U//FOUO) The fact that           UNCLASSIFIED//             N/A       N/A
+Cryptanalysis and Exploitation          FOR OFFICIAL USE ONLY
+Services (CES) develops
+cryptanalytic capabilities to exploit
+the inherent vulnerabilities in the
+encryption used in unspecified
+network communication
+technologies
+C.2. (U//FOUO) The fact that            SECRET//SI//               1.4 (c)   25 years*   (U//FOUO) Details may raise
+NSA/CSS targets specific                REL TO USA, FVEY                                 classification level and may be
+encrypted network communication         at a minimum                                     protected by one or more ECIs
+technologies                                                                             and/or the secure BULLRUN
+                                        See Remarks.                                     COI. In addition, details may
+                                                                                         need to be marked with the
+                                                                                         BULLRUN data label.
+
+                                                                                         (U//FOUO) See paragraph #2 at
+                                                                                         the beginning of this guide for
+                                                                                         details on how to mark
+                                                                                         BULLRUN information.
+
+                                                                                         (U//FOUO) Appendix A lists
+                                                                                         specific BULLRUN capabilities.
+
+                                                                                         (U) Contact CES CAO for
+                                                                                         further information.
+C.3. (TS//SI//REL) The fact that        TOP SECRET//SI//           1.4 (c)   25 years*   (U//FOUO) Details may be
+NSA/CSS has some capabilities           REL TO USA, FVEY                                 protected by one or more ECIs
+against the encryption in               at a minimum                                     and/or the secure BULLRUN
+TLS/SSL, HTTPS, SSH, VPNs,                                                               COI. In addition, details may
+VoIP, WEBMAIL, and other                See Remarks.                                     need to be marked with the
+network communication                                                                    BULLRUN data label.
+technologies
+                                                                                         (U//FOUO) See paragraph #2 at
+                                                                                         the beginning of this guide for
+                                                                                         details on how to mark
+                                                                                         BULLRUN information.
+
+                                                                                         (U//FOUO) Appendix A lists
+                                                                                         specific BULLRUN capabilities.
+
+                                                                                         (U) Contact CES CAO for
+                                                                                         further information.
+C.4. (U//FOUO) The fact that            TOP SECRET//SI//           1.4 (c)   25 years*   (U//FOUO) Specific
+NSA/CSS has a capability against        REL TO USA, FVEY/                                implementations may be
+the encryption used in a specific       BULLRUN                                          identified by specifying
+implementation of a network             at a minimum                                     equipment manufacturer, service
+communication technology                                                                 provider or target
+                                        See Remarks.                                     implementation.
+
+                                                                                         (U//FOUO) Details may be
+                                                                                         protected by one or more ECIs
+
+                                                               3
+
+                           TOP SECRET//SI//REL TO USA, FVEY
+
+
+                         TOP SECRET//SI//REL TO USA, FVEY
+   Description of Information        Classification/Markings      Reason    Declass                Remarks
+                                                                                       and/or the secure BULLRUN
+                                                                                       COI. In addition, details may
+                                                                                       need to be marked with the
+                                                                                       BULLRUN data label.
+
+                                                                                       (U//FOUO) See paragraph #2 at
+                                                                                       the beginning of this guide for
+                                                                                       details on how to mark
+                                                                                       BULLRUN information.
+
+                                                                                       (U//FOUO) Appendix A lists
+                                                                                       specific BULLRUN capabilities.
+
+                                                                                       (U) Contact CES CAO for
+                                                                                       further information.
+C.5. (U//FOUO) Details revealing    TOP SECRET//SI//             1.4 (c)   25 years*   (U//FOUO) Details may be
+specific sources and methods that   R E L T O U S A , FVEY                             protected by one or more ECIs
+enable a capability against the     at a minimum                                       and/or the secure BULLRUN
+encryption used in network                                                             COL In addition, details may
+communication technologies          See Remarks.                                       need to be marked with the
+                                                                                       BULLRUN data label.
+
+                                                                                       (U//FOUO) See paragraph #2 at
+                                                                                       the beginning of this guide for
+                                                                                       details on how to mark
+                                                                                       BULLRUN information.
+
+                                                                                       (U//FOUO) Appendix A lists
+                                                                                       specific BULLRUN capabilities.
+
+                                                                                       (U) Contact CES CAO for
+                                                                                       further information.
+C.6. (TS//SI//REL TO USA,           TOP SECRET//SI//             1.4 (c)   25 years*   (U//FOUO) Details will be
+FVEY) The fact that NSA/CSS         REL TO USA, FVEY                                   protected by one or more ECIs.
+develops implants to enable a                                                          Contact CES CAO for further
+capability against the encryption   See Remarks.                                       guidance.
+used in network communication
+technologies
+1 D. (U) Processing & Handling
+D.l. (U//FOUO) Decrypts (aka        TOP SECRET//SI//             1.4 (c)   25 years*   (U//FOUO) Decrypts or any data
+plaintext) obtained from            REL TO USA, FVEY/                                  extracted from the decrypts must
+BULLRUN capabilities                BULLRUN                                            be handled within the secure
+                                    at a minimum                                       BULLRUN COI and must be
+                                                                                       marked with the BULLRUN data
+                                    See Remarks.                                       label, unless Chief S31 (or
+                                                                                       designee) has approved handling
+                                                                                       or dissemination outside of
+                                                                                       BULLRUN. Reports generated
+                                                                                       from BULLRUN-derived
+                                                                                       information must not reveal
+                                                                                       BULLRUN details.
+
+                                                                                       (U//FOUO) Details may be
+
+                                                             4
+
+                          TOP SECRET//SI//REL TO USA, FVEY
+
+
+                       TOP SECRET//SI//REL TO USA, FVEY
+  Description of Information          Classification/Markings          Reason         Declass                  Remarks
+                                                                                                   protected by one or more ECIs.
+
+                                                                                                   (U//FOUO) See paragraph #2 at
+                                                                                                   the beginning of this guide for
+                                                                                                   details on how to mark
+                                                                                                   BULLRUN information.
+
+                                                                                                   (U//FOUO) Appendix A lists
+                                                                                                   specific BULLRUN capabilities.
+
+                                                                                                   (U) Contact CES CAO for
+                                                                                                   further information.
+D.2. (U//FOUO) Cryptographic        TOP SECRET//SI//                 1.4 (c)        25 years*      (U) Examples include algorithm
+information obtained from           REL TO USA, FVEY/                                              parameters and passwords.
+BULLRUN capabilities                BULLRUN
+                                    at a minimum                                                   (U//FOUO) Details may be
+                                                                                                   protected by one or more ECIs
+                                    See Remarks.                                                   and/or the secure BULLRUN
+                                                                                                   COI. In addition, details may
+                                                                                                   need to be marked with the
+                                                                                                   BULLRUN data label.
+
+                                                                                                   (U//FOUO) See paragraph #2 at
+                                                                                                   the beginning of this guide for
+                                                                                                   details on how to mark
+                                                               

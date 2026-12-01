@@ -1,0 +1,278 @@
+                                                         TOP SECRET//SI//NOFORN                                    Version 22 (Final)
+                                                                                                                   Updated 10/17/11
+COURSE: (TS//SI//NF) OVSC1205 Special Training on FISA (Analytical)
+                                                                                                            Includes CAO Review feedback
+COURSE: (TS//SI//NF) OVSC1206 Special Training on FISA (Technical)
+Module 3: (U) Establishing Reasonable Articulable Suspicion (RAS)
+
+DATE/PREPARER: 11/09/2010 SLS                           Topic                    Page Classification                           Screen Number
+                                                (U) Module Introduction     TOP SECRET/'/'COMINT/'/NOFORN                          1 of 13
+
+                                                        Home                Exit           Glossary                                          Next
+FRAME ID: 3010
+                                                (U) Module 3
+
+                                                (U) Establishing Reasonable Articulable Suspicion (RAS)
+NEXT FRAME ID: 3020
+                                                (U) This module will enable you to:
+                                                       (TS//SI//NF) Recognize the direct relationship between the Foreign Powers and
+                                                       establishing RAS
+BACK FRAME ID: n/a                                     (TS//S!//NF) Identify the key components of RAS and how it is applied to candidate
+ALT TAG:                                               identifiers
+
+GRAPHIC/AV:                                            (TS//SI//NF) Identify who can adjudicate and approve a RAS nomination
+(U) Present learning objectives in the travel
+                                                       (TS//SI//NF) Recognize the requirement associated with identifiers linked to U.S.
+journal
+                                                       persons - the OGC First Amendment Review
+                                                       (TS//SI//NF) List common sources of information used to construct a RAS
+                                                       nomination statement
+
+(TS//SI//NF) (OGC Attorney): This part of our trip will provide you with an overview of the Reasonable Articulable Suspicion (RAS) Standard including
+definitions and descriptions to help you understand how to satisfy RAS and how to apply it to identifiers under the BR and PR/TT FISC Orders. In addition
+to this training, guidance is also outlined in a RAS memo that can be obtained from the Office of General Counsel.
+
+(TS//SI//NF) This module will enable you to:
+    •    (TS//SI//NF) Recognize the direct relationship between the Foreign Powers and establishing RAS
+    •   (TS//SI//NF) Identify the key components of RAS and how it is applied to candidate identifiers
+
+                                                                                                              Derived From: NSA/CSSM 1-52
+                                                                                                                             Dated: 20070108
+                                                                                                                     Declassify On: 20350501
+                                                         TOP SECRET//SL7NOFORN
+                                                               Page 1 of 17
+
+
+                                           TOP SECRET//SI//NOFORN
+                    Identify who can adjudicate and approve a RAS nomination
+    •   (TS//SI//NF) Recognize the requirement associated with identifiers linked to U.S. persons - the OGC First Amendment Review
+    •   (TS//SI//NF) List common sources of information used to construct a RAS nomination statement
+(TS//SI//NF) At the conclusion of this module you should understand that an identifier must be RAS-approved before conducting a query. The topic of
+querying BR and PR/TT bulk metadata will be discussed in Module 4.
+
+
+                                                        TOP SECRET//SI//NOFORN
+                                                              Page 2 of 17
+
+
+                                                             TOP SECRET//SI//NOFORN
+
+DATE/PREPARER: 11/09/2010 SLS                                              Topic                      Page Classification            Screen Number
+                                                                   (TS//SI//NF) The Two          TOP SECRET/7COMINT//NOFORN              2 of 13
+                                                                      Foreign Powers
+                                                                           Home                 Exit      Glossary            Back                 Next
+FRAME ID: 3020
+                                                                (TS//S!//NF) Who can be targeted under the BR and PR/TT authorities?
+
+
+NEXT FRAME ID: 3030
+
+
+BACK FRAME ID: 3010
+
+ALT TAG:                                                        (TS//SI//NF) NSA is not permitted to query the BR and PR/TT metadata unless there is a
+GRAPHIC/AV:
+                                                                reasonable articulable suspicion that the identifier is associated with one of the FISC-
+(U) Insert graphics/animations to illustrate                    approved groups.
+the umbrella groups and their affiliated
+terrorist organizations
+(U) Add graphics to illustrate contact
+chaining, seeds, and hops.
+
+(TG//SI//NF) (OGC A t t o r n e y ) . T h e B R a n d P R / T T O r d e r s J i s t b y n a ^                          target under each authority. T_
+Foreign Powers                                                                                                              Orders list in great detail\
+                                                                                       NSA is not permitted to query the BR and PR/TT metadata unless there
+is a reasonable articulable suspicion that the identifier is associated with one of the FISC-approved groups.
+
+             It is important to note that you cannot query using just any foreign intelligence target. Furthermore, you cannot query using just any terrorist
+               kN however query using identifiers specifically linked to |
+              las named in the Orders. Note that the lists may evolve and your target may be added or removed over time, so you should reference the
+most current version of the lists for updates.
+
+
+                                                                               TOP SECRET//SI//NOFORN
+                                                                                     Page 3 of 17
+
+
+                                            TOP SECRET//SI//NOFORN
+
+DATE/PREPARER: 11/09/2010 SLS                          Topic                        Page Classification                                     Screen Number
+                                                  (U) What is RAS?             TOP SECRET/,'COMINT'/NOFORN                                      3 of 13
+
+                                                        Home                  Exit             Glossary                        Back                            Next
+FRAME ID: 3030
+                                              (U) What is Reasonable Articulable Suspicion (RAS)?
+
+
+                                                                          (U) Reasonable Articulable Suspicion (RAS) Standard
+NEXT FRAME ID: 3035                                    (TS//SI//NF) An identifier will meet the Reasonable Articulable Suspicion Standard if based on
+                                                          the factual and practical considerations of everyday life on which reasonable and prudent
+                                                       persons act, there are facts giving rise to a reasonable articulable suspicion that the identifier is
+                                                                             associated with one of the specified Foreign Powers.
+BACK FRAME ID: 3020
+                                                                                                                - Foreign Intelligence Surveillance Court
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Display pop-up with the definition of
+RAS as it is discussed.
+
+
+(TS/'/'SI/'/'NF) (OGC Attorney): The FISC recognizes the potential counterterrorism advantage gained through analysis of the BR and PR/TT bulk metadata;
+however, because there is a great deal of U.S. person information included in the bulk metadata, the FISC has set strict guidelines on when and how
+analysts can access the metadata under these authorities. The RAS standard is one of these guidelines which helps to provide reasonable assurance that
+only legitimate terrorism-related identifiers are used to query the bulk metadata. This standard must be met before queries can be conducted.
+
+(TS//SI//NF) So what is RAS? RAS is a legal standard that describes the measure of proof required to support a decision whether to permit an identifier to
+be queried from the bulk metadata. The Reasonable Articulable Suspicion standard requires just that-a suspicion that you can explain in a reasonable way.
+It does not require certainty, but is more concrete than a simple hunch. It may be easiest to think of it in terms of other standards with which you may be
+familiar.
+
+(TS//SI//NF) Many of you may be familiar with legal standards of proof applicable in other situations. It may be helpful to understand how the RAS standard
+compares to these other legal standards. For example, a jury in a criminal case will not convict an accused unless the evidence of guilt is "beyond a
+reasonable doubt. "This is the highest legal standard of proof. A jury in a civil case (such as a personal injury case or a contract dispute) might award a
+plaintiff money damages if the plaintiff proves the elements of his claim by "a preponderance of the evidence." This standard is lower than "beyond a
+reasonable doubt." Lower still is the standard of proof required to justify issuance of a search warrant - "probable cause" - whether that search warrant is
+for the suspect's home or the content of the suspect's communications. The RAS standard falls below "probable cause."
+
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 4 of 17
+
+
+                                          TOP SECRET//SI//NOFORN
+(TS//SI//NF) The FISC has determined that this lower standard of proof is reasonable for the querying of metadata because communications metadata
+does not carry with it the same privacy protections as communications content. The RAS standard falls below "probable cause" but above a mere hunch or
+guess.
+
+
+                                                       TOP SECRET//SI//NOFORN
+                                                             Page 5 of 17
+
+
+                                                       TOP SECRET//SI//NOFORN
+
+DATE/PREPARER: 11/09/2010 SLS                                       Topic                             Page Classification                                         Screen Number
+                                                               (U) What is RAS?                 TOP SE CR ET//C O M IN T//NOFORN                                      4 of 13
+
+                                                                      Home                     Exit               Glossary                           Back                           Next
+FRAME ID: 3035
+                                                           (U) The RAS Equation
+
+                                                           (U) (Continue to display definition of RAS then pull out the RAS Equation.)
+
+NEXT FRAME ID: 3040                                                                           Reasonable Articulable Suspicion (RAS) Standard
+                                                                      (TS/7SL7NF) An identifier will meet the Reasonable Articulable Suspicion Standard if based on
+                                                                         the factual and practical considerations of everyday life on which reasonable and prudent
+                                                                      persons act, there are facts giving rise to a reasonable articulable suspicion that the identifier is
+BACK FRAME ID: 3030                                                                         associated with one of the specified Foreign Powers."
+
+ALT TAG:                                                                                                                            - Foreign Intelligence Surveillance Court
+
+GRAPHIC/AV:
+(U) Continue to display definition of RAS
+then pull out the RAS Equation.
+
+
+(TS/'/'SI/'/'NF) (OGC Attorney): As it applies to the BR and PR/TT Orders, RAS is a suspicion that an i d e n t i f i e r . s ^ : h ^ s a n ^ ^ ^ l ^ d ^ ' e s s . t e l l e D h ^ T ^ n u m b e r ,
+or other identifier type, is associated with one of t h e ^ f l F o r e i g n Powers named in BR and PR/TT Orders
+FISC requires that NSA base that suspicion on a certain level of factual evidence -- and NSA must articulate those facts that connect the identifier with one
+of the named terrorist organizations. The requirement that these facts be articulable effectively provides reasonable assurance that analyst queries of the
+metadata are based on substantive information (meaning more than simple hunches or uninformed guesswork). So in order to obtain RAS approval for an
+identifier, analysts must provide enough factual evidence that it would lead a reasonable person to suspect that an identifier is associated with one of the
+named Foreign Powers in the BR and PR/TT Orders. We will get more into the kinds of facts that may be used and how they can support a RAS
+nomination later in this module.
+
+ (TS//SI//NF) In summary, based on the factual and practical considerations of everyday life,
+ determinejifJ.herejisar^asonable articulable suspicion that the identifier is associated with [
+^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ J n a m e d in the Orders. There must be at least one qualifying fact giving rise to the suspicion that the identifier is associated
+ with one of the Foreign Powers listed in the BR and PR/TT Orders. Unless that determination is made, the identifier cannot be approved to query this
+ metadata repository. NSA's implementation of the BR and PR/TTOrders mandates that the RAS nomination statement must clearly link the identifier/target
+ to one of the Foreign Powers and document this finding i n ^ ^ ^ ^ ^ B which will be discussed later in the module.
+
+
+                                                                        TOP SECRET//SI//NOFORN
+                                                                              Page 6 of 17
+
+
+                                               TOP SECRET//OI/mOrORN
+
+DATE/PREPARER: 11/09/2010 SLS                            Topic                      Page Classification                              Screen Number
+                                                  (U) Where Does RAS           TOP SECRET//COMINT//NOFORN                                5 of 13
+                                                          Fit?
+                                                         Home                 Exit           Glossary                     Back                      Next
+FRAME ID: 3040
+
+
+NEXT FRAME ID: 3050
+
+
+BACK FRAME ID: 3035
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Analyst Level of Effort Required graphic
+
+
+(TS/'/'Si/'/NF) (HMC Character): From an Anah/sis and Production standpoint, let's look at RAS in the context of the analyst level of effort required to utilize
+BR and PR/TT and other SIGINT authorities. As the illustration shows, the level of effort required by an analyst to establish RAS would normally be
+considered less than that required for FBI CT FISA or FAA 704/705b, but it is more than what is needed to utilize E.O. 12333, for example.
+
+
+                                                           TOP SECRET//SI//NOFORN
+                                                                 Page 7 of 17
+
+
+TOP SECRET//SI//NOFORN
+
+
+        TOP SECRET//SI//NOFORN
+              Page S of 11
+
+
+TOP SECRET//SI//NOFORN
+
+
+        TOP SECRET//SI//NOFORN
+              Page 9 of 17
+
+
+                                            TOP SECRET//SI//NOFORN
+
+DATE/PREPARER: 11/09/2010 SLS                            Topic                       Page Classification                          Screen Number
+                                               (U) Sources of Information       TOP SECRET//COMINT//NOFORN                            8 of 13
+                                                  Used to Jusitfy RAS
+                                                         Home                  Exit         Glossary                    Back                     Next
+FRAME ID: 3070
+                                               (U) What sources of information can be used to justify RAS?
+
+                                                             (TS//SI//NF) FISA Orders                          (TS//SI//NF) IC and Public Sector
+NEXT FRAME ID: 3080                                     Existing FISA Orders                                     Federal Bureau of Investigation documents
+                                                                                                                 Central Intelligence Agency documents
+                                                         (TS//SI//NF) Reports and/or RAW                         National Counterterrorism Center
+                                                                      SIGINT                                     documents
+BACK FRAME ID: 3060                                                                                              Documents from other U.S. Government
+                                                        SIGINT reports                                           Organizations
+ALT TAG:
+                                                        FISA surveillance data derived from other                Foreign Partner nations
+GRAPHIC/AV:                                             authorized targets                                       Public records available on the
+                                                        Raw SIGINT (after a Reporting Source                     internet, newspapers, or other public
+                                                        Validation Check)                                        resources
+                                                        SIGDEV Work
+                                                        Other transcripts
+
+(TS//SI//NF) (HMC Character): So now let's look at the type of evidence that can be used to justify RAS. NSA can use any information that is lawfully in our
+possession. A published SIGINT report describing the results of electronic surveillance of a target might be more reliable than say pocket litter found during
+a detainee's interrogation -- but NSA can rely on any lawfully held evidence. The HMCs are responsible for assessing the quality and reliability of the
+evidence.
+
+(TS//SI//NF) (OGC Attorney): Sources that are often used to justify a RAS nomination include, but are not limited to:
+         •   Existing FISA Orders
+         •   SIGINT reports
+         •   FISA surveillance data derived from other authorized targets
+         •   SIGINT traffic, as long as the submitting analyst has performed a Reporting Source Validation Check
+         •   SIGDEV work (with verified sources), and
+         •   Other transcripts
+
+                              If an analyst/requestor u

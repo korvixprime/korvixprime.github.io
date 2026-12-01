@@ -1,0 +1,286 @@
+exempt from disclosure under the Freedom of I
+             other UK mformation legislation. Refer disclosure requests to GCHQ
+
+
+                                                   TOP SECRET STRAPl
+
+
+                                                  TOP SECRET STRAPl
+
+Interface
+Router
+                                             SeriaiO              255.255.255.192 No Description   Router: Router
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.224 No Description   Router: Router
+Interface
+Router
+                                        FastEthernetO             255.255.255.192 No Description   Router: Router
+Interface
+Router
+                                        FastEthernetO             255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.248 No Description   Router: Router
+Interface
+Router
+                                        FastEthernetO             255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                        FastEthernetO             255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                        FastEthernetO             255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                        FastEthernetO             255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                            Seriai0/0             255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                       F astEthernet0/0           255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                            Seriai0/0             255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                          Eth ern et0/0           255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                            Seriai0/0             255.255.255.240 No Description   Router: Router
+Interface
+Router
+                                        F astEthernetO            255.255.255.240 No Description   Router: Router
+Interface
+
+                                                                    21 of 26
+             This information is exempt from disclosure under the Freedom of I
+            other UK mformation legislation. Refer disclosure requests to GCHQ
+
+
+                                                  TOP SECRET STRAPl
+
+
+                                                  TOP SECRET STRAPl
+
+Router
+                                       FastEthernet0/0            255.255.255.240 No Description   Router: Router-243
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.224 No Description   Router: Router71
+Interface
+Router                                                                                             Router:
+                                        FastEthernetO             255.255.255.224 No Description
+Interface                                                                                          SK YBAGHDAD012
+Router                                                                                             Router:
+                                             SeriaiO              255.255.255.224 No Description
+Interface                                                                                          SK YBAGHDAD012
+Router                                                                                             Router:
+                                        FastEthernetO             255.255.255.224 No Description
+Interface                                                                                          SK YBAGHDAD013
+Router                                                                                             Router:
+                                             SeriaiO              255.255.255.224 No Description
+Interface                                                                                          SK YBAGHDAD013
+Router                                                                                             Router:
+                                             Serial1              255.255.255.224 No Description
+Interface                                                                                          SK YBAGHDAD013
+Router                                                                                             Router:
+                                       FastEthernet0/0            255.255.255.240 No Description
+Interface                                                                                          Sk;tBagh03
+Router
+                                           EthernetO              255.255.255.224 No Description   Router: UROM-1
+Interface
+Router
+                                     Virtual-Template!            255.255.255.224 No Description   Router: UROM-1
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.224 No Description   Router: V161
+Interface
+Router                                                                            RECEIVE          Router:
+                                     GigabitEthernet0/0 255.255.255.252
+Interface                                                                         DISH             factory3845
+Router                                                                                             Router:
+                                           Seriai0/0/0            255.255.255.252 SEND DISH
+Interface                                                                                          factory3845
+Router                                                                                             Router:
+                                          LoopbackO               255.255.255.252 No Description
+Interface                                                                                          factor;t3 845
+Router                                                                            TKC.TRANS        Router:
+                                     FastEthernet0/0. 6 255.255.255.0
+Interface                                                                         Segment          g ate.tkckish. com
+Router
+                                       FastEthernet0/0            255.255.255.224 No Description   Router: iConnect
+Interface
+Router
+                                            Seriai0/0             255.255.255.224 No Description   Router: iConnect
+Interface
+Router
+                                           EthernetO              255.255.255.240 No Description   Router: irag1
+Interface
+RnufP-r                                      SeriaiO              255.255.255.240 No Description   Router: irag1
+
+                                                                    22 of 26
+             This information is exempt from disclosure under the Freedom of I
+            other UK mformation legislation. Refer disclosure requests to GCHQ
+
+
+                                                  TOP SECRET STRAPl
+
+
+                                                   TOP SECRET STRAPl
+
+Interface
+Router
+                                       FastEthernet0/0              255.255.255.248 No Description         Router: net
+Interface
+Router
+                                             Seriall/0              255.255.255.248 No Description         Router: net
+Interface
+Router
+                                      Virtual-Template!             255.255.255.248 No Description         Router: net
+Interface
+Router
+                                           Loopbackl                255.255.255.252 No Description         Router: net
+Interface
+Router
+                                            EthernetO               255.255.255.192 No Description         Router: router
+Interface
+Router
+                                              SeriaiO               255.255.255.192 No Description         Router: router
+Interface
+Router
+                                       FastEthernet0/0              255.255.255.248 No Description         Router: saeed
+Interface
+Router
+                                       FastEthernet0/0              255.255.255.240 No Description         Router: skyb28
+Interface
+Router
+                                           Seriai0/0/0              255.255.255.240 No Description         Router: skyb28
+Interface
+Router                                                                                                     Router:
+                                           Eth ern et0/0            255.255.255.240 No Description
+Interface                                                                                                  skybaghdad16
+Ro uter                                                                                                    Router:
+                                             Seriai0/0              255.255.255.240 No Description
+Interface                                                                                                  skybaghdad16
+
+Router
+                                        FastEthern et0/1            255.255.255.248 No Description         Router: 3662
+Interface
+Router
+                                             Seriall/0              255.255.255.248 No Description         Router: 3662
+Interface
+Router                                                                                      Connected to
+                                           Ethernet0/0              255.255.255.0                          Router: Mir I nt
+Interface                                                                                   Mirdamad
+Router                                                                                      Connected to
+                                             Seriai0/0              255.255.255.0                          Router: Mir I nt
+Interface                                                                                   Satellite
+
+
+                                                                     23 of 26
+             This information is exempt from disclosure under the Freedom of lnfnrr=tir~n
+            other UK mformation legislation. Refer disclosure requests to GCHQ
+
+
+                                                   TOP SECRET STRAPl
+
+
+                                          TOP SECRET STRAPl
+
+Edge Routers:
+
+See IABG.jmz for more details.
+
+
+                               "'~·.a..
+                 ICfol-0' .,...._.. ~1
+
+
+                                                                                  ~~·.
+                                                                                   • • r.loM.- K.n.:.-
+
+
+Gateway Routers:
+134.222.11~
+
+
+                                                           24 of 26
+ This information is exempt from disclosure under the Freedom of lnfnrrru•tinon
+other UK mformation legislation. Refer disclosure requests to GC HQ
+
+
+                                          TOP SECRET STRAPl
+
+
+             TOP SECRET STRAPl
+
+Employees:
+
+
+                   25 of 26
+
+
+             TOP SECRET STRAPl
+
+
+                                                          TOP SECRET STRAPl
+
+Customers/Partners:
+
+
+                                                                              l
+                                                                              11
+
+
+                                                                                  l
+                                                                            't..   Prodelr
+                                                                                   KU·Emd
+
+
+                '~m
+               "'M rew
+              ~">!end~d
+                                                                              tA-· .o. can
+                                                                                       l 9m
+                                                                                                  ntcrnct
+                                                                                   ~efiortnce.
+              Ku • 6lnd
+                                                                                      m.enra        P: P
+                           ~~       2 x 2.4 m Proccllir                                          :A-3 292{i9•
+                           ~   ..       .,Cu - ~,n1
+                                                            OTTOBRUNN Site
+                           ~          4 , 5nl W I1~.::                                                 ~
+  D       inO,. oratio n                 t:~on:l                                                       - l<rt~ El l-orin~
+  0       l'll l lbl~                ~ .6111A ndr~·'''·
+                                                                                                        'II cr.:..tel
+                                                                                                       - 1.1~1~1
+
+
+                                                           Satellite
+
+
+      •       T -Sy stems/Telecom
+      •       KPN
+      •       M-Net
+      •       Versatel
+
+
+                                                                       26 of 26
+ This information is exempt from disclosure under the Freedom of lnfnrrru•tinon
+other UK tnformation legislation. Refer disclosure requests to GCHQ on
+
+
+                                                          TOP SECRET STRAPl
+
+

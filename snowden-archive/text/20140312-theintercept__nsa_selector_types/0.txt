@@ -1,0 +1,38 @@
+                          TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                 Selector Types
+  Machine IDs                   Attached Devices                  User Leads
+  - Cookies                       IMEIsfor Phones                  User selectors from
+      • Hotmail GUIDs               •   Apple IMEIs                Cookies, Registry, and
+      • Google preflDs                                             Profile Folders
+                                    •   Nokia IMEIs
+      • YahooBcookies                                                  • msnpassport
+                                  UDIDs
+      • mailruMRCU                                                     • google
+                                    •   Apple UDIDs
+      • yandexUld                                                      • yahoo
+                                  Bluetooth?
+      • twitter Hash                                                   • Youtube
+                                    •   Device Name                    • Skype
+      • ramblerRUID
+                            V       •   Device Address                 • Paltalk
+      • facebookMachine
+      • doubleclickID                                                  • Fetion
+  - Serial numbers                                                     • QQ
+                                Cipher Keys                            • hotmailCID
+  - Browser tags
+                                - Cipher Keys uniquely             STARPROC-identified
+      • Simbar
+                                  identified to a user             active users
+      • ShopperReports
+                                   • ejKeylD
+      • SILLYBUNNY
+  - Windows Error IDs
+\ - Windows Update IDs          Network
+                                - Wireless MACs                  Remote Administration IPs
+                                - VSAT MACs and IPs                 • Putty
+                          Bw                                        • WinSCP
+                          TOP SECRET//COMINT//REL TO USA, FVEY
+
+

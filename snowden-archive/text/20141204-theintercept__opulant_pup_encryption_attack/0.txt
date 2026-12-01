@@ -1,0 +1,22 @@
+                                TOP SECRET STRAP1
+TAL IS Pna.se 2 Test& lTO Aan
+
+                                                    SM0/00007CP0/4524/P02003/000/05
+                                                                    18 September 2009
+
+3.6     A:5/3 crypt attack p roof-of-c oncept demonstrator
+
+3.6.1 Scope
+To successfully prosecute A5/3 enciphered GSM air -interface intercept requires
+changes to each part of the current A5/1 processing chain. This is a new requirement
+and has the covemame of OPULENT PUP.
+
+3.6.2 Requirements & Acceptance Criteria
+RFC ST1823
+Identifier        CmR                        A     tance Criteria   Notes
+S.SMP_CmR     4
+                  T rial A5/3 crypt attack   Revalidated lA for
+                  hardware                   OPULANT PUP RFC
+""""                                         ST1823
+
+

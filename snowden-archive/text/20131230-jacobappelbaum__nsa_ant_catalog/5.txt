@@ -1,0 +1,362 @@
+                                    utilizing a VoIP back-haul.
+      • GPS - Supporting Typhon
+      applications                                    • GPRS data service and associated
+                                                      application
+      • GSM Handset Module - Supports
+      auto-configuration and remote
+      command and control features.
+      • 802.11 - Supports high speed
+      wireless L A N remote command and
+      control
+                                                        U nit C ost: S70K for two months
+ S tatus: Just out of developm ent, first production runs ongoing.                     ftom: NSa/cssm i-h
+                                                                                                      Dated: 20070108
+ POC:                  S32242. I            |      j@ n s a .ic .QOV
+                                                                 qov                          D eclassify Oft: 20320108
+
+                                SECRET//COMINT//REL TO USA. FVEY
+
+
+                                  SECRET//COMINT//REL TO USA. FVEY
+
+
+                                            Low Power GSM Active Interrogator
+
+
+    (S//SI//REL) Multi-purpose. Pico class, tri-band active GSM base station with                       01/27/09
+    internal 802.11/GPS/handset capability.
+
+  (S//SI//REL) O perational R estrictio ns    ^ (S//SI//REL) EBSR System Kit:
+  exist fo r equipm ent deploym ent.
+                                                    • EBSR System
+                                                    • AC/DC power converter
+
+ 1                                                  • Antennas to support MS.
+                                                    GPS. WIFI. & RF
+                                                    • LAN. RF. & USB cables
+> (S//SI//REL) Features:                            • Pelican Case
+      • LxT Model: 900/1800/1900MHZ                 • (Field Kit only) Control Laptop
+      • LxU Model: 850/1800/1900MHZ                 and Accessories
+
+      • Pico-class (lW a tt) Base station     >(S//SI//R EL) Separately Priced O ptions:
+      • Optional Battery Kits                       • 90 WH Lilon Battery Kit                                           I
+      • Highly Mobile and Deployable
+      • Integrated GPS. MS. & 802.11          > (S//SI//REL) Base S tation Router
+
+      • Voice & High-speed Data
+                                              Platform :
+
+                                                    • Multiple BSR units can be
+                                                                                                                        I
+      • SMS Capability                              interconnected to form a macro
+                                                    network using 802.3 and 802.11
+^ (S//SI//REL) Enclosure:                           back-haul.
+      • 1.9"H x 8.6'W x 6.3’ D                      • Supports Landshark/Candygram
+      • Approximately 3 lbs                         capabilities.
+
+      • Actively cooled for extreme
+      environments
+
+
+    Status:                                              U nit Cost: S40K
+
+
+    POC:                 . S32242.1                Kflnsa ic.gov
+
+                                                                                    O e n ved £com : NSA/CSSM 1-52
+                                                                                                         D ated: 20070108
+                                                                                            D e c la s s ify O n : 20320108
+
+                                  SECRET//COMINT//REL TO USA. FVEY
+
+
+                             SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                               ENTOURAGE
+                                                (S //S I//R E L ) D ire ctio n F in d in g on
+                                                                 H o llo w P o in t P la tfo rm
+
+(S//SI//REL) Direction Finding application operating on the HOLLOWPOINT
+platform. The system is capable of providing line of bearing for GSM/UMTS/
+CDMA2000/FRS signals. A band-specific antenna and laptop controller is needed to                  01/27/09
+compliment the HOLLOWPOINT system and completes the ground based system.
+
+
+             (S//SI//REL) HOLLOWPOINT SDR P latform and A ntenna
+
+(S//SI) The ENTOURAGE application leverages the 4 Software Defined Radio
+(SDR) units in the HOLLOWPOINT platform. This capability provides an "Artemis-
+like" capability for waveforms of interest (2G.3G.others). The ENTOURAGE
+application works in conjunction with the NEBULA active interrogator as part of the
+Find/Fix/Finish capabilities of the GALAXY program.                                                               I
+> (S//SI//REL) Features:                     > (S//SI//REL) Enclosure:
+
+       • Software Defined Radio System             • i.8 'H x 8.CTW x 8.0”D
+       • Operating range 10MHz - 4GHz               • Approximately 3 lbs                                         I
+       • 4 Receive paths, all synchronized          • 15 Wans
+       • 1 Transmit path                            • Passively cooled
+       • DF capability on                    > (S//SI//REL) Future D evelopm ents:
+       GSM/UMTS/CDMA2000/ FRS                       • WiMAX
+       signals
+                                                    •W iF i
+       • Gigabit Ethernet
+                                                    • LTE
+       • Integrated GPS
+       • Highly Mobile and Deployable
+
+
+Status: The system is in the final testing stage and U nit C ost: S70K
+will be in production Spring 09.
+
+POC:               . S32242, |                  qinsa.ic.Qov                  D e rive d f io m : NSAJCSSM 1-52
+                                                                                                   Bailed: 20070108
+                                                                                      D e c la s s ify O n : 20320108
+
+                             SECRET//COMINT//REL TO USA. FVEY
+
+
+                                SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                           GENESIS
+                                                  Covert SIGINT Transceiver
+
+  (S//SI//REL) Commercial GSM handset that has been modified to include a
+  Software Defined Radio (SDR) and additional system memory. The internal SDR
+  allows a witting user to covertly perform network surveys, record RF spectrum, or                 01/27/09
+  perform handset location in hostile environments.
+
+
+                              (S//SI//REL) GENESIS Handset
+(S//SI//REL) The GENESIS systems are designed to support covert operations in
+hostile environments. A witting user would be able to survey the local environment
+with the spectrum analyzer tool, select spectrum of interest to record, and download
+the spectrum information via the integrated Ethernet to a laptop controller. The
+GENESIS system could also be used, in conjunction with an active interrogator, as the
+                                                                                                                    I
+finishing tool when performing Find/Fix/Finish operations in unconventional
+environments.
+> (S//SI//REL) Features:
+      • Concealed SDR with Handset
+                                                 (S//SI//REL) Future Enhancem ents:
+                                                     • 3G Handset Host Platform
+                                                                                                                    I
+      Menu Interface
+                                                     • Additional Host Platforms
+      • Spectrum Analyzer Capability
+                                                     • Increased Memory Capacity
+      • Find/Fix/Finish Capability
+                                                     • Additional Find/Fix/Finish
+      • Integrated Ethernet                          Capabilities
+
+      • External Antenna Port                        • Active Interrogation Capabilities
+
+      • Internal 16 GB of storage
+      • Multiple Integrated Antennas
+
+
+  Status: Current GENESIS platform available.          U nit C ost: S15K
+  Future platforms available when developments are
+  completed.
+  POC:                 . S32242.           I                                    D ef ive d F ro m : NSAJCSSM 1-52
+                                                                                                     Bailed: 20070108
+                                                                                        D e c la s s ify O n : 20320108
+
+                                SECRET//COMINT//REL TO USA. FVEY
+
+
+                                 SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                        NEBULA
+                                                                                Base Station Router
+
+
+  (S//SI//FVEY) Multi-Protocol macro-class Network-ln-a-Box (NIB) system.
+  Leverages the existing Typhon GUI and supports GSM. UMTS. CDMA2000                                        01/27/09
+  applications. LTE capability currently under development.
+
+(S//SI//REL) Operational                      > (S//SI//REL) Enclosure:
+R estrictions exist fo r equipm ent                  • 8.5*H x 13.0-W x 16.5‘ D
+deploym ent.                                         • Approximately 45 lbs
+                                                     • Actively cooled for extreme
+                                                     environments
+                                              ^ (S//SI//REL) NEBULA System Kit:
+                                                    • NEBULA System
+
+                                                    • 3 Interchangeable RF bands
+                                                    • AC/DC power converter
+   (S//SI//REL) Features:
+                                                    • Antenna to support MS. GPS.
+       • Dual Carrier System
+                                                    WIFI. & RF
+       • EGSM 900MHz
+                                                    •LA N . R F .& USB cables
+       • UMTS 2100MHz
+                                                    • Pelican Case
+                                                                                                                            I
+       • CDMA2000 1900MHz
+                                                    • (Field Kit only) Control Laptop
+       • Macro-class Base station                   and Accessories
+       • Optional Battery Kits                ^(S//SI//REL) Separately Priced Options:
+                                                                                                                            I
+       • Highly Mobile and Deployabte               • 1500 WH Lilon Battery Kit
+
+       • Integrated GPS. MS. & 802.11         r (S//SI//REL) Base Station Router Platform:
+
+       • Voice & High-speed Data                     • Multiple BSR units can be
+                                                     interconnected to form a macro network
+^(S//SI//REL) Advanced Features:                     using 802.3 and 802.11 back-haul.
+      • GPS - Supporting NEBULA                      • Future GPRS and HSDPA data
+      applications                                   service and associated applications
+      • Designed to be self-configuring
+      with security and encryption features
+
+      • 802.11 - Supports high speed
+      wireless LAN remote command and
+      control
+
+  Status:                                                U nit C ost: S250K
+
+                                                                                        O e n ved £com : NSA/CSSM 1-52
+  POC:                 . S32242, |                  S n sa ic.gov                                            D ated: 20070108
+                                                                                                D e c la s s ify O n : 20320108
+
+                                 SECRET//COMINT//REL TO USA. FVEY
+
+
+                                          SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                               TYPHON HX
+                                                                     GSM Base Station Router
+
+(S//SI//FVEY) Base Station R outer - Network-ln-a-Box (NIB) supporting GSM
+bands 850/900/1800/1900 and associated full GSM signaling and call control.                                                                    06 / 20/08
+
+
+                                                                                   Typhon BSR
+(S//SI//FVEY) Tactical SIGINT elem ents                               BTS RtHKjc: 759b Probability Rdtuje
+use th is equipm ent to find , fix and fin ish
+targeted handset users.
+(S//SI) Target GSM handset registers w ith
+BSR unit.
+                                                                                                                                                              I
+(S//SI) O perators are able to geolocate
+registered handsets, capturing the user.
+
+(S//S I//R E L) The m acro-class Typhon is a N etw ork-ln-a-                       Ttpl boa H x Priced O p d o e t
+                                                                                                                                                              I
+Box (NIB), w hich includes all the necessary architecture to                                   B re d —            FTPCXHT m
+support M obile Station ca ll processing and SMS                        1 1* 25 w et    1------ —   J                   117) joe
+m essaging in a stand-alone chassis w ith a pre-                                                Ot4 * (•*•<*
+provisioning capability.                                                                            01004^64*01*4140
+                                                                     KUGf—tOmiVS:
+(S//S I//R E L) The Typhon system kit includes the am plified
+                                                                     H t* O i— (IG lV tW X P        o:ocr*6*oi«M J
+Typhon system . O A M & P Laptop, cables, antennas and                                              0 1X 41 6 5*0 1 X 41 4 1
+A C /D C pow er supply.                                                                             G 1X 4 . 6 . ' * G 1X 4 ! )S
+
+
+ (U //FO U O ) An 800 W H L ilo n B a tte ry k it is o tte re d                                     01004161 * 0 1 X 4 1 ) 9
+
+s e p a ra te ly.
+
+(U ) A bracket and m ounting kit are available upon                   (U ) Status: A vailable 4 roos ARO
+request.
+                                                                      (S //S I//R E L) O p e ra tio n a l R e s tric tio n s
+                                                                      e x is t fo r e q u ip m e n t d e p lo y m e n t.
+
+
+POC:                         S32242,1                             cflnsa.ic.qov
+                                                                                                                           O e n ved £com : NSA/CSSM 1-S2
+                                                                                                                                               D ated: 20070108
+                                                                                                                                   O e c la * s .ty O i* 20320108
+
+                                          SECRET//COMINT//REL TO USA. FVEY
+
+
+                        TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                     WATERWITCH
+                                                   Handheld Finishing Tool
+
+
+ (S//SI) Hand held finishing tool used for geolocating targeted handsets                          07/30/08
+ in the field.
+
+
+        (S//SI) Features:
+  • Split display/controller for
+  flexible deployment
+  capability
+  • External antenna for DFing
+  target; internal antenna for
+  communication with active
+  interrogator
+  •M ultiple technology
+  capability based on SDR             (s//si) w a t e r w i t c h Handset d f se t
+  Platform; currently UMTS, with GSM and CDMA2000 under
+                                                                                                                  I
+  development
+  • Approxim ate size 3" x 7.5" x 1.25" (radio), 2.5" x 5" x 0.75"
+  (display); radio shrink in planning stages                                                                      I
+  • Display uses E-Ink technology for low light emissions
+(S//SI) Tactical Operators use W ATERW ITCH to locate
+handsets (last mile) where handset is connected to Typhon or
+similar equipment interrogator. W ATERW ITCH emits tone and
+gives signal strength of target handset. Directional antenna on
+unit allows operator to locate specific handset.
+
+
+ Status: Under Development. Available FY-2008     U nit Cost:
+ LRIP Production due August 2008
+
+ POC:             I. S32242. |              ginsa.ic.gov
+
+                                                                              D ef ive d f r o m : NSAJCSSM 1-52
+                                                                                                   Bailed: 20070108
+                                                                                      D e c la s s ify O n : 20320108
+
+
+                        TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                     COTTONMOUTH-I
+                                                                               ANT Product Data
+
+(TS//SI//REL) COTTONMOUTH-I (CM-I) Is a Universal Serial Bus (USB) hardware Implant
+                                                                                                                08/05/08
+which will provide a wireless bridge into a target network as well as the ability to load exploit
+software onto target PCs.
+
+
+ (TS//SI//REL) CM-I will provide air-gap bridging, software persistence capability. *in-field" re-
+ programmability. and covert communications with a host software implant over the USB. The
+ RF link v/ill enable command and data infiltration and exfiltration. CM-I will also communicate
+ with Data Network Technologies (DNT) software (STRAITBIZARRE) through a covert
+ channel implemented on the USB. using this communication channel to pass commands and
+ data between hardware and software implants. CM-I will be a GENIE-compliant implant
+ based on CHIMNEYPOOL.
+ (TS//SI//REL) CM-I conceals digital components (TRINITY). USB 1.1 FS hub. switches, and
+ HOWLERMONKEY (HM) RF Transceiver within the USB Series-A cable connector.
+ MOCCASIN is the version permanently connected to a USB keyboard. Another version can
+ be made with an unmodified USB connector at the other end. CM-I has the ability to
+                                                                                                                              I
+ communicate to other CM devices over the RF link using an over-the-air protocol called
+ SPECULATION.                      c o t t o n m o u t m c o n o *>
+                                       MTERNET S cona iw
+
+                                                                                                                              I
+                                         low
+
+
+Status: Availability - January 2009                          U nit Cost: 50 units: S1.015K
+                                                                                     D e rive d F ro m : NSA/CSSM 1-S2
+POC:                       . S3223.                           a n s a ic.gov                              O ated: 20070108
+ALT POC:                . S3223,                           @nsa.ic.QOv                       D e c la s s

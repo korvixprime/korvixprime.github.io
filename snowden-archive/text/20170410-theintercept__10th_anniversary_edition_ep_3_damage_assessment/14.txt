@@ -1,0 +1,209 @@
+                          NSA
+CAPT             , USN            NSG
+
+Members
+
+LT              , USN             ONI
+CTA2                   USN        NSG
+Lt Col              , USAF        NSA
+                                  NSA
+                                  INSCOM
+                                  NSA
+                                  NSA
+LCDR               , USN          Patrol and Reconnaissance Wing TEN
+                                  NSA
+SMSGT                    , USAF   AFCO
+                                  NSA
+                                  NSA
+LT               , USN            NSG
+
+Oversight
+
+RADM               USN            Commander, NSG
+
+
+                  TOP SECRET//COMINT//NOFORN//X1
+                                103
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+Appendix J
+
+                  (U) EP-3 Incident Assessment and Review
+                             Terms of Reference
+                                     4 May 2001
+
+1. (U//FOUO) Executive Issue
+
+      This document outlines the Terms of Reference for a SIGINT and Information
+       Assurance damage assessment and incident review of the EP-3E/F-8-II collision
+       on 1 April 2001, as directed by the Chief, Naval Operations (CNO) and the
+       Director, National Security Agency/Chief, Central Security Service (DIRNSA).
+
+2. (U//FOUO) Background
+
+        The collision incident requires a comprehensive, fully coordinated, end-to-end
+         damage assessment, including a review of emergency procedures and actions,
+         development of lessons learned, and recommendations for corrective action,
+         where appropriate.
+
+3. (S//SI) Overview
+
+        Structure. Overall incident assessment and review to be conducted at
+         COMNAVSECGRU HQ, Fort Meade, MD by a multi-organizational team co-
+         chaired by Navy and the National Security Agency (NSA). The EP-3
+         Cryptologic Assessment Team will be comprised of two working groups.
+         Group One will be led by NSA and tasked with conducting damage
+         assessment and review of the Cryptologic system response and procedures.
+         Group two will be led by the Navy and tasked with review and assessment of
+         emergency destruction, classified material accountability, communications
+         and connectivity and emergency procedures.
+        Membership. Members will be both core and extended. Core members will
+         be detailed to the working groups for the duration of the assessment.
+         Extended members will interface virtually or in person as appropriate.
+         COMNAVSECGRU will oversee the effort on behalf of the CNO and the
+         DIRNSA.
+        Final Report. The team will produce a final report including an incident
+         summary, a complete list of what was compromised and the impact of that
+         loss, lessons learned, and near-, mid-, and long-term recommendations for
+         improvement to include proposed action agencies and timelines. The team
+         will update COMNAVSECGRU on at least a weekly basis and will provide
+         Congress, Defense, and Intelligence Community components updates as
+         required.
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    104
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+4. (S//SI) Working Groups
+
+        Working Group composition and focus areas.
+
+Group 1A Lead: NSA (SIGINT Directorate)
+
+Tasking:      SIGINT damage assessment and review of SIGINT system crisis response
+Members:      NSA (SID), Navy, CINCPAC, NCPAC, KRSOC, Service Cryptologic
+              Elements (SCEs)
+Focus Areas:
+      (1) SIGINT Equipment and Techniques: Loss and damage
+      (2) SIGINT technical information exposure: Loss and damage
+      (3) Crisis response procedures
+      (4) Communications/connectivity
+      (5) Information management and dissemination
+      (6) Cross-organization and agency coordination
+      (7) Foreign partner impacts
+      (8) Damage Mitigation
+      (9) Collection/analysis strategy to confirm loss/damage assessment,
+          including initial observations of target activities
+
+Group 1B Lead: NSA (IA Directorate)
+
+Tasking:      IA damage assessment and review of Cryptologic Material System (CMS)
+              equipment, medium protection capabilities, and procedures.
+Members:      NSA (IAD), SCEs
+Focus Areas:
+      (1) IA information: Loss and damage
+      (2) Technical information: Loss and damage
+      (3) Crisis response procedures
+      (4) Information management and dissemination
+      (5) Cross-organization and agency coordination
+      (6) Damage mitigation
+      (7) Collection/analysis strategy to confirm loss/damage assessment
+
+Group 2 Lead: Navy
+
+Tasking:      Review emergency destruction, Classified material accountability and
+              documentation, communications and connectivity (internal/external), and
+              emergency procedures.
+Members:      Navy (OPNAV, CINCPAC, CINPACFLT, ONI), NSA(SID/IAD),
+              NAVAIR, COMPATRECONFORPAC, SCEs
+Focus Areas:
+       (1) Classified Material Accountability and Documentation
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    105
+
+
+                     TOP SECRET//COMINT//NOFORN//X1
+
+                     - Requirements
+                     - Procedures (accountability/control)
+                     - Equipment
+                     - Hardcopy material
+                     - Softcopy material
+                     - Configuration management
+
+       (2) Emergency Destruction
+                    - Requirements
+                    - Procedures (priorities, methods, tools, equipment)
+                    - Equipment and capabilities
+                    - Technical improvements and requirements for future systems
+
+       (3) Communications and connectivity
+       (4) Emergency Procedures
+                    - Flights
+                    - SRO
+                    - NATOPS
+                    - Aircrew coordination
+
+5. (U) Interim Deliverables
+
+         Outline of Report (to CNO and DIRNSA).
+         Weekly feedback and periodic status reports (CNO, CINCPAC,
+          CINCPACFLT, DIRNSA, DOD, and the Intelligence Community).
+
+6. (U//FOUO) Final Report
+
+        The final report, with an Executive Summary and briefing, will be delivered to
+         the CNO and DIRNSA. It will include a:
+                   Summary of the incident from collision to repatriation
+                   Damage assessment of SIGINT and IA equipment, techniques,
+                      and information compromised
+                   Review and assessment of operational activities
+                   Counterintelligence assessment
+                   Review of SIGINT and IA crisis response
+                   Consolidated lessons learned and near-, mid-, and long-term
+                      recommendations, including action agencies and deliverable
+                      timelines
+
+7. (U//FOUO) Timeline Milestones
+
+    Official start of Assessment Team                           27 April
+    Draft and coordinate Terms of Reference                     27 April
+    Data gathering, to include TDY for crew debriefs            27 April -1 June
+
+
+                     TOP SECRET//COMINT//NOFORN//X1
+                                   106
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+      Release final Terms of Reference                           4 May
+      Release outline of report                                  11 May
+      Integration of team inputs, drafting of final report       4-19 June
+      Release draft final report for coordination, review        20 June
+      Brief CNO and DIRNSA on report                             Week of 25 June
+      Final report issued; Team stand down                       12 July
+
+8. (U//FOUO) Considerations
+
+    Team/group composition must balanced in size and expertise.
+    Information must be managed to avoid premature disclosure and to protect the
+     fact finding process.
+    “Protected” lists of authorized recipients will be created to guide dissemination
+     for each team and overall assessment. Release of information beyond the list of
+     authorized recipients will be controlled by CNO and DIRNSA.
+    Follow-on information requirements for the EP-3E crew can be anticipated.
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    107
+
+

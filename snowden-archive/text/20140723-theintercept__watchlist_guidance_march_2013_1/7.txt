@@ -1,0 +1,301 @@
+not
+                   be nominated.
+
+
+51
+   For situations where there is no PARTICULARIZED DEROGATORY INFORMATION, individuals may be watchlisted as an
+exception to the REASONABLE SUSPICION standard. See Paragraph 3.14.3.
+52
+   Ashcroft v. Free Speech Coalition, 535 U.S. 234, 122 S.Ct. 1389 (2002); 9 F A M 40.32 N2.5, "Advocacy o f Terrorism
+N o t Always Exclusionary."
+51
+   For situations where there is no PARTICULARIZED DEROGATORY INFORMATION, supporters of a designated terrorist
+organization ( D T O ) may be watchlisted as an exception to the REASONABLE SUSPICION standard. See Paragraph 3.14.4.
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 40
+
+
+UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+  3.13.9 Individuals Identified as FOREIGN FIGHTERS. FOREIGN FIGHTERS are defined as
+        nationals of one country who travel or attempt to travel to another country to participate
+        in TERRORISM and/or TERRORIST ACTIVITIES, and to the extent possible, the nomination
+        should include PARTICULARIZED DEROGATORY INFORMATION. Behavior that qualifies as
+        PARTICULARIZED DEROGATORY INFORMATION is the travel to a foreign country to
+        participate in TERRORISM and/or TERRORIST ACTIVITIES.
+
+        3.13.9.1 A person is not considered a FOREIGN FIGHTER when he or she traveled from
+              Country A to Country B for non-TERRORLST reasons (e.g., enrolling in school).
+              Inferences that someone is a FOREIGN FIGHTER may not be drawn solely from
+              biographic facts that indicate a person was born in one country and is found in a
+              different country and suspected to be participating in TERRORISM and/or TERRORIST
+              ACTIVITIES.
+
+
+   3.13.10 Special Consideration for Individuals Involved with TERRORIST-Associated
+         Weapons. Individuals who possess, handle, use, manufacture, sell, or transfer
+         Improvised Explosive Devices (IBDs), Explosively Formed Penetrators (EFP),
+         Radiological Dispersion Devices (RDD), or improvised chcmical, biological,
+         radiological, or nuclear (CBRN) devices, are presumed to meet the REASONABLE
+         SUSPICION standard due to the inherently dangerous nature of these items or when it can
+         reasonably be inferred from the context that there is a connection to TERRORISM and/or
+         TERRORIST ACTIVITIES (e.g., Iraq, presence of other KNOWN or SUSPECTED TERRORISTS,
+         previous attacks on or threats to U.S. Forces).
+
+   3.13.11 Targets of Raids Conducted by the U.S. Military or the Intelligence
+         Community. REASONABLE SUSPICION is presumed where an individual was identified as
+         the target of a raid to disrupt a FTO. When an individual is identified by discovery of
+         information found during the course of such a raid conducted by the U.S. Military or the
+         IC, however, REASONABLE SUSPICION is met where the available PARTICULARIZED
+         DEROGATORY INFORMATION explains why he or she can be reasonably suspected of
+         engaging or having engaged in conduct constituting, in preparation for, in aid of, or
+         related to TERRORISM and/or TERRORIST ACTIVITY. If there is no PARTICULARIZED
+         DEROGATORY INFORMATION on the individual for whom information was discovered
+         during the raid, he or she should not be nominated.
+
+   3.13.12 Individuals Identified as TERRORISTS via Documentation or Media Exploitation
+         Efforts. Any individuals identified in documents or media otherwise captured by U.S.
+         or allied forces or obtained from a NOMINATING AGENCY must have a connection to
+         TERRORISM and/or TERRORIST ACTIVITIES in order to be nominated to the Terrorist
+         Watchlist. REASONABLE SUSPICION for an individual to be nominated from document
+         and media exploitation (DOMEX) materials may be established either by the content or
+         context of the DOMEX, or other sources. Nominations under this section must include
+         PARTICULARIZED DEROGATORY INFORMATION. For example, REASONABLE SUSPICION for
+         watchlisting can be met based on the acquisition of documents/media identifying a
+         person from the counterterrorism operation that targeted the residence of Al-Qaida
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                          Page I 41
+
+
+      UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                   leader Usama bin Laden on May 2, 2011.54 Likewise, individuals listed on a roster of an
+                   IED cell could be nominated solely on the presence of their name on the list. An
+                   identity from a captured passport, however, would only be watchlisted if additional
+                   reporting documents REASONABLE SUSPICION to believe that the individual is connected
+                   to TERRORISM and/or TERRORIST ACTIVITY.
+
+            3.13.13    LONE WOLVES.         Because the focus is on the individual's TF.RRORiSM-related conduct,
+                   " L O N E W O L F " TERRORISTS should be nominated when PARTICULARIZED DEROGATORY
+                   INFORMATION and their actions support a REASONABLE SUSPICION that they are engaged
+                   in, or have engaged in, TERRORISM and/or TERRORIST ACTIVITIES. No present known
+                   affiliation with a terror group, organization, or cell is required but prior affiliations, if
+                   they exist, may be taken into account for supporting a rational inference that the
+                   individual is reasonably suspected of engaging in TERRORISM and/or TERRORIST
+                   ACTIVITIES.
+
+
+V.         EXCEPTIONS TO SUPPORT IMMIGRATION AND VISA SCREENING
+           ACTIVITIES BY DHS AND DOS
+
+     3.14 TSDB Minimum Substantive Derogatory Exceptions to Support Immigration and Visa
+          Screening Activities by the DHS and DOS. The Watchlisting Guidance contains certain
+          exceptions to the minimum substantive derogatory criteria for TERRORIST watchlisting that
+          support immigration and visa screening activities by the D1 IS and DOS to determine whether
+          grounds exist to deny admission of aliens to the United States (including denials of visas) or to
+          deny other immigration benefits pursuant to the INA.55 PARTICULARIZED DEROGATORY
+          INFORMATION is not required for nominations made pursuant to the following sections.
+          Becausc the INA defines "aliens" as "any person not a citizen or national of the United
+          States" 56 , the INA admissibility provisions also apply to LPRs, in certain circumstances
+          including those described in INA section 101(a)(13)(C)[8 U.S.C. 1101(a)(13)(C)], who are
+          considered as U.S. PERSONS under Executive Order 12333. Consequently, NCTC developed a
+          mechanism in TIDE to identify and distinguish U.S. citizens from non-U.S. citizens in order
+          to further distinguish between "aliens" under the INA and U.S. PERSONS under Executive
+          Order 12333. The following subsections are exceptions to the REASONABLE SUSPICION
+          standard and will only be transmitted to DOS's CLASS (via the DOS CCD) and DI IS's WLS
+          to support immigration and visa screening processes.
+
+
+     54
+        Such documents/mcdia, however, still need to be reviewed to ensure that innocent individuals arc not erroneously
+     watchlisted.
+     55
+        INA section 212(a)(3XB)[8 U.S.C. 1182(a)(3)(B)] sets forth several grounds for inadmissibility based on terrorist
+     activities, which is defined in INA section 212(a)(3)(B)(iii)[8 U.S.C. 1182(a)(3)(BX"i)J. For example, INA section
+     212(a)(3)(B)(i)(VII) states that any alien w h o "endorses or espouses terrorist activity or persuades others to endorse or
+     espouse terrorist activity or support a terrorist organization" is inadmissible to the United States. 8 U.S.C.
+     1 l82(a)(3)(BXi)(VIl)]. All other uses of the term "terrorist activities" within this Watchlisting Guidance that do not
+     specifically reference the INA follow the definition outlined in Chapter 1 and Appendix 1.
+        See INA § 101(a)(3)[8 U.S.C. 1101(a)(3)],
+
+
+          UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+     Page I 42
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+       3.14.1       Spouses and Children. Spouses and children57 of a KNOWN or SUSPECTED alien
+                TERRORIST cannot be considered TERRORIS TS without a REASONABLE SUSPICION that they
+                arc engaging or have engaged in conduct constituting, in preparation for, in aid of, or
+                related to TERRORISM and/or TERRORIST ACTIVITIES. The INA provides that the alien
+                spouse or alien child of an alien who is inadmissible for ccrtain specified reasons
+                relating to terrorist activities, if the activity causing the alien to be found inadmissible
+                occurred within the last five (5) years, is inadmissible.59 An alien spouse or child of an
+                alien who is believed to be inadmissible under the INA for terrorist activities should be
+                nominated. No additional DEROGATORY INFORMATION (in addition to familial relation)
+                is required for nomination under this scction, if the individual meets the below
+                qualifications.
+
+               3.14.1.1  To qualify for watchlisting, alien spouses and children of a KNOWN or
+                SUSPECTED TERRORIST must:
+
+
+                       3.14.1.1.1        Be an alien (not a U.S. citizen or national), which includes LPRs; and,
+                       3.14.1.1.2        Be an unmarried child under the age of 21 or a spouse of an alien.
+               3.14.1.2        Ex-spouses, widows, or widowers should not be nominated unless there is a
+                       REASONABLE SUSPICION to believe that they themselves are engaging or have
+                       engaged in conduct constituting, in preparation for, in aid of, or related to
+                       TERRORISM and/or TERRORIST ACTIVITIES. Deceased spouses should not be
+                       nominated unless they are specifically covcred in Paragraph 3.17.
+               3.14.1.3 Once a spouse or child no longer meets the definitional requirements under
+                     this section, such an individual should no longer be watchlisted unless there is a
+                     REASONABLE SUSPICION to believe that the individual is engaging in TERRORISM
+                     and/or TERRORIST ACTIVITIES. For example, if a child reaches the age of 21 and
+                     there is REASONABLE SUSPICION to believe he or she was knowingly involved in
+                     TERRORIST ACTIVITY by providing material support to a FTO, he or she can remain
+                     watchlisted based upon this DEROGATORY INFORMATION. On the other hand, once
+                     a child of a KNOWN or SUSPECTED TERRORIST turns 21 years of age, the individual
+                     should no longer be watchlisted under this exception because he or she is not
+                     considered a child of the KNOWN or SUSPECTED TERRORIST and additional
+                     DEROGATORY INFORMATION would be needed to meet the REASONABLE SUSPICION
+                     standard.
+
+" T h e INA defines "child" as "an unmarried person u n d e r 2 1 years of a g e . . . . " INA § 1 0 ! ( b ) ( l ) | 8 U.S.C. 1101(b)(1)],
+58
+   The discussion in Paragraph 3.14.1 is limited exclusively to spouses and children; all other family members
+(including mothers, fathers, sisters and brothers) should be nominated for inclusion in the T S D B only if there is
+DEROGATORY INFORMA TION that the individual has a closc connection to a KNOWN or SUSPECTED TERRORIST and that
+connection meets the REASONABLE SUSPICION standard. Absent independent DEROGATORY INFORMATION, records for
+these individuals may be retained in TIDE for analytic purposes. See Paragraph 1.53.2.2 for treatment of these other
+family members as "non-TERRORlST" records that may reside in T I D E for analytic purposes but are not exported to the
+T S D B (known as T I D E Category Code 160).
+59
+   See INA § 212(a)(3)(B)(i)(IX)l8 U.S.C. 1182(a)(3)(B)(i)(IX)]. While this provision does not apply when the activity
+causing the alien to be found inadmissible occurred more than 5 years before the spouse or c h i l d ' s admissibility is being
+considered, the analysis of the time limit's application will be determined by SCREENERS upon ENCOUNTER.
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                              Page I 43
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+       3.14.2 Endorsers and Espousers. An alien who endorses or espouses TERRORIST ACTIVITY
+             or persuades others to endorse or espouse TERRORIST ACTIVITY or support a terrorist
+             organization may be inadmissible under the IN A and should be nominated.
+
+       3.14.3     Incitement. Inciting an individual to commit an act of TERRORISM and/or TERRORIST
+             ACTIVITY under circumstances that indicate an intention to cause death or serious bodily
+              harm is considered engaging in TERRORIST ACTIVITY. The individual may be
+              inadmissible under the INA and should be nominated.
+
+       3.14.4 Supporters of a Designated Terrorist Organization. Supporters of a DTO may be
+             inadmissible under the INA and should be nominated if the support is operational in
+             nature. If support is merely ideological, the individual should not be nominated.
+
+       3.14.5 Representatives. Representatives of terrorist organizations and representatives
+             of any political, social or other group that endorses or espouses TERRORIST ACTIVITY
+             may be inadmissible under the INA and should be nominated. Representatives include
+             an officer, official, or spokesman of an organization, and any person who directs,
+             counsels, commands, or induces an organization to engage in TERRORIST ACTIVITY.
+             Neither membership in, nor association with, the organization or group is required.
+
+                                                                                                                60
+       3.14.6     TERRORISTS, Extremists, Jihadists, Militants, Mujahideen or Insurgents.
+             Nominations o f individuals described by sources as "TERRORISTS", "extremists",
+             "jihadists", "militants", "mujahideen" or "insurgents" 61 , (an exclusive list) will be
+             accepted into the TSDB as exceptions for export to DHS' WLS and DOS' CLASS-
+             VISA and CLASS-PASSPORT for immigration and border processing when the
+             following four conditions apply:
+
+             3.14.6.1 The individual is a not a U.S. Citizen or National (e.g., the individual is a
+                   foreign national or a LPR);
+             3.14.6.2       The context suggests a nexus to TERRORISM;
+             3.14.6.3      Adequate identifiers are available to permit identification62; and,
+             3.14.6.4      The information has been evaluated as being credible.
+             3.14.6.5 It is important to recognize that some activities associated with extreme
+                   political or religious views expressed by aliens in the United States may constitute
+                   the exercise of rights guaranteed by the First Amendment (e.g., the rights to free
+                   speech, assembly and religious exercise).63 Therefore, someone so labeled based
+
+00
+   This exception is commonly referred to as "label plus" nomination.
+01
+   Insurgency is defined as an "organized movement" aimed at the overthrow of a constituted government through the
+use of subversion and armed conflict.
+62
+   An adequate identifier is a biometric, or a last name, first name and any one of the additional identifiers listed in
+Chapter 2, Section II.
+63
+   See Chapter 1, Section III concerning constitutionally protected activities.
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 44
+
+
+       UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                            in part on this type of constitutionally protected activity, must have other
+                            substantive DEROGATORY INFORMATION indicative of TERRORIST intent. As
+                            previously noted, nominations may not be made based solely on protected activity.
+
+               3.14.7 Additional Derogatory Information Required (TIDE Category Code 99s and
+                     50s). NCTC will retain a record in TIDE if it is determined that the information pertains
+                     to, or is related to, TERRORISM. 64 However, if a record involving an alien, which
+                     includes LPRs, does not contain sufficient DEROGATORY INFORMATION to meet any of
+                     the aforementioned exceptions to the TSDB's REASONABLE SUSPICION standard for
+                     inclusion, NCTC will generally designate the record as a Category Code 99 (the TIDE
+                     category code "applied when DEROGATORY INFORMATION does not meet the
+                     REASONABLE SUSPICION standard for watchlisting because it is very limited or of
+                     suspected reliability but there is a possible nexus to TERRORISM") or a Category Code 50
+                     (the TIDE category code applied when an individual has a defined relationship with the
+                     KNOWN or SUSPECTED TERRORIST, but whose involvement with the KNOWN or SUSPECTED
+                                                           65
+                     TERRORIST'S activities is unknown) , making it available for export to TSDB for use by
+                     DOS and DHS for visa adjudication and immigration processing.
+
+VI.          SPECIAL CONSIDERATIONS
+
+      3.15 Nominations of U.S. PERSONS. Nominations of U.S. PERSONS, in accordance with the Attorney
+               General approved procedures applicable to each element of the 1C66, will be made pursuant to
+               the procedures set forth below to ensure compliance with this REASONABLE SUSPICION
+               standard. Nominations of U.S. PERSONS shall be made based on information from sources of
+               known reliability or where there exists additional corroboration or context supporting
+               REASONABLE SUSPICION. NOMINATING AGENCIES will review information on U.S. PERSONS
+               pursuant to procedures set forth below consistent with the nature of the reporting supporting
+               the nomination and the protection of sources and methods.
+
+               3.15.1 Special handling is warranted for U.S. PERSONS nominated for watchlisting, especially
+                     by an Agency other than the FBI. To ensure compliance with the Watchlisting Guidance
+                     that the REASONABLE SUSPICION standard exists for U.S. PERSONS in the TSDB, as well as
+                     to ensure proper interagency coordination, a formal process has been implemented that:
+
+                     3.15.1.1   Ensures the FBI is aware of U.S. PERSONS nominated by any other Department
+                           or Agency;
+
+
+      h4
+           See Paragraph 1.26.
+      65
+           See FN 28, supra.
+      66
+        The referenced procedures are those approved for each element of the IC pursuant to Executive Order 12333, as
+      amended, which states in relevant part, "Elements of the Intelligence Community are authorized to collect, retain, or
+      disseminate information concerni

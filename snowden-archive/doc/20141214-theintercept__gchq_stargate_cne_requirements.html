@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GCHQ Stargate CNE Requirements · Snowden Archive · Korvix Prime</title>
+  <meta name="description" content="Full-text search of the Snowden documents published by news outlets from 2013 to 2018, with dates, outlets and classification markings.">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="GCHQ Stargate CNE Requirements · Snowden Archive · Korvix Prime">
+  <meta property="og:description" content="Full-text search of the Snowden documents published by news outlets, 2013 to 2018.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../snowden-archive/archive.css">
+</head>
+<body class="page-graph page-archive">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html" aria-label="Korvix Prime home">
+        <img src="../../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../../index.html#cover">What we cover</a>
+        <a href="../../index.html#latest">Latest</a>
+        <a href="../../index.html#about">About</a>
+        <a href="../../usaid-files-graph.html">USAID Files</a>
+        <a href="../../snowden-archive.html">Snowden Archive</a>
+        <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="d-title">
+      <div class="wrap">
+        <p class="muted"><a href="../../snowden-archive.html">← Back to search</a></p>
+        <div class="page-hero">
+          <span class="section-label">Snowden Archive · The Intercept · 2014-12-14</span>
+          <h1 id="d-title">GCHQ Stargate CNE Requirements</h1>
+        </div>
+        <p><a class="btn btn-ghost arc-pdf" href="../pdfs/2014/20141214-theintercept__gchq_stargate_cne_requirements.pdf" rel="noopener">Open the original PDF</a></p>
+        <dl class="arc-meta"><dt>Published</dt><dd>2014-12-14 by The Intercept</dd><dt>Pages</dt><dd>2</dd><dt>File size</dt><dd>270 KB</dd><dt>Text source</dt><dd>Embedded PDF text</dd><dt>Highest marking found</dt><dd>SECRET</dd><dt>Markings found</dt><dd>SECRET STRAP1 COMINT</dd><dt>Declassify on</dt><dd>None found</dd><dt>Dates mentioned</dt><dd>None found</dd><dt>File name</dt><dd>20141214-theintercept__gchq_stargate_cne_requirements.pdf</dd></dl>
+        <p class="arc-nav"><a data-prev href="20141214-theintercept__gchq_nac_review_october_december_2011.html">← Previous document</a> <a data-next href="20141228-derspiegel__analysis_from_ssl-tls_connections_through_gchq_in_the_flying_pig_database.html">Next document →</a></p>
+        <details class="arc-text" open><summary>Extracted text</summary><pre id="t">SECRET STRAP1 COMINT
+The maximum classification allowed on GCWiki is TOP SECRET STRAP1 COMINT. Click to report
+inappropriate content.
+                         For GCWiki help contact: webteam            Support page
+
+
+STARGATE CNE Requirements
+From GCWiki
+(Redirected from OPCCNE Prototyping STARGATE CNE Requirements)
+Jump to: navigation, search
+OPCCNE Prototyping Team (team leader
+
+HOME . MAD . KITCHEN SINK . MARVAL ICE . IRONING BOARD . TIN REVERIE . SORCERER .
+FEDEX
+Agile . Admin . Andromeda . Data Characterisation . Desks . Discussion . Forensics . Index . Links . Notes
+. Storyboards . Team . Training . Planning . Priorities . Unification Workshop . Infrastructure .
+Development Process
+
+This page is for OPH-CNE staff to add requirements
+for STARGATE. You should start by reading the                        STARGATE
+Endpoint Initiative Requirements. Your requirement
+may have already been captured.                             User Guide
+                                                            Bugs &amp; Feedback
+Some headings have been added to get you started....
+                                                            Deployments
+                                                            CNE Requirements
+                                                            Surgery
+Contents                                                    Support
+
+      1 How should the file system be rendered?                         Administration
+      2 How do you want to search the file system?
+      3 How do you want to get tasked by                    User Management tool
+      customers?                                            Plugins
+      4 What should appear on the summary pages?
+      What about summary pages for a Project or                       VORPAL SWORD
+      Implant?
+      5 Embedded Comments                                   User Guide
+      6 What would CNE need from Network                    Bugs &amp; Feedback
+      diagrams?                                             Development
+      7 What input is most important                        Version history
+      (ipconfi g/netstat/dns/arps/....) ?
+      8 Scripts                                                          CLOTHO 2
+      9 Visualising non-DareDevil logs
+      10 Add a new section here!                            Interface from ROYAL MANTLE
+
+                                                                         Architecture
+[edit] How should the file system be
+                                                            Connectivity
+rendered?
+                                                            ERIDANUS
+                                                            CHEYENNE MOUNTAIN
+    • I would like to be able to use STARGATE to
+                                                            CHEYENNE MOUNTAIN2
+      view the files directly from the S drive. GCHQ
+
+
+      has a site wide license for OutsideIn                  AQUILA
+      (QuickView uses this behind the scenes). You           CNE on the BIG BUS
+      can convert around ~350 document formats
+      into HTML for viewing safely. This is not                             Iterations
+      meant to replace udaq but would be a convinent
+                                                             Iteration 7 Feedback
+      and safe halfway-house to view files quickly
+                                                             Iteration 6 Feedback
+      for tactical operational reasons.
+                                                             Iteration 5 Feedback
+      User:
+
+                                                                            Dev Team
+[ edit | How do you want to search the file
+system?
+
+[ edit | How do you want to get tasked by
+customers?
+
+[ edit | What should appear on the summary
+pages? What about summary pages for a
+Project or Implant?
+
+[ edit | Embedded Comments
+
+What form should they take? Do you want to be able to add attachments or hyperlinks. Do you want to be
+alerted when a comment is added to your project?
+
+fediti What would CNE need from Network diagrams?
+
+fediti What input is most important (ipconfig/netstat/dns/arps/....) ?
+
+fediti Scripts
+
+Incorporate scripts detailed in the TDE wiki into STARGATE, eg;
+
+   • Email project lead (or interested party) when a volume manager event occurs. User I
+
+   • Please add more ideas!
+
+
+fediti Visualising non-DareDevil logs
+
+      I need to be able to view logs from unix ops
+      I need to be able to view logs from masquerades (directory listings from FTP servers)
+      User
+      I need to be able to view logs from ops where i exploit on to the box and just use legspin
+      (THICKISH ALPHA) User:
+
+fediti Add a new section here!
+
+Retrieved from &quot;https://B
+Categories: STARGATE | CNE Prototyping Team</pre></details>
+        <p class="graph-note">Text, markings and dates were extracted automatically and may contain errors. The PDF is the authoritative copy.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../../index.html">
+            <img src="../../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../../index.html#cover">What we cover</a>
+          <a href="../../index.html#latest">Latest</a>
+          <a href="../../index.html#about">About</a>
+          <a href="../../usaid-files-graph.html">USAID Files</a>
+          <a href="../../snowden-archive.html">Snowden Archive</a>
+          <a href="../../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+          <!-- PENDING counsel/terms confirmation: include this Grok credit only if counsel confirms SpaceXSI/Grok terms apply to these portraits. Exact tool, prompt, and commercial-use terms are currently UNCONFIRMED. -->
+          <!-- <p class="footer-meta">Team portraits created with Grok. These images are AI-generated and are not photographs of real people.</p> -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../snowden-archive/doc.js" defer></script>
+  <script src="../../js/follow-card.js?v=2" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

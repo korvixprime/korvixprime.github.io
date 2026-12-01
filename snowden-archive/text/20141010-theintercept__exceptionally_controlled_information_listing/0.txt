@@ -1,0 +1,254 @@
+       TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+NATIONAL SECURITY AGENCY/CENTRAL SERCURITY SERVICE
+
+   EXCEPTIONALLY CONTROLLED INFORMATION (ECI)
+
+              AS OF 12 SEPTEMBER 2003
+
+
+                                 CLASSIFIED BY NSA/CSS MANUAL 123
+                                                  DATED: 24 FEB 98
+                                                       DECLON: XI
+
+
+       TOP SECRET//COMINT//ORCON//NOFORN//Xt
+
+
+                 TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+(S) This document contains a total listing of National Security Agency/Central Security
+    Service Exceptionally Controlled Information (ECI). Dissemination and extraction of
+    information from this document is controlled by the originator.
+
+(S) This listing is highly sensitive and must be strictly controlled on a need-to-know basis
+    and only used for specific ECI management or other administrative needs as approved by
+    the Director, NSA (DIRNSA).
+
+(S) This list is not to be reproduced by physical or electronic means unless expressly
+    authorized by DIRNSA or his designated representative.
+
+
+                                  2
+                 TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+                     TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+(U)ECI      (U)Trigraph     (U) Protected Information                      (U) Overlapping Programs
+Coverterm
+(U//FOUO)   (U)N/A          (TS//SI) Protects information related to       (S) Encompasses four ECis:
+ABEYANT                     sensitive SIGINT Enabling relationships.       APERIODIC, AUNTIE,
+                                                                           AMBULANT, and
+                                                                           FIRSTDOWN
+(U//FOUO)   (U//FOUO) AMB   (TS//SI) Protects information related to        (S) Under ABEYANT
+AMBULANT                    sensitive SIGINT Enabling relationships.        program
+(U//FOUO)   (U//FOUO) APR   (TS//SI) Protects information related to        (S) Under ABEYANT
+APERIODIC                   sensitive SIGINT Enabling relationships.        program
+(U//FOUO)   (U//FOUO) APR   (TS//SI) Protects information related to        (S) Under ABEYANT
+AUNTIE                      sensitive SIGINT Enabling relationships.        program
+(U//FOUO)   (U//FOUO) BTM   (TS//SU/NF) Feasibility study for special       (U) N/A
+BOATMEN                     exfiltration initiatives between NSA and a
+                            Third Party.
+(U//FOUO)   (U//FOUO) BXD   (TS//SU/NF) Protects a sensitive sole          (U) N/A
+BOXWOOD                     source of lucrative communications
+                            intelligence emanating from a target.
+(U//FOUO)   (U//FOUO) BLT   (TS//SU/NF)Protects NSA 's potential           (U) N/A
+BULLET                      assistance in reconstituting a Third Party's
+                            SIGINT collection capability.
+(U//FOUO)   (U//FOUO) CHI   (TS//SU/NF) Protects details ofNSA             (TS//SU/NF) IJSTO is the US
+CHILLY                      association with and active participation      Government process for the
+                            in planning and execution of sensitive         planning, deployment and
+                            Integrated Joint Special Technical             employment of Special Access
+                            Operations (IJSTO) offensive Information       Program (SAP) weapons
+                            Warfare (IW) strategies.
+(U//FOUO)   (U//FOUO) CLC   (TS//SI) Protects policy exchanges             (U) N/A
+CLERIC                      between NSA and GCHQ related to
+                            Special Source activities.
+(U//FOUO)   (U//FOUO) CON   (TS//SU/NF) Protects fact of joint             (S) CIA's KLAMATH (KLM)
+CONQUERER                   NSA/CIA clandestine Radio Frequency            Control Channel
+                            operations.
+(U//FOUO)   (U//FOUO) DKP   (TS//SU/NF) Protects information that          (U) N/A
+DECKSTOP                    would reveal clandestine SIGINT sources
+                            of collection against a high priority
+                            target's internal domestic
+                            communications.
+(U//FOUO)   (U//FOUO) DCH   (TS//SI) Protects raw traffic and signals      (U) Disestablished on 1 Oct
+DICHOTOMY                   reporting information gained from              03.
+                            especially sensitive (perishable) and
+                            clandestine sources.
+(U//FOUO)   (U//FOUO) DLM   (TS//SI) Summary description - A               (TS//SI) Relates to a US
+DILEMMA                     dormant ECI. A failed attempt to               Military unacknowledged SAP
+                            convince an IC partner to remove the           and Control System referred to
+                            "Fact Of" a particular collection              at NSA as RAMPART M.
+                            capability from their tightly controlled
+                            channel and placed in this ECI
+(U//FOUO)   (U//FOUO) DOM   (TS//SU/NF) Protects sensitive sources         (C) All intelligence derived
+DOMINATE                    and methods used to determine the              under this program is handled
+                            frequencies targeted by a target COMINT        via FLEXURE reporting
+                            collection system.                             channels.
+
+
+                                       3
+                     TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+                     TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+(U//FOUO)    (U//FOUO) ENS    (TS//SU/NF) Protects potential NSA            (TS//SU/NF) STAIRWELL
+ENSIGN                        partnership with a Third Party in             also covers NSA partnership
+                              clandestine SIGINT activity in a specific     with this Third Party in
+                              location.                                     unconventional SIGINT
+                                                                            initiatives.
+(U//FOUO)    (U//FOUO) ESCP   (TS//SU/NF) U.S. component to ECI             (U//FOUO) STATEROOM
+ESCAPEE                       STATEROOM
+(U//FOUO)    (U//FOUO) EVY    (TS//SU/NF) Protects NSA's capability to      (U) N/A
+EVADEYIELD                    exploit voice or telephonic conversations
+                              from an extremely sensitive source.
+(U//FOUO)    (U//FOUO) FRS    (TS//SI) Protects information related to      (S) Under ABEYANT
+FIRSTDOWN                     sensitive SIGINT Enabling relationships.      program
+(U//FOUO)    (U//FOUO) FLX    (S) Protects military and civilian assets     (S) Works with data collected
+FLEXURE                       from detection by an adversary.               by DOMINATE
+(U//FOUO)    (U//FOUO) FBD    (TS//SU/NF) Protects information              (U) N/A
+FORBIDDEN                     pertaining to joint operations conducted
+                              by NSA, GCHQ, CSE, CIA, and FBI
+                              against foreign intelligence agents.
+(U//FOUO)    (U//FOUO) FBR    (C/IREL TO USA, CAN, AND GBR)                 (U) N/A
+FORBORNE                      Protects the fact that the National
+                              Security Agency, GCHQ, and CSE can
+                              exploit ciphers used by hostile
+                              intelligence services.
+(U//FOUO)    (U//FOUO) GRL    (TS//SUIREL TO USA, AUS, CAN, GBR             (U) N/A
+GRAYSCALE                     AND NZL) Protects information that
+                              could allow Second-Party-partner-
+                              assisted network infiltration operations to
+                              be detected and recognized.
+(U//FOUO)    (U//FOUO) HLF    (TSIISVINF) Protects activities of non-       (U)N/A
+HELLFIRE                      INFOSEC elements ofNSA providing
+                              INFO SEC assistance to another non-
+                              hostile government.
+(U//FOUO)    (U//FOUO) HST    (TS//SU/NF) Protects NSA and certain          (U) N/A
+HISTORY                       commercial cryptologic equipment
+                              manufacturer relationships.
+(U//FOUO)    (U//FOUO) INV    (S//SI) Protects vendor access to various     (U) N/A
+INVEIGH                       diplomatic targets within the United
+                              States.
+(U//FOUO)    (U//FOUO) IVT    (TS//SU/NF) Protects NSA partnership          (TS//SU/NF) ENSIGN covers
+INVENT                        with a Third Party in special SIGINT          clandestine SIGINT activity
+                              collection efforts in a specific location.    with this Third Party as
+                                                                            INVENT. STAIRWELL
+                                                                            covers unconventional
+                                                                            SIGINT activity with this
+                                                                            Third Party.
+(U//FOUO)    (U//FOUO) LSG    (TS//SI) Protects NSA's efforts to select     (S) CIA's KLAMATH (KLM)
+LYSERGIC                      and prosecute foreign deployed                Control System.
+                              telecommunications cables as SIGINT
+                              targets.
+(U//FOUO)    (U//FOUO) MSF    (TS//SI) The highest level of access          (U//FOUO) RAGTIME
+MISCHIEF                      protecting sources, targets, sites, and
+                              unique collection techniques of the
+                              BLARNEY program.
+
+
+                                      4
+                     TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+                    TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+(U//FOUO)   (U//FOUO) OPS    (S//SIIIREL TO USA, AUS, CAN, GBR              (U) N/A
+OPALESCE                     AND NZL) Protects Close Access
+                             SIGINT collection operations, which
+                             require a specialized sensor, positioned in
+                             close physical proximity to the target
+                             device or facility.
+(U//FOUO)   (U//FOUO) PAW    (TS//SI) Protects and covers clandestine       (S) CIA is the primary partner
+PAWLEYS                      access to cryptographic information and        organization, which includes
+                             material. It protects the operational          the FBI and DIAIDHS
+                             details, as well as any materials, technical   through T AREX. Also
+                             information and SIGINT capabilities            includes 2nd Party counterpart
+                                                                            organizations.
+(U//FOUO)   (U//FOUO) PEN    (TS//SIIIREL TO USA, AUS, CAN,                 (U) N/A
+PENDLETON                    GBR, NZL) Protects NSA's investment
+                             in manpower and resources to acquire our
+                             current bottom line capabilities to exploit
+                             SIGINT targets by attacking public key
+                             cryptography as well as investment in
+                             technology.
+(U//FOUO)   (U//FOUO) PIE    (TS//SIIIREL TO USA, AUS, CAN,                 (U) N/A
+PIEDMONT                     GBR, NZL) Provides protection to NSA's
+                             bottom line capabilities to exploit
+                             SIGINT targets by attacking the hard
+                             mathematical problems underlying public
+                             key cryptography as well as any future
+                             technologies as may be developed.
+(U//FOUO)   (U//FOUO) PIT    (TS//SI) Details of certain cryptographies     (U) N/A
+PITCHFORD                    in which materials have been derived
+                             from a sensitive source or method.
+(U//FOUO)   (U//FOUO) RGT    (TS//SI) The second level of access            (U) N/A
+RAGTIME                      protecting the identity of targets/target
+                             locations and cooperative relationships
+                             within the BLARNEY program. See
+                             MISCHIEF entry.
+(U//FOUO)   (U//FOUO) RFR    (TS//SII/NF) Protects engineering and          (U) N/A
+REFRACTOR                    operational processes associated with
+                             tailoring U.S. Information Assurance
+                             equipment for release to and use by
+                             foreign countries.
+(U//FOUO)   (U//FOUO) RBI    (TS//SII/NF) Protects information that         (U) N/A
+RUBIOUS                      could allow otherwise unilateral U.S.
+                             network infiltration operations to be
+                             detected and recognized.
+(U//FOUO)   (U//FOUO) STRW   (TS//SII/NF) Protects NSA partnership          (U//FOUO) ENSIGN and
+STAIRWELL                    with a Third Party in unconventional           INVENT
+                             SIGINT activity.
+(U//FOUO)   (U//FOUO) STRM   (S//SI) Restricts access to information        (S) U.S.-only version is
+STATEROOM                    about personnel involved in covert             ESCAPEE
+                             collection, processing and reporting of
+                             SIGINT from diplomatic missions
+                             abroad. This activity is conducted by
+                             USA, AUS, CAN, GBR, and NZL.
+
+
+                                      5
+                    TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+                    TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+
+(U//FOUO)   (U//FOUO) SRO   (TS//SI) The same level of access as ECI     (U) N/A
+STEREO                      RAGTIME, though used to identify those
+                            individuals who require special
+                            handling/data sanitization training.
+(U//FOUO)   (U//FOUO) SRF   (TS//SII/NF) Protects exploitation of        (U) N/A
+STRESSFUL                   specific communications associated with
+                            individuals and organizations involved in
+                            money laundering in support of narcotics
+                            traffickers and organized crime targets of
+                            interest.
+(U//FOUO)   (U//FOUO) TXM   (TS//SI) Protects policy exchanges           (U) N/A
+TAXONOMY                    between NSA and CSE related to Special
+                            Source activities.
+(U//FOUO)   (U//FOUO) VSR   (TS//SI) The lowest level of access          (U) N/A
+VISITOR                     protecting the fact of the BLARNEY
+                            program and that it is governed by the
+                            Foreign Intelligence Surveillance Act.
+(U//FOUO)   (U//FOUO) WSB   (TS//SI) Covers CLANSIG effort with          (S) CIA's KLAMATH (KLM)
+WASHBURN                    CIA to exploit a SIGINT source in a          Control System.
+                            Middle Eastern location then in the
+                            research and analysis phase. ECI created
+                            for use solely with GCHQ to shield
+                            GCHQ from CIA's N OFORN Control
+                            Channel.
+
+
+                                      6
+                    TOP SECRET//COMINT//ORCON//NOFORN//Xl
+
+

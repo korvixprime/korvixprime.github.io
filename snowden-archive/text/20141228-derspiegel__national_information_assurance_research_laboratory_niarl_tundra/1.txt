@@ -1,0 +1,315 @@
+f itself, provides limited benefit unless it can advance the
+science, solve a problem, and ultimately reach customers. The aim of the R223 Research
+Integration team is to reach those customers and showcase the potential for NIARL research
+to become a decisive advantage against network adversaries. Please contact us if you would
+like to learn more about our research efforts and see our latest creations.
+(U//FOUO) POC: |                            Chief R223,|
+
+(U) R222 Photonic Logic Program Review at Sandia National
+Laboratories
+
+(U//FOUO) From 19-21 August 2008]                                       jf R22, and
+                                                              all                   an
+review at Sandia National Laboratories to assess progress and provide direction to Sandia on
+two multi-year photonic logic R&D projects aimed at performing all-optical Boolean logic at
+lOOGbps clock cycles or faster.
+
+(U//FOUO) The first photonic logic technology is based on a Photodiode Electro-Absorption
+Modulator (PD-EAM). Recent accomplishments include the design and fabrication of an
+optical AND gate, prediction via detailed models of >100GHz switching speeds,
+demonstration of a proof of concept multi-element AND gate at MHz frequencies, and
+demonstration of low contrast, >20GHz optical modulation of a PD-EAM pair. A near-term
+challenge is the demonstration of an optical logic gate operating at 10+GHz switching.
+(U//FOUO) The second effort is the Extremely Shallow Quantum Well Symmetric Self
+Electro-Optic Effect Device (ESQW-S-SEED, or SEED). Sandia has successfully fabricated
+and tested a SEED interconnect, fabricated by diamond turning a moldable plastic. This
+interconnect, with anti-reflection coatings, is predicted to attain close to 95% throughput. A
+40Gb/s SEED toggle was also reported, but not yet cascaded. A physical model for SEED
+switching was devised and initial results suggest that the optical power for reliable cascade
+may be 2-5x higher than anticipated.
+(U//FOUO) The critical milestone (2Q FY10) for these technologies is the successful
+demonstration of a 3-bit 40Gb/s Linear Feedback Shift Register (LFSR) research prototype.
+This demonstration of Small-Scale Integration (SSI) should provide sufficient data to enable
+an assessment of the scalability and ultimate clock rate of the technologies. The majority of
+this work is performed in Sandia's Microsystems and Engineering Science Applications
+(MESA) facility, expected to gain certification soon by the Trusted Access Program Office
+(TAPO).
+
+
+        TOP SEC RET//C O MINT//RE L TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+(U//FOUO)
+
+(U//FOUO) SandiaTrip Highlights R225's Anti-Tamper Research Progress
+
+(S//REL) Use of commercial components in a high assurance solution for national security
+applications will require physical protection mechanisms. In the past, with government built
+solutions, anti-tamper was part of the design and manufacture process. Today, use of COTS
+will require the government to apply these protections after production. R225's Intelligent
+Reaction Anti-Tamper (AT) research program showcased the ability to provide these physical
+protection mechanisms at a recent program review at Sandia National Laboratories.
+(S//REL) Several key technologies were demonstrated:
+    • Multi-layer conformal AT on printed circuit boards with integrated control logic;
+    • iPhones with hard aftermarket device encapsulation; and
+    • Chip packages retrofitted with active anti-tamper capability, including internal power.
+(S//REL) Remaining FY08 research into conformal AT technology will support R223's
+secure token effort. Starting in FY09,1823 will assume full responsibility for further
+development of this AT technology as a part of R225's partnerships forged to realize a full
+life cycle: from research through implementation. R225 and 1823 are working together to
+advance the aftermarket device encapsulation technology to the same level of technical
+readiness, with SID's NUCLEARWINTER team as a potential initial customer. R225 will
+continue research on the modified chip packaging technology in FY09, and will work with
+IAD to identify potential end-users.
+(U//FOUO) POC:                        landl            R225,
+
+(U//FOUO) R225/Department of Energy Engagement Yields Idaho
+National Labs Research
+
+(S//REL) Researchers from Idaho National Labs (INL) visited NSA on 26 August 2008 to
+demonstrate INL progress on research into secure erasure for commercial memory modules.
+INL is moving towards a method of retrofit zeroization capability for synchronous dynamic
+random access memory (SDRAM) in commercial desktops, with an initial prototype expected
+by the end of FY08. This work is similar to R225's Adaptive Zeroization research, but trades
+greatly reduced applicability and scope for lower risk. Personnel from R225, IAD's
+Microelectronics Anti-Tamper Solutions Branch (18231), and IAD's Cryptographic Engines,
+Modules, and Tokens Division (1853) participated in the discussion. This research was
+sponsored by R225, and funded by the Department of Energy's 2008 Applied Technologies
+Program. R225 is beginning discussions with its IAD partners to determine the best way to
+move forward with integrating INL's work into NSA's future anti-tamper mission.
+(U//FOUO)
+
+
+        TOP SEC RET//C O MINT//RE L TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+(U//FOUO) CLARIFYMIND Wireless Pilot Technical Exchange with
+Canadian Representative
+
+(U//FOUO) ^ ^ ^ ^ ^ ^ ^ I ^ ^ ^ ^ ^ H ^ ^ ^ ^ ^ H a n d ^ ^ ^ B o f the R224
+CLARIFYMIND Wireless Pilot Team met                             Canadian Security
+Establishment Canada (CSEC) who is currently assigned to the Canadian Liaison Office at
+NSA. The meeting was a follow up to               May 2008 CLARIFYMIND presentation
+to the 5 Eyes Information Assurance Research Conference at NSA.         described the new
+CSEC building under construction, the need for wireless communications in the facility, and
+the CSEC efforts underway to consider various wireless solutions. The R224 team briefed
+          the CLARIFYMIND wireless pilot, current research efforts, and planned future
+activities.^^^was very interested in considering CLARIFYMIND as a potential pilot
+application. He plans to share the CLARIFYMIND potential pilot partner information with
+CSEC decision-makers and then schedule a follow-up technical exchange with the R224
+Team.
+(U//FOUO) POC:                         R224,
+
+(U//FOUO) R22 Continues Collaboration with NSA CTO/TS via Secure
+Tokens Talk
+
+(U//FOUO) The Information Assurance Engineering Research Office (R22) is continuing a
+collaboration initiative with the NSA/CTO Chief Information Security Officer (CISO) and
+Chief Information Officer (CIO) Staff (TS) through an exchange of ideas via TS-sponsored
+technical talks. R22's objective is to assist TS with improving the security of critical IT
+systems as well as obtaining feedback and information on emerging hard problems to consider
+for future research. In addition, the regular exchange with TS helps connect R22 researchers
+to a potential new base of customers and partners.
+                            the R223 lead researcher for secure tokens discovery, presented on
+8 August 2008 at the TS Technical Talk Forum. His discussion centered on the Tokens
+Research Roadmap, the current status of development efforts underway through partnerships
+with IAD, and current utilization of interim capabilities on CES laptops. TS personnel and
+other Agency representatives who deal with tokens/smartcards responded positively and
+launched a dialogue on many issues that encompassed operations, policy, technical transfer,
+and productization challenges. While there were different implementation issues raised for a
+variety of customer sets, the common end vision is an assured identity token in a smartcard
+format. The R223 token research program is in line with this vision and all capabilities will
+be compatible and can be transferred onto a smartcard format. Both DOD and IC customer
+needs are addressed as a part of the R223-led research strategy.
+
+
+                                                                                             10
+        TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+         TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+(U) Defense Computing                  Bytes:
+
+(U//FOUO) For general information on R23 Defense Comj
+capabilities and current efforts, please visit the R2 web sitel
+use the R23 homepage
+
+(U) R23 Supports Graduate Math Program Large Graph Research
+
+(U//FOUO) For 12 weeks over the summer of 2008 the Graduate Math Program (GMP)                           1
+
+participants wrestled, wrangled, quantified and processed more than 200GB of network traffic
+metadata generated by R23's FLOWBEE project. FLOWBEE is a spin-off of the POPQUIZ
+project, which collects network metadata on high bandwidth protocols such as HTTP, SMTP,
+and DNS. FLOWBEE uses novel techniques to efficiently recognize and discard duplicate
+relations, significantly reducing the volume of saved data. This data reduction, in
+combination with the highly efficient POPQUIZ processing framework, allows FLOWBEE
+                                                        2
+
+to collect metadata for every session on high-speed links.
+(U//FOUO) This rich and varied dataset provided fertile ground for their explorations in large
+graph analysis and characterization. Led by Technical Directors from R1 and R6, participants
+focused on finding malicious activity in the data, modeling graphs produced by the
+FLOWBEE data, and investigating high-performance computing architectures to determine
+their applicability to processing FLOWBEE data and related large graph problems.
+(U//FOUO) As the problem supporters for GMP, R23's DIO team provided data, loaded and
+indexed the data in a MySQL database, and installed the FLOWBEE Surf web interface in the
+GMP's lab. R23 also provided training and consulting on the FLOWBEE data and associated
+processing tools, presented findings from prior research, and participated in workshop and
+brainstorming sessions during the course of the summer. On 31 July 2008, the GMP and R2
+DIO team members presented their findings to DIRNSA and D/DIRNSA.
+(U//FOUO) This summer's GMP work resulted in numerous improved capabilities that have
+been incorporated into existing R23 technology. The big wins from this activity were:
+    • A new algorithm for detecting web spam, which found confirmed new malicious hosts
+    • An improved BadRank algorithm for rating the badness of a host based on its
+       connections
+
+
+1(U//FOUO) GMP is a competitive 12-week summer program run by Rl. It provides an opportunity for
+exceptional mathematics graduate students to work directly with NSA mathematicians on mission-critical
+problems and experience the excitement of the NSA mathematics community.
+2   (U//FOUO) See July 2008 EDGE Newsletter for additional information on POPQUIZ.
+                                                                                                             11
+           TOP SEC RET//C O MINT//RE L TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+       An improved random forest classifier to detect malicious hosts, which found
+       confirmed new malicious hosts
+       An implementation of BadRank for the Cray XMT
+       A Hadoop MapReduce implementation of PageRank
+       New insights into the strengths, weaknesses, and scalability of the KronFit graph
+       generation algorithm, including new proofs of several properties
+(U//FOUO) POC:               R23,
+
+(U) OpenSolaris{TM) FMAC: Bringing the Flask Mandatory Access
+Controls Architecture to OpenSolaris
+
+(U) Flexible Mandatory Access Control (FMAC) for OpenSolaris is a joint NSA and Sun
+                                                                    (TM)
+
+Microsystems Inc. project to add the Flask architecture to the OpenSolaris operating system.
+The Flask architecture provides flexible support for a wide range of security policies, enabling
+integration of different policy engines and the configuration of the security policy to meet the
+specific security goals for a variety of computing environments. The flexible mandatory
+access controls supported by the Flask architecture enable the confinement of flawed and
+malicious applications and the enforcement of confidentiality, integrity, least privilege, and
+assured invocation goals. The Flask architecture has been successfully applied to several
+other operating systems via the SELinux, SEBSD, and SEDarwin projects as well as to other
+software components such as hypervisors (Xen), windowing systems (X), and database
+systems (PostgreSQL).
+(U) The initial FMAC code base was contributed by the NSA to OpenSolaris based on a
+version of the Flask code that predated any involvement by the Linux community. This code
+was then integrated into the OpenSolaris code and adapted b y ^ ^ ^ ^ ^ ^ B , a Sun engineer
+who is the co-lead of the FMAC project. This code was first released publicly on the FMAC
+project web site in May 2008. When built, it produced a policy compiler and a kernel capable
+of loading the resulting policy into the security server.
+(U) Since that first release, joint development by the NSA and by Sun Microsystems has
+proceeded rapidly. Support for new system calls was introduced in June 2008, and support
+for labeling processes was introduced in July 2008. Several utilities have been created for
+controlling and interacting with the system. Current design and implementation discussions
+are focusing on how to best support file security labeling in OpenSolaris, particularly for the
+ZFS filesystem. Once file labeling is supported, the next steps will include support for
+domain transitions and permission checks on process and file operations. This will provide a
+base capability that can be used both to demonstrate the benefits of Flask and to further
+develop the remaining support for object labeling and mandatory controls.
+(U//FOUO) POC:I
+
+
+                                                                                              12
+        TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+(U//FOUO) R23 Contributes Behavioral Anomaly Detection to IDA/CCS
+DISTILLERY SCAMP
+
+(TS//SI//REL) The 2008 Summer Conference on Applied Mathematical Problems (SCAMP)
+was hosted this summer in Bowie, MD at the IDA/CCS. This SCAMP focused on a specific
+category of attacks and intrusions targeted against U.S. critical national infrastructure.
+Commonly known in the DoD community as the BYZANTINE HADES (BH) attacks, these
+intrusions are believed to originate from the People's Republic of China. The main goals of
+the SCAMP were to define and implement novel behavioral-based techniques that could
+better detect and respond to the wide array of BH attacks. R23's POPQUIZ framework
+provided the analytical applications to identify behavioral anomalies while DISTILLERY
+provided the stream-based platform from which to execute these applications.
+(U//FOUO) A key factor to the success of the SCAMP was the availability of the SPADE
+programming language. Developed by IBM, SPADE enables the rapid development and
+prototyping of distributed stream-processing applications. Utilizing this language requires
+little programming expertise, as applications are described using high-level stream-centric
+constructs. A compiler handles the conversion of this description into native DISTILLERY
+application. The SCAMP participants, the majority having had little experience developing
+DISTILLERY applications, were able to quickly compose unique and complex applications.
+By not having to expend time learning a new low-level API, participants were able to focus
+their efforts on defining and implementing new detection techniques and methodologies.
+(U//FOUO) POC:                           R23,
+
+(U//FOUO) HAIRBALL Deploys GraphViz for POPEYESEAR: Visualization
+Techniques for Computer Network Defense
+
+(U//FOUO) On 12 August 2008 the R23 HAIRBALL project deployed its GraphViz vl.O
+visualization tool to the NTOC floor as an addition to the POPEYESEAR interface.
+Following the deployment of TreeViz in Nov 2007, GraphViz is the second visualization tool
+deployed for operational use. The achievement reflects the ongoing research investment in
+new visualization techniques uniquely designed to support exploration and analysis of
+Computer Network Defense (CND) data.
+(U//FOUO) GraphViz displays relationships from POPEYESEAR data as an interactive graph
+with dynamic, analyst-directed navigation. The dynamic navigation empowers analysts to
+locate subsets of the large POPEYESEAR database that are most relevant to their analysis.
+The graph-based display enables analysts to more easily perceive the connections existing in
+the data.
+(U//FOUO) GraphViz has been built with an eye towards usability and rapid response. The
+interface provides Google-like search syntax and intuitive point-and-click control. Under the
+hood, the use of data preprocessing and indexing enables GraphViz to return results with
+
+
+        TOP SEC RET//C O MINT//RE L TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+       TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+minimal wait time for the analyst. Graph Viz is a Java application and uses Renoir as its
+graphing engine. As an added component of the POPEYESEAR interface, GraphViz is
+accessible to all NTOC operational analysts via the GROUPDIVE/BLUESASH network.
+(U//FOUO) POC:|                        R23J
+
+(U//FOUO) Personnel           News
+
+(U//FOUO) Visiting Researchers in R21:
+   • (U//FOUO) Recent arrivals in R21 i n c l u d e o f the Cryptologie
+     Mathematician Program, who will be conducting research in Elliptic Curves, ancM
+               the Applied Mathematics Program, who will be conducting research in
+     Quantum Computing. In addition, ^ ^ ^ ^ ^ ^ T o p i e l e c of the Cryptanalysis
+     Development Program will be arriving soon to begin conducting research in
+     Cryptographic Hash Functions.
+   • (U//FOUO) At any given time, R21 typically hosts between 5 and 10 visiting
+     researchers, mostly participants in the various math development programs at the
+     Agency. These 6 to 9 month tours are a staple of the development program experience,
+     and are coordinated through the R21 "intern                        Persons interested in
+     learning more about tour opportunities in R21 should contact^^^iirectly to get an
+     overview of the office and to learn about currently available projects. (POC: ^ ^ ^ ^ ^
+
+(U//FOUO) Hail to R22 Newcomers:
+   •                             SNIP (System and Network Interdisciplinary Program)
+       of 2011, will join R224: Secure Wireless Multimedia Focus Area, for a tour, starting
+       Sept 15. Justin will be working on CLARIFYMIND-TS, specifically looking at
+       available entropy sources, plus how to gather and provide them to the Random
+       Number Generator within the CM-TS architecture. R21's draft paper entitled A
+       Preliminary Architecture for a Software Randomizer for CM-TS will provide the
+             foi^^^Bwork.
+   •                             recently joined R222 as a Lead Researcher after completing
+       a PCS at GCHQ. A mathematician from the CMP class of 2000,^Hbrings a wide
+       variety of relevant hardware and software experience across a range of projects,
+       encompassing Field Programmable Gate Array (FPGA) design, error correcting codes,
+       high speed synchronization techniques and protocols to name a few. Throughout his
+       career, has won high regard as a leader and a mentor.            a member of the
+       High Speed Electronics team, where his initi

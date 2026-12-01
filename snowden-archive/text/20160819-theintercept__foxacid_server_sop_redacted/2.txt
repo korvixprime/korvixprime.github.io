@@ -1,0 +1,390 @@
+IP VALUE with the external IP of the server you are adding the
+              certificates to
+         o Make sure the SSL_PORT NUM_VALUE = 443
+         o Copy the exact names of the key file and cert file into the SSL_KEY and
+              SSL_CERT VALUES. These names will come AFTER the backward slash.
+                  ▪ SSL_KEY VALUE= “keys\whatever.com_key.pem”/>
+                  ▪ SSL_CERT VALUE= “keys\whatever.com_cert.pem”/>
+   • RESTART the FAServer service
+Decrypting files for Beachhead
+
+This is the proper way to decrypt files for BEACHHEAD. When you log on to a Linux terminal,
+open a shell. No Quotes are used in the command shell.
+   • Mount your thumbdrive by entering “mz” then press ENTER and then type “cd /mnt/zip”
+        then press ENTER again.
+   • You can view the directory that you are in by entering “ls” to list
+   • If your files are located in another folder on the thumbdrive, you need to cd into that
+        directory. For example, if you have a folder called BEACHHEAD, you can get to the
+        directory by “cd BEACHHEAD” press ENTER and then view the contents to make sure
+        you are in the right folder.
+   • Once you are in the proper directory, make sure all of the files you need are in the same
+        place. You will need the decrypt file “gdi32.exe.gpg” and all the files that need to be
+        decrypted.
+   • If the file that needs to be decrypted is called “wtime_PIG.gpg” and you want to make it
+        a .dll, enter the below command
+            o Enter command “gpg -o wtime_PIG.dll –d witme_PIG.gpg” press Enter
+            o Enter the passcode provided
+   • After this command is entered, the .dll file will be added to the directory that you are
+        working from
+   • Before removing your thumbdrive, you have to unmount it.
+            o “cd” then press ENTER (no quotes)
+            o “uz” then press ENTER (no quotes)
+
+Unzipping files for Beachhead
+   • Mount your thumbdrive by entering “mz” then press ENTER and then type “cd /mnt/zip”
+      then press ENTER again.
+   • You can view the directory that you are in by entering “ls” to list
+   • If your files are located in another folder on the thumbdrive, you need to cd into that
+      directory. For example, if you have a folder called BEACHHEAD, you can get to the
+      directory by “cd BEACHHEAD” press ENTER and then view the contents to make sure
+      you are in the right folder.
+                                                                                                  21
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+     TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                        D R A F T
+    •   Once you are in the proper directory, make sure all of the files you need are in the same
+        place.
+    •   You want to enter the below command then press enter. The files will extract to the
+        directory that you are currently in
+            o tar xzrf newlanders.tgz
+
+Queuing VAL for Beachhead
+
+When a VAL ID is queued through OLY/UR, make sure they have “execute after put” and “stop
+processing” selected.
+
+To verify the test is calling back to the appropriate IP, run netstat –ano 5 inside a command
+prompt.
+
+    •   If for some reason you are having trouble queueing a file from OLY, try to see if you can
+        run the .dll manually from the Forestplace VM for testing. To run the file manually, enter
+        the below command in a command prompt
+             o Rundll32.exe val.dll, Init test.txt (val.dll is the file you want to run and test.txt is whatever
+                name you want to name it)
+
+POCs for Beachhead
+
+
+Yachtshop Tasking/Detasking
+
+The Yachtshop tasking tool can be accessed via the Puzzlecube home page. It is located under the
+TAO Tasking tools. When new tasking (via email) comes in for Yachtshop, the Yachtshop tasking
+tool is used to build the PENDING TASKING. Once the pending tasking is executed, clearcase
+needs to be updated.
+
+Open a command prompt and build tasking for YS. Example command below.
+M:\qjjenki\Ops_Mgmt\FOXACID\Server\Scripts\fa_build_ops_disk.pl –buildys
+
+Select the most current date for Yachtshop that was executed.
+
+After tasking is finished being built, load it on to server XS10.
+
+•   Log on to Raisebed and open a command prompt.
+
+                                                                                                                   22
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                         D R A F T
+
+
+     TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                        D R A F T
+•   Map to your thumbdrive.
+•   Run the fa_install.pl –r
+•   Enter the password for server XS10.
+•   Filters will begin to copy and service will automatically be restarted.
+
+ISP MAC Assignment for Yachtshop
+
+•   Go to the Yachtshop Tasking tool to assign a new ISP MAC.
+•   Select the button at the top of the page that says “To ISP MAC Assignments Page”
+•   Which ever assignment is highlighted in red, from the drop down menu for New Assignment,
+    select server XS10, and at the bottom of the page click the button that says, “Make New
+    Assignment”
+
+CI_Contains vs CI_String
+
+These two are similar, but will pull back different information.
+
+CI_Contains is where you are grabbing a portion of the tag to match on.
+
+<filter label="MAX MOD" filterId="FA-73e8a18f-dfbc-49b2-8cdc-f33823866d9c"
+enabled="true">
+         <filterMatch dataType="get" matchType="ci_contains">
+                 <item name="/structs/segsm/bins/1/define/"/>
+         <action rating="999" flags="merge" name="/app/views/bdb/1/calls/"/>
+         </filterMatch>
+</filter>
+
+    •   The above filter shows how the tag will come in as http://domain/structs/segsm/bins/1/
+        define/deploymentid[TLN]_msgid.html but will be rewritten to http://domain/ app/views/
+        bdb/1/calls/deploymentid[TLN}_msgid.html
+
+    •   In this case, the tag just needs to contain /structs/segsm/bins/1/define/ in order to be
+        rewritten.
+
+CI_String is where you are grabbing the exact portion of the tag.
+
+<filter label="fizzle_1268257984 Wed Mar 10 17:39:57 2010" filterId="FA-40a32d4c-
+ee69-4830-b7e7-046236a3ac2c" enabled="true">
+         <filterMatch dataType="get" matchType="ci_string">
+                 <item name="/rMqhMYjZMaxsnleaIxdyZVFjjbAnuUzUKUXNnO.xml"/>
+                                                                                                   23
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                         D R A F T
+
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+        <action rating="100" name="/bases/loaded/callers/1/ctrl/japp9955_z1zzz.xml"/>
+        </filterMatch>
+</filter>
+
+   •   The above filter shows how the tag will come in as http://domain/
+       rMqhMYjZMaxsnleaIxdyZVFjjbAnuUzUKUXNnO.xml but will be rewritten as http://
+       domain/ bases/loaded/callers/1/ctrl/japp9955_z1zzz.xml
+
+   •   In this case, the tag just needs to have the EXACT url in order to be modrewritten
+
+
+Loading Modrewrites
+
+   1. Check out the modrewrite(s) that you will be updating from Clearcase. (You may have to
+       check out the prefilter and add the did if this is not a test.)
+   2. Make sure thumb drive is plugged in.
+   3. One of the crafters will place batch scripts in the folder appropriate for the server
+       required (i.e. Huffmush2-3.6002.me for FOX00-6002).
+   4. Move each batch script labeled "modrw.on" to the "In Progress" folder.
+   5. Double click on each batch script.
+   6. Move each batch script to the "Finished" folder.
+   7. Double click on the "moveme.bat" script in the "In Progress" folder.
+   8. Fill out the information asked by the script (press enter for any troubleshooting step).
+   9. Check the modrewrite.xml file back into clearcase for the server. (Check in the prefilter if
+       necessary)
+   10. Use the fa_build_ops_disk.pl script in the "Scripts" folder in clearcase to update your
+       thumbdrive with the latest data.
+   11. Plug flash drive into the WAITAUTO server box.
+   12. Remote Desktop into the server(s) that need to be updated.
+   13. Use the fa_install.pl script on the flash drive, typing in all information required (i.e. F:
+       \fa_install.pl -r), press ENTER, select server, and then select update information.
+
+                                                                                                      24
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+   14. Double check the service is started if not, restart the FA service.
+
+
+Frugalshot/DementiaWheel Tags
+
+(TS//SI) FrugalShot is a TAO infrastructure component that supports exploit callbacks. The
+FrugalShot server is actually a FOXACID server running a set of plugins compatible with
+deployments of exploits for removable media, e.g. EasyHookup. In particular, the server uses
+FIDO, EPL and FRDO plugins. The use of the FIDO and EPL plugins provides the capability of
+delivering a payload upon receipt of the initial exploit callback. The use of the FRDO plugin
+provides the capability to capture DementiaWheel data exfiltrated by subsequent exploit
+callbacks.
+
+(TS//SI) There can be multiple FrugalShot servers. Currently, there are two main operational
+servers:
+    • FS501: This server supports callbacks from the CASTLECREEK deployment. The EPL
+        plugin must be for v1.5. In addition, the version of FinkDifferent embedded within the
+        payload does NOT support the downloading of a DLL, i.e. it only supports the
+        downloading and execution of an EXE payload. There are particular cleaner payload files
+        created specifically for use with servers supporting CASTLECREEK data.
+
+   •    FS502: This server supports callbacks from non-CASTLECREEK deployments. It too
+        requires an EPL plugin supporting v1.5. However, the embedded payloads used for these
+        deployments use a slightly newer version of FinkDifferent than was used for
+        CASTLECREEK and can support the downloading and execution of EXE or DLL
+        payloads. There are particular cleaner payload files created specifically for use with
+        servers supporting non-CASTLECREEK data.
+
+
+FS501
+IPs are added to the server to receive DementiaWheel callbacks. No tags are generated for this.
+
+
+Tags for FS502
+
+
+                                                                                                  25
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+Tags for FS502 are generated by using the below format. The parts highlighted in blue should be
+switched out each time for new tags.
+http://hostA.xxuz.com/step/QueryRecord9952_z1zzz.html           (survey)
+http://hostA.xxuz.com/gens/QueryRecord9952_z1zzz.eot
+
+   •   step and gens- these are modrewrite mappings. Located on the modrewrite.
+       o URLs must be mapped to begin with "/fink/disco" and have a ".html" suffix to be
+           forwarded to the FIDO plugin.
+       o URLs must be mapped to begin with "/data/xml" and have a ".eot" suffix to be
+           forwarded to the FRDO plugin.
+       o As with any FoxAcid server, the remapped URLs must use group delimiters chosen
+           from the "LIST_BEGIN" and "LIST_END" values within the server.xml
+           configuration files.
+
+   •   QueryRecord- Deployment type; You can switch between QueryRecord and DisplayList
+
+   •   9952- TLN of the project
+
+   •   z1zzz- Message ID associated with tag. You can grab a new message ID from the
+       Deployment Categories excel spreadsheet.
+
+
+Troubleshooting Willowvixen
+Directory listing error
+
+
+   •   Log on to willowvixen server and verify that the domain being requested is pointed to the
+       appropriate virtual directory
+           o Double click IIS, drill down to web sites, locate virtual directory that should
+               reference the domain of interest
+           o Right click the virtual directory, select properties, go to Web Sites tab and select
+               advanced. Look to see if you see the domain of interest. If its not there, add it
+                   ▪ IP address- “Enter WV IP”
+
+                                                                                                    26
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+                  ▪ TCP port- 80
+                  ▪ Host header value- “Actual domain name”
+          o Next verify that the below 4 items are enabled in the default content page. If the
+             below items are missing add them in.
+                  ▪ index.htm
+                  ▪ Default.aspx
+                  ▪ Default.htm
+                  ▪ Default.asp
+
+
+Loading certificates on FA Server
+
+   1. Request SSL certs and a domain by submitting a ROCHELP ticket. Should specify name
+      of the domain and the IP of the server that you want the domains on.
+   2. Once the certs have been created, they will need to be obtained either by “go dropbox”
+      thumbdrive, or what has normally done, CD. Obviously you will need to physically go to
+      the person who created the certs if you are going to use a CD or a thumbdrive. This is
+      done by someone within MIT.
+
+
+15. (TS//SI) FOXACID Tools
+
+Project Tracker   https:
+
+          1. The Project Tracker is our current management tool for all the different projects
+             that Foxacid supports.
+          2. This is a simple web page made from JavaScript and some PHP. There is no back
+             button here. The color background tells you what privileges you have. Red is
+             read only, Green is modify, Black is admin. To escalate privileges contact one of
+             the admins (                 )
+          3. In the Project Track you can:
+                  i. Manage Current Projects (server specific, when trying to view projects
+                     click on the “All Projects” button)
+
+                                                                                                 27
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+   TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                      D R A F T
+                   ii. Add a Filter
+                   iii. Add a Project (This will be used most by normal operators)
+                   iv. Add a server
+                   v. Add IPs of servers
+                   vi. View projects that will start/end soon (3 days)
+
+         4. When adding a new project to the Project Tracker use this format
+            (PROJECTNAME_TLN).
+         5. Under each project there is information space, which is blank by default when a
+            new project is created. Information must be entered manually using the buttons
+            below the information table.
+         6. Each of the buttons do exactly as they say. Add/Delete HMAC, TLN, IP and so
+            forth.
+         7. After clicking on a button to add/delete information from a project, you must click
+            the “Go Back to Project” button to return to the default project page.
+         8. DO NOT USE THE BACK BUTTON!!! It won’t work. This is all technically
+            one page.
+
+Tag Maker https:
+
+      1. The Tag Maker is separate from the Project Tracker. Any servers/domains that were
+          added to one must also be added to the other. Buttons on the left allow you to add
+          tags, domains, and servers.
+      2. To add a tag click on the “Add a Tag” button.
+      3. Add in the Project Name (all caps), select the server, add a TLN or a place holder
+          “[TLN]/[HMAC]” if there is no TLN (if the Op will be using HMACs), and MSGID.
+      4. For MSGID you can use either a normal MSGID from \\Nfs9\foxacid\docs
+          \DeploymentCategories.xls
+      5. OR if the project is going to be using SECONDDATE, you must use the
+          “ace02468bdf13579” MSGID. This is mandatory in all SECONDDATE operations.
+          This creates a date time stamp when the tag is being used. This time stamp prevents
+          constant re-exploitation from the target hitting the back button in their browser.
+      6. To reference other tags on the server, click “View Server Tags”.
+      7. To reference all other tags, click “View All Tags”
+      8. When creating a tag, there are drop down menus to select each portion of the tag.
+      9. Domain: Completely arbitrary.
+      10. Path/Plugin-type: Also completely arbitrary
+      11. List Begin/End: Again, arbitrary. NOTE: When you select the List Begin, it will
+          automatically select the proper List End.
+
+                                                                                                  28
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+   TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                      D R A F T
+    12. Group: Only one group to select from. “1”. If another group is needed it can be edited
+        before sending the tag off to the analyst/operator. Done only in special cases since
+        default for every server is “1” group.
+    13. Deployment Type: While selecting anyone of these will not render the tag useless for
+        certain ops, the portion in ( ) is what should be selected for the appropriate type of
+        operations. EX. A SECONDDATE Operation or MAGICBEAN should be using the
+        “(WEB)” Deployment Types. YATCHSHOP tags will use “YS” Spam tags should
+        have “SPAM” and QUANTUMINSERT should have “QI”.
+    14. Once all the fields have been selected, click “Create Tag” to fully view the tag you
+        just created. Make sure there are no spaces.
+    15. “Save Tag” will then save the tag to the system.
+    16. To Edit tags, either view tags or view all tags and next to each tag there is an EDIT
+        button. Click the button and you can edit any portion of the tag. This will reset all
+        fields to default, so be sure to re-select fields you want to stay the same. The tag you
+        are editing will appear at the top of the page.
+
+FROZENGAZE/FABULOUSFABLE (Also FABFAB)
+
+    1. FABULOUSFABLE is used in automated SECONDDATE tasking. Instead of an
+       interactive Op to put up inject rules, WATCHER tips hit the FROZENGAZE system
+       and FABFAB triggers on selectors (MD5 hashed user names). By default rules will
+       go up for 15 minutes (900 seconds) and after that time, the rule will be terminated.
+    2. Login info: login using Putty or to easily transfer files WinSCP3
+       popo00-213.home.local (10.0.80.213) User name: root Pass
+    3. Each project is found under /fg3.0/config/(HEX values). 0x92…. Is DARKFIRE
+       0xdd….. is a CCNE project. 0xf4f is CRYPTICSENTINEL. DARKHELMET has
+       three 0x5a3cb41c/d/e
+    4. Under each project are the selectors that can be matched on. You can tell a selector is
+       active by looking at the file and seeing three lines separated from the main file that
+       say ACTION=FAB, RULES=1,2,3,4,5(or what ever rules they want put up), and
+       TIMEOUT=900 (or however long the rules need to stay up).
+    5. Each of the selector files are the same with the exception of the name being specific
+       to a user name (remember MD5 hashed) and the FAB rules at the bottom. So when
+       creating new ones you can just cp one of the other files that has the info you need.
+       The thost_ file is the default action for any selectors that hit that project but don’t
+       have a selector file.
+    6. Each selector has a start and a stop file, one more directory deep in /xml. These are all
+       the same with the exception of the name being selector specific. You can cp the
+       start_template.xml and stop_template.xml the create new st

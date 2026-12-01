@@ -1,0 +1,326 @@
+  TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                                 Identifier Lead Triage
+                                      with ECHOBASE
+
+
+         XXXXXXXXX                                     NSA - S2I51
+         XXXXXXXXX                                     NSA - T1442
+
+         JUN 2012
+
+TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                  TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+The Problem
+SIGINT is very good at 2 things:
+   1. Establishing lists of potential leads (50-10k+)
+   2. Manual analysis to vet individual targets
+
+                Potential leads
+                   50-10k+
+                                 ????
+                                  Manual
+                                  analysis
+
+
+                                                                       2
+                TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                                  TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+        Tradecraft
+ A common model for identifier lead lists, today:
+
+
+                      Phase 2
+
+
+                                                            Phase 3
+
+
+                                                                                         Phase 4
+Input
+
+
+        Seed List               Normalize                             Foreignness                  SIGINT
+        Provided to             and Expand                            and                          Queries on
+        SIGDEV                  Selectors                             Compliance                   Selector
+                                                                      Check                        activity and
+                                                                                                   behavior
+                                                                                                   attributes
+
+                                                                                       ????
+                                     Bulk enrichment of
+                                                                                         Manual analysis
+                                ‘SIGINT business knowledge’
+
+                                                                                                             3
+                                TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                     TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+  Triage Today
+After initial enrichment checks, the analyst is often
+  left with too many identifiers of “possible interest”
+
+
+                                                                          Percentages are conceptual
+                                                                                                4
+                   TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                            TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+Bulk Lead Triage via Behavior Analytics
+•   Hundreds or thousands of selectors to go through high level vetting very quickly
+•   Better triage prioritization allows for highly adjustable thresholds to be set for
+    follow -on analysis
+•   Compliance can be inserted at both the “batch result” and “query” level
+•   Potentially utilize multiple clouds & cross-enterprise analytics
+
+                       No Further                                Definite Interest
+                     Analysis Needed                                  (Pri. 1)
+                           20%                                          5%         High Interest
+                                                                                      (Pri 2)
+                                                                                       15%
+                      Low Interest (Pri               Medium Interest
+                             4)                           (Pri 3)
+                            25%                            35%
+
+
+                                                                                                   5
+                          TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                     TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+   Identifier ‘SIGINT Business’ Enrichment
+ Bulk gathering, via Identifier Scoreboard                                (phase 2/phase 3)
+
+
+• Targeting
+• Authorities
+• Reporting
+• Targets
+• Knowledge
+• Foreignness
+• Compliance
+
+ …not a raw
+SIGINT query
+
+
+                                                                                              6
+                   TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                     TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+   ‘Yes/No’ Identifier Behavior
+ Bulk triage, via SIGINT Analytics Mode                                   (start of phase 4)
+
+
+Core set of
+‘yes/no’
+behavioral
+questions
+about a set of
+identifier leads
+
+
+…against raw
+  SIGINT!
+
+
+                                                                                               7
+                   TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                       TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+  SIGINT Analytics Mode
+  Triage by aggregate behaviors
+
+
+                                           One column per ‘yes/no’ question
+Quickly zero in on worthy leads
+                                                                              8
+                     TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+              TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+SIGINT Analytics Mode – Detailed View
+
+
+                                                                   9
+            TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                        TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+  SIGINT Analytics Mode – Detailed View
+
+
+       Go view target knowledge                Go view content               Add new knowledge
+
+
+External links to guide next steps in analysis
+                                                                                         10
+                      TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                                                     TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+    ECHOBASE Analytics Architecture
+                                                                                                                                                          Targeting
+Initial set of analytic questions
+                                                                                                                                                                     OCTAVE
+• Most running within GHOSTMACHINE framework                                                                                 Daily Feeds
+                                                                                                                                                          UTT
+   • Limited contributors
+
+• GHOSTMACHINE Analytic Engine provides                                                                                          Targeted
+                                                                                                                                identifiers
+   • QFD hosting of analytic results
+   • RESTful query interface
+                                                                                                                                Selector          Seeds
+                                                                                                                                  List
+
+Future analytics                                                                           GHOSTMACHINE                                                 Seeded
+                                                                                                                                                        Analytic
+•   multiple organizations/                                                        GM Analytic Engine
+                                                                                                                                                  Seeded
+                                                                                                                                                  Analytic
+                                                                                                                                                                               T12
+             frameworks                                                                                                 Bulk feeds of                     Analytic
+                                                                                                     QFD
+                                                                                                             QFD
+                                                                                                                        analytics results        Analytic                      CDP
+                                                                                                           QFD QFD
+                                                                                                     QFD    QFD
+                                                                                                                                Future
+                             User DN, justification, leads &                     Query                                          Analytic
+                               which QFDs (“domains”)                           QFDs Svc
+                            Log queries
+
+                     WAVELEGAL                                  Check user                                                                  Bulk feed of
+                                                               authorizations                                                               analytic results
+                                                                                                                                                     Non-GM
+                                                                                                                                                     Analytic           FGS
+            Check user
+           authorizations                   CASport                             Future analytic            Future analytic
+                                                                                 Future analytic
+                                                                                   Future analytic          Future analytic
+           Direct service
+               query                                                                   service
+                                                                                                              Future analytic           ?
+                                                                                                                                                                              11
+                                                  TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                                                       TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+2012 Olympics Sharing
+                                                                                         Releasable
+
+                                Seeded
+                                                                                           targeted                                                       Targeting
+                                           Seeded                                         identifiers
+                          SeededAnalytic
+                                          Analytic                                                                                                                   OCTAVE
+                          Analytic Seeded                                                                                    Daily Feeds
+                                   Analytic
+                                                                                                                                                          UTT
+Job Tracker
+                                                                      GCHQ
+
+                      (GCHQ architecture details omitted)                          NSA
+                                                                                                                                Targeted
+                                                                                                                               identifiers
+                                                                     Lineup
+                                                                   query details
+
+
+                                         User DN, justification, leads &
+                                                                                                                                Selector          Seeds
+                                            which QFDs (“domains”)
+                                                                                                                                  List
+                                                                                               GHOSTMACHINE                                             Seeded
+                                                                                                                                                  SeededAnalytic
+                                                                                     GM Analytic Engine                                           Analytic
+                                                                                                                                                                               T12
+                                                                                                                        Bulk feeds of                     Analytic
+                                                                                                        QFD
+                                                                                                               QFD
+                                                                                                                        analytics results        Analytic                      CDP
+                                                                                                              QFD QFD
+                                                                                                                                            Analytic
+                                                                                                        QFD    QFD
+                               User DN, justification, leads &                     Query
+                                 which QFDs (“domains”)                           QFDs Svc
+                           Log queries
+
+                        WAVELEGAL                                 Check user                                                                Bulk feed of
+                                                                 authorizations                                                             analytic results
+                                                                                                                                                     Non-GM
+                                                                                                                                                     Analytic           FGS
+               Check user
+              authorizations                  CASport
+
+
+                                                                                                                                                                              12
+                                                    TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+                   TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+  2012 Olympics Support
+• NSA SID Leads Evaluation Cell
+    • Triage of Olympics-based leads through the event
+    • Leverage both NSA and GCHQ-produced analytics
+
+
+• Greater SID-wide usage following the Olympic period
+
+
+                                                                        13
+                 TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+              TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+
+ Contact/Information
+
+- Briefers:
+   - XXXXXXXXXXXXXXXXXXXXXXXXXXXX
+   - XXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+- ECHOBASE Alias:
+   - XXXXXXXXXXXXXXXXXXXXX
+
+- NSA WikiInfo page:
+   - XXXXXXXXXXXXXXXXXXXXXXX
+                                                                   14
+            TOP SECRET//COMINT//REL TO USA, CAN, AUS, GBR, NZL
+
+

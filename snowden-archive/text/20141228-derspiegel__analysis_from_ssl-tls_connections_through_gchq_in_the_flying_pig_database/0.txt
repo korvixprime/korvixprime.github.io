@@ -1,0 +1,203 @@
+      TS//SI//REL
+
+
+TLS trends at GCHQ
+
+
+       TS//SI//REL
+
+
+                     TS//SI//REL
+
+
+             Source of data
+• Our TLS events come from our TLS app
+  -Runs on special source (approx. 200 x 10G) and
+   Comsat data
+  -Produces unselected events: about 10 billion Server
+   Helios per week
+• Records details about the handshake: IPs, Hello
+ messages, Certificate, Key Exchanges
+• Events stored for 6 months in our clouds
+
+
+                      TS//SI//REL
+
+
+                     TS//SI//REL
+
+
+            Trends Reports
+• We summarise these events to produce weekly
+ trends reports, which record:
+ -Types of key exchange (RSA/DH/EC)
+ - "Top 40" TLS services in use, highlighting new
+   services and changes in existing services
+ - Details about the crypt (e.g. DH moduli)
+ -"Watchlist" to keep an eye on widely-used services
+   (Facebook, Gmail, Hotmail, etc)
+
+
+                      TS//SI//REL
+
+
+                                                                                                                               TS//SI//REL
+
+
+                                           Exam pie top 40 services
+#•1 Top C e r t i f i c a t e s seer by Common Name
+
+|                        common Name                                  |               Modulus                  | v a l i d From | v a l i d u n t i l   |                  issuer org       | Postion |          % of Total       | Past % |          Raw count
+
+    ".facebook. com                                                       BDAF38FB408B8B337E1D.. .(1024)         13/01/1Q            11/04/13               DigiCert Inc                     1 ill             9. 291 (10.205)                 968772690 (1127419008)
+    a248. e. akamai. net                                                  B40134F190AEBE48066F.. .(1024)         01/09/11            31/08/12               GTE c o r p o r a t i o n        2 (2)             7. 695 (7. 046')                802295227 (778458790)
+    ww.facebook.com                                                       B87BD0B4783DF3CB4611.. .(1024)         17/11/11            13/07/12               V e r i s i g n Trust Network    3 (31             5. 096 (5.443)                  531368555 (601326037)
+    api.twitter.com                                                       [>8ABCC50A9C36696D9AB. . . (2048)      18/05/10            17/05/12               Verisign, inc.                   4 (4)             4. 440 (4.839)                  463021773 (534657717)
+    " . hotmail.com                                                       956F4C1D7B4904F9CAA6.. . (2048)        13/07/11            12/07/13                                                5 (5)             2. 728 (2.624')                 284430903 (289947972)
+    urs.microsoft.com                                                     A7182FC26B834C47BFBC. . .(1024)        16/05/11            15/05/12                                                6 (61             2. 656 (2.584)                  276995437 (285510909)
+         channel. facebook. com                                           C5386D6248B91DE95A[>4. . .(1024)       23/11/10            26/11/13               D i g i c e r t inc              7 (7)             2. 242 (2.401)                  233793675 (265316019)
+    s-static.ak.fbcdn.net                                                 C8E627515E97A92B68EE. . .(1024)        01/08/11            01/08/12               Akamai Technologies Inc          8 (10)            2. 180 (1. 584')    = >===      227382435 (175019929)
+    rn.facebook.com                                                       D10FC5EBFC66EB82D938. . .(10241        29/05/11            01/06/13               Equifax                          9 (14)            2. 046 (1.520)      = >===      213407210 ("1679419771
+    ".data.toolbar.yahoo.com                                              AF227F382DE62FFA4 5EE.. .(1024)        24/06/10            2 5/08/13              Equifax                          10 (11)           1. 737 (1.573)                  181117743 (173876822)
+    login.yahoo.com                                                       B4F12A8383C1C3CD6CCE. . .(1024)        21/12/10            03/01/13               DigiCert Inc                     11 ( 1 / )        1. /19 (1.409)                  179230294 (15 5713115)
+    " . i c l o u d . com                                                 B9053E899228403B6457.. . (20481        02/06/11            02/08/13               Entrust, Inc.                    12 (9)            1. 714 (1.753)                  178784944 ("1936629021
+    " . google.com                                                        A9619B9515B2AF7884A5.. .(1024)         08/03/12            08/03/13               Google i r e                     13 (12)           1. 478 (1.542)                  154111639 (17044 5646)
+    ww.update.microsoft.com                                               AC563853D7E933BD71F7.. . (2048)        19/04/11            18/04/13                                                14 (15)           1. 296 (1.466)                  13 5141462 (161960265)
+    s - s t a t i c . ak.facebook.com                                     AD58EA4811BD7ÛEDFC21.. .(10241         29/07/11            29/07/12               Akamai Technologies inc          15 (18)           1. 252 (1.354)                  13Û543626 ("1496305451
+    api.login.icq.net                                                     C4B160ABD2B025383DF4. . . (2048)       30/06/11            16/08/17               V e r i s i g n , Inc.           16 (35)      ¥f      18« (0.478)      > = "<      123931507 (52863604)
+                                                                                                                                                                                                          U
+    imap.qmail.com                                                        9AFDA9BEF8573B238052. . .(1024)        18/11/11            18/11/12               Google inc                       17 (25)              160 (0.659)                  120963041 (72889992)
+    l o g i n . [ l i v e , com                                           C548[)3D383 594EAC8B19. . . (2048)     28/09/11            27/09/12               Verisign, inc.                   18 (21)           1. 094 (0.9601                  114138558 (106107395)
+    p o p 3 . l i v e . com                                               A906AECB8EB6826C51BE. . . (2048)       24/03/11            23/03/13                                                19 (20)           1. 04 H (1.0241                 109361276 (113150224)
+    twitter.com                                                           9A21AA930F4ÛAE99EFBD.. . (20481        07/07/11            27/07/12               V e r i s i g n , Inc.           20 (19)           0. 969 (1.128)                  101088158 ("1246472481
+    http.mws.mobile.live.com                                              F8B16F57A4 599C6F346F. . .(1024)       12/08/10            30/09/14               V e r i s i g n Trust Network    21 (16)           0. 955 (1.450)                  99584853 (160275556)
+    " . ak.fbcdn. net                                                     AB42786DB7E50E2EFEBF. . .(1024)        13/01/12            13/01/13               Akamai Technologies Inc          22 (22)           0. 931 (0.907)                  9715 5933 (100210124)
+    ".facebook. com                                                       AE94B171E2DECCC1693E. . .(10241        14/07/11            13/07/12               V e r i s i g n Trust Network    23 (13)           0. 843 (1.525)                  87967311 (168474280)
+    " . imap.mail.yahoo,com                                               [>4EBE5BEC7F392CC63E2. . . (2048)      11/05/11            15/05/13               D i g i c e r t inc              24 (29)           0. 702 (0.584)                  73246541 (64522656)
+    ".itunes.apple.com                                                    BE929951748692EDF512. . .(1024)        23/06/09            22/06/14               V e r i s i g n , Inc.           25 (23)           0. 688 (0.739)                  71781445 (81745924)
+    Trustedsourceserver IMQAOI                                            DAB6BEB776DCFBBD33ÛB.. .(1024)         13/02/10            01/01/38               see                              26 (28)           0. 669 (0.614)      —           69784882 (67857652)
+    ww.google.com                                                         DEB72643A69985CD38A7. . .(1024)        26/10/11            30/09/13               Thawte Consulting (Pty) Ltd.     27 (24)           0. 665 (0.738)                  69403948 (81563480)
+    ".whatsapp.net                                                        DA6040129F6D3C9ACE3B. . . (2048)       31/12/09            31/12/12               GoDaddy.com, Inc.                28 (27)           0. 627 (0.627)      = ====      65465951 (69350595)
+    game;.met as ervices.mi cr osoft.com                                  C83ÛF15AD53CE2589378. . . (2048)       16/05/11            15/05/13                                                29 (26)           0. 605 (0.6301      = ==>=      63213853 (696066261
+    " . c i t y v i l l e . zyrga. com                                    D5A3EE989786818E9EC2.. . (2048)        29/06/11            28/06/12               V e r i s i g n , Inc.           30 ( 3 / )        0. 583 (0.4 51)                 60885889 (49891238)
+    " . zynga.com                                                         LF2A2823980A14D70D9F. . .(1024)        01/09/11            30/12/13               DigiCert Inc                     31 (33)           0. 569 (0.521)                  59409296 (57599432)
+    ".twitter.com                                                         ACBEDF362314AÛ1E035E. . . (2048)       17/07/11            17/09/13               GeoTrust, i n c .                32 (30)           0. 5 54 (0.5751                 57778165 (63623 5771
+    ".mail.ru                                                             AFD70CA3E329E37B15A6. . . (2048)       12/03/12            11/05/14               Thawte, Inc.                     33 (42)           0. 530 (0.425)      ->          55267751 (46962081)
+    contacts, tnsn. com                                                   965A1B80E8E656C1D69E. . . (2048)       12/05/11            11/05/13                                                34 (34)           0. 514 (0.506)                  53694286 (55968833)
+    " . s3.amazonaws.com                                                  93CD13 5CD0DBDED5608C. . .(1024)       15/12/10            18/12/13               D i g i c e r t inc              35 (38)           0. 509 (0.4501                  53084116 (497203391
+    ".addons.mozilla.org                                                  B612D697D0571AFE9153. . . (2048)       27/12/10            29/12/12               GeoTrust, Inc.                   36 (31)           0. 492 (0.550)                  51395280 (60762021)
+    " . s e c u r e s t u d i e s . com                                   K1591DBÛB316C39526B. . . (2048)        02/03/12            19/03/13               COM  O  D O CA Limited           37 (82)      "    0.470 (0.143)       >           49056755 (15851007)
+    s b O l . c y s h e i e v . h t i t . p r d . m i y o w a . net       [>78B03FOD9C9E8B94415. . . (2048)      19/04/11            20/04/13               The U5ERTRUST Network            38 (39)           0. 444 (0.4471                  46338349 (493949881
+    ".castle.zynga.com                                                    DA8920SÛ6F8929E98631.. .(10241         01/09/11            30/12/13               DigiCert Inc                     39 (44)           0. 438 (0.396)                  45721029 (43761752)
+    gs-loc.apple.com                                                      CC785DBDA5E720FE810B. . . (2048)       04/10/10            01/10/12               Entrust, inc.                    40 (43)           0. 419 (0.421)                  43766504 (46590125)
+    ".Lalendar.yahoo.com                                                  C024E51Q1CAÛ4AAB04F7. . . (2048)       13/03/12            20/03/13               DigiCert Inc                     41 (63)      If   Q
+                                                                                                                                                                                                                  405 (0.205)      >>          42323610 (22677002)
+
+
+                                                                                                                                   TS//SI//REL
+
+
+                           TS//SI//REL
+
+
+    Trends Reports: Findings
+. RSA:DH:EC ratio roughly constant (90:5:5)
+  _ EC almost entirely Google (plus a bit of whatsapp)
+. New certificates mostly use 2048-bit RSA keys
+. We've seen new services jump up the list:
+  - S u m m e r 2011: Google's switch to Elliptic Curves
+  _ A u t u m n 2011: Apple's iCIoud service
+  - S p r i n g 2012: Increase in mobile Facebook encryption
+
+
+                             TS//SI//REL
+
+
+                    TS//SI//REL
+
+
+          TLS and targets
+• Trends reports not based on targeted data
+• How do we judge interest in TLS services,
+  and get analysts involved? Two ways
+  we've tried:
+  -Associate TLS events with targets, and inform
+    the relevant analysts (TargeTLS)
+  - Put TLS data out there for analysts to search
+    (FLYING PIG)
+
+
+                     TS//SI//REL
+
+
+                      TS//SI//REL
+
+
+           TargeTLS reports
+. BROAD OAK: GCHQ's repository of target info
+• We match TLS events against this:
+  - Is the server IP in BROAD OAK?
+  - Does the certificate's domain match a URL selector,
+    or a number of email selectors?
+• Email the relevant POC to ask if the traffic is of
+  interest
+• About 15% of the services we've identified in
+ this way have been worth looking into further
+
+
+                       TS//SI//REL
+
+
+                  TS//SI//REL
+
+
+             FLYING PIG
+• TLS knowledge base. Summarises all
+  TLS events to answer multiple
+  questions, e.g.:
+ - W h a t certificates are present on a given
+   IP?
+ -Which client IPs access a given service?
+ -Which TDIs can be associated with a
+   given service?
+
+
+                   TS//SI//REL
+
+
+                                                                                                                                                                                TS//SI//REL
+
+
+      Example:
+F L Y I N G PIG
+                search by domain
+TLB/SSL                            KNOWLEDGE                                    BABE
+                                                                                                                                                                                                                                                                                                                     Prototype owner: I
+HRA J u s t i f i c a t i o n      Q u e r y F L Y I N G P I G - g e n e r a l SSL t o o l k i t             Query Q U I C K A N T - Tor e v e r t s QFD
+
+ Query FLYING PIG                                                                                                                            S e r v e r certificate fields to s e a r c h within;
+  IP / n e t w o r k / certificate f i e l d          %mail.m                                                                            Subject common name                            [y]
+                                                                                                                           J
+                                                                                                                                         Subject organisation name
+ Q u e r y as: Q Client I P Q S e r v e r I P O                       B o t h
+                                                                                                                                         Issuer common name
+             or: O N e t w o r k [ e . g . 1 . 2 . 3 . 0 / 2 4 ]
+                                                                                                                                         Issuer organisation name
+             o r : £§) S e r v e r C e r t i f i c a t e [ e . g . % e x a m p l e , c o m ( u s e % f o r w i l d c a r d s ) ]         RSA m o d u l u s
+    Run Query!
+
+ [ C e r t i f i c a t e f i e l d s e a r c h : Q-'omail.ru|
+All H T T P r e q u e s t s m a t c h i n g y o u r q u e r y ( ?               )
+
+ 1 - 5 o f 5DD i t e m s                                                                                                                          10 1 2 5       1 50     1 100                                                                                                                                                                     1 2      3    4    5    6 7     1    H +
+
+S e r v e r IP                              Hnst name                                                                                                                                                                                                             First seen                          Last seen                                Count w / e                 Count all t i m e
+                                                                                                                                                                                                                                                                                                                                               25th Nov
+           ,184.105                        s w a , mail.ru                                                                                                                                                                                                       2011-10-13          16:05:53.0       2011-11-25 2 1 11 59.0                  6085663                   42640739
+            184.104                        5wa.mail.ru                                                                                                                                                                                                           2011-10-13          17:29:13.0       2011-11-25 2 1 11 55.0                  6073183                   36825411
+            134.201                        fc.ef.d4.cf.bd.al.top.mail.ru                                                                                                                                                                                         2011-10-13 21:43:10.0                2 0 1 1 - 1 1 - 2 5 2 1 10 4 9 . 0      4049743                   19360920
+            135.13                         top5.mail.ru                                                                                                                                                                                                          2011-10-14 20:00:00.0                2 0 1 1 - 1 1 - 2 5 2 1 12 0 5 . 0      3006868                   14168963
+            135,12                         top3.mail.ru                                                                                                                                                                                                          2011-10-14 20:00:00.0                2 0 1 1 - 1 1 - 2 5 2 1 10 4 8 . 0      2400950                   12306999
+All c e r t i f i c a t e s m a t c h i n g y o u r q u e r y ( ?         )                                                                                                                                                                                                                                                            Server IPs ( ?
+
+ Tip 1 : R i g h t click o n a r o w t o f i n d all s e r v e r I P s t h a t s e r v e t h a t c e r t i f i c

@@ -1,0 +1,143 @@
+„ 0 . „
+FASHioNCLEFT_Protocoi.doc                               Page 22 „oft i2c6        Last Saved 4/17/2013 09:08:00 PM
+                                                                                Last printed 6/15/2009 02:15:00   P M
+
+
+                                     Classification: Top Secret // COMINT // X I
+
+
+                       •   Bit 6: (<mask> & 0x40) if set, then allow destination ports to toggle between
+                           the two alternatives
+                       •   Bit 7: (<mask> & 0x80) if set, then allow source ports to toggle between the two
+                           alternatives
+                       •   <2-byte Protocol> - IP protocol field used if mask bit 0 is set
+                       •   <4-byte DstlP> - destination IP address used if mask bit 1 is set
+                       •   <4-byte SrclPl> - source IP address #1 used if mask bit 2 is set
+                       •   <4-byte SrclP2> - source IP address #2 used if mask bits 2 & 5 are set
+                       •   <2-byte DstPortl> - UDP/TCP destination port #1 used if mask bit 3 is set
+                       •   <2-byte DstPort2> - UDP/TCP destination port #2 used if mask bits 3 & 6 are
+                           set
+                       •   <2-byte SrcPortl> - UDP/TCP source port #1 used if mask bit 4 is set
+                       •   <2-byte SrcPort2> - UDP/TCP source port #2 used if mask bits 4 & 7 are set
+            (S//SI) While this method allows filtering on a particular 5-tuple (or subset), it's also
+            intended to handle both sides of a TCP/UDP connection. Given that the destination IP
+            address will typically be fixed (to be the forwarding IP address), the only fields that can
+            toggle are the source IP address, destination and source ports. This method allows any or
+            all of those fields to toggle. When toggling checks are being done, only the corresponding
+            toggling fields should be used, e.g. SrcIPl, DstPortl, and SrcPortl would be three values
+            of the 5-tuple (if all are being used and all are allowed to toggle) and SrclP2, DstPort2, and
+            SrcPort2 would be the three toggled values of the 5-tuple (if all are being used and all are
+            allowed to toggle).
+            3.2.3.1.       (U//FOUO) Example, IP4 Field Matching
+            (S//SI) As an example, suppose a connection for the following 5-tuple is being collected:
+                TCP:       1 . 2 . 3 . 4 / 9 <-> 5 . 6 . 7 . 8 / 1 0
+                [TCP p r o t o c o l , I P address 1 . 2 . 3 . 4 u s i n g p o r t 9 and I P address
+                5 . 6 . 7 . 8 u s i n g p o r t 10]
+            (S//SI) In addition, suppose the collection is to be forwarded to IP address A.B.C.D and all
+            but the destination IP address of forwarded packets to remain unchanged. Then the data
+            field would be as follows:
+                <1- byte length>:                    23
+                <1- byte mask>:                      OxFF
+                <2- byte P r o t o c o l s          TCP
+                <4- byte DstIP>:                    A.B. C,, D
+                <4- byte SrcIPl>:                    1.2. 3,,4
+                <4- byte SrcIP2>:                    5.6. 7,,8
+                <2- byte DstPortl>:                  10
+                <2- byte DstPort2>:                  9
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                        DRV FM: NSA/CSSM 123-2
+                                                                                                          Dated: 24 Feb 98
+                                                                                                             DECLON: X I
+                                                                             Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                                 Page 23 Of 26     Last Printed 6/15/2009 02:15:00 PM
+
+
+                                         Classification: Top Secret // COMINT // X I
+
+
+                  <2-byte SrcPortl>:                     9
+                  <2-byte SrcPort2>:                     1G
+             (S//SI) The above data field indicates a full match is required on all fields of the 5-tuple. It
+             would match either of the following 5-tuples:
+             TCP: 1.2.3.4/9 -> A.B.C.D/10
+             (Protocol: S r c l P l / S r c P o r t l -> DstlP/DstPortl)
+             TCP: 5.6.7.8/10 -> A.B.C.D/9
+             (Protocol: SrclP2/SrcPort2 -> DstlP/DstPort2)
+
+             (S//SI) To indicate a match on just the IP addresses, the following data field could be used:
+                  <1 - b y t e   length>:                 23
+                  <1 - b y t e   mask>:                   0x26
+                  <2 - b y t e P r o t o c o l s          <unused>
+                  <4 - b y t e D s t I P > :             A.B.C.D
+                  <4 - b y t e S r c I P l > :            1.2.3.4
+                  <4 - b y t e S r c I P 2 > :            5.6.7.8
+                  <2 - b y t e D s t P o r t l > :        <unused>
+                  <2 - b y t e D s t P o r t 2 > :        <unused>
+                  <2 - b y t e S r c P o r t l > :        <unused>
+                  <2 - b y t e S r c P o r t 2 > :        <unused>
+             (S//SI) The above data field would match any IP packet having either of the following two
+             IP pairs:
+                  1.2.3.4         -> A . B . C . D
+                  5.6.7.8         -> A . B . C . D
+             (S//SI) Finally, suppose that forwarded packets were to use a spoofed source IP address
+             of E.F.G.H and a destination port of 7777, but the source port would be allowed to toggle.
+             In that case, the following could be used:
+                  <1- b y t e l e n g t h > :             23
+                  <1- b y t e mask>:                      0x5F
+                  <2- b y t e P r o t o c o l > :        TCP
+                  <4- b y t e D s t I P > :              A.B.C.D
+                  <4- b y t e S r c l P l > :             E.F.G.H
+                  <4- b y t e S r c I P 2 > :             <unused>
+                  <2- b y t e D s t P o r t l > :         7777
+                  <2- b y t e D s t P o r t 2 > :         <unused>
+                  <2- b y t e S r c P o r t l > :         9
+                  <2- b y t e S r c P o r t 2 > :         1G
+
+
+      CLASSIFICATION: TOP SECRET // COMINT // X I                                               DRV FM: NSA/CSSM 123-2
+                                                                                                                    Dated: 24 Feb 98
+                                                                                                                       DECLON: X I
+c.CLJ1„.in._„ n                                                        n/i „ f i e    Last Saved 4/17/2013 09:08:00 PM
+FASHioNCLEFT_Protocoi.doc                                      Page    24 of 2 6     Last printed 6/15/2009 02:15:00 P M
+
+
+                               Classification: Top Secret // COM I NT // X I
+
+
+           (S//SI) This would match either:
+               TCP:     E.F.G.H/9      -> A.B.C.D/7777
+               TCP:     E.F.G.H/10 -> A.B.C.D/7777
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                            DRV FM: NSA/CSSM 123-2
+                                                                                              Dated: 24 Feb 98
+                                                                                                 DECLON: X I
+                                              0     oi_           Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                     Page 25 Of 2 6     Lastprjnted 6/15/2009 02:15:00 PM
+
+
+                       Classification: TOP SECRET//COMINT//X1 // COMINT // X I
+
+
+A p p e n d i x A Glossary
+
+                                    (U) Glossary of Terms Used
+
+ Glossary Term                             Meaning                         Source / Remarks
+   Exfiltrate          To extract [data] through a target's defenses.
+                       A software or hardware subcomponent that is
+                       surreptitiously emplaced in a target
+   Implant             environment (CPU, router, etc) to pass
+                       selected information back to NSA, where it is
+                       processed for analysis.
+   IP                  Internet protocol
+
+
+                       Note: All abbreviations / Acronyms are
+                       expanded where they are first used.
+
+
+                                                                         Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT Protocol.doc                       Page A-1 of 1           Last Printed 6/15/2009 02:15:00 PM
+
+

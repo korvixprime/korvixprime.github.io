@@ -1,0 +1,274 @@
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+              SKIDROWE
+
+Low Speed DNI processing solution
+  Replacing WEALTHYCLUSTER2
+
+
+                                                    Derived From: NSA/CSSM 1-52
+                                                                  Dated: 20070108
+                                                          Declassify On: 20370101
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                                SKIDROWE
+
+• Components
+• WEALTHYCLUSTER to TURNWEALTHY
+• Capabilities of SKIDROWE by component
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                              Components
+
+• SKIDROWE is comprised of:
+  – TURNWEALTHY
+     • Signal Acquisition
+  – vPCS
+     • Real time packet exploitation
+  – XKEYSCORE
+     • Selection and Filtering
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                             Functionality
+• Allows 100% promotion of data for content
+  selection and scanning
+• GENESIS language fingerprint capability for
+  XKS
+• Real-time capabilities for cyber through
+  VPCS
+• Efficient: No duplication in processing
+  functionality between vPCS and XKS
+
+      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                                                                                      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                                                                                                                WEALTHYCLUSTER to
+                                                                                                                  TURNWEALTHY
+(TS//SI//REL)
+
+
+                                                                                                                                                                                                                                                                                       DEV.
+                                                                                                                                                                                                                                                                                       LINK
+                              Stage Zero                                                                                Stage One                                                                Stage Two
+                                                   DARKTHUNDER
+
+
+                                                                        IP NORMALIZATION
+
+
+                                                                                              PACKET BUNDLING
+           CONTROLAND
+
+
+                                                                                                                SESSIONIZATION
+                              SDH DEMUX
+
+
+                                                                                                                                                                                                                                                                                       BLACKPEARL
+                                                                                                                                                                                                              INTERNAL VoIP
+
+
+                                                                                                                                                                                                                                         SPELLBINDER/APS
+                                                                                                                                          APPDEMUX
+
+
+                                                                                                                                                                                                                              STARPROC
+                                                                                                                                                                                    (MemoTech)
+                                                                                                                                                               SKYFRAME
+
+
+                                                                                                                                                                                                  AGITATOR
+ DEFRAME
+
+
+                                          FITBOY
+
+
+                                                                                                                                                                                     XXPY0012
+
+
+                                                                                                                                                                                                                                                                         FORWARDING
+                                                                                                                                                                          NETPERF
+
+
+                                                                                                                                                                                                                                                           SELECTION &
+                                                                                                                                                     TDS/TMS
+
+
+                                                                                                                                                                                                                                                                          BUNDLING &
+                        ATM
+
+
+                                                                                                                                                                                                                                                            FILTERING
+                                                                                                                                 APPID
+                                                                  FIP
+
+
+           CHANNELIZATI
+                                            EXFIL                       METTLESOME                                                                             PVOICE (VoFR)                          VOIP
+            ON/DEMUX
+
+METTLESOME is essential for the ability of
+    TURNWEALTHY to have multiple                                                           WC2 Application    Framework
+                                                                                                        Application Layer Processors
+simultaneous outputs. FIP only produces                                                                                                  (StarProc) no longer delivered for                                    The Selection &Filtering, and
+sessionized output so the exfil capability                                                                                                      WEALTHYCLUSTER.                                              Bundling & Forwarding capabilities
+           must be removed.                                                                        WEALTHYCLUSTER
+                                                                                                     TURNWEALTHY 2                                                                                                  are not used in TW.
+
+                                      With Stage 2 Phased Out,                                                   The VoFR processing capabilities of                                           VoIP Capabilities in
+                                   AppDemux, TDS and TMS are no                                                      PVOICE are not replicated                                           WEALTHYCLUSTER are obsolete.
+                                           longer utilized.                                                      elsewhere and will be maintained.                                      FOPs are a more relevant solution.
+
+
+                                                                 TOP SECRET//COMINT//REL
+                                                                 TOP SECRET//COMINT//REL TO
+                                                                                         TO USA,
+                                                                                            USA, AUS,
+                                                                                                 AUS, CAN,
+                                                                                                      CAN, GBR,
+                                                                                                           GBR, NZL
+                                                                                                                NZL
+
+
+                                                                                          TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                                                                                                                              WEALTHYCLUSTER to
+                                                                                                                                TURNWEALTHY
+(TS//SI//REL)
+
+
+                                                                                                                                                                                                                                                                                        LINK
+                                                                                                                                                                                                                                                                                        DEV
+                              Stage Zero                                                                                   Stage One                                                               Stage Two
+                                                        DARKTHUNDER
+
+
+                                                                              IP NORMALIZATION
+
+
+                                                                                                 PACKET BUNDLING
+                                          DARKTHUNDER
+           CONTROLAND
+
+
+                                                                                                                   SESSIONIZATION
+                              SDH DEMUX
+
+
+                                                                                                                                                                                                                                                                                        BLACKPEARL
+                                                                                                                                                                                                               INTERNAL VoIP
+
+
+                                                                                                                                                                                                                                          SPELLBINDER/APS
+                                                                                                                                            APPDEMUX
+
+
+                                                                                                                                                                                                                               STARPROC
+                                                                                                                                                                                      (MemoTech)
+                                                                                                                                                                 SKYFRAME
+
+
+                                                                                                                                                                                                    AGITATOR
+ DEFRAME
+
+
+                                               FITBOY
+
+
+                                                                                                                                                                                       XXPY0012
+
+
+                                                                                                                                                                                                                                                                          FORWARDING
+                                                                                                                                                                            NETPERF
+
+
+                                                                                                                                                                                                                                                            SELECTION &
+                                                                                                                                                       TDS/TMS
+
+
+                                                                                                                                                                                                                                                                           BUNDLING &
+                        ATM
+
+
+                                                                                                                                                                                                                                                             FILTERING
+                                                                                                                                    APPID
+                                                                       FIP
+
+
+           CHANNELIZATI
+                                                EXFIL                         METTLESOME                                                                         PVOICE (VoFR)                          VOIP
+            ON/DEMUX
+
+
+                                                                             WCWC2
+                                                                               Application Framework
+                                                                                   Application Framework
+
+                                                                                                    TURNWEALTHY
+                                                                                                 TURNWEALTHY
+
+
+                                                                      TOP SECRET//COMINT//REL
+                                                                      TOP SECRET//COMINT//REL TO
+                                                                                              TO USA,
+                                                                                                 USA, AUS,
+                                                                                                      AUS, CAN,
+                                                                                                           CAN, GBR,
+                                                                                                                GBR, NZL
+                                                                                                                     NZL
+
+
+                                                                                    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+       Rules
+                                                                                                                              TURMOIL Capabilities
+
+                                      SIGDEV Promotion
+
+
+                                                                                                                MONKEYMIND
+
+
+                                                                                                                                                                                                                            Protocol 1
+                                                                                                                                                                                                                                         Protocol 2
+                                                                                                                                                                                                                                                      Protocol 3
+                                                                                                                                                                                                                                                                   Protocol 4
+                                                                                                                                                                                                                                                                                Protocol 5
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                  HIDDENSALAMANDER
+                                                         BLACKALCHEMY
+
+
+                                                                                                                                                                                                                                                                                                                                                                                   GNOMEGOGGLES
+                                                                                                                                    Protocol 1
+
+                                                                                                                                                  Protocol 2
+
+                                                                                                                                                               Protocol 3
+                                                                                                                                                                            Protocol 4
+                                                                                                                                                          

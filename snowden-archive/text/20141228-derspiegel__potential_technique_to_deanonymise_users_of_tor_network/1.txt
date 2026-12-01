@@ -1,0 +1,395 @@
+£                                                                    16:02
+                     CtoS                                                        StoC
+         u
+
+
+                                                             —I—                                             — I —
+                           16:12      16:14      16:16       16:18                     16:12      16:14      16:16           16:18
+                     CtoS                                                        StoC
+
+                                                                          o
+                                                                          o -
+                                                                          m
+
+                   i—                         — I —                       o -               — I —         — I —              —I—
+                  16:22          16:24         16:26         16:28
+                                                                               16:22
+                                                                                            16:24          16:26             16:28
+
+                                                                 Time (hh:mm)
+
+
+ Figure 2: Cumulative packet count for the four truthed sessions. On the left-hand side
+ the client-to-server traffic is shown. On the right-hand side the server-to-client traffic is
+ shown. The second truthed session is split into the two significant circuits used.
+
+
+    T h i s information is exempt under the Freedom of Information A c ^ O O t ^ ^ ^ l ^ ^ j n c n T T a W j i ^ x e m
+                                 Refer any F O I A queries to G C H Q o n H
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+                                                                                                    OPC-M/TECH.B/61
+
+
+                                                     Cumulative payload
+                                                               Exit
+                                                               Guard
+                m       CtoS                                                       StoC
+                o+
+                tu
+                m
+
+                o
+                o+
+                tu
+                o          1       I       I     I      I        I                  I      I        I    I       I       I
+                       15:46 15:48 15:50       15:52 15:54 15:56               15:46 15:48 15:50 15:52 15:54           15:56
+                                                                                   StoC                                      2a
+
+
+         i/i
+         <D
+
+         JD               1                            1                             1            1            1
+         T3             16:02          16:04         16:06                         16:02        16:04        16:06
+         iü
+         O              CtoS                                     2b                StoC                                      2b
+         >
+                                                                          Lfl —
+         ÎD                                                               O
+                                                                          + -
+         Q.
+         Q.                                                                CU
+                                                                          m —
+         U                                                                O —
+         H                                                                o
+                           •   •                                          + -
+         4>-J          1                          1               1            T             ~T                          ~T
+          <u         16:02         16:04        16:06          16:08        16:02           16:04        16:06         16:08
+         3              CtoS                                         3             StoC
+         U
+
+
+                                                                                         "T"              "T"
+                                                                                        16:12   16:14    16:16       16:18
+                                                                                   StoC
+
+
+                                                                               ^
+                      16:22        16:24       16:26         16:28             16:22
+                                                                                                1
+                                                                                            16:24
+                                                                                                          1
+                                                                                                        16:26
+                                                                                                                       1
+                                                                                                                     16:28
+                                                               Time (hh:mm)
+
+
+ Figure 3: Cumulative payload bytes for the four truthed sessions. On the left-hand side
+ the client-to-server traffic is shown. On the right-hand side the scrver-to-client traffic is
+ shown. The second truthed session is split into the two significant circuits used.
+
+
+                                                                     10
+    T h i s information is exempt under the Freedom of Information
+         information legislation. Refer any F O I A queries to G C H Q o n l
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+                                                                                           OPC-M/TECH.B/61
+
+     2. Limited SIGINT coverage will mean we will only see a subset of the exit node
+        traffic. The exit node could be contacting servers anywhere on the internet and
+        unless we have collection very close to the exit node we arc likely to only see a
+        subset of these connections.
+
+     A potential approach around these problems is to demultiplex by HTTP server. We
+ hope that (in a time window) there might only be one user browsing a particular website
+ so demultiplexing by server will therefore demultiplex by user too. We also hope for
+ complete collection of some of these streams as packets will hopefully follow a small
+ number of routes between the exit node and the HTTP server.
+     We show the influence of demultiplexing by HTTP server in figure 4. It can be seen
+ that the clear picture in the previous section is no longer present; a modern webpage is
+ typically made up of content from many different HTTP servers. By eye it can be seen
+ that it is hard to link many of these fragments of traffic per HTTP server to the guard
+ node traffic. Indeed using the mathematical technique we will describe in the following
+ section only four of the server-to-client HTTP traces could be successfully linked to guard
+ node traffic.
+     We therefore recommend that we analyse traffic from exit nodes that we control.
+ Such an approach has several desirable features:
+
+     • We can demultiplex exit node traffic by client as the TOR exit node can associate
+       all traffic with a circuit. Complex (and potentially inaccurate) demultiplexing
+       algorithms arc not required.
+
+     • We collect all exit node traffic for each client circuit (as opposed to SIGINT which
+       may only give fragments of the traffic). We therefore have the cleanest possible
+       data.
+
+     • We hope to dcanonymisc all traffic for a circuit rather than just fragments of the
+       traffic which may not contain the data of interest to an analyst.
+
+     • A resultant database of TOR traffic would give a simple place to experiment and
+       deploy TOR deanonymisation analytics.
+
+    The NSA have already demonstrated the demultiplexing of traffic in a TOR exit
+ node [2],
+
+
+ 6       Score
+ We compare an exit trace and a guard node trace using basic linear regression (building
+ on a suggestion of                  We bin time up into 1 second bins (i = 1. . . T);
+
+                                                               11
+     T h i s information is exempt under the Freedom of Information A c t 2000 ( F O I A ) and may be exempt under other U K
+                       legislation. Refer any F O I A queries to G C H Q on
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+                                                                                                    OPC-M/TECH.B/61
+
+
+                                        Cumulative                         count per host
+               Guard                                      —                Exit.media3.washingtonpost.com
+               Guard (secondary)                                           Exit.media.washingtonpost.com
+               Exit. a. fsdn.com                                           Exit. news, bbci mg.co. ilk
+               Exit.analyze.privacy.net                                    Exit.www.bing.com
+               Exit.a.tsgstatic.com                                        Exit.www.governmentattic.org
+               Exit.attach.tsgstatic.com                                   Exit.www.onion-router.net
+               Exit.c.tsgstatic.com                                        Exit.www.torproject.org
+               Exit.forums.techguy.org                    —                Exit.www.washingtonpost.com
+
+
+                     15:46     15:48    15:50   15:52    15:54   15:56        15:46      15:48    15:50   15:52    15:54    15:56
+                      CtoS                                       { 2}            StoC                                      { 2 }
+               o
+        À-J
+        c   L
+            ( /1
+            M
+         o     O
+         u     o
+        4-J    1—1
+         a;
+        ^      o
+         u
+         (13
+                       — I —                      — I —
+                                                  16:06
+                                                                 —r
+         Q_            16:02           16:04                     16:08           16:02           16:04      16:06          16:08
+         <D    o      CtoS                                                       StoC
+        4>-J   o
+               o
+        TO m
+        =J o
+        £ o
+        Zi o
+        u rsi
+
+                             16:12      16:14    16:16        16:18                   16:12       16:14    16:16      16:18
+                      CtoS                                                       StoC
+
+
+                      1—                        — I —                        ^             — I —          — I —       — I —
+                     16:22        16:24         16:26         16:28                        16:24          16:26        16:28
+                                                                             16:22
+                                                                 Time (hh:mm)
+
+
+ Figure 4: Cumulative packct count for the four t r u t h e d sessions but with exit traffic
+ split across the main hosts contacted. On t h e left-hand side the clicnt-to-server traffic is
+ shown. On the right-hand side the scrver-to-client traffic is shown.
+
+
+                                                                      12
+    T h i s information is exempt under the Freedom of Information A c t 2000 ( F O I A ) and may be exempt under other U K
+         information legislation. Refer any F O I A queries to G C H Q on
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+                                                                               OPC-M/TECH.B/61
+
+ this choice is slightly arbitrary but does match the timing precision reported by most
+ SIGINT systems. In each bin we then have a pair (Et.Gi) where E, is the cumulative
+ exit node packet count at time i and Gt is the cumulative guard node packet count at
+ time i.
+     Our primary measure of association is the correlation between Et and (7, as measured
+ by the Pearson product-moment correlation coefficient r. We expect that when the two
+ traffic streams are associated that a very high correlation coefficient will result. We
+ note that high correlation coefficients arc generally expected as we're comparing two
+ increasing sequences.
+     To remove false positives we also fit the following basic linear model:
+                                                          Gi = a + .//•;,                        (i)
+
+ Wc then use /3 to discard bad matches. We expect that a similar number of packets are
+ expected in both traces - we only consider traces where 1/2 < /3 < 2.
+     A key consideration is how to handle guard node and exit node traces that do not
+ precisely overlap. Wc are assuming that our exit node trace is the complete log of a
+ TOR circuit. On the other hand, the guard node trace may contain traffic for other
+ TOR circuits. We therefore truncate the guard node trace to the period of the exit node
+ trace. Wc also pad the guard node packet counts with zero if required to span the exit
+ node trace.
+     In addition we consider score all possible time shifts of the guard node trace against
+ the exit node trace - i.e. trying out different timing offsets. We do this as we do not
+ know the clock offset in our truth data set and to be as generous as possible in finding
+ false positives in the bulk logs. It is not known whether such a sliding approach may
+ prove useful in practice with known clock offsets; it is possible that such an approach
+ may also combat unknown delays in the TOR network.
+
+
+ 7       Results
+ We first show results of the proposed technique on our truth data set and then consider
+ false positive rates.
+     As mentioned above we will slide the putative guard node and exit nodes traces
+ against each other to allow for an unknown clock offset between the client and HTTP
+ proxy in the truth data set and to give us the maximum number of comparisons when
+ trying to assess the false positive rate.
+
+ 7.1      T r u e positives in t h e t r u t h d a t a
+ The first experiments arc to understand the behaviour of the algorithm on the truth
+ data. In figure 5 we show plots of r2 and 13 as the time offset is varied. It can be seen
+
+                                                                   13
+     T h i s information is exempt under the Freedom of Information
+          information legislation. Refer any F O I A queries to G C H Q on \
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+                                                                                          OPC-M/TECH.B/61
+
+
+                                           beta
+                                                                     -500                            500
+
+                     CtoS                                      1 StoC                                       1
+             2.0
+
+             1.5
+
+             1.0
+
+             0.5
+
+             o.o
+                     CtoS                                     2a StoC                                      2a
+                                                                                                                 2.0
+
+                                                                                                                 1.5
+
+
+                                               n
+                                                                                                                 1.0
+
+
+                                         1ìi                                          11 il                      0.5
+
+                                                                                                                 0.0
+                     CtoS                                     2b StoC                                      2b
+             2.0
+
+             1.5
+
+
+                                                                                         \
+             1.0
+
+
+                                           X
+             0.5
+
+             0.0
+                     CtoS                                      3 StoC                                       3
+                                                                                                                 2.0
+
+
+                                       /
+                                                                                                                 1.5
+
+                                                                                                                 1.0
+
+
+                                                                        Z7                                       0.5
+
+                                                                                                                 0.0
+                     CtoS                                      4 StoC                                       4
+             2.0
+
+             1.5
+
+             1.0
+
+
+                                           A
+             0.5
+
+             0.0
+                        -500                            500
+
+                                                       Time offset / s
+
+
+ Figure 5: The correlation r 2 and the linear regression coefficient 3 as the time offset
+ between the guard node and exit node traffic is varied.
+
+
+                                                              14
+    T h i s information is exempt under the Freedom of Information A c t 2000 ( F O I A ) and may be exempt under other U K
+         information legislation. Refer any F O I A queries to G C H Q o n ^
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+
+
+UK T O P S E C R E T S T R A P 1 C O M I N T
+                                                                                          OPC-M/TECH.B/61
+
+                                 Sample            Clicnt-to-scrvcr     Server-to-clicnt
+                                      1            0.9977               0.9991
+                                     2a            0.9238               0.9464
+                                     2b            0.9957               0.9983
+                                      3            0.9952               0.9998
+                                      4            0.9975               0.9983
+
+                Tabic 1: The maximum values of r 2 achieved on the truth data
+
+                             Server to client                                         Server to client
+
+
+               o.o     0.2      0.4      0.6       0.8   1.0             ie-06        ie-04         ie-02       ie+oo
+
+                             False positive rate                                       False positive rate
+
+
+ Figure 6: The ROC curve for the scrver-to-clicnt direction (false-positive rate shown on
+ a linear axis in the left plot and on a logarithmic axis in the right plot).
+
+
+ that correlations close to 1 arc achieved at time offsets close to 0. The short circuit i;2a"
+ fails to achieve a high correlation. Sensible values for ¡3 also result, in particular in the
+ server-to-clicnt direction. The maximum value of the correlation is also shown in table 1
+ and it can be seen that higher correlations arc achieved in the server-to-clicnt direction.
+
+
+ 7.2     False positives in t h e b u l k d a t a
+ We now compare our truth exit traces to the bulk data set and sec if we find any false
+ positives. As previously mentioned we're sliding time to allow as many traces as possible
+ to be included.
+     In the server-to-clicnt direction, wc can choose a threshold of 0.998 such that w

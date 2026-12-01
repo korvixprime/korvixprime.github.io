@@ -1,0 +1,354 @@
+ and the periodicity at which this data is to be collected. This information was in
+hardcopy format, in documents such as the Intercept Tasking Database and Collection
+Requirements Number tasking messages.
+
+        (C) Additionally, working aids and technical notes provided detailed background
+data on target emitters. Several crew members also carried their individual JQRs for
+training and proficiency purposes. For cryptologic trainees, a completed JQR would
+provide specific, classified knowledge of an Area of Operations, e.g., the Far East Asian
+Region, and general knowledge of cryptologic functions such as collecting and
+processing SIGINT data.
+
+4.2.4          (U//FOUO) COMINT Equipment Damage Assessment
+
+4.2.4.1        (U) LUNCHBOX PROFORMA Processor
+
+        (S) The overall damage from the compromise of the LUNCHBOX processor is
+considered medium. PRC exploitation of the LUNCHBOX processor would enable them
+to process PROFORMA in the same manner as the U.S. This analysis would provide the
+PRC with an understanding of U.S. capabilities against PROFORMA signals and could
+lead to an understanding of U.S. capabilities in other signals analysis areas.
+
+        (S) Examination of the recovered LUNCHBOX processor revealed that, while
+externally the recovered drive appeared to be in good condition, internally the hard drive
+platters were destroyed. Laboratory reenactment of the crew's LUNCHBOX destruction
+attempts produced no damage to the hard drive. Therefore, the crew's actions are
+assessed not to have caused the damage. We believe the PRC shattered the hard drives
+after exploiting them. (For a discussion of the laboratory destruction testing at the
+Aberdeen Test Center, see Appendix D.) Though the PRC returned the LUNCHBOX
+processor, two unique signals processing circuit boards necessary for the LUNCHBOX to
+process PROFORMA signals were missing. All data and software on the LUNCHBOX
+processor are considered compromised.
+
+        (S//SI) The PRC's most effective denial methods would be to move from current
+over-the-air transmissions to landline transmissions, or to more advanced radio
+communications techniques, such as frequency hopping, that could complicate the U.S.
+Cryptologic System's exploitation efforts. The PRC could also potentially deny future
+access by encrypting these signals, although encryption is not likely. PROFORMA
+signals are not routinely encrypted because of their perishable nature and the requirement
+to provide fast, dependable data throughput. However, some PROFORMA signals are
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     13
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+carried within other encrypted communication signals and that practice could be
+increased. These changes, especially if shared with other countries such as Cuba, Egypt,
+Iran, Russia, and Vietnam, could significantly impact U.S. SIGINT support to deployed
+U.S. and allied forces.
+
+        (C) Damage from the compromise of the HUNTER and PREDATOR UAV
+datalink signals and the Joint Air-to-Surface Stand-off Missile (JASSM) seeker video
+datalink signal is assessed to be low. These datalink signals are broadcast in the clear and
+are unclassified.
+
+        (S) In addition to PROFORMA processing software, other signal analysis tools
+were loaded on the SCARAB computer. While these tools represent valuable capabilities
+to the U.S. Cryptologic System, they are all based on open source techniques. Potential
+damage from this compromise is low.
+
+4.2.4.2        (U) MARTES
+
+        (S) The overall damage from compromised information on the MARTES laptop is
+considered medium. The MARTES laptop sustained no visible damage (Figure 3), but its
+recovered hard drives were found to be shattered. Technical experts assess that the crew
+did not cause this damage. Based on all available data, we believe that the PRC copied
+the laptop’s hard drives and then destroyed them. All data resident on the MARTES
+laptop, including signal identification and processing software, working aids, and signal
+samples, is considered compromised.
+
+
+                                           Figure 3
+                                (C) Recovered MARTES Laptop
+
+         (S) Two factors establish the assessment of this loss as medium: (1) the laptop
+included signal-specific processing capabilities, and (2) the laptop had source code, help
+files, samples and tutorials that could enable the PRC to extend and modify the
+capabilities of the compromised signals analysis tools. Of particular note is that some of
+the signal-specific processing capabilities were designed to target PRC systems.
+
+        (S) Compromised capabilities provide the PRC with a comprehensive
+understanding of the level of U.S. signals analysis expertise as of early 1999. The key
+factor that limits the severity of the compromise to medium is that these capabilities will
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     14
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+not allow the PRC to make any advances in exploiting U.S. encryption systems, nor will
+it allow the PRC to discover flaws in the protection of its own communications.
+
+       (S) Modernized equipments would likely have prevented this compromise.
+Computerizing the recording capabilities and providing built-in encryption would
+eliminate the use of tape and the associated need for physical destruction.
+
+        (S) Additionally, the depth of signal processing capabilities provided by
+MARTES was not required for this mission. A tailored system designed to focus on
+rapid signals detection, identification, collection, and processing is more appropriate to
+the mission.
+
+4.2.4.3        (U) Other COMINT Equipment
+
+        (S//SI) Damage from the compromise of the EP-3E's integrated COMINT
+collection suite is considered low. The rudimentary nature of the system components will
+not provide the PRC with any substantial information on the U.S. ability to exploit any
+signals other than basic non-enciphered tactical communications. The fact that U.S. SRO
+assets collect tactical communications on PRC targets is already known to the PRC. The
+PRC could attempt to reverse engineer the ALD-9 antenna and processor system, but
+information and specifications on more capable systems is readily available in open
+source literature.
+
+        (S) No physical destruction was performed on integrated COMINT equipment
+due to the unavailability of proper destruction devices. The crew did zeroize all receivers
+and partially purge the master system display and control terminal. In addition, cassette
+tapes were extracted from narrowband recorders, stretched, and possibly torn. These
+tapes remained on the aircraft.
+
+        (C) Damage from the compromise of the COMINT Supervisor's laptop is
+considered low, due to the significant damage inflicted by the crew. Although the
+damage was severe, the PRC's ability to recover data from the hard drive cannot be ruled
+out. Damage from the possible compromise of USSIDs and other documentation on this
+laptop is discussed below in Section 4.2.5.
+
+4.2.5          (U) COMINT Documentation Damage Assessment
+
+        (S//SI) The compromise of the largely tactical COMINT documentation is rated
+medium. The most sensitive and damaging documentation compromised was contained
+in collection requirements hardcopy documents that detail U.S. tasking against PRC
+military datalink and microwave signals. The tasking data, containing information such
+as frequencies, data rates, dish sizes, and target communicants, outlined the U.S.
+capability to exploit digital signals. However, U.S. national collection systems were not
+referenced.
+
+4.2.5.1        (U) Technical COMINT Documentation
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     15
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+         (S//SI) The U.S. ability to collect PRC submarine signal transmissions and make
+subsequent vessel correlations was compromised. This compromise could prompt the
+PRC to modify the signal that the U.S. exploits to make vessel correlations. Although its
+ability to exploit these signals is limited, NSA is confident that the U.S. Cryptologic
+System could recover from any changes to the signal content. Compromised documents
+further revealed U.S. direction finding capabilities against PRC submarines. The PRC
+could respond by employing COMSEC to elude U.S. direction finding. Further, PRC
+communications equipment modifications could complicate NSA's exploitation efforts.
+The overall impact of this compromise is assessed to be medium.
+
+       (S//SI) Crew training materials also compromised U.S. knowledge of the PRC's
+Submarine Launched Ballistic Missile (SLBM) program. The information outlined the
+SLBM program's organization, platforms, missile testing operations, and
+communications. Although the PRC probably believed that the U.S. possessed this
+information, it was probably not aware that the information could be derived from
+SIGINT collection and analysis. PRC efforts to deny the U.S. future information on this
+program could be overcome by U.S. cryptologic sources and techniques. Therefore the
+impact of this compromise is assessed to be medium.
+
+        (S//SI) Also potentially damaging are compromised tasking documents that
+referred to an advanced PRC communications system currently under development. The
+PRC could respond by modifying the new system or implementing more rigorous
+COMSEC procedures potentially denying the U.S. future insight. Additionally, realizing
+that the U.S. has a means for acquiring data on one of its systems before it is
+operationally deployed could prompt the PRC to tighten security in its defense industry
+institutes to include COMSEC enhancements. The impact of this compromise is assessed
+to be medium.
+
+         (S//SI) The potential damage from the compromise of Signals Operating
+Instructions is assessed to be low. PRC analysis of this data could reveal in part the
+extent to which the U.S. can and does exploit PRC military tactical communications.
+As a result, the PRC could change its use of frequencies or call signs, or could move to
+deny future airborne platforms access by changing operating times. Frequency and call
+sign changes occur with regular periodicity, e.g., monthly, quarterly, annually, and are a
+standard operating procedure. Therefore, changes of this type are factored into NSA's
+ability to satisfy customer requirements. Of note is that the PRC has not implemented a
+major communications change in 15 to 20 years (see discussion in Section 6.2.1).
+
+        (S//SI) A mid- to long-term possibility is that the PRC could upgrade its
+communications equipments to more advanced signaling systems (e.g., frequency
+hopping systems), or it could increase the use of encryption in its communications. The
+PRC, as is the case with almost all countries, is constantly upgrading and evolving its
+communications capabilities so an eventual migration to more advanced signals can be
+anticipated. Incorporating widespread encryption into tactical communications
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     16
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+equipments is costly and cumbersome, and therefore not believed to be a likely outcome
+of the EP-3E compromise.
+
+        (S//SI) The extent to which compromised JQRs were completed by individual
+crew members varied from little to very extensive detail. The most revealing and
+potentially damaging JQR materials compromised were completed JQRs and study
+guides for the PRC Navy Operator and COMEVAL positions. These JQR materials
+detailed specific target information (e.g., frequencies, units of interest) and described
+U.S. reconnaissance operating areas, programs, and collection platforms.
+
+4.2.5.2        (U) USSIDs
+
+        (S//SI) While overall impact from the compromise of SIGINT directives carried
+on the EP-3E is low, three compromised directives are of concern. Of immediate concern
+is the known compromise of a hardcopy of USSID 5511, which details instructions and
+information on COMINT Advisory Support to Sensitive Reconnaissance Operations
+(NICKELBACK conditions). While this compromise will not affect the U.S. ability to
+perform SRO missions, the PRC could take action to deceive the SIGINT system by
+transmitting false information, causing the SIGINT system to provide mission aircraft
+with incorrect NICKELBACK conditions. Actual spoofing –imitating U.S.
+communications to pass false advisory support to an SRO platform– is extremely
+unlikely, since it would require the PRC to have both U.S. communications gear and
+daily crypto. NSA has evaluated this possibility and concludes that there are sufficient
+monitoring assets to readily detect any such denial and deception actions and to advise an
+SRO platform.
+
+
+                                           Figure 4
+                           (C) Recovered COMINT Supervisor's Laptop
+
+        (S//SI) The possible recovery of USSIDs 107 and 303 from the damaged
+COMINT Supervisor's laptop (Figure 4) is of concern. USSID 107, which focuses on
+special signals recognition and reporting procedures, reveals that the U.S. has the
+capability to identify and collect special PRC signals. Coupled with other compromised
+SOI data, this compromise would confirm the U.S. ability to monitor special signals
+transmitted by PRC submarines. Any SOI changes in these transmissions could result in
+significant damage; therefore, this potential compromise is assessed to be medium.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     17
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+USSID 303 (SIGINT Reporters' Instructions) specifies SIGINT interest in the PRC,
+North Korea, the Philippines, Cambodia, Vietnam, and Thailand. The PRC's disclosure
+of this information could have political implications (see Cryptologic Foreign Partner
+Impact, Section 6.3) and could lead to SOI changes in these nations. The damage
+resulting from this potential compromise is assessed as low.
+
+4.2.6          (U) Recommendations
+
+           (U//FOUO) Limit classified and sensitive materials carried onboard SRO
+            platforms to mission-essential materials only. Minimize hardcopy materials
+            in favor of electronic media.
+           (U//FOUO) Identify computer hard drives for priority destruction and/or
+            jettison. Mark hard drives with a location for striking to ensure physical
+            destruction.
+           (U//FOUO) Eliminate source code from fielded software.
+           (U//FOUO) Eliminate tape-based recording, replacing it with computer-based
+            recorders with built-in encryption.
+           (S) Remove processing capability for the HUNTER and PREDATOR UAV
+            and JASSM datalink signals from LUNCHBOX.
+           (S) Provide a tailored signals processing capability that fully meets mission
+            requirements for rapid signal detection and identification.
+           (U//FOUO) Replace the SCARAB computer key-lock mechanism with a
+            manual quick-release bolt.
+           (C) Review compromised USSID material to determine if there is a need to
+            change, modify, or update any USSID.
+           (S//SI) Continue to monitor PRC communications for evidence of denial and
+            deception activities related to SRO missions.
+
+4.3     (U) ELINT Equipment and Documentation
+
+     (C) This section focuses on the compromised ELINT equipments and related
+ELINT working aids and notes.
+
+4.3.1          (U) Findings
+
+           (C) The EP-3E's installed ELINT equipment was not destroyed.
+           (C) Most classified ELINT documentation was compromised.
+           (C) All data on the ELINT Evaluator's laptop computer, including a
+            comprehensive ELINT Order of Battle, was compromised.
+           (S) The primary impact of the compromise of ELINT documentation would
+            be in improved PRC electronic warfare planning against the U.S. and Taiwan.
+
+
+4.3.2          (U) ELINT Equipment
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     18
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+        (S//NF) The ELINT systems onboard the EP-3E include a disparate collection of
+antennas, signal distribution networks, wideband and narrowband receivers, recorders,
+and processing and display equipment. The bulk of these systems are off-the-shelf
+devices that, although designed for the ELINT mission, contain no particularly sensitive
+technologies. Those systems that represent a specific concern include the AN/ULQ-16
+and the AN/ALQ-108. The AN/ULQ-16 is a computerized pulse processor used to make
+detailed timing measurements of radar signals. The AN/ALQ-108 is an enemy IFF
+interrogation system used to actively and passively exploit early Soviet IFF and range
+extension signals.
+
+        (C) Emergency destruction of the installed ELINT equipment by the crew was
+largely ineffective. The crew did zeroize all memories and erase all mission data, but the
+rugged construction of critical components and lack of destruction tools prevented
+adequate destruction. The limited damage to this equipment can be circumvented by a
+competent reverse engineering effort. It is assessed that all ELINT hardware systems on
+the aircraft have been fully compromised.
+
+4.3.3          (U) ELINT Documentation
+
+       (C) Most classified ELINT documentation was compromised. This documentation
+included the EPL (ELINT Parameter Limits), CTEGM (Collector Technical ELINT
+Guidance Manual), and a HULTEC (Hull-to-Emitter Correlation) database, and
+miscellaneous notes on PRC and Russian ships and weapon systems. One document
+described the tactical employment of the AN/ULQ-16 and discussed radar fingerprinting
+techniques and procedures. Equipment maintenance documentation and wiring diagrams
+intended for in-flight troubleshooting also remained onboard.
+
+        (S) The ELINT Evaluator's laptop was left onboard and is considered
+compromised. The laptop contained a comprehensive (worldwide) Electronic Order of
+Battle (EOB). Information included locations and names of fixed radar sites, along with
+designations of radar systems installed at these sites. Information in the database was
+limited to the SECRET level. One file discussed the purpose and employment of the
+AN/ALQ-108 and identified similar equipment as being deployed on two U.S. aircraft,
+the E-3 AWACS and F-15 Eagle.
+
+4.3.4          (U) ELINT Damage Assessment
+
+        (S) The potential damage from the compromise of ELINT data is assessed to be
+medium. The EPL reveals the sum of U.S. knowledge at the Secret-level about the
+parameters and operating characteristics of most known radars from both U.S. and
+foreign manufacturers. Signals described range from air traffic control and early warning
+radars to airborne intercept radars and cruise missile seekers. Included are details
+of U.S. and allied systems (although not wartime reserve modes), including most
+equipment employed by Taiwan. National-level associations with ELINT collection were
+not compromised.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     19
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+        (S) The CTEGM details specific gaps in U.S. ELINT knowledge. It tasks
+collection against (and thus identifies) suspected wartime reserve modes and poorly
+understood operating modes of foreign emitters. It identifies knowledge gaps for both
+radar and PROFORMA systems. Exploitation of the EPL and CTEGM could facilitate
+PRC electronic warfare planning against the U.S., India, and Taiwan, and allow the
+employment of denial and deception techniques tailored to U.S. knowledge gaps.
+
+       (S) The HULTEC database equates precise radar tim

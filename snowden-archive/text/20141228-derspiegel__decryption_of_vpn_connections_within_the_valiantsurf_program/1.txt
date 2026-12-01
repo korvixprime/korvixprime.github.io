@@ -1,0 +1,272 @@
+                  T MAILORDER
+                                                                                   c jPsec-ESP Metadata
+                                                                                   F: ASDF
+                                   FALLOUT
+
+
+       (TS//SI//ORCON//REL) VPN E S P M e t a d a t a Dataflow
+
+
+      (TS//SI//ORCON//REL) DNC D e c r y p t i o n Flow
+
+           • (TS//SI//ORCON//REL) T h e DNC D e c r y p t i o n Flow d e t e c t s a n d d e c r y p t s s e l e c t e d c o m m u n i c a t i o n s t h a t a r e e n c r y p t e d u s i n g
+             IPsec t h e n r e i n j e c t s t h e u n e n c r y p t e d p a c k e t s b a c k into TURMOIL S t a g e 1. TURMOIL S t a g e 1 a p p l i c a t i o n s p r o c e s s t h e
+             p a c k e t s into s e s s i o n s a n d w h e n a p p r o p r i a t e f o r w a r d s t h e u n e n c r y p t e d c o n t e n t to follow-on p r o c e s s i n g s y s t e m s . T h e DNC
+             e v e n t i n g (PPF) c o m p o n e n t s in TURMOIL d e t e c t all IKE/ISAKMP a n d E S P p a c k e t s a n d q u e r i e s KEYCARD f o r e a c h u n i q u e
+             IKE e x c h a n g e s e s s i o n a n d e a c h u n i q u e E S P s e s s i o n to d e t e r m i n e if t h e link s h o u l d b e s e l e c t e d f o r p r o c e s s i n g . Selection is
+             b a s e d on IP a d d r e s s . D e c r y p t i o n is a t t e m p t e d if e i t h e r t h e s o u r c e o r t h e d e s t i n a t i o n IP a d d r e s s is t a r g e t e d for d e c r y p t i o n in
+             KEYCARD (the KEYCARD t a s k i n g a c t i o n is l a b e l e d "TRANSFORM" so as n o t t o u s e t h e t e r m "decrypt"). If KEYCARD r e t u r n s
+             a hit f o r a n IKE p a c k e t , t h e n t h e IKE p a c k e t is s e n t to LONGHAUL w h e r e is is u s e d to r e c o v e r keys. If KEYCARD r e t u r n s a
+             hit f o r an E S P p a c k e t , a key r e q u e s t is s e n t to LONGHAUL. T h e IPsec S e c u r i t y P a r a m e t e r I n d e x (SP1) c o r r e l a t e s IKE
+
+
+                                                                                                                                                                                                                                                            3 of 13
+
+
+VALIANTSURF - Wikilnfo
+
+
+                sessions with ESP sessions. A LONGHAUL r e s p o n s e m e s s a g e will e i t h e r r e t u r n the key or indicate t h a t a key could n o t b e
+                r e c o v e r e d . If a key is r e c o v e r e d , t h e ESP p a c k e t s a r e d e c r y p t e d a n d re-injected into TURMOIL for f u r t h e r p r o c e s s i n g .
+
+             • (TS//SI//ORCON//REL) All DNC Decryption f u n c t i o n s and c o m m u n i c a t i o n s with LONGHAUL, specifically POISONNUT, t h e
+               Attack O r c h e s t r a t o r (and a DNC Metrics service via POISONNUT) a r e h o s t e d on a specially c o n f i g u r e d a n d d e d i c a t e d
+               TURMOIL p r o c e s s i n g h o s t called a CA Server. All CA Service b l a d e s o f t w a r e is loaded and a d m i n i s t e r e d by CES a p p r o v e d
+               a n d CA Services authorized a d m i n i s t r a t o r s . The CA s e r v e r is firewalled a n d effectively functions as a n extension of the CES
+               enclave. In t h e f u t u r e all c o m m u n i c a t i o n s b e t w e e n t h e CA S e r v e r a n d t h e CES services (LONGHAUL, DNC Metrics) will be
+               a s e c u r e JMS m e s s a g i n g service b a s e d on t h e ISLANDTRANSPORT / 1SLANDHIDEAWAY i n f r a s t r u c t u r e .
+
+
+                                                              TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+             Q                                                     5
+                                   ^ntemeHie^xchang^KEj^^
+                                                     Hunter
+
+                                                                         Authenticatior^eade^AH
+                                                                                VPN1
+                                VPNS                                            T Socüet Connection
+                                T s octet c o n n « » on           TURMOIL      C Selector H1 Query?Response
+                                C Selected Application Sessions'                F .Binary
+                              . F SOTF                                           VPN 18
+               TUBE                                                              T Secure Socket (SSL)
+                                                                                 C PIQ Blade Management
+                                             HOW                                 F WebSA
+                                " selected Apple aton Sessions                                                         H DOC
+                                are oenvfieo ana selected Iron
+                                tftedtcrypitd packets cxi/acted
+                               from me VPN tunnel ana inserted
+                                into the TURMOIL input stream
+                                                                                                          >>
+                     VPN9                                                                                 BS
+                     T MAILOROER
+                     C S e w e d Application Sessons"
+                                                                      PIQ
+                                                                                 VPH4
+                                                                                 T IT* (JMS)              i    ra
+                     F SOTF                                         Services     C i k e Messages
+                                                                                                          a
+                                                                                                               Ia
+                                                                                 F IHfSOAp}
+            EXOPUMP
+                                                                                 VPN3                     s IT
+                                                                                                          _i
+                                                                                                              CO
+                                                                                 T IT* (JMS)              X UJ
+                                                                                                          to u
+            VPN11 !
+            T ITx (IMS)
+                                    ». PRESSURE-                                 C ËSPKey Req/Res
+                                                                                 F IH(SOAP)               U
+                                                                                                          o
+                                                                                                            J
+            C Selected Apt* Sessions'
+            F XMUSOTF
+                                             WAVE
+
+
+      (TS//SI//ORCON//REL) V P N Decryption Dataflow
+
+
+      \ r
+                 TUMULT                     DNC IP Address.,— K E Y C A R D                  J
+                  Stage 0                   Selector Lookup
+                       1
+
+
+                       y
+               DNCPackets
+
+                                   TURMOIL
+                                    Stage 1
+                                                  >        Selected
+
+                                                           Sessions y
+                                                                     f
+
+
+                                                                    DNC Key Recovery
+                                                                                      •
+                                                                                      J
+                                                            DNC — V S - C A S e r v e r
+                                                                                                    Transformed
+                                                                                                        ONC
+                                                                                                      Packets
+                                                                                                                       M
+                                                                                                                            Stage 1 Payload Decomp
+                                                                                                                           V;
+                                                                                                                             ,
+                                                                                                                                   TURMOIL
+
+
+                                                                                                                             Decompressed DNC Packets
+                                                                                                                                         V
+                                                                           Msgs                                                       TURMOIL
+                                                                                                                                       Stage 1'            j
+                                                                       ( L O N G H A U L ')                                Selected Peckets Sirfvey Sessfcvis
+                                                                       I POISON NUTJ
+                                                                                                                                  •
+                                                                                                                              frwn DNC          from DNC
+
+
+                                                                                                                                   XKEYSCORE
+                                                                                                Strong                              Stage 2 FE
+                                                                                             Selected VoIP
+                                                                                                                        Selected Sessions Survey Sessions
+                                                         DNC                                   Sessions
+                                                                                                                            from DNC         from DNC
+                                                        Metadata
+                                                                                                           Strong                 •                *
+                                                                                                        Selected DNI               XKEYSCORE
+                                                                                                          Sessions                  Stage 2 BE
+
+                                                                                            f
+                                DNC
+                              Metadatii>
+                             ' (ASDF) " I
+                                          FALLOUT
+                                                                            DNC
+                                                                      ^-Metadata,
+                                                                          (ASDF)    <            TUBE
+                                                                                                                       ^Str'jr/g Selected
+                                                                                                                             Sessions
+
+
+                 TOYGRIPPE
+
+                                        )                            VALIANTSURF Spin 22
+                                                                               December?. 2010
+                                                   TOP SECRET//COMINT//REL TO USA, FVEY
+      (TS//SI//ORCON//REL) Simple VALIANTSURF Dataflow
+
+
+                                                                                                                                                                                             4 of 13
+
+
+VALIANTSURF - Wikilnfo
+
+
+                                                                                                                                                                 ONVEVANCE)
+                                                                                                                                                                   Vo/P-CSDF
+                                                                                                               Qrutex>                                                 Sessions'
+
+
+                                                                                                                                                     Store       ONEROOF
+                                                                            VALIANTSURF Spin 22
+                                                                                        DtMfflDW 13. 2010
+                                                            TOP SECRET//COMINTWREL TO USA, FVEY
+
+      (TS//SI//ORCON//REL) C o m p l e x VALIANTSURF Dataflow
+
+
+      DEPRECATED
+
+                                                              TOP SECRETWCOMINT//REL TO USA, FVEY
+        Analyst        Stage 0       TURMOIL             PIQ Blade KEY CARD                  TUBE         EXOPUMP           VAO                nvi       VPN Metrics       OOC
+                     -IP-Address I Actio) - TRANSFORM
+                              IKE
+                       d K ™
+                                          Q—r | Tsrgtì Oueiv—
+                                                 <KE Teufel Responso              0
+                  IF[ TRANSFORM )J
+
+                                                    SessiomzelKE
+                                     " b
+                                                . IK£
+                                                "Session™
+                                                                                      —1KE Messages«
+                                                             Q>
+                              ESP
+                              "acket"
+                                                  ESP Target Quer y         » |
+                                                                                                                                         Q      Socket
+                                     #-   - ¡ 4 ESP Target R e s p o n s e - ^
+                  IF[ TRANSFORM1
+                                                                                                                                             MAILORDER
+                                                                                                                                         Q ISLANDTRANSPORT (JMS)
+                                     'IP            Sessenne ESP
+
+                                                . E5P _
+                                                                                                                                         (T) ISIANDHIDEAWAY
+                                                'Session"
+                                                                                  - E S P Key Requesl-
+                                                                                                                                         (H) Secure Socket (HTTPS]
+
+                                                                            - E S P Key Response
+                             IF| Key Recovered | '
+
+
+                                                         "O             Decrypt lo recover encapsulated pacKets
+                                                                                            I
+                                                                                       VPN Metrics (SOAP)
+                                                                                                          J
+                     Decompress.
+                      Sessi once                                  Reinject recovered encapsulated packets
+                      ano Sä e d
+                      Recovered
+                                 ^                          Application Session
+                       Packet 5
+                                            I        J        is Selected |
+                                                              :
+                                          Jf"*
+                                          fcy      i ••ä&iected ApphcaUOfi Sessior
+                                                                                                         ons    1
+                                                                                                                O - ;"Application Sessions'"
+                                                             H-                                          - P I O Blade Monitoring'
+
+
+      (TS//SI//ORCON//REL) VPN Decryption S e q u e n c e
+
+
+                                                                                                                                                                                   5 of 13
+
+
+VALIANTSURF - Wikilnfo
+
+
+                                                                                TOP SECRET/iCOMtNWREL TO FVEY
+
+                                                                   5.                   H           "   1™                     • i -               i r       11"                     •   -
+                                                      menta-
+
+
+                                                                                               PU
+                                                    r; ACHA • TIW
+
+
+                                                                                    boinwi ,
+                                                                                                               rllTI       ^
+                                                                         «V
+                                                                                               WK                                          —¿Lr*
+                                —                                  """"Ci-, w ^
+                                                                         II) | f » Cc
+                                                                                                                               —¿ÌL-f            ««•>              iMe.u   KtiMUHl
+
+
+                                                                                                                               BCRY1Y, ITia«a«u£ngCltapgr|
+                                                                                    MOM
+
+
+                                                                                   ESS.-
+                         OKmrUfKlKl vt*l   w. b«id > r      i. '   a --r •• .v-'-mf-jtr-ji

@@ -1,0 +1,382 @@
+e tasked with initiating a
+                 dialog with the respective TS/SCI-cleared officials from COMPANIES A,
+                 B, and C to seek their cooperation under the new Authorization. Over the
+                 next few business days, SSO personnel met separately with officials from
+                 the three companies. Each company agreed to cooperate.
+
+
+                 TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                         29
+
+
+                TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                (TS//SI//NF) Upon confirmation that formal NSA letters requesting their
+                assistance were forthcoming, the providers, acting independently and
+                officially unaware of the cooperating agreements with other companies,
+                initiated collection to support the PSP.
+
+                (TS//SI//NF) 2002: In early 2002, NSA SSO personnel met with the Senior
+                Vice President of Government Systems and other employees from
+                COMPANY E. Under the authority of the PSP, N S A asked COMPANY E
+                to provide call detail records (CDR) in support of security for the 2002
+                Olympics in Salt Lake City. On 11 February 2002, the company's CEO
+                agreed to cooperate with NSA. On 19 February 2002, COMPANY E
+                submitted a written proposal that discussed methods it could use to
+                regularly replicate call record information stored in a COMPANY E facility
+                and potentially forward the same information to NSA. Discussions with
+                COMPANY E continued in 2003. However, the COMPANY E General
+                Counsel ultimately decided not to support NSA.
+
+                (TS//SI//NF) On 5 September 2002, NSA legal and operational personnel
+                met with internet provider COMPANY D's General Counsel to discuss the
+                PSP and ask for the company's support. COMPANY D provided support,
+                but it was minimal. (For a description of COMPANY D's support, see
+                page    , "What Providers Furnished.").
+
+                (TS//SI//NF) On 29 October 2002, NSA legal and operational personnel
+                met with internet provider COMPANY F's Legal and Corporate Affairs
+                personnel, and a former NSA OGC employee hired by COMPANY F as
+                independent counsel. NSA requested COMPANY F's support under the
+                PSP for email content. At the meeting, COMPANY F requested a letter
+                from the Attorney General certifying the legality of the PSP. In December
+                2002, NSA's Commercial Technologies Group was informed that the
+                company's CEO agreed to support the PSP. According to NSA's General
+                Counsel, COMPANY F did not participate in the PSP because of corporate
+                liability concerns.
+
+                (TS//SI//NF) 2003: In April 2003, NSA legal and operational personnel
+                met with the President and Chief Operating Officer, General Counsel, and
+                other personnel from private sector COMPANY G. After the meeting, the
+                company's General Counsel wanted to seek the opinion of outside counsel.
+                NSA determined the risk associated with additional disclosure outweighed
+                what COMPANY G would have provided. NSA decided to not pursue a
+                partnership with this company.
+
+
+                TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                        30
+
+
+               TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                 WORKING DRAFT
+
+(U//FOUO) NSA Letters to Private Sector
+
+               (TS//SI//NF) The Director sent letters to private sector companies
+               requesting their assistance with the PSP. NSA OGC drafted the letters for
+               the Director, tracked each renewal of the President's_authorization and
+               modified the letters accordingly, and ensured the letters were delivered to
+               the companies. Between 16 October 2001 and 14 December 2006, NSA
+               sent 147 request-for-assistance letters to private sector partners.
+
+
+                   [U COMPANY A:        44 Letters
+                   0 COMPANY B:         44 Letters
+                   0 COMPANY C:         46 Letters
+                   0 COMPANY D: 11 Letters
+                   0 COMPANY E:         2 Letters
+
+               (TS//SI-ECI//NF) 2001. In his first PSP-related letter on 16 October 2001
+               to COMPANIES A, B and C, General Hayden stated that the National
+               Security Agency and the Federal Bureau of Investigation required their
+               assistance "to collect intelligence vital to the national security arising from
+               the events of 11 September 2001," and specifically requested that they
+               "provide survey, tasking and collection against international traffic, some
+               of which terminates in the United States; provide aggregated call record
+               information; and supply computer to computer data which can be used to
+               determine the communicants." Their assistance was "needed to identify
+               members of international terrorist cells in the United States and prevent
+               future terrorist attacks against the United States." These first letters also
+               stated that the requested assistance was authorized by the President with
+               the legal concurrence of the Attorney General, pursuant to Article II of the
+               Constitution.
+
+
+               (TS//SI-ECI//NF) 2002: Subsequent letters were sent to COMPANIES A,
+               B, and C by General Hayden (or his deputy) each time the President
+               reauthorized the PSP. Throughout 2002, these written requests for
+               assistance referenced the 16 October letter; repeated the need to provide
+               the Presidentially-authorized assistance; emphasized that such assistance
+               was necessary to counter a future terrorist attack; and stated that such
+               assistance was reviewed by the Attorney General and had been determined
+               to be a lawful exercise of the President's powers as Commander-in-Chief.
+               Starting in mid-2003, the wording of the letters was revised but in
+               substance remained the same.
+
+               (TS//SI-ECI//NF) Two request letters for assistance were sent to private
+               sector COMPANY E. The first letter was sent on 26 Februaiy 2002, and
+
+
+               TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                         31
+
+
+                TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                the last letter was sent on 14 March 2002. All letters were signed by
+                General Hayden.
+
+                (TS//SI-ECI//NF) In addition to the letters sent to COMPANY A,
+                COMPANY B, COMPANY C and COMPANY E, eleven request letters for
+                assistance were prepared for internet provider COMPANY D. The first
+                letter was on 9 October 2002 and the last letter was 11 September 2003.
+                All letters were signed by General Hayden or his designee.
+
+                (TS//SI-ECI//NF) 2003: In June 2003, COMPANY C's General Counsel
+                and Chief of Staff requested a written Attorney General opinion on the
+                legality and lawfulness of the PSP, to include a directive to comply.
+                COMPANY C cited corporate liability concerns as their reason. On 8
+                August 2003, the Attorney General sent COMPANY C a letter stating that
+                the request for support was a lawful exercise of authorities assigned to the
+                President under Article II of the Constitution. Additionally, the Attorney
+                General directed COMPANY C to comply with NSA's request.
+
+                (TS//SI-ECI//NF) 2004: On 26 March 2004, the President amended his 11
+                March 2004 authorization after deciding to discontinue bulk collection of
+                Internet metadata. Before 11 March 2004, all authorizations covering
+                Internet metadata collection (as well as content collection and telephony
+                metadata collection) were approved for form and legality by the Attorney
+                General. Accordingly, NSA's 12 March 2004 letters to the companies
+                stated that the most recent authorization had been approved for form and
+                legality by the Counsel to the President, not the Attorney General as with
+                previous authorizations.
+
+                (TS//SI//ECI//NF) 2005: Beginning 19 September 2005 through 14
+                December 2006, new NSA/CSS Director General Alexander, or his
+                designee, signed the request letters to the companies.
+
+                (TS//SI-ECI//NF) 2006 Attorney General Letters. On 24 Januaty 2006,
+                the Attorney General sent letters to COMPANIES A, B, and C, certifying
+                under 18 U.S.C. 251 l(2)(a)(ii)(B) that "no warrant or court order was or is
+                required by law for the assistance, that all statutory requirements have been
+                met, and that the assistance has been and is required."
+
+                (TS//SI-ECI//NF) 2006 DNI Letters. On 13 April 2006, the Director of
+                National Intelligence (DNI) sent letters to Companies A, B, and C to
+                underscore the continuing critical importance of their assistance. The DNI
+                letter also stated that the "intelligence obtained from their assistance has
+                been and continues to be indispensable to protecting the country and the
+                American people from terrorist attacks."
+                TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                         32
+
+
+           TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                            WORKING DRAFT
+
+           (TS//SI-ECI//NF) Letters for COMPANIES A, B, C, and E were couriered
+           to the companies' local facility. COMPANY B sometimes picked up its
+           letters at NSA Headquarters. Letters for COMPANY D were stored at NSA
+           since no one at the company had the proper clearance to store them.
+
+
+(U//FOUO) PSP Authorized Support to NSA
+
+           (TS//SI-ECI//NF) Private sector companies provided assistance to NSA
+           under the PSP in three categories: telephone and Internet Protocol content,
+           Metadata from Call Detail Records, and Internet Protocol Metadata.
+
+           (TS//ECI//NF) The PSP allowed content to be collected if the selected
+           communication was one-end foreign or the location of the communicants
+           could not be determined. Selectors (email addresses and telephone
+           numbers) were provided by NSA's Office of Counterterrorism.
+
+           (TS//SI-ECI//NF) Content: Telephony. Under the PSP, companies
+           provided the content of one-end-foreign international telephone calls
+           (telephony content) and the content of electronic communications (email
+           content) of al Qaeda and its affiliates. COMPANIES A, B, and C provided
+           telephony content from communications links they owned and operated.
+           They had been providing telephony content to NSA before 2001 under
+           FISA and E.O. 12333 authorities. NSA began to receive telephony content
+           from COMPANIES A and B on 6 October 2001 and COMPANY C on 7
+           October 2001. This support ended on 17 January 2007.
+
+           (TS//SI-ECI//NF) Content: Internet Email. COMPANIES A, B, and C
+           provided access to the content of Al Qaeda and Al Qaeda-affiliate email
+           from communication links they owned and operated. NSA received email
+           content from COMPANY A as early as October 2001 until 17 January
+           2007, from Company B beginning February-March 2002 through 17
+           January 2007, and from COMPANY C from April 2005 until 17 January
+           2007. From April 2003 through November 2003, COMPANY D provided
+           a limited amount of email content under the PSP. It did not provide PSP-
+           related support after November 2003, but it did provide support under
+           FISA.
+
+           (TS//SI-ECI//NF) Metadata from Call Detail Records. COMPANIES A
+           and B provided Call Detail Records to NSA. The records were used by
+           NSA Counter-Terrorism metadata analysts to perform call chaining and
+           network reconstruction between known al Qaeda and al Qaeda-affiliate
+           telephone numbers and previously unknown telephone numbers with which
+           they had been in contact. Providers generated Call Detail Records as a
+           normal course of doing business (e.g., billing purposes and traffic
+
+
+           TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                   33
+
+
+                TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                engineering). Records included all call events from the companies' long
+                distance and international communication networks. The Call Detail
+                Records were aggregated as large files by TS/SCI-cleared groups at
+                COMPANY A and COMPANY B and forwarded, on an hourly or daily
+                basis, across classified communications circuits to a PSP-restricted NSA
+                data repository.
+                COMPANY A provided PSP-authorized CDRs as early as November 2001,
+                and COMPANY B began to provide CDRs in February 2002. Both
+                continued to provide this support through the end of the PSP, and support
+                continues today under the FISC Business Records Order. COMPANY C
+                provided select PSP-authorized CDRs from December 2002 through March
+                2003.
+
+                (TS//SI-ECI//NF) Internet Metadata. The last category of private sector
+                assistance was access to Internet Protocol (IP) metadata associated with
+                communications of al Qaeda (and affiliates) from data links owned or
+                operated by COMPANIES A, B, and C. In order to be a candidate for PSP
+                IP metadata collection, data links were first vetted to ensure that the
+                preponderance of communications was from foreign sources, and that there
+                was a high probability of collecting al Qaeda (and affiliate)
+                communications. NSA took great care to ensure that metadata was
+                produced against foreign, not domestic, communications.
+
+                (TS//SI-ECI//NF) COMPANY A began providing PSP IP metadata
+                collection as early as November 2001. Although COMPANY B began
+                providing CD-ROMs of PSP IP metadata in October 2001, an automated
+                transfer of data was not available until February-March 2002. The
+                Presidential authority to collect IP metadata was terminated in March 2004.
+                COMPANY A and COMPANY B IP metadata collection resumed after the
+                FISC Pen Register/Trap & Trace (PR/TT) Order authorizing this activity
+                was signed on 15 July 2004. COMPANY C provided IP metadata
+                beginning in April 2005.
+
+
+                TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                        34
+
+
+TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+              WORKING DRAFT
+
+
+      This page intentionally left blank.
+
+
+TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                     35
+
+
+                  TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+
+      (U) FIVE: NSA'S I N T E R A C T I O N W I T H T H E FISC A N D
+                T R A N S I T I O N TO COURT ORDERS
+
+     (TS//SI//NF) Until 2006, NSA's PSP-related interaction with members of
+     the FISC was limited to informational briefings to the Chief Judge. Chief
+     Judge Royce Lamberth, Judge Colleen Kollar-Kotelly, who replaced Judge
+     Lamberth as Chief Judge in May 2002, and one law clerk were the only
+     members of the FISC that NSA had briefed on the PSP. In the spring of
+     2004, NSA's interaction with Judge Kollar-Kotelly increased as NSA and
+     DoJ began transitioning PSP-authorized activities to FISC orders in 2004.
+     It was not until after parts of the PSP were publicly revealed in
+     December 2005 that all members of the FISC were briefed on the
+     Program.
+
+
+(U) NSA's Interaction with the FISC
+
+                  (TS//SI//NF) General Hayden stated that from the start of the PSP, he and
+                  other N S A leaders recognized the importance of keeping all three branches
+                  of the Government informed of the Program and pressed the White House
+                  to do so.
+
+                  (TS//SI//NF) In all of its interactions, neither N S A nor DoJ presented
+                  before the FISC the factual and legal issues arising from the PSP in any
+                  case or controversy. Therefore, the FISC did not express any view or
+                  comment on the legality or illegality of the PSP.
+
+
+  (U//FOUO) NSA Briefings on the PSP to Members of the FISC
+
+                  (TS//SI//NF) The White House first permitted NSA to brief the Chief Judge
+                  of the FISC in January 2002. General Hayden stated that on 31 January
+                  2002, he provided Judge Lamberth a veiy detailed PSP briefing, and the
+                  Deputy Assistant Attorney General in the DoJ OLC explained the
+                  Program's legality. General Hayden stated that this briefing was prompted
+                  by a concern expressed by DOJ that PSP-derived information would be
+                  used in FISA applications
+
+                  (TS//SI//NF) On 17 May 2002, General Hayden briefed incoming Chief
+                  Judge Kollar-Kotelly, with Judge Lamberth in attendance, on the PSP. In a
+                  TOP SECRET//STL          W//COMINT/ORCON/NOFORN
+
+
+                                          36
+
+
+                           TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                             WORKING DRAFT
+
+                          letter to the Counsel for Intelligence Policy dated 12 January 2005, Judge
+                          Kollar-Kotelly stated that, on that date, she w a s also shown a short legal
+                          memorandum, prepared by the Deputy Assistant Attorney General in the
+                          DoJ, O L C , that set out a broad overview of the legal authority for
+                          conducting the PSP. Judge Kollar-Kotelly added that she was allowed to
+                          read the memorandum but not to retain it for study.
+
+
+                          (TS//SI//NF) N S A records show that Judge Kollar-Kotelly was briefed
+                          again on 12 August 2002 at the White House. Although w e found no
+                          documentation of the purpose of the meeting or topics discussed, Judge
+                          Kollar-Kotelly stated in the Januaiy 2005 letter to the Counsel for
+                          Intelligence Policy that, at her request, she was permitted to review the
+                          Authorization of the PSP on that date.
+
+                          (TS//SI//NF) In response to a New York Times "warrantless wiretapping"
+                          story published in December 2005, General Alexander briefed all FISC
+                          members on the PSP on 9 January 2006. 9
+
+
+(U) Transition of PSP Authorities to FISC Orders
+
+             

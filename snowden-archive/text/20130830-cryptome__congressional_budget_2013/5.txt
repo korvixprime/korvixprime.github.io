@@ -1,0 +1,204 @@
+            1
+                            CMA                  335,798    301,108     325,186         —     325,186          24,078                8
+                            DHS                  272,186    300,624     273,758         —     273,758          -26,866               -9
+                            DoD-FCIP              14,867     14,765      14,553         —      14,553            -212                -1
+                            DoJ                2,592,144   2,807,474   2,831,971        —    2,831,971         24,497                1
+                            Energy                73,158     73,853      73,795         —      73,795             -58                0
+                            GDIP                  22,841      6,752       6,719         —       6,719             -33                0
+                            NGP                  170,837    165,759     121,244         —     121,244          -44,515           -27
+                            NRP                    7,545      7,001       6,070         —       6,070            -931            -13
+                            SRP                   25,949     20,826      18,799         —      18,799           -2,027           -10
+                            State                   401         401         406         —         406               5                1
+                            Treasury              27,422     27,123      27,296         —      27,296             173                1
+Homeland Security Total                        3,937,844   4,147,225   4,133,717     1,754   4,135,471         -11,754               -1
+Homeland Security - Related
+                            DHS                      —          689         691         —         691               2                0
+WMD
+                            DoJ                   76,318     76,556      76,970         —      76,970             414                1
+                            Energy                18,895     17,579      17,579         —      17,579              —                 —
+Homeland Security -
+                                                  95,213     94,824      95,240         —      95,240             416                1
+Related WMD Total
+NIP Homeland Security with Related
+                                               4,033,057   4,242,049   4,228,957     1,754   4,230,711         -11,338               -1
+Weapons of Mass Destruction Total
+1
+ Definition of Homeland Security from OMB Circular A-11.
+
+
+156                                                TOP SECRET//SI/TK//NOFORN
+
+
+                                         TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 12                                                                  (Dollars in Thousands)
+National Intelligence Program
+Estimated Funding for Counternarcotics
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                         FY 2012 - FY 2013 Change
+                              FY 2011      FY 2012     FY 2013     FY 2013   FY 2013
+Program                        Actual      Enacted        Base       OCO     Request           Funds         Percent
+CCP                            308,321      308,087     318,938         —     318,938         10,851                 4
+CIAP                           579,033      574,392     461,457        210    461,667        -112,725               -20
+CMA                              9,145       17,188      14,415         —      14,415          -2,773               -16
+DOJ                             13,578       13,647      14,123         —      14,123            476                 3
+GDIP                              257           290         284         —         284              -6                -2
+NGP                            144,361      141,931     141,226         —     141,226           -705                 0
+NRP                            305,372      265,267     259,312        570    259,882          -5,385                -2
+SRP                             47,609       40,554      34,503         —      34,503          -6,051               -15
+State                             715           710         730         —         730             20                 3
+Treasury                          309           310         332         —         332             22                 7
+Counternarcotics Total       1,408,700     1,362,376   1,245,320       780   1,246,100       -116,276                -9
+
+
+                                         TOP SECRET//SI/TK//NOFORN                                              157
+
+
+                                                  TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 13                                                                                   (Dollars in Thousands)
+National Intelligence Program
+Budget Authority by Program, Expenditure Center, and Project
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                                                           FY 2012 -
+                                                                                                                            FY 2013
+Program   Expenditure Center                      Project                              FY 2011     FY 2012     FY 2013      Change
+CCP       Analysis                                Analytic Integrity & Standards         32,962      34,635      39,752        5,117
+                                                  Cyber                                 164,090     145,981     138,639       -7,342
+                                                  Military Forces & Weapons Analysis     98,983      92,199      80,817      -11,382
+                                                  Regional                              191,839     227,812     207,302      -20,510
+                                                  Transnational                         159,521     160,573     188,132       27,559
+          Analysis Total                                                                647,395     661,200     654,642       -6,558
+          Analysis Enabling                       Analytic Operational Support          171,484     175,530     179,561        4,031
+                                                  Analytics Modernization               423,831     512,479     427,449      -85,030
+                                                  Linguists/Translators                 228,123     226,820     217,504       -9,316
+          Analysis Enabling Total                                                       823,438     914,829     824,514      -90,315
+          Computer Network Operations             Data Acquisition and Cover Support     56,949     100,987     117,605       16,618
+                                                  GENIE                                 615,177     636,175     651,743       15,568
+                                                  SIGINT Enabling                       298,613     275,376     254,943      -20,433
+          Computer Network Operations Total                                             970,739    1,012,538   1,024,291      11,753
+          Cryptanalysis & Exploitation Services   Analysis of Target Systems             39,429      35,128      34,321         -807
+                                                  Cryptanalytic IT Systems              130,012     136,797     247,121     110,324
+                                                  Cyber Cryptanalysis                   181,834     110,673     115,300        4,627
+                                                  Exploitation Solutions                 90,024      59,915      58,308       -1,607
+                                                  Microelectronics                       64,603      61,672      45,886      -15,786
+                                                  PEO Program                            37,683      65,892      47,185      -18,707
+                                                  PEO Program B                         132,500      39,471      18,000      -21,471
+                                                  PEO Program C                          83,599     242,945     360,898     117,953
+                                                  Target Pursuit                         75,686      70,144      76,168        6,024
+                                                  Target Reconnaissance & Survey         77,668      74,513          —       -74,513
+          Cryptanalysis & Exploitation Services
+                                                                                        913,038     897,150    1,003,187    106,037
+          Total
+          Enterprise IT Systems                   Connectivity                          407,592     366,995     363,554       -3,441
+                                                  Data Handling & End-User
+                                                                                        157,110     237,642     225,780      -11,862
+                                                  Functionality
+                                                  Enterprise Architecture & Planning     18,233      11,801      16,467        4,666
+                                                  Information Assurance                 141,190     174,659     139,893      -34,766
+                                                  Management & Support                   79,799      92,200      93,395        1,195
+                                                  Platforms                             773,633     729,336     750,215       20,879
+          Enterprise IT Systems Total                                                  1,577,557   1,612,633   1,589,304     -23,329
+          Enterprise Management                   Acquisition Management                111,495     110,325     116,699        6,374
+                                                  COOP                                    6,702       6,633       7,015         382
+                                                  Corporate Support                          —       60,599      65,515        4,916
+                                                  Education & Training                  227,968     244,249     232,999      -11,250
+                                                  Entitlements Reimbursement              2,089       1,805       1,805          —
+                                                  Finance                               108,355      95,415     110,879       15,464
+                                                  Foreign Relations & Liaison            23,312      24,328      20,868       -3,460
+                                                  HQ Management                         139,033     111,151     115,822        4,671
+                                                  Human Resources                       128,380     125,757     127,313        1,556
+                                                  Military HQ Management                 74,349      73,346      69,982       -3,364
+
+
+158                                               TOP SECRET//SI/TK//NOFORN
+
+
+                                                 TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 13 (continued)                                                                      (Dollars in Thousands)
+National Intelligence Program
+Budget Authority by Program, Expenditure Center, and Project
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                                                          FY 2012 -
+                                                                                                                           FY 2013
+Program   Expenditure Center                     Project                              FY 2011     FY 2012     FY 2013      Change
+                                                 Security                              255,787     266,175     269,790        3,615
+                                                 Systems Engineering: SIGINT            97,938     110,075      85,984      -24,091
+          Enterprise Management Total                                                 1,175,408   1,229,858   1,224,671      -5,187
+          Facilities & Logistics                 Facilities                           1,490,711   1,199,825   1,514,217    314,392
+                                                 Logistics                             105,409     107,464     102,501       -4,963
+          Facilities & Logistics Total                                                1,596,120   1,307,289   1,616,718    309,429
+          Mid Point RF Access                    FORNSAT                               136,710     108,385      81,330      -27,055
+                                                 Quick Reaction Capabilities            40,136      45,957          —       -45,957
+                                                 RF Operations                         103,985      65,538      98,922       33,384
+                                                 Tailored RF Solutions                      —           —      131,276     131,276
+                                                 Terrestrial Collection                 90,978      84,302      69,090      -15,212
+          Mid Point RF Access Total                                                    371,809     304,182     380,618       76,436
+          Mission Management / Tasking           Collection Management                  76,193     113,924     125,896       11,972
+                                                 Customer Service                      149,188     173,186     158,473      -14,713
+                                                 Foreign Partner Operations             74,746      71,642      67,287       -4,355
+                                                 Journeyman                             13,357      13,206      12,986         -220
+                                                 Mission Management Modernization       29,139      22,220      22,333         113
+          Mission Management / Tasking Total                                           342,623     394,178     386,975       -7,203
+          Mission Processing & Exploitation      ELINT Modernization                    75,999      40,923      55,706       14,783
+                                                 FISINT Modernization                    9,725      34,196      29,510       -4,686
+                                                 Net-centric Capabilities              292,217     281,552     219,583      -61,969
+          Mission Processing & Exploitation
+                                                                                       377,941     356,671     304,799      -51,872
+          Total
+                                                 Computer & Information Science
+          Research & Technology                                                         20,777      44,254      29,579      -14,675
+                                                 Research
+                                                 Coping with Information Overload       39,046      64,332      48,612      -15,720
+                                                 Cryptologic Math & IDA Research       146,432     128,511     119,300       -9,211
+                                                 Human Language Technology Research     26,361      34,030      29,357       -4,673
+                                                 Improving Research Operations          37,181      30,503      31,195         692
+                                                 Owning the Net                         66,933      61,167      67,589        6,422
+                                                 Penetrating Hard Targets               62,783      55,347      79,740       24,393
+                                                 Ubiquitous Secure Collaboration        14,651      25,762      23,741       -2,021
+          Research & Technology Total                                                  414,164     443,906     429,113      -14,793
+          Sensitive Technical Collection         CLANSIG                               346,961     325,506     348,196       22,690
+                                                 SCS                                   269,708     245,829     249,088        3,259
+          Sensitive Technical Collection Total                                         616,669     571,335     597,284       25,949
+          SIGINT Stations                        Cryptologic Centers                    29,299      30,602      24,588       -6,014
+                                                 Field Sites                           191,128     184,643     185,917        1,274
+                                                 OCMC                                    6,166       6,416       7,165         749
+                                                 SIGINT Ground Operations               71,912      62,008      50,519      -11,489
+          SIGINT Stations Total                                                        298,505     283,669     268,189      -15,480
+          Special Source Access                  Corporate Partner Access              393,667     310,234     278,131      -32,103
+                                                 Foreign Partner Access                 90,979      75,108      56,593      -18,515
+
+
+                                                 TOP SECRET//SI/TK//NOFORN                                                    159
+
+
+                                                TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 13 (continued)                                                                       (Dollars in Thousands)
+National Intelligence Program
+Budget Authority by Program, Expenditure Center, and Project
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                                                            FY 2012 -
+                                                                                                                             FY 2013
+Program     Expenditure Center                  Project                                FY 2011      FY 2012      FY 2013     Change
+                                                National Program                         1,771         2,038        2,247        209
+                                                Special Source Operations              125,340      137,217      126,489      -10,728
+            Special Source Access Total                                                611,757      524,597      463,460      -61,137
+CCP Total                                                                            10,737,163   10,514,035   10,767,765    253,730
+CIAP        Analysis                            Analytic Integrity & Standards           5,729         6,063        5,872        -191
+                                                CI                                      14,301       14,515       14,586          71
+                                                Regional                               214,891      210,477      209,161       -1,316
+                                                Transnational                          456,005      456,887      434,248      -22,639
+            Analysis Total                                                             690,926      687,942      663,867      -24,075
+            Analysis Enabling                   Education & Training                    39,333       40,797       37,335       -3,462
+                                                Mission IT                             239,295      257,685      252,862       -4,823
+                                                Mission Support    

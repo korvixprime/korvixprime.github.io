@@ -1,0 +1,314 @@
+             TOP SECRET//COMINT//20291123
+
+                                (U//FOUO) Tor
+
+                                2006 CES Summer Program
+
+                                          Abstract
+         (U) Tor is an open-source anonymization program created by Roger Dingledine,
+     Nick Mathewson, and Paul Syverson. Originally sponsored by the US Naval Research
+     Laboratory, and now backed by the Electronic Frontier Foundation, it routes a user’s
+     traffic through several servers in a way that hides the user’s location.
+         (TS//SI) We have seen several targets using Tor. Our goal was to analyze Tor
+     source code and determine any vulnerabilities in the system. We set up an internal
+     Tor network to analyze Tor traffic, in the hopes of discovering ways to passively
+     identify it. We also worked to create a custom Tor client which allows the user finer
+     control.
+
+
+Contents
+1 (U) Tor overview                                                                            3
+
+2 (U//FOUO) Objectives                                                                        4
+
+3 (U//FOUO) Objectives 1 and 2                                                                4
+
+4 (U//FOUO) MJOLNIR                                                                           4
+  4.1 (U//FOUO) Building circuits . . . . . . . . . . . . . . . . . . . . . . . . .           5
+  4.2 (U//FOUO) Sending and receiving data . . . . . . . . . . . . . . . . . . .              6
+  4.3 (U//FOUO) MJOLNIR GUI for Windows . . . . . . . . . . . . . . . . . .                   7
+
+5 (S//SI) Tor’s X.509 certificates                                                           8
+  5.1 (S//SI) MJOLNIR’s X.509 certificates . . . . . . . . . . . . . . . . . . . .           8
+
+6 (U) Tor’s hidden services                                                                  10
+
+7 (U//FOUO) Possible attacks                                                                 10
+  7.1 (TS//SI) Denial-of-service-style attacks with MJOLNIR . . . . . . . . . .              11
+      7.1.1 (TS//SI) Coil attack . . . . . . . . . . . . . . . . . . . . . . . . . .         11
+      7.1.2 (TS//SI) Flower attack . . . . . . . . . . . . . . . . . . . . . . . . .         12
+  7.2 (U//FOUO) Traffic analysis . . . . . . . . . . . . . . . . . . . . . . . . . .         12
+      7.2.1 (U) A basic Tor circuit . . . . . . . . . . . . . . . . . . . . . . . . .        12
+      7.2.2 (S//SI) Locating known hidden services . . . . . . . . . . . . . . .             15
+  7.3 (S//SI) Discovering unknown hidden services . . . . . . . . . . . . . . . . .          16
+  7.4 (U//FOUO) Man-in-the-middle attack . . . . . . . . . . . . . . . . . . . .             17
+
+
+                                              1
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+8 (U) Future areas of study                                                                17
+  8.1 (U//FOUO) Expanding MJOLNIR’s functionality . . . . . . . . . . . . . .              18
+  8.2 (U) Privoxy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    18
+  8.3 (U) Tor remote control . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     18
+  8.4 (TS//SI) Directory server exploitation . . . . . . . . . . . . . . . . . . . .       19
+
+9 (U) Acknowledgments                                                                      19
+
+10 (U) References                                                                          19
+
+A (U//FOUO) Tor glossary                                                                   21
+
+B (U) Programming details                                                                  21
+  B.1 (U) Building circuits . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    21
+      B.1.1 (U) Choosing a server . . . . . . . . . . . . . . . . . . . . . . . . .        23
+  B.2 (U) Connecting the circuit . . . . . . . . . . . . . . . . . . . . . . . . . . .     24
+  B.3 (U) Encryption . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     26
+      B.3.1 (U)TLS encryption . . . . . . . . . . . . . . . . . . . . . . . . . . .        26
+      B.3.2 (U) Onion skins . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      27
+
+C (U) Hidden services                                                                      29
+  C.1 (U) Offering a hidden service . . . . . . . . . . . . . . . . . . . . . . . . . .    29
+  C.2 (U) Accessing a hidden service . . . . . . . . . . . . . . . . . . . . . . . . .     29
+
+D (U) Information at the nodes                                                             30
+  D.1 (U) First node . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   31
+  D.2 (U) Second node . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      32
+  D.3 (U) Third node . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     32
+  D.4 (U) Hidden service nodes . . . . . . . . . . . . . . . . . . . . . . . . . . . .     33
+      D.4.1 (U) Introduction points . . . . . . . . . . . . . . . . . . . . . . . . .      33
+      D.4.2 (U) Rendezvous points . . . . . . . . . . . . . . . . . . . . . . . . .        34
+
+E (U//FOUO) MJOLNIR API                                                                    35
+  E.1 (U) Initialization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   35
+  E.2 (S//SI) Circuit building . . . . . . . . . . . . . . . . . . . . . . . . . . . .     37
+  E.3 (U//FOUO) Sending and receiving data . . . . . . . . . . . . . . . . . . .           39
+  E.4 (S//SI) Smartlists and certificate masking . . . . . . . . . . . . . . . . . .       42
+  E.5 (TS//SI) DoS-style attacks . . . . . . . . . . . . . . . . . . . . . . . . . . .     44
+
+F (U//FOUO) MJOLNIR for Windows                                                            46
+  F.1 (U) Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    46
+  F.2 (S//SI) Creating new circuits . . . . . . . . . . . . . . . . . . . . . . . . .      46
+  F.3 (TS//SI) DoS-style attacks . . . . . . . . . . . . . . . . . . . . . . . . . . .     47
+  F.4 (TS//SI) Sending arbitrary packets . . . . . . . . . . . . . . . . . . . . . .       47
+
+
+                                              2
+
+             TOP SECRET//COMINT//20291123
+
+
+              TOP SECRET//COMINT//20291123
+
+    F.5 (U) Future features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   49
+        F.5.1 (U) Minor changes/bug fixes . . . . . . . . . . . . . . . . . . . . . .       49
+
+
+1     (U) Tor overview
+(U) Tor is an implementation of an onion routing system. Its creators use a special jargon
+to describe its workings; please consult appendix A, Tor glossary, for definitions. Tor’s
+anonymization works by having a Tor client send its traffic through a circuit of three
+servers, each running Tor, under several layers of encryption. This accomplishes several
+things. Most basically, the Tor servers, many of which are listed on publicly advertised
+directory servers, are chosen to act as a series of proxies. This may seem to be excessively
+complex, as a single proxy server can be used to hide one’s location, but a single-hop proxy
+is vulnerable in two ways. First, by analyzing the pattern of the traffic going to and from
+the proxy server, it is possible to deduce which clients are making which requests. Second,
+if an attacker owns the proxy server, then it certainly knows who is asking for what, and
+anonymization is ruined. By using multiple hops, Tor is much more resistant to both of
+these attacks. Traffic analysis becomes extraordinarily difficult, as it must be coordinated
+across several machines, and an attacker must own all the hops along the circuit in order
+to trace requests back to the originating client.
+      (U) If Tor’s only feature was the use multiple proxies, it would not necessarily mean
+that it could not be attacked some way, such as knowing which circuit a client will choose to
+route traffic through, or simply reading requests sent in the clear and looking for identifying
+information. However, Tor leverages the OpenSSL cryptographic libraries to encrypt the
+data it sends and to choose random circuits in order to prevent an attacker from gaining
+useful information.
+      (U) The series of Tor servers used to relay a client’s TCP traffic is referred to as a
+circuit. Circuits are set up one server at a time in a way that keeps any single server from
+knowing the entire layout of the circuit. The client connects to the first server. It then
+asks the first server to connect to the second server. Finally, it sends a request through
+the first server that asks the second server connect to the third server. Each server only
+knows who connected to it and to whom it connected, which is just one server each way
+in the circuit. A more detailed explanation can be found in appendix B.1.
+      (U) The phrase “onion routing” refers to the way that encryption is layered to hide
+information sent down the circuit. When setting up the circuit, the client negotiates keys
+with each of the servers it will be routing through. Most circuits in Tor contain three
+servers, so the client negotiates three secret keys, one with each server. When the client
+wants to send some data, for example an HTTP GET request, it first encrypts the data
+once using each key. It sends the packet to the first server, which removes one layer of
+encryption and passes along the packet to the second server. The second server removes
+another layer of encryption and sends the packet to the third server. When the third server
+removes a layer of encryption, then the packet is now in the clear, and the server will send
+the HTTP GET to the appropriate destination. In this way, only the third server can see
+
+
+                                              3
+
+              TOP SECRET//COMINT//20291123
+
+
+              TOP SECRET//COMINT//20291123
+
+what the client is sending, and to anyone outside of the Tor cloud it appears that the third
+node originated the request.
+      (U) In short, Tor uses a combination of encryption and multiple proxies to hide who
+is sending what through the Tor cloud.
+
+
+2     (U//FOUO) Objectives
+    1. (U//FOUO) Become familiar with Tor by setting up an internal Tor network.
+    2. (U//FOUO) Read the documentation and code of, as well as examine the packets
+       sent and received by, the client.
+    3. (S//SI) Develop detailed client specifications and requirements and document them
+       for the community.
+    4. (S//SI) Create Tor client libraries to be leveraged by a network-enabled application.
+    5. (S//SI) Create a Tor client, using the above Tor libraries, that allows for on-the-fly
+       tweaking of the client’s behavior in the Tor cloud.
+
+     (U//FOUO) We feel that we accomplished all of these objectives, as well as a few
+other unspecified goals. This paper discusses our progress on all of these objectives.
+
+
+3     (U//FOUO) Objectives 1 and 2
+(S//SI) We set up our own internal Tor network on eight machines in the Protocol Ex-
+ploitation lab. The network consisted of two directory servers, five servers, and 1 machine
+that was configured to act only as a client. They were connected to each other through
+the same hub, and we used Ethereal to sniff packets that they sent back and forth.
+      (U//FOUO) Tor is a large open-source project, and we were able to download its
+source code and documentation from tor.eff.org. Most of our analysis was performed using
+source code from Tor versions 0.1.1.17 and 0.1.1.21. There were no major differences
+between the two versions, and the core functionality of building circuits and maintaining
+inter-server connections remained unchanged.
+      (U//FOUO) Our analysis was three-fold: we read the protocol specification, exam-
+ined the source code, and observed the actual behavior of our own Tor cloud. This gave
+us an excellent idea of how Tor works, allowing us to formulate hypotheses regarding Tor’s
+behavior which we could then immediately test.
+
+
+4     (U//FOUO) MJOLNIR
+(TS//SI) Another major objective was the specification and development of a custom Tor
+client library. We developed a library that allows the programmer control over all aspects
+
+
+                                              4
+
+              TOP SECRET//COMINT//20291123
+
+
+              TOP SECRET//COMINT//20291123
+
+of building a circuit and sending data. Our library is as portable as Tor itself, and we have
+successfully compiled and tested it on both Windows and Linux. We named the library
+MJOLNIR, which is the name of Thor’s hammer from Norse mythology.
+      (TS//SI) MJOLNIR is a modification of Tor, and it is ideally indistinguishable from
+an original Tor client. As such, it should appear identical to Tor in traffic. To ease this
+process, we used original Tor functions whenever possible. However, its main purpose is
+to provide the programmer with greater control over all aspects of Tor. In the normal Tor
+client, almost all servers in all circuits chosen randomly. Using MJOLNIR, the programmer
+can build circuits one server at a time, with no limit to the number of servers in the circuit.
+Then the programmer can send an arbitrary TCP payload across the circuit that he built
+and process the response however he wishes.
+      (TS//SI) All of MJOLNIR’s most important calls (in setting up a circuit as well
+as sending data) are blocking. This is because the Tor code is inextricably linked with
+libevent, an open-source library that allows the user to set up signals that can be handled
+whenever they are needed. Whereas Tor uses events and a function called once per second
+to perform all its necessary checks and corrections, MJOLNIR uses libevent internally so
+that each function does what it should do before returning control to the calling program.
+It would be unfair to any programmer to require that any program using MJOLNIR should
+also be forced to use libevent at the same level that Tor does. We felt that having blocking
+calls was the lesser of two evils in this situation, as only programs that follow Tor’s structure
+could possibly find libevent a viable way of controlling program flow. MJOLNIR’s solution
+of using libevent internally does make the program slower, but allows the programmer to
+know whether all of his requests succeed or fail immediately upon return to his program.
+
+4.1    (U//FOUO) Building circuits
+(TS//SI) The most fundamental portion of MJOLNIR is its capability to build arbitrary
+circuits of any length. Using our library, a programmer can build a circuit, use it for some
+traffic, then extend it and continue using it. Like Tor, MJOLNIR allows multiple circuits
+to be active at one time, and the user can send traffic along any of them.
+       (TS//SI) In order to build a circuit, the client must have information about some
+of the servers in the Tor cloud. This information is kept on the directory servers and
+their mirrors, and to get this information the client must request it specifically from the
+directory. MJOLNIR provides a function, update router descriptors, which automates
+this process. Once MJOLNIR has the directory, it can build circuits to any of the servers
+that it knows about. Servers that have middleman-only exit policies are still allowed to
+be at the end of the circuit as it is being built. However, should the calling program want
+data to travel across the circuit, it must be using an exit node that will allow traffic to
+exit to where the program wants it to go, or MJOLNIR will refuse to send the traffic in
+the first place.
+       (TS//SI) In order to build a circuit, the programmer must begin with a call to
+MJOLNIR’s function new arbitrary circuit by nickname, which returns a new cir-
+cuit t structure with the given server as its first node. MJOLNIR also provides a set
+
+
+                                               5
+
+              TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+of functions that will append another server to a given circuit. There is also a function
+that will return a random circuit of a given length, which is provided both in order to
+retain some of Tor’s original functionality and to ease the process of constructing a circuit.
+MJOLNIR is designed to provide as much flexibility as possible, providing the programmer
+with a wide array of options for building and extending circuits.
+      (TS//SI) In an effort to provide a robust suite of functions, MJOLNIR provides
+error-checking at many different levels of circuit construction. Tor servers will fail when
+asked to connect to themselves, but that error will not become apparent until data is
+sent across the circuit. To avoid this problem, MJOLNIR will watch what servers are
+added to the circuit, and it will refuse to add a server if it is currently at the end of the
+circuit. In this case, the circuit is not destroyed, but there is at least one situation in
+which attempting to add a circuit will result in the destruction of the entire circuit. If the
+program attempts to connect to a server that has gone down since being added, then the
+circuit will be destroyed. This is initiated by the end of the circuit rather than the client,
+so we have no control over it. The calling program should always check return values to
+ensure that circuit constructions and extensions were successful.
+
+4.2    (U//FOUO) Sending and receiving data
+(TS//SI) MJOLNIR would not be useful if it could not communicate with other computers.
+Fortunately, Tor makes it easy for MJOLNIR to send and receive data without relying on
+an outside program. To send data, MJOLNIR must have three things: a message, a
+destination, and a circuit across which to send the message. Presumably, the first two
+are application dependent, while the circuit is easy enough to build using MJOLNIR’s
+functions. Once a circuit is built and a message is ready to be sent, the programmer needs
+to call send payload down circ with the correct arguments, and the message should get
+to the destination. Each new payload creates a new application proxy (AP) connection,
+which is only used internally. Normally, outside applications (e.g. a web browser) send
+their messages across Tor using AP connections. Instead of creating AP connections when
+it gets a request from another program, MJOLNIR creates an AP connection when it has
+something to send across a circuit.
+       (TS//SI) Before the message is sent, MJOLNIR sets up libevent events so that it can
+successfully read and write across that connection. It uses the write event immediately
+when it sends a payload. It must still listen for a response before returning control to the
+calling program. In order to provide a reasonable amount of time to receive a response,
+MJOLNIR uses a timeout scheme modeled on TCP timeouts. If MJOLNIR does not
+receive a response before the timeout runs down, then it will shut down the connections
+it is waiting on and return to the calling program.
+       (TS//SI) Theoretically, there should be a way to shut down connections more ele-
+gantly than using timeouts. For example, consider if MJOLNIR shut down a connection
+when it received a cell that was less than the maximum length. Initially, this seems like a
+good idea because Tor servers should minimize the number of packets they send by send-
+ing maximal-length payloads whenever possible. However, upon inspection of the packets,
+
+
+                                              6
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+
+Figure 1: (TS//SI) The basic GUI window showing (clockwise from top left)
+circuits, available servers, and circuit contents.
+
+servers do not always send maximal-length cells, so this method does not work. Also, as
+far as Tor is concerned, there is no difference between a cell at the beginning of a message
+and a cell at the end, so there is no easy way to know that a message is complete without

@@ -1,0 +1,145 @@
+
+The components of the system manage volumes thus:
+Feature                                 Benefit
+NHIS router                             LI streams can be delivered to multiple processing
+                                        systems to share the load.
+NHIS router                             Manages delivery of LI streams so that only wanted
+                                        streams are delivered to e.g. CESG.
+
+                                                       44 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                 SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+TERRAIN                                 Multiple TERRAIN systems can be deployed to ensure
+                                        that the TERRAIN system is not a bottleneck.
+FARNDALE                                Provides a local repository for survey data is not a
+                                        burden on the delivery networks or the collection
+                                        systems.
+TERRAIN                                 Applies selection so that volumes are considerably
+                                        reduced presentation to Content Enhancement. This is
+                                        particularly important since that delivery route may
+                                        traverse a WAN link.
+
+
+10.3     Diode availability
+The availability requirements present us with a problem:
+FEAT106 The system shall ensure the integrity of data so                                  Desirable           NEED7
+        that data loss is no worse than 0.05% by
+        volume.
+
+This requirement can easily be met by most of the components specified in the
+architecture, and all delivery mechanisms (including NHIS) support reliable delivery
+of data.
+However, the use of data diodes presents a problem here. As the input side can only
+deliver to the output side, if there is a failure of the one-way link, or the output side,
+there is no way for the input side to determine that there is a failure and buffer data.
+
+
+                  Low security                                                                High security
+                                           input side                  output side
+                    network                                                                     network
+
+
+This failure mode is different from others, as while the diode is in this mode, data is
+lost forever. Contrast this with failure of e.g. the LI network, where the CSP will buffer
+data and re-deliver when the LI network returns.
+Although the failure of the one-way link or the output side will likely be detectable by
+management systems, there is still a high likelihood that the standard support
+response (in the region of a few hours) be too long. Schemes have been proposed to
+deal with this data loss problem, such as, allowing something on the high security
+side to switch off the input side.
+Other possibilities include constructing a highly available diode with redundant
+components:
+
+                                                        45 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+
+
+                                     input side                             output side
+
+
+             Low security                                                                         High security
+               network                                                                              network
+
+
+                                     input side                             output side
+               transmitter                                                                            receiver
+
+
+The increased resilience of this configuration would considerably reduce the risk of
+failure, and thus reduce data loss. A fully redundant diode may be expensive: a
+cheaper configuration might be introduced by removing the redundancy of the input
+side:
+
+
+                                     input side                             output side
+
+
+             Low security                                                                          High security
+               network                                                                               network
+
+
+                                                                            output side
+               transmitter                                                                            receiver
+
+
+Failure of the diode input side does not result in data loss for NHIS delivery, as the
+NHIS protocol includes features which provide resilience against data loss.
+The design of a highly available data diode is beyond the scope of this document,
+and is a matter which requires further study. This topic is something which
+GREENHEART phase 3 may accept as a study task.
+
+
+                                                       46 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+11 QUALITY
+Maintaining the quality of NHIS processing products is a challenge. NHIS protocols
+are intercept protocols. Although NHIS 1.5 and 2.0 are based on ETSI standard
+protocols, LI protocols are still a “niche” market for protocols.
+It is thus important for the engineering community to invest in test and analysis
+products which can be used to test and diagnose problems with NHIS delivery.
+Two key products are:
+     NHIS emulators which are able to present an NHIS receiver or sender interface.
+     NHIS analysers which can passively report on the behaviour of observed NHIS
+      communications.
+GCHQ maintains an emulator product under the GREENHEART contract. We should
+consider how to engage with the LI community on acquiring an analyser product.
+We may consider whether the open source product Wireshark may well make a good
+base for such a product. Addition of NHIS plug-ins to Wireshark would be able to
+harness Wireshark’s analysis capabilities, so that a complete protocol stack e.g. VoIP
+in NHIS could be analysed.
+
+
+                                                       47 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+

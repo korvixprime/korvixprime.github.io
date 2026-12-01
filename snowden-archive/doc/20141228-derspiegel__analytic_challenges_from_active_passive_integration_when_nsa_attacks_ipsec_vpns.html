@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analytic Challenges From Active Passive Integration When NSA Attacks Ipsec Vpns · Snowden Archive · Korvix Prime</title>
+  <meta name="description" content="Full-text search of the Snowden documents published by news outlets from 2013 to 2018, with dates, outlets and classification markings.">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="Analytic Challenges From Active Passive Integration When NSA Attacks Ipsec Vpns · Snowden Archive · Korvix Prime">
+  <meta property="og:description" content="Full-text search of the Snowden documents published by news outlets, 2013 to 2018.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../snowden-archive/archive.css">
+</head>
+<body class="page-graph page-archive">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html" aria-label="Korvix Prime home">
+        <img src="../../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../../index.html#cover">What we cover</a>
+        <a href="../../index.html#latest">Latest</a>
+        <a href="../../index.html#about">About</a>
+        <a href="../../usaid-files-graph.html">USAID Files</a>
+        <a href="../../snowden-archive.html">Snowden Archive</a>
+        <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="d-title">
+      <div class="wrap">
+        <p class="muted"><a href="../../snowden-archive.html">← Back to search</a></p>
+        <div class="page-hero">
+          <span class="section-label">Snowden Archive · Der Spiegel · 2014-12-28</span>
+          <h1 id="d-title">Analytic Challenges From Active Passive Integration When NSA Attacks Ipsec Vpns</h1>
+        </div>
+        <p><a class="btn btn-ghost arc-pdf" href="../pdfs/2014/20141228-derspiegel__analytic_challenges_from_active_passive_integration_when_nsa_attacks_ipsec_vpns.pdf" rel="noopener">Open the original PDF</a></p>
+        <dl class="arc-meta"><dt>Published</dt><dd>2014-12-28 by Der Spiegel</dd><dt>Pages</dt><dd>14</dd><dt>File size</dt><dd>2.0 MB</dd><dt>Text source</dt><dd>Embedded PDF text</dd><dt>Highest marking found</dt><dd>TOP SECRET</dd><dt>Markings found</dt><dd>TOP SECRET//COMINT//REL; TOP SECRET//COMINT//REL USA, FVEY; TOP SECRET//COMINT//REL USA,FVEY</dd><dt>Declassify on</dt><dd>20320108</dd><dt>Dates mentioned</dt><dd>None found</dd><dt>File name</dt><dd>20141228-derspiegel__analytic_challenges_from_active_passive_integration_when_nsa_attacks_ipsec_vpns.pdf</dd></dl>
+        <p class="arc-nav"><a data-prev href="20141228-derspiegel__analysis_from_ssl-tls_connections_through_gchq_in_the_flying_pig_database.html">← Previous document</a> <a data-next href="20141228-derspiegel__analytics_on_security_of_tor_hidden_services.html">Next document →</a></p>
+        <details class="arc-text" open><summary>Extracted text</summary><pre id="t">This Briefing is Classified TOP SECRET//COMINT//REL USA, FVEY
+
+
+       Analytic Challenges from
+       Active-Passive Integration
+                                               S324
+
+
+This Briefing is Classified TOP SECRET//COMINT//REL USA,FVEY
+   DERIVED FROM: NSA/CSS Manual 1-52, Dated: 20070108, Declassify On: 20320108
+
+                                                              Derived From: NSA/CSSM 1-52
+                                                                          Dated: 20070108
+                                                                   Declassify On: 20320108
+
+
+                   fREL L
+                            &amp;if61®iation Technology
+                   _            Directorate. (ITD)
+                   Define shaping,»
+• Working definition: Active implant copies traffic and
+  directs a copy past a passive collector
+   - Issues arise when collector is also processing passive traffic
+     simultaneously
+• Current: Implants on network infrastructure devices,
+  not user endpoints
+• Two types:
+   - Physical/link layer:
+       • an implant copies and shapes an entire link ( E l , STM1) without
+         selection; passive midpoint does selection
+   - Network layer:
+       •    an implant performs targeted copying based on IP or
+           application parameters and exfils only the targeted traffic;
+           passive collector may or may not do further selection.
+
+
+                                                         TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                fREL L
+                         &amp;if61®iation Technology
+
+
+• Link layer: BRAVENICKEL project (optical Muxes)
+   - Copied link is not disguised, just routed on an unused layer
+     2 path that a passive collector can monitor
+   - Selection happens in the passive collector
+• Network layer: APEX for HAMMERMILL (routers)
+   - Router is tasked to select and exfil targeted traffic (perhaps
+     all of a particular protocol)
+   - Exfil is disguised (&quot;munged&quot;, encrypted) to avoid detection
+   - Passive collector looks for IP source/destination address in
+     order to detect the traffic
+   - If further selection/processing is to be done in collector, the
+     exfil must be &quot;unwrapped&quot; (unmunged, decrypted)
+   - Exfil can be directed to passive or to TAO by changing the
+     destination address
+
+
+                                                   TOP SECRET//COMINT//REL   USA, FVEY
+
+
+             WNT//REL   (fifffflSiation Technology
+                          • Directorate (ITD) .
+
+
+• TAO implants have collection parameters that are put
+  on exfil received thru TAO backend
+    - case notation, SIGAD, PDDG, classification/legal authority
+• The passive collector has another set of these:
+    - Site has a SIGAD, collector has a PDDG, the link it sees the
+      traffic on has a case notation, and the access has a
+      classification floor/legal authority
+• Current backend repositories and presenters weren&#x27;t
+  designed to expect TWO of these!!!
+•   Which gets put on the data??? And where?
+• And (drum roil) ... how do we solve this problem
+  CONSISTENTLY across the enterprise?
+
+
+                                                     TOP SECRET//COMINT//REL   USA, FVEY
+
+
+ TOPS
+        - &#x27;flf;-
+                   MINT/REL   ation Techn
+
+
+• IPSEC VPN:
+   - First packets between the devices establish the parameters
+     and encryption keys (IKE)
+   - Following this setup, &quot;content&quot; packets are encrypted and
+     transmitted packet by packet (ESP)
+   - CES wants the IKE exchange and maybe the ESP (content)
+• TURMOIL passive capability:
+   - Passive capability to detect IKE and ESP
+   - Metadata record produced for every IKE exchange
+   - IKE for targeted VPN forwarded directly to CES database
+   - For targeted VPN, real-time decryption is performed IF CES
+     can provide a key in time
+   - Decrypted IP traffic is processed by TURMOIL apps for
+     normal selection (VoIP, webmail, etc, etc)
+
+
+                                               TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                  MINT//REL     L f r f f ô ^ a t i o n Technology
+                     TVRBVLESggWë^Pg
+
+                               TURMOIL intercepts link
+
+                                                                    Key exchange
+                                                                    Encrypted Data
+
+
+                                   Turmoil
+               IKE Full take
+                 Metadata        Metadatal     I
+                                               ÌSP Decryp;-
+                                                                                        Send IKE - Ask
+App metadata                     [Extractor!   I         1-4                               for Keys
+&amp; content to
+other                               TURMOIL apps
+repositories
+                  App metad ita
+
+
+                                                         IMI              4         —
+
+
+                    Selected Decrypted                                                          CA Resources
+                          Cchtent                       NSA Neu.
+                                                                ^   y         &#x27;lu
+
+                                                               i.i 11 I
+                                              Full take IKE
+     ^PRÉSSWR^                           metadata to TOYG RIPPE
+         E
+        WAVE                                                        TOYGRIPPE
+
+
+                                                                                         TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                  MINT//REL     L f r f f ô ^ a t i o n Technology
+                     TVRBVLESggWë^Pg
+
+                               TURMOIL intercepts link
+
+                                                                  Key exchange
+                                                                  Encrypted Data
+
+
+                                   Turmoil
+               IKE Full take
+                 Metadata        Metadatal     I Decryp;-
+                                               ÌSP                                    Send IKE - Ask
+App metadata                     [Extractor!   I       1-4                               for Keys
+&amp; content to
+other                               TURMOIL apps
+repositories
+                  App metad ita
+
+
+                                                       IMI              4         —
+
+
+                    Selected Decrypted                                                        CA Resources
+                          Cchtent                     NSA Neu.
+                                                              ^   y         &#x27;lu
+
+                                                             i.i 11 I
+                                              Full take IKE
+     ^PRÉSSWR^                           metadata to TOYG RIPPE
+         E
+        WAVE                                                      TOYGRIPPE
+
+
+                                                                                       TOP SECRET//COMINT//REL   USA, FVEY
+
+
+     TOP         MINT/REL (fiffsiBi ation Technology
+                      T U R B U L l f e f s R ^ A ^ I ^ Explrf
+
+
+               HAMMERSTEIN
+                                                     Key exchange
+                     ^ ^ ^ 1
+                                                     Encrypted Data
+
+
+To other
+repositories
+
+
+                                                                 TOP SECRET//COMINT//REL   USA, FVEY
+
+
+              &#x27;REL &#x27;fitifflffiiation Techn
+                   _ Directorate
+                  Sounds         ^ ^
+                                             M
+
+
+• Now app streams (VoIP, webmail, etc) extracted from
+  the tunnel carry two case notations
+• Which gets put into metadata records?
+• Both can be carried to PWV - but what happens after
+  that?
+• Not to mention...
+   - Metadata records about VPN being stored in TOYGRIPPE
+   - CES database storing IKE exchange
+
+
+                                                 TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                                   MINT/REL (fifffflSiation Technology
+   ittnrtHMiiM   n t m t M i j f
+
+
+• Current fields:
+   - caseNotation - searchable field
+   - sourcelD - &quot;The SIGAD of the site that provided the data&quot;
+• APEX proposed extension: add
+   - Agent CaseNotation
+   - Agent ID (UUID)
+   - Passive CaseNotation
+• Which caseNotation goes into searchable field?
+   - Passive records won&#x27;t have the APEX block
+   - TAO-collected records (returned via TAO, not passive) won&#x27;t
+     have the APEX block
+
+
+                                                                         TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                   MINT/REL          ation Technology
+
+
+               HAMMERCHANT
+
+                                                  VoIP Signaling
+                                                  VoIP Content
+
+
+Targeted VoIP Content
+                                                                   TAO Wrapped
+                                                                      Exfil of
+   Exfilled content
+                                 APEX Packet
+                                      Bundler
+                                                                 ^ targeted VoIP
+   w. TAO metadata
+    And TURMOIL                          IMI            FASCIA
+                                          /niA
+       metadata                         NSA Net         record
+
+
+      ^ftE-S-SWr
+        E               METROTUBE
+       WAVE              APEX VoIP
+                          Analytic
+                                                           TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                               Technology
+                    . Directorate (ITD)
+             Shaping is hap[
+• Operational (or coming soon) shaping:
+   - HAMMERSTONE - TCP traffic to FORNSAT, soon SSO
+      • No TURMOIL involvement
+   - BRAVENICKEL - one operational flow - past SSO site
+   - APEX - VPN metadata by end of June
+• Independent decisions being made about how to stuff
+  the double metadata into legacy databases
+
+
+                                            TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                  (fifffflSiation Technology
+                _      -Directorate (ITDJ .
+            WNT//REL
+
+
+• How do you want to identify the source of your data?
+   - Does CaseNotation still make sense in this new world?
+• You need to drive processes, systems, &amp; databases
+  toward a CONSISTENT answer
+• Transformed systems and tools (METAWAVE,
+  Marina, etc.) need to be designed to do more than
+  accommodate
+   - do &quot;the right thing&quot; (whatever you the analysts think that is)
+   - Let me guess - you want everything, don&#x27;t you?
+
+
+                                                  TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                                        Information Technology
+                                            Directorate (ITD)
+
+
+       &#x27; V W I ^ W
+
+                                  J ^   Information Technology     /j
+                                           Directorate (ITD)     J ii 1
+                                                                          §             140(01
+
+/ f f l Ä w - n u f / M rffcAvw
+                                                                              Wm           AV
+
+                                                                                   ——</pre></details>
+        <p class="graph-note">Text, markings and dates were extracted automatically and may contain errors. The PDF is the authoritative copy.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../../index.html">
+            <img src="../../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../../index.html#cover">What we cover</a>
+          <a href="../../index.html#latest">Latest</a>
+          <a href="../../index.html#about">About</a>
+          <a href="../../usaid-files-graph.html">USAID Files</a>
+          <a href="../../snowden-archive.html">Snowden Archive</a>
+          <a href="../../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+          <!-- PENDING counsel/terms confirmation: include this Grok credit only if counsel confirms SpaceXSI/Grok terms apply to these portraits. Exact tool, prompt, and commercial-use terms are currently UNCONFIRMED. -->
+          <!-- <p class="footer-meta">Team portraits created with Grok. These images are AI-generated and are not photographs of real people.</p> -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../snowden-archive/doc.js" defer></script>
+  <script src="../../js/follow-card.js?v=2" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

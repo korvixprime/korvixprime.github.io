@@ -1,0 +1,390 @@
+eliver
+                                                          intercept
+
+
+                              Review
+                             intercept
+
+
+                              Derive
+                           intelligence
+
+
+                                        no
+              Reportab le?
+
+
+                                  yes
+
+
+                           Is sue report
+
+
+5.1      Brief description
+This use case describes how an Intelligence analyst produces intelligence from a
+Target's intercept.
+
+                                                         11 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+5.2 Preconditions
+      •   The communication address has been targeted.
+      •   The interception capability has been tasked as a result of a warrant.
+
+5.3       Basic flow
+The use case begins when a target communicates using a communication address
+which is on cover.
+The target communicates using an intercepted communication resource.
+The interception capability intercepts the communication, and forwards the intercept
+to the interception reception centre, where the intercept is processed and forwarded
+to the Intelligence analyst.
+The Intelligence analyst reviews the communications intercept,
+{Derive intelligence}
+The intelligence analyst analyses the communication and derives information which
+may be of intelligence value.
+The Intelligence analyst issues intelligence as intelligence reports.
+The use case ends.
+
+5.4 Alternate flows
+
+5.4.1 Intercept not reportable
+At {Derive intelligence} if the communication intercept contains no intelligence.
+The use case ends.
+
+
+                                                       12 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+6       USE CASE ANALYSIS
+This section looks at the most significant Business Use Cases, and scenarios which
+realise those use cases.
+
+6.1 Enable interception
+The Enable interception use case is commonly implemented in one of two ways.
+Either:
+    •    The intercept source is delivered to SD for analysis, before being tasked for
+         operational collection. I use 3 scenarios to describe this process: Enable
+         delivery, Perform survey, Migrate to collection.
+    •    The intercept source is well understood and can be immediately tasked for
+         operational collection. The Enable delivery and Enable collection scenarios
+         are used.
+
+6.1.1 Enable delivery
+The initial enabling of the intercept source is illustrated using the sequence diagram
+below. The diagram introduces two new roles:
+ Interception capability                  The interception capability provides the means to
+                                          intercept a target's communications. Interception is
+                                          normally possible when empowered by an approved
+                                          warrant.
+ Tasking manager                          The Tasking manager is responsible for ensuring the
+                                          continuing delivery of intercept derived from warrants
+                                          from the Target to the Intelligence analyst.
+
+
+The Interception capability describes the interception role, which is usually performed
+by the CSPs on our behalf – once we have presented them with a warrant. The
+Interception capability is sometimes owned by NTAC, and is available as a service to
+us (again, a warrant is required to use the service).
+The Tasking manager is responsible for all communication with the CSP or NTAC on
+behalf of the Intelligence Analyst.
+
+
+                                                       13 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                                            SECRET STRAP 1
+PRESTON Business Processes                                                                Sigmod/00003CPO/4502/SIG010900/23
+                                                                                                                 8 May 2007
+
+
+           : Intelligence analyst                  : Interception a utho rity
+                                                                                          : Interception capability             : Ta sking manage r
+
+
+                        Identify target( )
+
+
+                          Identify interception case( )
+
+
+                           Coll ate s upporting evidence( )
+
+
+                                 Produce warrant( )
+
+
+                                             Review warrant( )
+
+
+                                                                    Manage add task request( )
+
+
+                                                                                                                                          Raise warrant schedule( )
+
+
+                                                                                                             Enable interception( )
+
+
+                                                                                                                                           Che ck intercept de li very( )
+
+
+This scenario describes how the intercept is enabled only. At this stage, no tasking is
+applied, nor is the intercept routed to a particular location. The Tasking manager
+ensures that the intercept is delivered correctly.
+
+6.1.2 Perform survey
+For the Perform survey scenario, two new roles are introduced:
+ Stream routing                                           The Stream rouing is responsible for delivery of
+                                                          intercept to the appropriate party for processing.
+ SD analyst                                               The SD analyst is responsible for maintaining an
+                                                          understanding of the Target's communication
+                                                          technology, and ensuring that the system can continue
+                                                          to process the Target's communications.
+
+
+The Tasking Manager manages the routing of the intercept to the SD analyst using
+                                  14 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                            SECRET STRAP 1
+
+
+                                                               SECRET STRAP 1
+PRESTON Business Processes                                                                  Sigmod/00003CPO/4502/SIG010900/23
+                                                                                                                   8 May 2007
+the Stream routing function.
+
+
+                                                                    Route to SD
+          : Intelli gence ana lyst                                  analyst
+                                               : Tasking manager                                : Stream routing   : SD anal ys t
+
+
+                                                                   Add stream route( )
+
+
+                                                                                    Conduct survey( )
+
+
+                           Assess intelligence value( )
+
+
+                                                                                                                               Develop processing configuration( )
+
+
+The SD analyst performs a survey and provides the Intelligence analyst with
+information to allow them to Assess the intelligence value of the new intercept
+source.
+If the signal is going to be tasked for operational collection, the SD analyst also
+develops a processing configuration which will allow the intercept source to be
+tasked operationally.
+
+6.1.3 Migrate to collection
+For this scenario, I introduce 3 new roles:
+ System administrator                                        The System Administrator is responsible for maintaining
+                                                             the processing systems to ensure their continued
+                                                             contribution to the interception process.
+ Collection manager                                          The Collection manager is responsible for ensuring the
+                                                             continued delivery of processed intercept items from
+                                                             raw intercept.
+ Collection system                                           The collection system is responsible for processing a
+                                                             target's raw intercept and delivering the processed
+                                                             intercept items to an Intelligence Analyst, thus enabling
+                                                             them to produce intelligence.
+
+
+The Tasking manager manages the migration of the intercept source to operational
+collection tasking.
+                                                                              15 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                               SECRET STRAP 1
+
+
+                                                                   SECRET STRAP 1
+PRESTON Business Processes                                                                          Sigmod/00003CPO/4502/SIG010900/23
+                                                                                                                           8 May 2007
+
+
+     : Tasking manager                      : System a dmini strator         : Collection manager            : Collection system                   : Stream routing
+
+
+              Update LIID tasking( )
+
+
+                            Migrate
+                          processing
+                         configuration( )
+
+
+               Inform configuration migrated( )
+
+
+                    Ad d tasking req uest( )
+
+
+                                                          Implement collection task( )
+
+
+                                                                                          Begin stream processing( )
+
+
+                                                                                                                              Modify stream route( )
+
+
+The System Administrator migrates the tasking configuration to the operational
+system. The Collection manager manages the Collection system, and so is
+responsible for addition of the processing task, along with day-to-day monitoring of
+the task.
+
+
+                                                                                         16 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                                   SECRET STRAP 1
+
+
+                                                                     SECRET STRAP 1
+PRESTON Business Processes                                                                              Sigmod/00003CPO/4502/SIG010900/23
+                                                                                                                               8 May 2007
+
+6.1.4 Enable collection
+This scenario describes how the intercept source is enabled for operational collection
+with a survey stage. The Tasking manager manages this migration – this scenario is
+very similar to the Migrate to collection scenario.
+
+
+                : Tasking manager                                    : Stream routing                               : Collection manager                       : Collection system
+
+
+                           Update LIID tasking( )
+
+
+                               Add tas king request( )
+
+
+                                                                                               Implement collection task( )
+
+
+                                                                                                                                        Begin stream processing( )
+
+
+                                                                                            Add stream route( )
+
+
+                                                                                           Route to
+                                                                                           collection system
+
+
+6.2 Produce intelligence
+           1: Communicate( )                                                                                                                                           6: Issue report( )
+
+
+                                                                 3: Route intercept( )
+                                                                                         : Stream routing
+
+
+                                                                                                            4: Process intercept( )
+                : Target                                                                                                                                             : Intelli gence analyst
+                                    2: De liver intercept( )
+
+
+                                                                                                                                 5: Derive intelligence( )
+
+
+                                         : Interception capability
+
+
+                                                                                                                  : Collection system
+
+
+This scenario illustrates how the Interception capability, Stream routing and
+Collection system collaborate to deliver intercept to the Intelligence analyst.
+                                        17 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                                     SECRET STRAP 1
+
+
+                                                                          SECRET STRAP 1
+PRESTON Business Processes                                                                                     Sigmod/00003CPO/4502/SIG010900/23
+                                                                                                                                      8 May 2007
+6.3 Business Workers and Business Actors
+
+
+            Target
+     Communicate()
+                                                                                                                      Stream routing
+                                                                                                               Add stream route()
+                                                Interception capability                                        Delete stream route()
+                                         Enable interception()                                                 Modify stream route()
+                                         Disable interception()                                                Route intercept()
+                                         Deliver intercept()
+
+
+                                                                                                                                                                Coll ectio n syste m
+                                                                                                                  Collection manager                    Process intercept()
+                                                                                                          Implement collection task()                   Begin stream processing()
+                                                                                                          Delete collection task()                      End stream processing()
+                  Taski ng man ager
+       Raise warrant schedule()
+       Check intercept delivery()
+       Manage add task request()
+       Manage delete task request()
+       Update routing instruction()
+       Add tasking request()
+       Delete tasking request()                                                            SD analyst
+       Inform configuration migrated()
+                                                                          Conduct survey()
+       Update LIID tasking()
+                                                                          Develop processing configuration()
+
+
+                 System administrator                                                                                            Intelligence analyst
+                                                                                                                       Identify target()
+       Migrate processing configuration()
+                                                                                                                       Identify interception case()
+                                                                                                                       Collate supporting evidence()
+                                                                                                                       Produce warrant()
+                                                                                                                       Assess intelligence value()
+                                                                          Interception authority                       Derive intelligence()
+                                                                    Review w arrant()                                  Issue report()
+
+
+The roles identified can be represented as Business Workers in RUP (Rational
+Unified Process). The diagram above shows the Business Actors and Business
+Workers along with their roles. An association is shown between Actors and Workers
+which interact.
+
+
+                                                                                              18 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                                          SECRET STRAP 1
+
+
+                                                  SECRET STRAP 1
+PRESTON Business Processes                                              Sigmod/00003CPO/4502/SIG0

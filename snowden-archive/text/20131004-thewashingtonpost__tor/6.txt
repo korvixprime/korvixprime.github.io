@@ -1,0 +1,308 @@
+          1. ip addr : the address to reach, as a string in xxx.xxx.xxx.xxx form.
+            2. port: the port to use at ip addr.
+            3. circ: the circuit to check.
+        – Return Value: If ip addr:port is reachable, returns 1. If not, returns 0.
+        – Notes: This function just converts the string address to an integer and calls
+          circuit should reach addr.
+
+E.4    (S//SI) Smartlists and certificate masking
+  • (U) smartlist t
+      (TS//SI) The smartlist t structure contains an array of void *s, the number
+      of elements used, and its total capacity. However, the programmer should never
+      have to deal with the internals directly. Instead, he should use smartlist create,
+      smartlist add, and SMARTLIST FOREACH. We use this to define custom X.509 cer-
+      tificates; it is nearly ubiquitous in the rest of the Tor code.
+
+  • (U) smartlist t *smartlist create (void)
+
+        – Description: Allocate and return an empty smartlist.
+        – Arguments: None.
+        – Return Value: A pointer to the new smartlist.
+        – Notes: Any smartlist the programmer wants to use must first be returned by
+          this function.
+
+  • (U) void smartlist add (smartlist t *sl, void *element)
+
+        – Description: Appends an element to the end of the list.
+        – Arguments: sl is the smartlist that is receiving the element. It must have
+          been returned by smartlist create.
+        – Return Value: None.
+        – Notes: Technically, a smartlist may contain pointers to different kinds of ob-
+          jects, though this is highly unrecommended. Individual elements of the smartlist
+          may be accessed through its list, e.g. sl->list[i].
+
+  • (U) void smartlist remove (smartlist t *sl, void *element)
+
+        – Description: Removes the element from the list.
+
+
+                                            42
+
+             TOP SECRET//COMINT//20291123
+
+
+         TOP SECRET//COMINT//20291123
+
+    – Arguments: sl is the smartlist that is losing the element. sl must have been
+      returned by smartlist create.
+    – Return Value: None.
+    – Notes: Preserves the order of any elements before element, but elements after
+      it may be rearranged.
+
+• (TS//SI) SMARTLIST FOREACH (smartlist, type, var, code)
+
+    – Description: SMARTLIST FOREACH is a macro that will run code for every
+      element in a smartlist. All elements of the smartlist must be of the given type.
+    – Arguments:
+        1. smartlist: The smartlist over which MJOLNIR runs the code.
+        2. type: The type of data held by the smartlist.
+        3. var : The variable name by which the macro access the elements of the
+           smartlist. The variable does not need to be declared before being used.
+        4. code: The code to be executed. If there is more than one statement, it
+           should be in curly braces.
+    – Return Value: None.
+    – Notes: Remember that this is a macro. If the code is bracketed, it must be
+      followed the closing brace with a right parenthesis and semicolon.
+
+• (TS//SI) field value pair t
+  (TS//SI) This is a very simple structure containing two strings: a field and a value.
+  These should be allocated and set as any other strings. In the example program, this
+  structure is added to a smartlist so that MJOLNIR can use custom X.509 certificates.
+
+• (TS//SI) Subject and issuer smartlists (smartlist t)
+  (TS//SI) Tor uses self-signed X.509 certificates during its TLS handshake. By de-
+  fault, it sends only commonName (normally the client or server’s nickname) and
+  organizationName (normally the string “TOR”) for both subject and issuer, with
+  the only difference being that the issuer common name is followed by the string
+  ’<identity>’.
+  (TS//SI) A Tor server will check for required X.509 fields, but not anything else
+  except the subject’s commonName, and the only restrictions are that the length is
+  greater than 0 and it consists of alphanumeric characters. (The commonName can
+  also contain a period, but this creates a log message on the other server. Currently,
+  MJOLNIR treats the period as an illegal character.) These lists allow the program-
+  mer to send any X.509 certificate he wishes, instead of always sending the same ones.
+  If there is no commonName in the subject section, the client will generate a random
+  string of characters 10-20 bytes long to act as the commonName.
+
+
+                                        43
+
+         TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+      (TS//SI) If the commonName has an illegal character, MJOLNIR will generate a
+      random one. If MJOLNIR receives as input an invalid X.509 field, it will ignore that
+      field/value pair entirely. In this way, MJOLNIR provides relatively robust X.509
+      certificate generation.
+      (TS//SI) The programmer must create two smartlists of field value pair t struc-
+      tures (one each for subject and issuer) where the field variable is the name of the
+      field in the certificate and value is set to the appropriate string. These two smartlists
+      must then be passed to init keys (subject first, issuer second).
+      (TS//SI) See the documentation for smartlist t, field value pair t, smartlist add,
+      smartlist create, and init keys.
+
+E.5     (TS//SI) DoS-style attacks
+(TS//SI) The purpose of these attacks is not actual DoS per se. These simply do not
+generate enough traffic. However, they may be able to generate sufficient traffic to force a
+node into hibernation, which takes the server out of the Tor cloud until the next hibernation
+period begins (could be a day, week, or month).
+   • (TS//SI) circuit t *flower attack one router (char *routernick, int num petals)
+        – Description: Set up a (D)DoS network attack on one Tor node. The program
+          will create a circuit consisting of random routers alternating with the given
+          router. This results in the given router doing much more work than the rest of
+          the nodes on the circuit.
+        – Arguments:
+            1. routernick : the nickname of the router to attack.
+            2. num petals: he number of times the attacked router will be in the resultant
+               circuit. Therefore, the circuit will be 2 * num petals long.
+        – Return Value:         A pointer to the circuit t structure of the newly-formed
+          circuit.
+        – Notes: When setting up a circuit with n hops, the client must send n cells
+          along the circuit. So setting up a large circuit can be very time-consuming, as
+          well as expensive with regards to both traffic generated and CPU time used.
+          Warning : This call is blocking. It will halt program execution until a circuit
+          has been successfully established. For even a moderately long circuit, this can
+          take a substantial amount of time.
+   • (TS//SI) circuit t *append flower to circuit (char *routernick1,
+     int num petals, circuit t *circ)
+        – Description: Similar to append coil to circuit, this function appends a
+          flower to the end of the given circuit. Using this, MJOLNIR is anonymized by
+          the structure of the Tor cloud.
+
+
+                                              44
+
+             TOP SECRET//COMINT//20291123
+
+
+        TOP SECRET//COMINT//20291123
+
+    – Arguments:
+       1. routernick1 : The router in the middle of the flower.
+       2. num petals: The number of times the middle router appears in the flower.
+          So the flower will be 2 * num petals long.
+       3. circ: The original circuit to append the new flower to.
+    – Return Value: The circuit with the flower added.
+    – Notes: See the flower attack documentation.
+
+• (TS//SI) circuit t *coil attack two routers(char *routernick1,
+  char *routernick2, int num coils)
+
+    – Description: Similar to the flower attack, except that this function generates
+      a circuit that bounces back and forth between two nodes in the Tor cloud instead
+      of targeting only one router.
+    – Arguments:
+       1. routernick1 : nickname of the first attacked router.
+       2. routernick2 : nickname of the second attacked router; if MJOLNIR sends a
+          payload down this circuit, the second router will be the final one.
+       3. num coils: the number of times each router will appear in the circuit. So
+          the circuit is actually 2 * num coils long.
+    – Return Value: A pointer to the newly-formed circuit.
+    – Notes: See the notes under flower attack one router; the same applies
+      here.
+      Warning : This call is blocking. It will halt program execution until a circuit
+      has been successfully established.
+
+• (TS//SI) circuit t *append coil to circuit (char *routernick1,
+  char *routernick2, int num coils, circuit t *circ)
+
+    – Description: Similar to the coil attack, but puts the coil at the end of a
+      given circuit. Using this, MJOLNIR is anonymized by the structure of the Tor
+      cloud.
+    – Arguments:
+       1. routernick1 : the first router in the coil.
+       2. routernick2 : the second router in the coil.
+       3. num coils: The number of times each router appears in the coil. The
+          resulting circuit will be as long as circ plus 2 * num coils.
+       4. circ: The circuit to which MJOLNIR appends the coil.
+    – Return Value: the newly-formed circuit.
+
+
+                                       45
+
+        TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+        – Notes: See the documentation for the coil attack.
+          Warning : This call is blocking. It will halt program execution until a circuit
+          has been successfully extended.
+
+
+F     (U//FOUO) MJOLNIR for Windows
+F.1     (U) Interface
+(TS//SI) The GUI provides the user with a list of all the circuits created by the client.
+The list displays relevant information about each circuit, including its length, state, and
+purpose. Additionally, each circuit has an light icon next to its name. The light is red if
+the circuit is closed (cannot be used). The light is green if the circuit is open and ready
+for use. Beneath the circuit list, a list of the servers in a circuit is displayed for the last
+circuit clicked. Similar to the circuits, the servers each have a light next to their names to
+indicate whether the circuit is open up to that server. The displays for the circuit list and
+the node list are set to update on a timer (currently set to three seconds.) On the right,
+the GUI provides a list of servers that are available for use in a circuit. The router list
+does not update on the timer. To update the router list, the user must click the “Load
+Routers” button.
+
+F.2     (S//SI) Creating new circuits
+(TS//SI) The GUI provides a few different ways to create new circuits. The most general
+way to create a new circuit is to click the “New Circuit” button. This will create a
+null circuit with a user-specified name and purpose (see the Tor documentation for more
+information on circuit purpose.) The user can then proceed to build a circuit by appending
+servers individually to the end of the circuit. Alternatively, the user can create a random
+circuit of arbitrary length by clicking the “New Random Circuit” button. The user then
+specifies a name and length n, and MJOLNIR will choose n random servers from the
+available router list and create a new circuit. Currently, all random circuits are made with
+“General” purpose. Modifying the program so that the user can specify the purpose of a
+random circuit only requires a minor change at the library level. However, it is likely that
+creating circuits of certain purposes will cause the program to crash (see below.) Circuits
+can also be created using the coil or flower attacks (see section 7.1, DoS-Style Attacks.)
+      (TS//SI) To append a server to a circuit, the user must first select the desired circuit
+by clicking on its name in the circuit list. This causes the chosen circuit to become current,
+which means it is the circuit whose node list is currently displayed. Then the user right-
+clicks on the name of the desired server in the router list and selects “Append to Current
+Circuit.” Any “General” purpose circuit that is open can have a server appended to it.
+      (TS//SI) It should be noted that circuits created with certain purposes cannot have
+servers appended to them, and trying to do so will crash the program. Currently, only
+“General”, “Introducing”, and “Establish Rend” circuits are able to have servers appended
+
+
+                                              46
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+
+        Figure 3: (TS//SI) Appending a server to a pre-existing circuit.
+
+to them. Once a server is appended to an “Establish Rend” circuit, its purpose becomes
+“Rend Ready” (a one-hop circuit to a rendezvous point) and attempting to append any
+more servers will cause a crash. This will need to be cleaned up as functionality for creating
+rendezvous circuits and accessing hidden services is added.
+
+F.3    (TS//SI) DoS-style attacks
+(TS//SI) The GUI provides an interface for performing the coil and flower DoS attacks
+from the MJOLNIR library. In the coil attack, the user chooses two servers to attack and
+the number of coils in the circuit. Each server appears once in the circuit for each coil, so
+the length of the circuit will be twice the number of coils. For the flower attack, the user
+chooses a server to attack and the number of petals, where the number of petals is the
+number of times the selected server will appear in the circuit.
+      (TS//SI) For both attacks, the user has the option to create the coil or flower as a
+new circuit or to append it to an existing circuit. However, appending coils or flowers is
+more expensive than creating them as new circuits, and there is a significant performance
+hit for appending large coils and flowers to circuits.
+
+F.4    (TS//SI) Sending arbitrary packets
+(TS//SI) To send a packet through a circuit, the user first clicks the “Send Packet” button.
+Then the user selects a circuit to send the message through, and an IP address and port
+number to send the message to. The user has the option of entering the payload of the
+packet in either hex or ASCII. Upon clicking “Send”, the packet is encrypted with the
+appropriate layers of encryption and sent through the circuit. The exit server will then
+send the decrypted packet to the selected IP address and destination port.
+
+
+                                             47
+
+             TOP SECRET//COMINT//20291123
+
+
+         TOP SECRET//COMINT//20291123
+
+
+                Figure 4: (TS//SI) The coil attack dialog.
+
+
+Figure 5: (TS//SI) Sending a custom TCP packet using the MJOLNIR GUI.
+
+
+                                    48
+
+         TOP SECRET//COMINT//20291123
+
+
+           TOP SECRET//COMINT//20291123
+
+F.5     (U) Future features
+  • Customizing the certificates. This feature is currently available in the MJOLNIR
+    library, but needs an interface in the GUI.
+
+  • Functionality for creating rendezvous circuits and accessing hidden services as it
+    becomes available in the library.
+
+F.5.1   (U) Minor changes/bug fixes
+  • Add a purpose field to the “New Random Circuit” dialog box, and deal with issues
+    that arise from attempting to create circuits of certain purposes.
+
+  • Address the crashes caused by appending servers to circuits of certain purposes either
+    by refusing to allow such an action or fixing it at the library level.
+
+
+                                           49
+
+           TOP SECRET//COMINT//20291123
+
+

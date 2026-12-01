@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Fashioncleft Protocol NSA Uses To Exfiltrate Data From Trojans And Implants To The NSA · Snowden Archive · Korvix Prime</title>
+  <meta name="description" content="Full-text search of the Snowden documents published by news outlets from 2013 to 2018, with dates, outlets and classification markings.">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="The Fashioncleft Protocol NSA Uses To Exfiltrate Data From Trojans And Implants To The NSA · Snowden Archive · Korvix Prime">
+  <meta property="og:description" content="Full-text search of the Snowden documents published by news outlets, 2013 to 2018.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../snowden-archive/archive.css">
+</head>
+<body class="page-graph page-archive">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html" aria-label="Korvix Prime home">
+        <img src="../../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../../index.html#cover">What we cover</a>
+        <a href="../../index.html#latest">Latest</a>
+        <a href="../../index.html#about">About</a>
+        <a href="../../usaid-files-graph.html">USAID Files</a>
+        <a href="../../snowden-archive.html">Snowden Archive</a>
+        <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="d-title">
+      <div class="wrap">
+        <p class="muted"><a href="../../snowden-archive.html">← Back to search</a></p>
+        <div class="page-hero">
+          <span class="section-label">Snowden Archive · Der Spiegel · 2015-01-17</span>
+          <h1 id="d-title">The Fashioncleft Protocol NSA Uses To Exfiltrate Data From Trojans And Implants To The NSA</h1>
+        </div>
+        <p><a class="btn btn-ghost arc-pdf" href="../pdfs/2015/20150117-derspeigel__the_fashioncleft_protocol_nsa_uses_to_exfiltrate_data_from_trojans_and_implants_to_the_nsa.pdf" rel="noopener">Open the original PDF</a></p>
+        <dl class="arc-meta"><dt>Published</dt><dd>2015-01-17 by Der Spiegel</dd><dt>Pages</dt><dd>19</dd><dt>File size</dt><dd>2.6 MB</dd><dt>Text source</dt><dd>Embedded PDF text</dd><dt>Highest marking found</dt><dd>TOP SECRET</dd><dt>Markings found</dt><dd>TOP SECRET//COMINT//RELTO USA,FVEY; TOP SECRET//COMINT//RELTO USA,FVEY 19</dd><dt>Declassify on</dt><dd>None found</dd><dt>Dates mentioned</dt><dd>October 16, 2008</dd><dt>File name</dt><dd>20150117-derspeigel__the_fashioncleft_protocol_nsa_uses_to_exfiltrate_data_from_trojans_and_implants_to_the_nsa.pdf</dd></dl>
+        <p class="arc-nav"><a data-prev href="20150117-derspeigel__technical_description_of_the_fashioncleft_protocol.html">← Previous document</a> <a data-next href="20150128-cbc__cse_presentation_on_the_levitation_project.html">Next document →</a></p>
+        <details class="arc-text" open><summary>Extracted text</summary><pre id="t">The
+                   FASHIONCLEFT
+                      Protocol
+                         STDP, S32354
+                       &quot;go tiny-url?q=p5atn&quot;
+
+
+October 16, 2008   TOP SECRET//COMINT//RELTO USA,FVEY   1
+
+
+                    TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+     Definition: FASHIONCLEFT
+• TAO/DNTprotocol used by implants to exfiltrate collected
+  network packets to the Common Data Receptor (CDR).
+• Provides support for:
+     - Metadata Authentication/Integrity + AntiReplay + Encryption
+     - Data Encryption
+     - Uses 1024-bit RSA, 128-bit RC6
+• Based on DNT standards:
+     - FOGYNULL (Exfil Protocol)
+     - FUNNELAPS (Exfil Data Format)
+     - SHELLGREY (Exfil Metadata Format)
+
+October 16, 2008    TOP SECRET//COMINT//RELTO USA,FVEY               2
+
+
+                    TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+      How To Exfiltrate IP Packets
+            Make a copy of the captured packet.
+            Modify packet IP destination address.
+            Modify other protocol fields (IP, UDP, TCP) as
+            needed to bypass firewalls and tag packets for ID.
+
+            Send modified Data Packet (DP) to new destination.
+
+
+October 16, 2008    TOP SECRET//COMINT//RELTO USA,FVEY           3
+
+
+                     TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+           Receiver: Needs Metadata
+ Metadata explains how to:
+1.   Identify an exfil packet and the implant source.
+2.   Recover original IP destination address.
+3.   Recover other original protocol fields (IP, UDP, TCP).
+4.   Contains Key to decrvpt/unmunge transport layer payload.
+ Metadata sent in a Session Announcement (SA)
+     • SAs use IP/UDP or IP/TCP sent to an IP/port.
+       Multiple copies of SA sent to mitigate dropped SA packets.
+ Receiver is dynamically configured with:
+          SA IP/ports, Infrastructure &amp; Implant Private Keys
+
+
+October 16, 2008     TOP SECRET//COMINT//RELTO USA,FVEY             4
+
+
+                              TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+     Session Announcement Format
+• IP Header
+• TCP or UDP Header
+• SA Payload
+    - Infrastructure Header (128 bytes)
+         • RSA Encrypted w/ Infrastructure Public Key
+         • Contains SHA-l(INF-HDR), ID
+              - ID - Deployment-Id + Target-Id + Implant-Id
+    - Implant Header (128 bytes)
+         • RSA Encrypted w/ ID&#x27;s Public Key
+         • Contains SHA-l(IMP-HDR)
+         • 128-bit CV, MI, and CRC-16 checksum foi
+           Exfil/Metadata Block
+    - Exfil/Metadata Block (variable)
+         • RC6 Encrypted w/CV &amp; MI
+• Minimum packet length = 344 bytes
+
+
+  October 16, 2008            TOP SECRET//COMINT//RELTO USA,FVEY   5
+
+
+                       TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+   Session Announcement Processing
+1. Look for SAs at IP/port that are at least 344 bytes long.
+          ppf::api::KeywordCriterion(IP.dstAddr,        IP.dstPort)
+          (Easy/quick initial check)
+1. RSA Decrypt INF-HDR w/ Infrastructure Private Key.
+          Authenticate w/ SHA-1
+          (Slow secondary check; can&#x27;t withstand much non-SA traffic on IP/port)
+1. RSA Decrypt IMP-HDR w/ ID&#x27;s Private Key.
+          Authenticate w/ SHA-1
+1. RC6 Decrypt Exfil/Metadata w/ CV and MI
+          Perform CRC-16 integrity check.
+1. Extract Metadata and create Data Packet (DP) filter rule.
+          Metadata contains either 5-tuples or pattern/mask/offset that match DPs
+          ppf::api::KeywordCriterion(5-tuple or pattern/mask/offset)
+
+  October 16, 2008     TOP SECRET//COMINT//RELTO USA,FVEY                   6
+
+
+                          TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+               Data Packet Processing
+     1. Identify an exfil packet that matches DP filter rule.
+     2. Modify to original IP destination address.
+     3. Modify to original protocol fields (IP, UDP, TCP).
+     4. Decrvpt/unmunge transport layer payload.
+           -       Have now recovered the original captured packet.
+
+     1. Associate metadata with recovered packet.
+           -       Implant CASN, Turmoil link CASN
+     1. Perform protocol specific processing.
+           -       Reinject? Bundle?
+           -       Need option to force packets to be &quot;strongly selected&quot;.
+October 16, 2008          TOP SECRET//COMINT//RELTO USA,FVEY                 7
+
+
+                       Questions?
+
+
+October 16, 2008   TOP SECRET//COMINT//RELTO USA,FVEY   8
+
+
+                   Supplemental Material
+
+
+October 16, 2008      TOP SECRET//COMINT//RELTO USA,FVEY   9
+
+
+                      TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+     FASHIONCLEFT &amp; Turmoil
+• Adding FASHIONCLEFT capability to Turmoil
+  supports these missions:
+     - VPN
+           • Provide IKE/I SAKMP key exchanges obtained from unique TAO
+             accesses to the VPN Attack Orchestrator.
+     - VoIP
+           • Create new high bandwidth exfiltration path to Turmoil for
+             streaming VoIP to overcome limited CDR bandwidth.
+     - Others
+           • Automatic exfil path discovery?
+             Etc...
+
+October 16, 2008      TOP SECRET//COMINT//RELTO USA,FVEY                  10
+
+
+                   TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+         Library Reuse: CDR • PPF
+    TAO Common Data Receptor
+     - Access Control Point (ACP, C)
+     - SURPASSPIN Inner/Outer (SP-in, SP-out, Java)
+     - libftsk (FOGYNULL Technique Software Kit, C)
+    Turmoil Packet Processing Framework (C++)
+     - Atomic Event Generator (AEG)
+     - Stateful Event Generator (SEG)
+     - Event Filter (EF)
+     - Packet-to-Packet Transform Engine (TE)
+October 16, 2008   TOP SECRET//COMINT//RELTO USA,FVEY   11
+
+
+                          TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+               ACP &quot;Equivalent API
+    Cache::setTimeWindow                           Acp: :getStatus
+    Cache::setSize                                      Cache::getArchivingStatus
+    Cache: :getlnfo                                     SaFilter::getList
+    Cache: : clear                                      DpFilter::getList
+    Cache: : enableArchiving                            Cache::getlnfo
+    Cache : : disableArchiving
+    Cache : : getArchivingStatus                   Acp::checkRawPacket
+                                                        (packet processing callback)
+    SaFilter: : set                                     cache the packet
+    SaFilter:¡delete                                      • if cacheFull
+    SaFilter::getList                                          - archivelfEnabled
+    SaFilter::clearList                                        - warnlfInCacheTimeWindow
+                                                        find/process all matching DpFilters
+    DpFilter: : set                                     find/process unique matching SaFilter
+         Create DpFilter &amp; check cache for match
+    DpFilter:¡delete
+    DpFilter::getList
+    DpFilter::clearList
+
+
+October 16, 2008          TOP SECRET//COMINT//RELTO USA,FVEY                             12
+
+
+                        TOP SECRET//COMINT//RELTO USA,FVEY
+
+             To     be     Determined
+• Tasking &amp; Monitoring of Turmoil
+     - Add/Delete/Query tasking (JMS ITx?)
+     - Add/Delete/Query other processing/config options (MBean?)
+     - Tasking/configuration persistence
+     - Processing metrics &amp; logging
+     - Should tasking use CDR .icf files? (Implant Config Files)
+     - Should Turmoil interface w/ PUZZLECUBE? (TAO tasking database)
+• Protocol Processing
+     - Metadata: Implant CASN + Turmoil link CASN
+     - Reinject? Packet Bundling?
+          • VoIP, VPN, etc.
+     - Force Strong Selection Option: On/Off
+     - Turmoil 30-sec DFCE vs. CDR 15-minute packet cache
+
+
+October 16, 2008        TOP SECRET//COMINT//RELTO USA,FVEY              13
+
+
+                       TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+                   Current CDR Tasking
+• FLASHHANDLE Mission Manager (FMM)
+     - Provides tasking to CDR/SURPASSPIN
+• FMM Server
+     - Reads configuration information from the PUZZLECUBE database
+     - Allows the operator to add/change tasking
+           • (including generating implant encryption keys)
+• Tasking changes are:
+     - Sent back to PUZZLECUBE via JDBC messages
+     - Published via JMS messages to SURPASSPIN
+           • SURPASSPIN stores the tasking in a persistent POJO cache.
+
+October 16, 2008       TOP SECRET//COMINT//RELTO USA,FVEY                14
+
+
+                                TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+        Implant Configuration File (.icf)
+# (4843) HAMMERCHANT                                   #
+ICF_NAME      4843.alb2O00O.00000113.21Mar2007         IMPLANT RSA INF
+ICF DTG       Wed Mar 21 18:12:33 2007                 RSANAME Infrastructure_Key_E.rsa
+                                                       RSAINF0 Wed Aug 25 10:17:29 2004, rsagenkey v2.0
+ICF INFO      (4843) HAMMERCHANT FOR TARGET ID
+                                                       RSASIZE 1024
+              0xalb20000
+                                                       RSAMOD 32
+IMPLANT_ID    0x4843
+                                                         0xe420b8d5, 0x47673b7a, 0xaf4c39al, 0xc704d5ba,
+IMPLANTVER    1                                          [_7 lines deleted...]
+TARGET ID     Oxalb2O00O                               RSAMU 33
+DEPLOYMENT ID 0x00000113                                 0xed5692bl, 0x449323bb, 0xed7653e5, 0xcd9feb5e,
+TARGET_CN     HAMMERCHANT_BatonRouge                     [...7 lines deleted...]
+TARGET IP     172.32.6.113                               0X00000002
+TARGET_HOST   BatonRouge                               RSAPRIV 32
+#                                                        0x63c5f12b, 0xdlb85426, 0x4f5a681c, 0x68be4748,
+# IMPLANT LP[l-9]   [Tunnel-Id:]ip-address[:port(s)]     [...7 lines deleted...]
+# Tunnel-Id:       2-Fashioncleft                      RSAPUB 32
+IMPLANT_LP1     2:68.1.1.178:12000                       0x00000003, 0x00000000, 0X00000000, 0X00000000,
+                                                         [...7 lines deleted...]
+IMPLANT_LP2     2:68.1.1.178:12001
+IMPLANT_RC6_CV1 e3d3ae0a b341adel 4dce30eO 77861acc
+                                                       #
+                                                       IMP LANT_RSA_IMP
+                                                       RSANAME
+                                                          (4843)_HAMMERCHANT_at_HAMMERCHANT_(alb20000/00000113)
+                                                       [[..same format as IMPLANT_RSA_INF...]
+
+
+     October 16, 2008           TOP SECRET//COMINT//RELTO USA,FVEY                                    15
+
+
+                       TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+                   Packet Cache Options
+• CDR uses a 15 minute packet cache.
+     - SAs are sent multiple times per session and the cache is searched for matching
+       DPs to mitigate dropped SAs.
+
+• Simple Cache:
+     - Use existing Turmoil cache (Delay Flow Control Engine).
+• Large Cache:
+     - Create a large cache that allows a 15 minute delay.
+
+• Options:
+     - Start with Simple cache and see if we miss too many DPs. If problems then
+       implement Large cache.
+     - Start with a Large cache and see if we can keep up with data rate &amp; memory
+       requirements. If problems then scale back to Simple cache.
+
+
+October 16, 2008       TOP SECRET//COMINT//RELTO USA,FVEY                        16
+
+
+                          TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+                   Simple Packet Cache
+   The hardware LightDelay provides a 30 second cache.
+   The software XFSPF provides a 2 second cache.
+   Pros:
+        1. No problems with buffering data since Turmoil does it automatically.
+        2. No work required to implement cache.
+    Cons:
+        1. Cache is much smaller than 15 minute (900 seconds = 30x 30) CDR
+           requirement.
+        2. Cache delay is further reduced by unspecified latency to register new DP
+           filters after receipt of SA.
+        3. Many DPs would be ignored if SA is missed/delayed.
+              -    Possibly &quot;mitigated&quot; by sending multiple SA copies in first 30 (or 2) seconds
+                   of exfil.
+October 16, 2008          TOP SECRET//COMINT//RELTO USA,FVEY                                17
+
+
+                       TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+                    Large Packet Cache
+      Implement large 15-minute packet cache within AEG.
+      Pros:
+           1. Meets CDR cache requirement.
+           2. Most/all DPs should be processed even if initial SA is missed/delayed.
+
+      Cons:
+           1. Violates normal Turmoil architecture. May not be possible/feasible to
+              implement a large cache at typical Turmoil rates.
+           2. Requires caching all IP packets sent to &quot;CDR IP address&quot;, then manually
+              searching for DP hits instead of letting the PPF search packets.
+           3. Time/effort required to implement.
+
+October 16, 2008       TOP SECRET//COMINT//RELTO USA,FVEY                       18
+
+
+                   TOP SECRET//COMINT//RELTO USA,FVEY
+
+
+              SA/DP ID &amp; Processing
+
+
+October 16, 2008   TOP SECRET//COMINT//RELTO USA,FVEY 19</pre></details>
+        <p class="graph-note">Text, markings and dates were extracted automatically and may contain errors. The PDF is the authoritative copy.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../../index.html">
+            <img src="../../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../../index.html#cover">What we cover</a>
+          <a href="../../index.html#latest">Latest</a>
+          <a href="../../index.html#about">About</a>
+          <a href="../../usaid-files-graph.html">USAID Files</a>
+          <a href="../../snowden-archive.html">Snowden Archive</a>
+          <a href="../../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+          <!-- PENDING counsel/terms confirmation: include this Grok credit only if counsel confirms SpaceXSI/Grok terms apply to these portraits. Exact tool, prompt, and commercial-use terms are currently UNCONFIRMED. -->
+          <!-- <p class="footer-meta">Team portraits created with Grok. These images are AI-generated and are not photographs of real people.</p> -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../snowden-archive/doc.js" defer></script>
+  <script src="../../js/follow-card.js?v=2" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

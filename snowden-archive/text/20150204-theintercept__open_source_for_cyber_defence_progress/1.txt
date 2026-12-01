@@ -1,0 +1,126 @@
+                          very small      Current work is BIRD SEED. JTRIG's BIRDSTRIKE provides the scraping already, but only for handfuls of IDs, and doesn't repeat. The tweets requires data mining. Experiment run by CDT for NDR
+twitter traffic for vulnerabilities       use twitter API in standard way      hourly?     malware/vulnerability
+                                                                                                                               (MB)            using Cyber Cloud, and has OPP-LEG approval already.
+                                                                                           researchers
+                                          direct web scrape (if allowed).
+certain blogs and CERT web sites                                                                                                               TR-CISA have previously run several contracts looking at this problem, with a view to delivery to CNE. Final wrap up work is scheduled to automate the derivation of SEM rules (see TR-FSP) from open
+                                          MHS OSINT pages have                 hourly?     by list of specific sites/pages     small (GB)
+for vulnerabilities                                                                                                                            source information such that machines matching those rule (vulnerabilities) can be found in passive. Wanted by NDR (ref MARBLE POLLS) and GovCERT. See Open source vulnerability sources.
+                                          examples?
+certain CERT IRC chatrooms for                                                                                                 v.small         NB: Assume will include some encrypted IRCs. Wanted by GovCERT. Maybe a MARBLE POLLS source.
+                                          direct IRC access (if allowed)       hourly?     by list of specific IRCs
+vulnerabilities                                                                                                                (MB)
+certain CERT email lists for                                                                                                   v.small
+                                          direct reception                     hourly?     by list of specific mailing lists                   NB: Assume will include some encrypted email (including PGP). Wanted by GovCERT. Maybe a MARBLE POLLS source.
+vulnerabilities                                                                                                                (MB)
+Commits to open source code
+                                                                                           by specific code projects,
+repositories and security patch           GitHub etc.                          daily?                                          small (GB) Requested by NDR [REDACTED].
+                                                                                           presumably
+check-ins
+                                          Scraped via SHORTFALL
+Emerging Threats 'Open'                                                        Daily?      By updated Snort rules              ???             Approval granted from OP-LEG to scrape info.
+                                          framework
+
+[edit] Bulk Infrastructure Data
+
+                                                                                                         Update
+ Knowledge required                                          Available from                                      Filtering Volumetrics                                                                                            Comments
+                                                                                                       frequency
+known                                                                                                  several                         SpamHaus import is already an exploit-level service from ITServices. TR-CISA have just completed an initial study of open sources of this sort of information, with an initial delivery of sample data
+                            eg, SpamHaus block lists, DNS block lists (dnsbl.abuse.ch), DNS blackholing
+malware/bot/spam                                                                                       times a   none      small (GB) to CDO. Longer term, we can set up an automated service to fetch this regularly from the Internet, although initially we will use JTRIG infrastructure. Some directly requested by CDO via
+                            lists (malwaredomainlist.com), Drive-by downloads (blade-defender.org) etc.
+servers/orbs/relays                                                                                    day                             [REDACTED].
+                                                                                                       several
+                            eg, Clean MX (support.clean-mx.de), and perhaps Google's Safe Browsing API
+known good lists                                                                                       times a   none      small (GB) Directly requested by CDO via [REDACTED]
+                            could be used (see blog entry?
+                                                                                                       day
+                                                                                                                           very small
+known ORB servers           from sources eg, GhostNet                                                  daily     none                  idea from CDO
+                                                                                                                           (MB)
+
+[edit] Miscellaneous
+
+                                                                                                                        Update
+                         Knowledge required                                        Available from                                    Filtering Volumetrics                                                                                                Comments
+                                                                                                                      frequency
+                                                                      need to find out how we get them at the                                                [REDACTED] apparently got complete list of .gov.uk domains via JANET in June 2011. [REDACTED] trawled KED (and therefore probably Akamai whois data) to find some List X
+UK address to protect                                                                                              weekly?           none         small (GB)
+                                                                      moment.                                                                                network info.
+USER_AGENT strings, sources, and expected frequency                   ?                                            weekly?           none         small (GB) see User Agent prototype by [REDACTED]. Of wider interest.
+Malware development and hacking techniques being                                                                                                               CKX currently working with E-crime to identify and evaluate forums of potential interest. This project may extend to active monitoring of and reporting on discussions in selected forums.
+                                                                      requires covert monitoring of forums         weekly?               ?        ?
+discussed in forums                                                                                                                                            CKX Ops Manager is [REDACTED].
+                                                                                                                                                                                                                                                                                                                                    POC: [REDACTED]               )
+                                                                                                                                                                                                                                                                                                                                   POC: [REACTED] (mail           )
+
+                                                                                                                                                                                                                                                                                                                                  POC: [REDACTED] (mail           )
+Retrieved from "[REDACTED]"
+Categories: Cyber Defence | Open Source Information
+
+Views
+
+
+        Page
+
+
+         Discussion
+         Edit
+         History
+         Delete
+         Move
+         Watch
+         Additional Statistics
+
+Personal tools
+
+
+         [REDACTED]
+         My talk
+         My preferences
+         My watchlist
+         My contributions
+
+Navigation
+
+
+         Main Page
+         Help Pages
+         Wikipedia Mirror
+         Ask Me About...
+         Random page
+         Recent changes
+         Report a Problem
+         Contacts
+         GCWeb
+
+Search
+
+
+                                 Go   Search
+
+Toolbox
+
+
+         What links here
+         Related changes
+         Upload file
+         Special pages
+         Printable version
+         Permanent link
+
+
+         This page was last modified on 25 June 2012, at 09:42.
+         This page has been accessed 640 times.
+         All material is UK [http://www.gchq/organisation/ck/opensource/policy_strategy/copyright/ Crown Copyright] © 2008 or is held under licence from third parties. This information is exempt under the Freedom of Information Act 2000 (FOIA) and may be exempt under other UK information legislation. Refer any FOIA queries to
+         GCHQ on 01242 221491 x30306 or infoleg@gchq.gsi.gov.uk
+         Privacy policy
+         About GCWiki
+         Disclaimers
+
+TOP SECRET STRAP1 COMINT
+The maximum classification allowed on GCWiki is TOP SECRET STRAP1 COMINT. Click to report inappropriate content.
+
+

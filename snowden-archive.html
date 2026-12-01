@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snowden Archive: searchable documents · Korvix Prime</title>
+  <meta name="description" content="Full-text search of the Snowden documents published by news outlets from 2013 to 2018, with dates, outlets and classification markings.">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="Snowden Archive: searchable documents · Korvix Prime">
+  <meta property="og:description" content="Full-text search of the Snowden documents published by news outlets, 2013 to 2018.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="snowden-archive/archive.css">
+</head>
+<body class="page-graph page-archive">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Korvix Prime home">
+        <img src="assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#cover">What we cover</a>
+        <a href="index.html#latest">Latest</a>
+        <a href="index.html#about">About</a>
+        <a href="usaid-files-graph.html">USAID Files</a>
+        <span class="nav-current">Snowden Archive</span>
+        <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="a-title">
+      <div class="wrap">
+        <div class="page-hero">
+          <span class="section-label">Research</span>
+          <h1 id="a-title">Snowden Archive: document search</h1>
+          <p class="page-note">Search the full text of <span id="n-docs">474</span> documents from the Edward Snowden disclosures, as published by news outlets between 2013 and 2018. Filter by year, outlet or classification marking, then open a document to read its text or the original PDF.</p>
+        </div>
+        <form class="arc-search" id="f" role="search" onsubmit="return false">
+          <label class="muted" for="q">Search</label>
+          <input id="q" type="search" placeholder='e.g. xkeyscore, "upstream collection", tor' autocomplete="off">
+          <select id="sort" aria-label="Sort results"><option value="rel">Best match</option><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+        </form>
+        <p class="muted arc-help">Words are matched in any order. Put a phrase in "quotes" to match it exactly. Add a minus sign to exclude a word, e.g. <code>prism -facebook</code>. The last word also matches as a prefix.</p>
+        <div class="arc-wrap">
+          <aside class="arc-filters" aria-label="Filters">
+            <h4>Year</h4><div id="fy" class="arc-chips"></div>
+            <h4>Classification</h4><div id="fc" class="arc-chips"></div>
+            <h4>Outlet</h4><div id="fo" class="arc-chips"></div>
+            <button type="button" class="lnk" id="clear">Clear filters</button>
+          </aside>
+          <div>
+            <p class="graph-note arc-count" id="stats" aria-live="polite">Loading the archive…</p>
+            <ol class="arc-results" id="res"></ol>
+            <nav class="arc-pager" id="pager" aria-label="Result pages"></nav>
+          </div>
+        </div>
+        <p class="graph-note"><strong>About these files.</strong> Every document here was already published by a news outlet or government body; the date and outlet shown come from that first publication. Titles, dates and outlets are taken from the archive file names. Classification markings and dates are found automatically in the text, so they can be incomplete or wrong; read the PDF to confirm. <span id="ocr-note"></span> Text is shown as extracted and may contain recognition errors.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="index.html">
+            <img src="assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="index.html#cover">What we cover</a>
+          <a href="index.html#latest">Latest</a>
+          <a href="index.html#about">About</a>
+          <a href="usaid-files-graph.html">USAID Files</a>
+          <a href="snowden-archive.html">Snowden Archive</a>
+          <a href="artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+          <!-- PENDING counsel/terms confirmation: include this Grok credit only if counsel confirms SpaceXSI/Grok terms apply to these portraits. Exact tool, prompt, and commercial-use terms are currently UNCONFIRMED. -->
+          <!-- <p class="footer-meta">Team portraits created with Grok. These images are AI-generated and are not photographs of real people.</p> -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="snowden-archive/archive.js" defer></script>
+  <script src="js/follow-card.js?v=2" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

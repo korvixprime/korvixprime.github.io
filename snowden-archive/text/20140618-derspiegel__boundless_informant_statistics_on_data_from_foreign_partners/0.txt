@@ -1,0 +1,24 @@
+FOREIGN PARTNER - Last 30 Days              CHI              DHR
+
+
+           Dec 10                  Dec 17                                                Dec 24           Dec 31                      Jan
+
+
+     Signal Profile                                           Most Volume                                       5 Techs
+                                                  •
+
+
+                           FCS
+
+                           INMAR                      DS-800: 4,412,003,504 Records               LOPERS: 4,510,421,333 Records
+                       H   MOIP
+                           HFCF                       DS-204A: 1.691.419.171 R ecords             FALLOUT: 2,353,011,704 Records
+                           VSAT
+                           PSTN                       UKC-302A: 1,245,1 09,650 Records            JUGGERNAUT: 1,010,007,659 Records
+                           CHI
+
+                                                      UKC-215: 937,317,036 Records                TERRAIN: 759,466,600 Records
+
+                                                      US-907LA: 471,250,864 Records               DRTBOX 637,165,195 Records
+
+

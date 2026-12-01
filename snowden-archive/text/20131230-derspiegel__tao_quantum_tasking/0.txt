@@ -1,0 +1,321 @@
+uer Spiegel, 30 uecemDer 2013
+http://www.spiegel.de/netzwelt/netzpolitik/quantumtheorv-wie-die-nsa-weltweit-rechner-hackt-a-941149.html
+http://www.spiegel.de/fotostrecke/nsa-dokumente-so-ueDernimmt-der-geheimdienst-fremde-rechner-fotostrecke-105329.html
+
+
+(TS//SI//REL) Only R&T Analysts can submit QUANTUMTHEORY Tasking to the
+QUANTUM team. TOPI Analysts can submit QUANTUMNATION Tasking through
+Target Profiler. The biggest difference is QUANTUMTHEORY deploys a stagel implant
+called VALIDATOR (soon to be COMMONDEER) and QUANTUMNATION deploys a
+stageO implant called SEASONEDMOTH (SMOTH). SMOTHs die within 30 days of
+deployment unless requested to extend the life.
+
+(TS//SI//REL) This presentation does not cover FAA QUANTUM, but if you identify an
+active selector, compare the SIGAD in Marina to the SIGAD on the GO QUANTUM wiki
+page to see if FAA QUANTUM is an option.
+
+(TS//SI//REL) This presentation is geared towards targets seen at US-       . If you are
+unfamiliar with this SIGAD, it is equivalent to a TS//NF SIGAD that cannot be
+mentioned in this PowerPoint. You can contact the POC of this brief for more
+information.
+
+
+             Web Browsing (Exploit with QUANTUM
+  •   The concept                              man-on-the-side)
+       • QUANTUM is a man-on-the-side capability. If your t a r g e t has a selector
+          t h a t is active in the last 14 days, vulnerable to t h e QUANTUM technique,
+          and seen by an SSO site t h a t has QUANTUM capabilities, t h e n there m i g h t
+          be the o p p o r t u n i t y to d e t e c t t h a t c o m m u n i c a t i o n in real-time and piggy
+          back w i t h the requested c o n t e n t back into the t a r g e t ' s network and
+          i m p l a n t t h e host.
+
+         •   QUANTUMTHEORY can be used only if a TAO Project is set up (must
+             coordinate w i t h your R&T Analyst)
+
+         •   QUANTUMNATION can be used regardless of a TAO Project (TOPI does the
+             tasking in Target Profiler)
+         •   The biggest difference is QUANTUMTHEORY deploys a s t a g e l i m p l a n t
+             called VALIDATOR (soon to be COMMONDEER) and QUANTUMNATION
+             deploys a stageO i m p l a n t called SEASONEDMOTH (SMOTH). SMOTHs die
+             within 30 days of d e p l o y m e n t unless requested to extend t h e life. The
+             exploit technique is t h e same.
+
+
+TOP SECRET//COMINT//REL TO USA. FVEY                                                                             3
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+
+     1 Target togs into his
+
+
+    %   Yahoo account
+
+
+     Target
+                                          Yahoo's
+                                         Web Server
+
+
+                              SSO Site
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+
+     1. Target fogs into his                                        ^ ^ ^
+         Yahoo account              Internet R o u t e
+    ^                               r " ®                               m
+     r
+          ^ ^                                                     Yahoo's
+         Target                                                 W e b   SerVi
+
+
+                                        V
+                                        SSO Site
+                                     2. SSO site sees the
+                                  QUANTUM tasked Yahoo
+                               selector's packet and forwards
+                                it to TAO's FOXACID Server
+
+
+        QUANTUM Capabilities - NSA
+      (TS//SI//REL) NSA QUANTUM has the greatest success against <yahoo>, <facebook>,
+      and Static tP Addresses. New QUANTUM realms are often changing, so check the GO
+      QUANTUM wiki page or the QUANTUM spySpace page to get more up-to-date news,
+
+      N5A QUANTUM is capable of targeting the following realms:
+             * * IPv4_public      • mailruMrcu
+             • * alibabaForumUser * msnMailToken64
+             * • doubleclickID        * qq
+             * * emailAddr        • facebook
+             • * rocketmail       • simbarUuid
+             * * hiSUid           • twitter
+             * * hotmaiiCID       • yahoo
+             * * linkedin     * yahooBcookie
+             * • mail         • ymail
+             • * mailruMrcu       • youTube
+             • * msnMailToken64       • WatcherlD
+                      *                                                           n t w Allan f 11fyn linn
+                                                                   " T ^ .   1 L'i M 1 . :ìh!Vel.wIJ-I1 • : I ^1.!:;-JJ1.
+
+
+TOP SECRET/ÏCOMINT^REL. TO USA, FVEY                                                                              5
+
+
+          QUANTUMTHEORY - GCHQ
+     If a Partnering Agreement Form (PAF) is set up with GCHQ for
+     the CNO project, then the R&T Analyst can utilize GCHQ
+     QUANTUMTHEORY to include additional capabilities such as;
+               • • ALIBABA     • AOL
+               • • BEBO_EMAIL         • DOUBLE_CLICK
+               • • FACEBOOKCUSER * GOOGLEPREFID
+               • • GMAiL          * HI5
+               • • HOTMAIL        * LINKEDIN
+               • • MAIL RU    W MICROSOFT_MUID
+               • • MICROSOFT_ANONA       • RAMBLER
+               • • RADIUS     • SIMBAR
+               • • TWITTER        • YAHOOB
+               • • YAHOO_L/Y      • YANDEX_EMA1L
+               • • YOUTUBE        * IP Address
+                 More i n f o r m a t i o n on: https://wiki.gchq/   /QUANTUMBISCUIT
+           If you cannot get to the link try: http://
+
+
+TOPSECRETOCOMIN-WRiLTOUSA. FVEV                                                        16
+
+
+                 QUANTUM SIGDEVyour- target
+                                      QFDs  (Yahoo,
+      (TS//SI//REL) Find all Selectors associated to vour tarqet (Yaho<
+      Yahoo B Cookies, Facebook, Hotmail, etc) using Marina, NSA or
+      GCHQ QFDs.
+         NSA SATC QFDs:
+  A L T E R E G O QFD: • I u  i                            p     i
+
+        GCHC Queried Selector                                              Alternate Selector                 Oueried         Alternate       Intersection       Score
+                                                                                                              Selector        Selector                           11-1001
+                                                                                                              Degree           Degree
+                                       atue.l64>                                     <f4cebook>                                           5                              40
+                                                                                                                          4                                  2
+
+                                       <itue.l64>                                         <i»si>                          6               2                  2           60
+
+                                       atue.l64>                                      <ynboo>                                          439               61              59
+                                                                                                                         6?
+  D O G C O L L A R QFD:
+
+                            Selector                           T/pe                        Enrichment Value              Observations First Seen Date Last Seen Date
+                                <6
+                                 fcebook>                 MSPIAT M                                                                429 20120
+                                                                                                                                          /52
+                                                                                                                                            /4 20130
+                                                                                                                                                   /32
+                                                                                                                                                     /7
+       S k i p t o Step 5 o n c e y o u h a v e all o f y o u r s e l e c t o r s . . .
+
+
+TOP SECRET//COMINT//REL TO USA. FVEY                                                                                                                                          6
+
+
+                                                                                                                — »
+
+
+QUANTUM SIGDEV - Marina
+St6p l l   Skip to Step 5 if you used the QFDs to identify alternate selectors
+4
+    (TS//SI//REL) If you do not use the GCHQ or NSA QFDs you can use Marina. Run a
+    Marina Selector/Identifier Profile (Federated) search for a 3 month range to look for
+    additional selectors.
+
+
+                 O^\fartna
+                C * MOW         Vuacfi        »«Jt«   Krtorlr • Ct. l'<**y      rmtad •                                                        ICflal
+                                                                  Stt«(« miic
+                 iNRk
+                 V>) j j                                          •MntiHmw                         l I H P H H i          •          •
+                                                                  Xjefictoori
+                 8 _}Attw«UMr                                     Sfwttut.                          201111X0          1       00:00 00 v     ErriCMt*   20120210   23:9959   v
+                                                                                                                                                                                 3 Months   "        hi
+                 1 ->»f*OY
+                 a _iftvtv»                                        sctnlor*
+                 *
+                 •* _ J M M j f «                                    J M )      d ^ n M       OC«ncM*                                                                                 S^NMi 2
+                                                                        idvt/n                                                     to*»                               h X                       PI
+                 -J-_J(t«Mf                                                                                                                                           kit
+
+
+                                                                    <X*Ct M I   Utm arm • Mart if*":)."! 1 « i w t f i L l t v < c m v m t f r r « '
+                       O V * K t 0 f Pro»*-
+                                                                   Minorsy m f f i
+                 Jl . «Mrto»
+                 4 . . . 5c*rtM>crvT
+                                                                     \>M)       ^ h K M
+                 4 CjSvranary
+                 J» MAttHt,                                          ««tarty
+
+
+                                                                   BUDiaw
+
+
+      (TS//SI//REL) Once the query finishes, look at the Equivalent IDs section. This will show
+      you other selectors that your target is using. This is determined by linking content
+      (logins/email registrations/etc). It is worth verifying that these are indeed selectors
+      associated to your target. NSA QUANTUM works best against <yahoo> and
+      <facebook>. Although, it is worth making note of a <gmail> selector for possible GCHQ
+      QUANTUM support or for your own notes.
+
+
+S c W t o r Summary: < = l b
+
+Web Cam Photo»: 0
+O Equivalent IDs: 5                    New Selector                                     Known Selector
+       Page 1 01 1                F*ef (None/ Layout (Defout) • * Vlsualire m » Save As * feobLoad Complete
+        •        Application     Entity A         A ® > 4, E 9      Activity               ^       Entity B
+
+  1     •   eMail                                      4        Kasa*d                       <yahoo>
+  2     •   eMail                                                 has display name
+  3     •   eMail              £>grftai.com<go©0e>    <0          has a* d                     <yahoo>
+  4     •   JM                        ^<SJcypeOser>               has a» id                                   <skypeMafic*en>
+
+
+    4
+:           (TS//SI//REL) If your search was on a <yahoo> email address, then click on Machine
+            IDs and look for a recent <yahooBcookie>. YahooBcookie's are unique to a specific
+            computer and can hold other <yahoo> addresses that are being logged into on that
+            computer as long as the user does not clear browser cookies. If you see multiple
+            <yahooBcookie> pick the most recent Last Heard date. Also higher the Num Heard is,
+            the more likely that selector does not change.
+
+    RecPNfii Mrn.vort: ••-= 21
+
+    login«: < = ¿7
+                  0
+
+            M«hane I D s 18
+                                                                                                                                   New Selector
+                 Pape 1   oil     •   •.    q*   F«er(Ndn»)* LovailDer®.*}*         - V o j a l r e h * Sar.e M   be-.' Statu'.' lam
+                                A|ip*..ii»-.n                        Afiivp iHcr              A® >                              Mjirhtn#- W   A®>
+        1    Q                                                            5yah»>                                                                                    2D11UIS 13S2Q3Î     201IJ2W lOJSSTT
+                                                                                                                     maefaji.o (cc«rc-!tia?: r f t . s.o; wrdMsnt
+        Z • ft**                                                                                                                    «patooeooote»                   201112» t O l N K   20i7iiXî5 10IW22
+
+        3 niW                                              M    <yah»?                                                            <.>af>xi:t>ctae>                  2Ô1ÏÎ2KIOOILÎ2      20111X6 1C022«
+
+        * Q                                                 WKBey«hco>                                                                                              a n n u s 135212?   20111205IC0123Z
+            | j nc^i                                      ^l^m^^^B^Ydhsi»                                            rrœlaj*.0 (ccrrfwstCie. rue 5.5)               20111116 1333157 20111205 1C01J62
+        6    Qirtt-                                                       «y«hoa>                                                                                   201111151352cez     iOlll2C6«C»nCC
+
+        7 •«Mai                                                                                                                    <V3N)0BfC<ltil>                  20IIUÎ5CS1SCM7      ?0IIII2SC63?,W
+
+
+                                                                 Unique Selectors Found:
+                                                                 i                       <yahoo>   (Known Selector)
+                                                                 7              @gmail.com<google> (New Selector)
+                                                                 3                  <yahooBcookie> (New Selector)
+
+
+                                                        TOP SECRET//SI//REL USA, AUSh CAN, GBR, NZL
+
+
+     J q i i f V i t l r r.t H
+                                                     New <gt?oglti> selector
+            ]    \      Applii^ Jut-i-Ciri                  fnMy A             /              ^   ®    5   •   m                           AWivtty                     M i t r P
+ !           |—g NMjp!                                ¡5-ii JI7ilS-J i i .1 l •i'Tj n
+ 2           Q , eM»l                                                                                                            h i t cHfDtay r i w w
+                                                     '.|jL< iji 1 n .lA LUhi -yi jh.1 i ^ j       m_                             h-.-i-, jdij • ]
+ 4              n " M                                                      '•^»•pnJii-r >                                        I w fll' sH
+
+
+ (TS//5I//REL) Since                                   @gmaiLcom<googie> is a new selector, you will want to
+ do a Marina Selector Profile query on it to see if there are additional accounts
+ associated io the target. Remember NSA QUANTUM cannot target the <googie>
+ selector,
+(TS//S1//REL)      • E q u i v a l e n t IUP: i      ^
+
+
+You can do         H ' —1 1ftppllcatkjn         of 1    2 • -•-•• ' , - n r - ..-Ivf. r i l i r l l i r . '                  V i i U B l c » fcf S a v e A s Trols :t-in,.-> - o k o c ^ m r
+                                                                                                                                                                          T        T
+
+
+                                                           fniity A                                                                                                                En( B y B
+                                                                                                            j j i i i - J ftwir"jtuglr -
+      this by      1              eMail                  Byjal.ijainagpn^leji
+
+clicking on the                                 2;
+                                                        n
+                                                                                               Ssktrtor Oetflis
+
+                                                3       •        io'
+                                                                 « M i d    jb •       j i L-awlidgt           1
+                                                                                                                                                                           -.VjtlM?
+selector, scroll                                             m                                                     • d K m U S - v i :r
+                                                        n
+                                                                                               trei/ttes
+down to Selector
+                                                                                               Charts
+Profile, and click                                                                             •VI- Nil P i n ' . n
+Range                                                                                          r'vdd TO IfKjut^y
+                                             fiifWrirJriirilrtLU: - - 3 ?
+
+                                                • FtcvErsc L a n t a c t n b
+                                                                                                                                                    Lfcer Atfj-tty   •iesri-1 'iea>r)
+                                                                                                                                                    FVKinefl         fl-cngs-
+                                                • bent Meisafl-es:                 '£
+
+
+                                                                                                                                     L
+                                                                                                                                                    Havel L.i.r.jl
+                                             fifictstv-ed    yiefs^iis:
+
+                                             (EHjirn:   S=22                                                                                        F n d !n
+
+
+                                             P-jsnwub: U
+
+
+(TS//SI//REL) Change the query to search for the last 3 Months and click SUBMIT
+      Se

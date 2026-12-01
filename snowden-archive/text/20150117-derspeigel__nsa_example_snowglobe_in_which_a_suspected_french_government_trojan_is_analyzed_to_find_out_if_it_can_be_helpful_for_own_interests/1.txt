@@ -1,0 +1,168 @@
+r
+            - Developer username: titi
+    • Babar is a popular French
+      children's television show
+    • Titi is a French diminutive for
+      Thiery, or a colloquial term for a
+      small person
+
+    Safeguarding Canada's security through information superiority
+    Préserver la sécurité du Canadapar la supériorité de I'informatioi                                            v d l   IdQcl
+                TOP SECRET // COMINT // REL TO CAN,LAUS, GBR, NZL, L
+
+
+                                  Overall Classification: TOP SECRET II COMINTII REL TO CAN, AUS, GBR, NZL, USA
+I   ^   I   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                                      Attribution: Language
+
+            ko used instead of kB - a quirk of the French technical
+            community
+            English used throughout C2 interface, BUT phrasing
+            and word choice are not typical of a native English
+            speaker
+            - An attempt at obfuscation?
+            Locale option of artifact within spear-phishing attack set
+            to "fr FR"
+
+
+    Safeguarding Canada's security through information superiority                                                   _
+    Préserver la sécurité du Canadapar la supériorité de I'informatioi                                            v d l   IdQcl
+                TOP SECRET // COMINT // REL TO CAN,LAUS, GBR, NZL, L
+
+
+                            Overall Classification: TOP SECRET II COMINTII REL TO CAN, AUS, GBR, NZL, USA
+
+1*1   Communications Security
+      Establishment Canada
+                                Centre de la sécurité
+                                des télécommunications Canada
+
+
+         Attribution: Intelligence Priorities
+
+ • Iranian science and technology
+       - Notably, the Atomic Energy Organization of Iran
+       - Nuclear research
+ • European supranational organizations
+       - European Financial Association
+ • Former French colonies
+       - Algeria, Ivory Coast
+ • French-speaking organizations/areas
+       - French-language media organization
+ • Doesn't fit cybercrime profile
+
+Safeguarding Canada's security through information superiority
+Préserver la sécurité du Canadapar la supériorité de                         l'informatioi                  v d l   IdQcl
+
+           TOP SECRET // COMINT // REL TO CAN^AUS, GBR, NZL, L
+
+
+                                     Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+              Communications Securityy   Centre de la sécurité
+              Establishment Canada       des télécommunications Canada
+
+
+                                                                         SNOWGLOBE.
+Discovery
+Development
+Victimology
+Attribution
+SNOWGLOBE
+Questions
+
+
+                             Safeguarding Canada's security through information superiority
+                             Préserver la sécurité du Canada par la supériorité de l'information                      Canada
+                                                                                                                           21
+
+
+                               Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+         Communications Security   Centre de la sécurité
+l + l    Establishment Canada      des télécommunications Canada
+
+
+                                             SNOWGLOBE.
+
+        CSEC assesses, with moderate certainty,
+        SNOWGLOBE to be a state-sponsored CNO effort, put
+        forth by a French intelligence agency
+
+
+  Safeguarding Canada's security through information superiority                                                / n   11*1
+  Préserver la sécurité du Canadapar la supériorité de l'informatioi
+             TOP SECRET // COMINT
+                                                                                                                Canada
+                                                                                   TO CAN2MJS, GBR, NZL, L
+
+
+                                   Overall Classification: TOP SECRET I I C O M I N T I I REL TO CAN, AUS, GBR, NZL, USA
+I   ^   I   Communications Security/   Centre de la sécurité
+            Establishment Canada       des télécommunications Canada
+
+
+                                  SNOWGLOBE Program
+
+    • C2 nodes worldwide (including Canada, US, UK)
+            - Free hosting
+            - Compromised
+    • 3 implants
+            - SNOWBALL 1
+            - SNOWBALL 2
+            - SNOWMAN
+    • Victims in Spain, Greece, Norway, France, Algeria,
+      Cote d'Ivoire
+            - Intense focus on Iranian science and technology organizations
+    • Likely French intelligence
+            - Specific agency unknown
+    Safeguarding Canada's security through information superiority                                                              J'A1
+    Préserver la sécurité du Canadapar la supériorité de l'informatioi                                                     I d U c l
+
+                 TOP SECRET // COMINT // REL TO CAN2AUS, GBR, NZL, L
+
+
+                               Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+         Communications Security   Centre de la sécurité
+l + l    Establishment Canada      des télécommunications Canada
+
+
+                                   What We Don't Know
+
+  • Any persona details
+  • How they get their non-free LPs
+         -      Exploitation?
+         - Special source?
+  • Last hop (operator to infrastructure)
+         - Believed to be Tor-based...
+  • Which agency within the French intelligence community
+    might be responsible
+         - Who's driving the intelligence requirements
+  • Efforts against the SNOWMAN crypt continue
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canadapar la supériorité de I'informatioi                                            v d l   IdUcl
+
+             TOP SECRET // COMINT // REL TO CAN,1AUS, GBR, NZL, L
+
+
+                                    Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+              Communications Security   Centre de la sécurité
+   l + l      Establishment Canada      des télécommunications Canada
+
+
+                                         QUESTIONS AND COMMENTS
+Discovery
+Development
+Victimology
+Attribution
+SNOWGLOBE
+Questions
+
+
+                             Safeguarding Canada's security through information superiority
+                             Préserver la sécurité du Canada par la supériorité de l'information                     Canada
+                                                                        UNCLASSIFIED                                      25
+
+

@@ -1,0 +1,317 @@
+                                                                                   PRRRII—R///»R>«HMT/IO/«P>N4 NO
+                                                                                       OLOIXL • //V^V^IVIIIN I    I UO
+
+
+                                                                       USSID S PO018
+                                                     Legal Compliance and Minimization
+                                                                Procedures
+
+                             m Main body of SP0018 Compilation of
+                               responsibilities from the FISA, E.O.
+                               12333, and DoD Regulation 5240.1 -R as
+                               they apply to the U.S. SIGINT system
+                             • covers collection, processing, retention,
+                               and dissemination
+
+
+de ct ur nr vr Tt .f /I/ *IIAVsV*MVIII^i
+                              i u i i L i T »I o//£UO£U
+                                                  f t i o n < i Ino
+                                                                  UO
+
+
+                                                          e lc. ruDi vCl .TIi//VsVJIVMIN
+                                                          o                   / r n n m i T ii M no
+                                                                                               ((¿UJ£U I uo
+
+
+                                         What is "Collection"?
+       -¿-Targeting a SPECIFIC
+          COMMUNICANT (e.g. a terrorist, a
+          foreign minister, a computer hacker)
+
+          • Collecting based upon SUBJECT
+            MATTER (e.g. nuclear proliferation,
+            oil sales, economics)
+
+
+UUUIXL. I II VsV^IVIIIN I ll£.\J<J£.\l   I uo
+
+
+                                                                        e c m r T ; ; r r » M i M T i / i r t » i n < no
+                                                                        U U V / I \ I _ I N U U M I I I N I I V O I U I UU
+
+
+                                                     SP0018 Section 4
+
+                                                     The Four Rules
+                              No
+                                                             without Attorney
+                             general approval
+                             No U.S. Persons in the U.S. without a
+                             Court Order
+                             No U.S. persons outside the U.S. without
+                             a Court Order
+                             Foreign persons outside the U.S. -- fair
+                             game
+
+
+c c r D C T / / r n n / i i M T / / o n , n n 4 nQ
+WUWI\k. • / / W i l l I I * I HbWWfaW I vv
+
+
+                                Targeting by Subject Matter
+                                USSID SP0018 Section 5
+
+                 • Selection terms that:
+                    • have intercepted or
+                    • are likely to intercept
+                 • U.S. Person communications
+                 . MUST BE DESIGNED
+                    • (to the greatest extent practicable under
+                      the circumstances)
+                 • to DEFEAT communications that
+                 • do not contain foreign intelligence
+
+n r A n r T l ^ / M D U i T i m n o o n i l no
+OCV/l\C I / Vs V^/ IVII I'M I ll£UJ£U I UU
+
+
+                                                                    ccrDCT/rm/iiMTirtftoon^
+                                                                    wi—N^l XI— I I W l l l l l l   • II4UI(&U   I UU
+
+
+                     Presumptions
+                           (If no other information is available)
+
+                                             In the U.S., then U.S. person
+
+                                             Outside the U.S., then foreigner
+
+
+c c P D C T / r r \ M i M T / / i n o i n H no
+Wb.VI\l_    I IWUIIIII1    • //          i   v   u
+
+
+                                                                         ocrDCT/rniuiiKiT//on'im
+                                                                         WUVI1L.   I I UVI1III1   I /1 i.\J\Ji.\J   I VU
+
+
+                                                Targeting Definitions
+                    Targeting U.S. Persons
+                                     • INADVERTENT (Did not know is a U.S. Person)
+
+                                           INCIDENTAL (Legitimate foreign target; as a by
+                                           product NSA acquires U.S. Person
+                                           information/communications)
+
+                                           REVERSE (Target foreign entity to intentionally
+                                           acquire U.S. Person information/communications)
+
+
+DcrncT/rnMikiT/rtn'îon'ino
+UUUIXL.   Il W I I I I I 1   IlliiUOtU   I WW
+
+
+                                                                          g t v / [ \ t I / VsWIVIIIN I (/¿UOZU I UO
+
+                                                         USSID SP0018
+                                                          Dissemination
+                       Allow access to non-minimized raw traffic
+                       voice/data database
+                       Provide copy of a non-minimized piece of
+                       raw traffic
+                       Disclose (orally or in writing) the contents
+                       of non-minimized raw traffic
+                       Disclose (orally or in writing) the identity
+                       of a U.S. person contained in an NSA
+                       product
+
+
+Qi=r*DCT/mMiMT//on'iorM n«
+W   In ^r •   BI   W   Itili 1 I I Ifl>W « a V   I   W
+
+
+                                                               ccrDCT/mMiKiT/nnMnilB
+                                                               V 7 U V I X L . I I WV/ITIII1 I l l ^ U v l b V   I u   u
+
+
+                                                  USSID S PO018
+                                                   Dissemination
+                         Authorized Recipients of Raw Traffic
+
+                                   THE SIGINT PRODUCTION CHAIN
+                                People who Collect Raw Traffic
+                               People who Process Raw Traffic
+                                People who Retain Raw Traffic
+                           People who Manage the SIGINT Process
+                        People who do Oversight of the SIGINT Process
+
+
+ocrDCT/rnn/iiKiT//onion'inQ
+W U W I \ I _   IIWWIIIII1   Ill«iWWfaW   I O O
+
+
+                w                                              m m —• II_ i—• _ _   W ,   _   _,.   ,-,   . _   ed it-W
+                                                                                                                      /*n
+                                                                                                                        UcLT /1o/rVsVSIVIIIM
+                                                                                                                                  i i i i i i M T / /1oll£.\JyJ£.\J
+                                                                                                                                                        n W n ' i n o1 WW
+
+                                                USSID SPO018
+                                          Dissemination
+                E^amp>les of Non-SIGINT Production Personnel
+•                   V
+
+
+                                      • A Customer in Another Agency (e.g. CIA,
+                                        FBI)
+                                      • Another Agency's Liaison Representative to
+                                        NSA
+                                      • Non-SIGINT producing NSA Organizations or
+                                        Personnel (e.g Security (Q), Personnel (MD))
+                                      • NSA Employees Detailed/Assigned to
+                                        Another Agency (e.g. CIA/TMO, IOTC)
+                                      • Any person not necessary to Produce the
+                                            SIGINT Product
+    CCrDCT/rrni/llMTi/Ortoon^no
+    C k   v i   • / W V I I I I I 1   • Ut-\JyJ£-\J   1   UU
+
+
+                                                                          v i k v i x i - i / / w m i i N i /¿.UOI.U i uo
+
+
+                           Who is the target?
+                              - U.S. Person or Non-U.S. Person
+                           Where is the target?
+                              - In the U.S. or Outside the U.S.
+                           What kind of communications will be collected?
+                              - Private (e-mail, wire, cell, encrypted) or Non-Private
+                            How will the communications be collected?
+                              - Passively or Actively
+                           Where will the communications be collected?
+                              - In the U.S. or Outside the U.S., or in International
+                                Waters, or from Outer Space
+
+
+f » r r > n r T i i o n i m k i Ti /n/ o n , ) i n i • no
+OE^Vsrvt^i/fVsv^mn*                                    uu
+
+
+                     Office of General
+Questions?
+                      Counsel
+                     (Operations/Intel Law)
+
+
+  NSOC has an attorney on call 24/7!
+
+
+USSID SP0018 and Raw Traffic
+         Databases
+
+
+ m
+ il)                    C O)
+ r/ìi   O               CG C
+ u)     Q)              O) 03
+-O
+ u)i    L»
+<1—)
+
+ Co     £
+Q
+        CO (O
+
+
+        0 CO
+        > Jd
+ si)    CO
+        co        (
+                  T S
+
+
+            0
+Q           CO
+            CD
+        co _Q
+        ro   CD
+             ra
+
+
+OU/V^IVL^ 1 / / V^V^IVJLJLI > 1 1 / I . U ^ I U I U C
+
+
+                                         Access and Retention
+                                     USSID SP0018, Section 6
+             5)-Years on-line
+              Up to 10 years off-line—request for historical searches
+                made to OIPR
+              Some retention exceptions
+                Recognizes intrusiveness of SIGINT
+              FISA Data: Depends upon nature of data -check
+                USSID SP0018, Annex A, and/or call SV
+
+
+                                                           O C r D C T / / r r i ^ 4 T M T / n A ' ) O A l AO
+                                                           O I J ^ I V U I /; W V M I I I 1/IZ.UJZ.UIUU
+
+
+V/SJ//   ) E-JVJaiJ Address Targsiing
+Specific e-mail addresses of valid
+                          i outside
+           countries may be
+targeted regardless of email J k
+domain without additional      v^J?
+authority.
+
+
+/ ^ R W M N R X T R R A T NR^RW /TT\TT//IAOAI N I
+V^V^I > 1 XX^X^IN X X NJL// ^WLVXXL-N X / ! ¿.KJ A. 7 X
+
+
+       (C/ / SI/ /|                                       Targe ting   CicirificcicioriSj
+              Targeting Deceased U.S. People or
+         spmmunications devices registered to them
+                            requires:
+         a. a VERY strong foreign intelligence
+               purpose
+         b. mission driver
+         c. approval of the NSA OGC
+
+
+                                                                                       \TT-T A T / / T T X T T / / " > ATO 1 1 T2
+                                                                        L W I M XJ_Y.L_,I> I ±r\.±^i i WIVIJLI > x i /     J.
+
+
+s«—   CT^*
+       mm
+      r
+ŒI
+
+
+(D I—
+
+
+3 V/J
+
+
+   O    VL/
+        O
+   o .s
+~o CO CO
+
+
+g
+Ol
+C/1 ^
+—) (l)
+O       ^
+•S °
+O -j_)
+      m
+
+
+CÁ)
+
+

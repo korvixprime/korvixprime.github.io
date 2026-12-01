@@ -1,0 +1,320 @@
+TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+
+          NATIONAL SECURITY AGENCY
+          CENTRAL SECURITY SERVICE
+
+
+          (U) CLASSIFICATION GUIDE FOR
+     NSA/CSS QUANTUM COMPUTING RESEARCH
+                       10-25
+
+
+                       Effective Date: 21 September 2011
+
+                      Revised Date(s):
+
+
+                      CLASSIFIED BY: //s//
+
+
+                      REASON FOR CLASSIFICATION: 1.4 (c), (g)
+                      DECLASSIFY ON: 25 years*
+
+
+                      ENDORSED BY:
+
+
+TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+
+      TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+                      (U) Change Register
+Change No.              Change              Date Made     By
+                                             mm/dd/yy   (initials)
+
+
+      TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+
+       TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+CLASSIFICATION GUIDE TITLE/NUMBER: (U) NSA/CSS Quantum Computing
+Research, 10-25
+
+PUBLICATION DATE: (U) 21 September 2011
+
+OFFICE OF ORIGIN: (U) The Laboratory for Physical Sciences/R3
+
+POC: (U//FOUO)
+
+ORIGINAL CLASSIFICATION AUTHORITY: (U)                                          ,
+      , Community Integration, Policy and Records
+
+(U//FOUO) This document establishes information security guidelines on NSA/CSS-sponsored
+research in the field of quantum computing (QC). The objectives defining the scope of this
+research activity are:
+
+       1) (S//REL) To assess if it is to NSA’s benefit to continue research into whether
+       practical-scale QC can be developed within a reasonable timeframe, to identify its most
+       promising physical embodiment(s), and to formulate a credible scenario for its large-scale
+       development;
+
+       2) (U//FOUO) To gain an understanding of the computational cryptanalytic capabilities
+       of quantum computers; and
+
+       3) (U//FOUO) To identify practical cryptographic methods that are not susceptible to
+       quantum computational attack.
+
+(S//REL) These guidelines do not cover the possibility of large-scale cryptologic QC
+development programs at NSA, but only the research and planning preliminary to, and in
+possible support of, such programs.
+
+(S//SI//REL) Much of the research in quantum computing is still very basic and is most
+effectively pursued in NSA-funded open research programs. These programs play a critical role
+as the major source of new ideas and for training future researchers in the field. However, NSA
+is pursuing more than just basic, unclassified research. NSA is also attempting to preserve the
+SIGINT potential of quantum computing (i.e., the cryptanalytic applications of QC) while
+simultaneously attempting to protect the information security of both the Government and
+private sectors against hostile QC attacks (i.e., the cryptographic, mission assurance applications
+of QC of interest to the Information Assurance community). These goals must be pursued at the
+classified level.
+
+(U//FOUO) There are several fundamental reasons for classifying QC research:
+
+       1) (TS//SI//REL) To protect NSA’s efforts to develop cryptanalytic QC to attack high-
+       grade public key encryption systems by denying adversaries information concerning
+       NSA’s assessment of, and/or plans for, large-scale QC development;
+
+
+       TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+
+             TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+             2) (S//REL) To enable us to track our adversaries’ degree of success or failure in similar
+             QC development efforts; and
+
+             3) (U//FOUO) To protect our own systems against adversarial cryptanalytic QC efforts.
+
+     (S//REL) Based on this, the distinctions between unclassified and classified information
+     contained in this guide attempt to differentiate between unclassified basic-level, academic-scale
+     research of scientific interest, and more comprehensive classified research which might disclose
+     techniques that may otherwise be possible to protect, or which might imply, rightly or wrongly,
+     serious intent on NSA’s part to pursue large-scale development of cryptanalytic quantum
+     computers.
+
+    Description of Information          Classification/   Category   Declass               Remarks
+                                          Markings
+A. (U) General
+                                     UNCLASSIFIED          N/A        N/A      (U) Details may require handling
+A.1. (U) The fact that NSA:
+                                                                               as UNCLASSIFIED//FOR
+•   (U) Acknowledges the                                                       OFFICIAL USE ONLY or may be
+    potential of Quantum                                                       classified.
+    Computing (QC) in the field of
+    cryptanalysis.
+
+•   (U) Tracks the development of
+    QC technology.
+•   (U) Conducts QC research.
+
+•   (U) Funds selected QC
+    research of unspecified
+    external entities.
+
+•   (U) Conducts and sponsors
+    research in QC mathematics
+    and algorithms, complexity
+    theory, experimental physics,
+    theoretical physics, control,
+    and/or error correction.
+
+•   (U) Discusses QC theory with
+    unspecified external
+    researchers within and outside
+    the United States.
+A.2. (U//FOUO) The fact that       UNCLASSIFIED//FOR       N/A        N/A      (U) Details may require
+NSA conducts unspecified           OFFICIAL USE ONLY                           classification and may be
+classified research in QC with no                                              compartmented.
+additional details.
+(U) Cooperation With Other Organizations
+A.3. (U//FOUO) The fact that       UNCLASSIFIED            N/A        N/A      (U) Details, including specifying
+NSA cooperates with other U.S.                                                 which U.S. organization, may
+organizations (e.g., academic                                                  require handling as
+organizations, national                                                        UNCLASSIFIED//FOR
+laboratories, and other U.S.                                                   OFFICIAL USE ONLY or may be
+intelligence agencies) on basic,                                               classified.
+unclassified QC research without
+
+
+             TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+
+              TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+additional details.
+A.4. (U//FOUO) The fact that           UNCLASSIFIED//        N/A        N/A       (U//FOUO) Details, such as the
+NSA cooperates with the Second         FOR OFFICIAL USE                           particulars of research jointly
+Party partners on basic,               ONLY                                       undertaken by NSA and a
+unclassified QC research without                                                  specified Second Party partner,
+additional details.                                                               may be classified.
+A.5. (U//FOUO) The fact that           UNCLASSIFIED//        N/A        N/A       (U) Details, including specifying
+NSA cooperates with other U.S.         FOR OFFICIAL USE                           which U.S. organizations or
+organizations (e.g., academic          ONLY                                       Second Party partners, may be
+organizations, national                                                           classified. Coordination with the
+laboratories, and other U.S.           See Remarks                                other party may be required to
+intelligence agencies) or Second                                                  arrive at a mutually-agreeable
+Party partners, on classified QC                                                  classification.
+research.
+(U) Research Information
+A.6. (U) Details regarding or          UNCLASSIFIED          N/A        N/A       (U) Information is generally
+results of NSA-conducted or                                                       UNCLASSIFIED, except for
+-sponsored unclassified research.      See Remarks                                information on breakthroughs. See
+                                                                                  A.12 below.
+A.7. (U//FOUO) Non-technical           CONFIDENTIAL//       1.4 (c)   25 years*   (U) Details may require higher
+details (e.g., scheduling) regarding   REL TO USA, FVEY                           classification.
+NSA-conducted or -sponsored            at a minimum
+classified QC research.
+A.8. (U//FOUO) Technical details       SECRET//REL TO       1.4 (c)   25 years*   (U) Details (e.g., cryptanalytic
+regarding or results of NSA-           USA, FVEY                                  applications) on specific research
+conducted or -sponsored classified     at a minimum                               may require higher classification
+QC research.                                                                      and/or compartmentation.
+A.9. (U) The existence of a            SECRET//             1.4 (c)   25 years*   (U) Higher classification and/or
+specific classified QC research        REL TO USA, FVEY                           compartmentation may be required
+project.                               at a minimum                               to protect specific projects.
+A.10. (U//FOUO) Any                    SECRET//REL TO       1.4 (c)   25 years*   (U//FOUO) For example, the fact
+information relating to a              USA, FVEY                                  that NSA decides to fund or not to
+determination that QC is or is not     at a minimum                               fund a specific classified QC
+cryptologically useful to NSA.                                                    research project would be
+                                       See Remarks                                classified SECRET//REL TO
+                                                                                  USA, FVEY or higher.
+A.11. (U) The reason for a             CONFIDENTIAL//       1.4 (c)   25 years*   (U) Details may require higher
+significant change in size or          REL TO USA, FVEY                           classification and/or
+direction of the NSA QC research       at a minimum                               compartmentation.
+program.
+(U) Breakthroughs
+A.12. (U//FOUO) The fact of or         UNCLASSIFIED//FOR     N/A        N/A       (U) Analysis by NSA of the
+specific details of changes in         OFFICIAL USE ONLY                          significance of a breakthrough will
+NSA’s understanding of the             at a minimum                               normally require classification
+likelihood, timescale, required                                                   (generally at the S//SI//REL TO
+resources, or method of                See Remarks                                USA, FVEY level at a minimum)
+implementation of cryptanalytic-                                                  and/or compartmentation.
+scale QC because of a
+breakthrough achieved through
+open research.
+A.13. (U//FOUO) The fact of a          SECRET//SI//REL TO   1.4 (c)   25 years*   (U) Details and significance of the
+change in NSA’s understanding of       USA, FVEY                                  breakthrough may require higher
+the likelihood, timescale, required    at a minimum                               classification and/or additional
+resources, or method of                                                           compartmentation.
+implementation of cryptanalytic-       See Remarks
+
+
+              TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+
+              TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+scale QC because of a
+breakthrough achieved through
+classified research.
+A.14. (U//FOUO) The specific           TOP SECRET//SI//    1.4 (c)   25 years*   (U) Details and significance of the
+details of a change in NSA’s           REL TO USA, FVEY                          breakthrough may require
+understanding of the likelihood,       at a minimum                              additional compartmentation (e.g.,
+timescale, required resources, or                                                a method of implementation may
+method of implementation of            See Remarks                               leverage additional equities
+cryptanalytic-scale QC because of                                                protected under a compartment).
+a breakthrough achieved through
+classified research.
+B. (U) Level A/Level B QC Research
+B.1. (U) The fact that NSA             UNCLASSIFIED         N/A        N/A       (U) See the descriptions of Level
+conducts Level A and Level B QC                                                  A and Level B in the Definitions
+research with no additional details.                                             section.
+     .
+B.2. (U//FOUO) The fact that           UNCLASSIFIED//FOR    N/A        N/A
+Level A is unclassified QC             OFFICIAL USE ONLY
+research and/or Level B is
+classified QC research.
+B.3. (S//REL) The fact that NSA        SECRET//REL TO      1.4 (c)   25 years*
+defines specific limits to             USA, FVEY
+distinguish Level A QC research
+from Level B QC research.
+B.4. (S//REL) The specific values      SECRET//REL TO      1.4 (c)   25 years*   (U//FOUO) The values are
+distinguishing Level A QC              USA, FVEY                                 expected to change over time
+research from Level B QC                                                         based on achievements in the open
+research.                                                                        community.
+C. (U) QC Algorithm Research
+C.1. (U) The fact that NSA-            UNCLASSIFIED         N/A        N/A       (U//FOUO) Publically known
+conducted or -sponsored                at a minimum                              algorithms are generally
+unclassified research has achieved                                               unclassified. However, because of
+a quantum algorithm improvement        See Remarks                               their relevance to NSA's QC effort
+of an unclassified classical                                                     or cryptanalytic capabilities,
+algorithm with polynomial run-                                                   improvements to an unclassified
+time.                                                                            algorithm may be protected as
+                                                                                 determined on a case-by-case
+                                                                                 basis. Contact guide POC.
+
+                                                                                 (U) General algorithm research
+                                                                                 falls under this category.
+C.2. (U) The fact that NSA-            UNCLASSIFIED         N/A        N/A       (U//FOUO) Publically known
+conducted or -sponsored                at a minimum                              algorithms are generally
+unclassified research has achieved                                               unclassified. However, because of
+a quantum algorithm improvement        See Remarks                               their relevance to NSA's QC effort
+of an unclassified classical                                                     or cryptanalytic capabilities,
+algorithm yielding a polynomial                                                  improvements to an unclassified
+speed-up.                                                                        algorithm may be protected as
+                                                                                 determined on a case-by-case
+                                                                                 basis. Contact guide POC.
+
+                                                                                 (U//FOUO) A polynomial speed-
+                                                                                 up of an unclassified algorithm
+                                                                                 may make some intractable
+                                                                                 cryptanalytic problems tractable.
+
+
+              TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+
+
+              TOP SECRET//SI//REL TO USA, AUS, CAN, GBR, NZL
+C.3. (U) The fact that NSA-            UNCLASSIFIED         N/A           N/A      (U//FOUO) Publically known
+conducted or -sponsored                at a minimum                                algorithms are generally
+unclassified research has achieved                                                 unclassified. However, because of
+a quantum algorithm improvement        See Remarks                                 their relevance to NSA's QC effort
+of a classical algorithm yielding a                                                or cryptanalytic capabilities,
+super-polynomial speed-up.                                                         improvements to an unclassified
+                                                                                   algorithm may be protected as
+                                                                                   determined on a case-by-case
+                                                                                   basis by the originating Agency.
+                                                                                   Contact guide POC.
+
+                                                                                   (U) For example, a polynomial
+                                                                                   time algorithm for solving Graph
+                                                                                   Isomorphism.
+C.4. (U//FOUO) The fact that           UNCLASSIFIED         N/A           N/A      (U) For example, it is known that
+NSA has determined that a                                                          QC breaks cryptosystems based on
+specific classical public-key                                                      RSA, Diffie-Hellman, and elliptic
+cryptography design is or is not                                                   curve cryptosystems.
+secure against QC attack where
+the security or non-security of the                                                (U) For assistance in
+algorithms is widely known and                                                     determination, contact guide POC.
+publicly available.
+C.5. (U//FOUO) The fact that           SECRET//REL USA,    1.4 (c)     25 years*   (U) Specific designs may require
+NSA has determined that a              FVEY                                        higher classification and/or
+specific classical public-key          at a minimum                                compartmentation
+cryptography design is or is not
+secure against QC attack for           See Remarks
+algorithms for which the security
+or non-security is not widely
+known and publicly available.
+D. (U) Programs and Plans
+D.1. (TS//SI//REL) The existence       TOP SECRET//SI//    1.4 (c)     25 years*   (U) Details indicating specific
+or nonexistence of any NSA plan        REL TO USA, FVEY                            planning or program development
+or program to build a                  at a minimum                                may require compartmentation.
+cryptanalytic-scale quantum
+computer.                              See Remarks
+
+
+E. (U) Information Assurance
+E.1. (U) The fact of a vulnerability   TOP SECRET         1.4 (c)(g)   25 years*    (U) Refer to the Information
+of a specific U.S. Government                                                      Assurance Vulnerabilities and
+cryptosystem to QC attack.             See Remarks                                 Weaknesses Classification Guide,
+        

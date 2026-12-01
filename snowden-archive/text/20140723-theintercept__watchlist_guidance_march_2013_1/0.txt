@@ -1,0 +1,390 @@
+UNCLASSIFIED//FOR OFFICIAL USB ONLY/SENSITIVE SECURITY INFORMA1TON
+
+
+                   WATCH LISTING
+                    GUIDANCE
+
+
+U N C L A S S 1 F 1 E D / / F O R O F F I C I A L USE O N L Y / S E N S I T I V E S E C U R I T Y 1 N F O R M A I T O N
+
+  WARNING: This record contains Sensitive Security Information that is controlled under 49 CFR
+    parts 15 and 1520. No part of this record may be disclosed to persons without a "need to
+    know", as defined in 49 CFR parts 15 and 1520, except with the written permission of the
+  Administrator of the Transportation Security Administration or the Secretary of Transportation.
+  Unauthorized release may result in civil penalty or other action. For U.S. government agencies,
+          public disclosure is governed by 5 U.S.C. 552 and 49 CFR parts 15 and 1520.
+
+
+UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+          2013 WATCH LISTING GUIDANCE
+               TABLE OF CONTENTS
+
+CHAPTER 1: WATCHLISTING PROCESS AND PROCEDURES                      5
+
+
+I.      INTRODUCTION                                                5
+
+II.     WATCHLISTING AUTHORITIES                                    6
+
+III.    CONSTITUTIONALLY PROTECTED ACTIVITIES                      10
+
+IV.     WATCHLISTING POLICIES                                      II
+
+V.      WATCHLISTING STANDARD: IDENTIFYING AND SUBSTANTIVE
+        DEROGATORY CRITERIA                                        12
+
+VI.     WATCHLISTING PROCESS OVERVIEW                              13
+
+VII.    ROLES AND RESPONS1BILITES FOR THE WATCHLISTING AND SCREENING
+        COMMUNITY...                                               16
+
+VIII.   QUALITY CONTROL MEASURES                                   17
+
+IX.     NOMINATION PROCEDURES                                      20
+
+X.      PROCEDURES TO REMOVE AN INDIVIDUAL FROM THE WATCH LI ST ...27
+
+XL      REDRESS PROCEDURES                                         28
+
+XII.    PERIODIC REVIEW OF THE WATCHLISTING GUIDANCE               29
+
+
+CHAPTER 2: MINIMUM IDENTIFYING CRITERIA                            30
+
+
+I.      BIOMETRIC NOMINATIONS                                      30
+
+II.     MINIMUM BIOGRAPHIC NOMINATION REQUIREMENT                  30
+
+III.    MINIMUM BIOGRAPHIC INFORMATION REQUIRED FOR EXCEPTIONS TO THE
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                 Page I 1
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+           MINIMUM SUBSTANTIVE DEROGATORY STANDARDS FOR TERRORIST
+           WATCHLISTING                                           32
+
+
+CHAPTER 3: MINIMUM SUBSTANTIVE DEROGATORY CRITERIA                     33
+
+
+I.         INTRODUCTION AND PURPOSE                                    33
+
+II.        REASONABLE SUSPICION                                        33
+
+III.       KNOWN TERRORISTS                                            35
+
+IV.        SUSPECTED TERRORISTS                                        37
+
+V.         EXCEPTIONS TO SUPPORT IMMIGRATION AND VISA SCREENING ACTIVI TIES
+           BY DHS AND DOS                                             42
+
+VI.        SPECIAL CONSIDERATIONS                                      45
+
+VII.       EXAMPLES OF TERRORISM AND/OR TERRORIST ACTIVITIES           47
+
+
+CHAPTER 4: NO FLY, SELECTEE             AND   EXPANDED    SELECTEE    LISTS
+IMPLEMENTATION GUIDANCE                                                50
+
+
+I.         BACKGROUND                                                  50
+
+II.        PRE-CONDITIONS FOR PLACEMENT ON THE NO FLY OR SELECTEE LIST.50
+
+III.       NO FLY LIST CRITERIA                                        51
+
+IV.        FURTHER CLARIFICATION OF NO FLY CRITERIA                    51
+
+V.         SELECTEE LIST CRITERIA                                      54
+
+VI.        EXPANDED SELECTEE LIST CRITERIA                             54
+
+VII.       ACTIONS BASED UPON POSITIVE MATCHES TO THE NO FLY, SELECTEE, OR
+           EXPANDED SELECTEE LISTS                                      54
+
+VIII.      IMPLEMENTATION GUIDELINES                                   55
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 2
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+IX.     SPECIAL SITUATIONS                                            56
+
+X.      NOMINATIONS THAT ARE INELIGIBLE/NOT SUITABLE FOR EITHER TI IE NO
+        FLY OR THE SELECTEE LIST                                      57
+
+
+CHAPTER 5: ENCOUNTER MANAGEMENT AND ANALYSIS                          58
+
+
+I.      INTRODUCTION AND PURPOSE                                      58
+
+II.     PROCESSING TERRORISM INFORMATION FROM ENCOUNTERS WITH
+        POSITIVELY IDENTIFIED KNOWN OR SUSPECTED TERRORISTS           59
+
+III.    CATEGORIES OF TERRORISM INFORMATION FROM ENCOUNTERS WITH
+        POSITIVELY IDENTIFIED KNOWN OR SUSPECTED TERRORISTS OF
+        POTENTIAL INTEREST                                       65
+
+IV.     ENCOUNTER MANAGEMENT ACTIONS                                  69
+
+V.      ROLES AND RESPONSIBILITIES FOR UPDATING EXISTING KNOWN OR
+        SUSPECTED TERRORIST RECORDS AND NOMINATING NEW KNOWN OR
+        SUSPECTED TERRORIS TS BASED ON INFORMATION FROM POSITIVE
+        ENCOUNTERS                                                71
+
+VI.     RESPONSIBILITY TO COORDINATE ANY ACTIONS CONTEMPLATED BASED
+        ON INFORMATION FROM ENCOUNTERS Wil li A KNOWN OR SUSPECTED
+        TERRORIST                                                 73
+
+VII.    EXAMPLES OF TERRORISM INFORMATION TYPICALLY AVAILABLE FROM
+        ENCOUNTERS                                               74
+
+VIII.   OBTAINING ENCOUNTER INFORMATION THROUGII TSC'S DAILY
+        ENCOUNTER REPORTS                                             77
+
+
+APPENDIX 1: DEFINITIONS
+
+APPENDIX 2: HSPD-6
+
+APPENDIX 3: TSC MOU
+
+APPENDIX 4: ADDENDUM B TO TSC MOU
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                    Page I 3
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+APPENDIX 5: INFORMA TION SHARING MOU
+
+APPENDIX 6: EXECUTIVE ORDER 13388
+
+APPENDIX 7: DOJ PROTOCOL ON TERRORIST NOMINATIONS
+
+APPENDIX 8: REDRESS MOU
+
+APPENDIX 9: PRESIDENTIAL MEMORANDUM REGARDING 12/25/2009 TERRORIST
+           ATTACK
+
+APPENDIX 10: ACRONYMS AND ABBREVIATIONS
+
+APPENDIX 11: SUMMARY OF CHANGES AND UPDATES FROM THE 2010
+            WATCHLISTING GUIDANCE
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 4
+
+
+     UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+              CHAPTER I: WATCHLISTING PROCESS AND PROCEDURES
+
+I.         INTRODUCTION
+
+     1.1   A key foundation for TERRORIST'-related screening is the U.S. Government's TERRORIST
+           watchlisting process managed by the Terrorist Screening Center (TSC). The TSC was
+           established by the Attorney General, acting through the Director of the Federal Bureau of
+           Investigation (FBI), and in coordination with the Secretary of State, the Secretary of
+           Homeland Security, and the then Director of Central Intelligence for the Intelligence
+           Community (IC). The TSC is supported by the National Counterterrorism Center (NCTC),
+           the Department of State (DOS), the Department of Homeland Security (DIIS), the IC, the FBI,
+           Law Enforcement Agencies, Regulatory Agencies and Diplomatic Bureaus. The TSC has
+           created and maintains the Terrorist Screening Database (TSDB) or Terrorist Watchlist to serve
+           as the U.S. Government's consolidated watchlist for TERRORISM SCREENING INFORMATION.
+
+     1.2    The current TERRORIST watchlisting process supports the U.S. Government's efforts to combat
+            TERRORISM by: ( 1 ) consolidating the U.S. Government's Terrorist Watchlist in the TSDB; (2)
+           helping SCREENERS and intelligence agencies accurately identify individuals on the Terrorist
+           Watchlist; (3) providing SCREENERS with information to help them respond appropriately
+           during ENCOUNTERS with KNOWN or SUSPECTED TERRORISTS; and, (4) subsequently collecting
+           information about the KNOWN or SUSPECTED TERRORIST for use in assessing threats and
+           conducting investigations.2 The collected information may be incorporated into the Terrorist
+           Identities Datamart Environment (TIDE) and TSDB to enhance the records of KNOWN or
+           SUSPECTED TERRORISTS and may be made available to the wider watchlisting and screening
+           communities. Today, the TSDB also includes information about certain foreign nationals who
+           are associated with TERRORISM, TERRORIST ACTIVITY, or KNOWN or SUSPECTED TERRORIST(S)
+           but for whom there is insufficient DEROGATORY INFORMATION to be independently
+           watchlisted. This may include certain immediate family members of KNOWN or SUSPECTED
+           TERRORISTS, or known associates of KNOWN or SUSPECTED TERRORISTS. These additional
+           categories of records (also known as exceptions to the REASONABLE SUSPICION standard) are
+           maintained to support immigration and screening activities primarily conducted by DOS and
+           DHS. 3
+
+ ' See Appendix 1, Definitions for words or phrases appearing in all capitalized letters throughout this Watchlisting
+ Guidance.
+ 2
+   A SCREENF.R is a Department or Agency that is authorized to conduct TERRORISM screening to determine if an
+ individual is a possible match to a KNOWN or SUSPECTED TERRORIST in the TSDB. The term "SCRF.ENER" is used
+ throughout this document as a general reference to a government official who compares an individual's information
+ with information in the T S D B to determine if an individual is in the T S D B . Certain SCREENERS have components
+ which perform both screening and law enforcement duties and law enforcement officials w h o engage in such activities
+ may normally describe their targeting or other actions in this context as other than "screening." For ease of reference,
+ government officials who compare an individual's information with information in the TSDB will be referred to in the
+ Guidance as "SCREENERS." The internal guidance set forth herein is not intended to create or confer any rights,
+ privileges, or benefits in any matter, case, or proceeding. See United Stales v. Caceres, 440 U.S. 741.
+   See Chapter 3, Section V, infra, for more details. Aside from these limited exceptions, references to the T S D B in this
+ Watchlisting Guidance denote the TSDB as containing information about KNOWN or SUSPECTED TERRORISTS.
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                   Page I 5
+
+
+          UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+      1.3       This Watchlisting Guidance has been developed to help standardize the watchlisting
+               community's nomination and screening processes. It is important to remember, however, that
+               watchlisting is not an exact science. There are inherent limitations in any primarily name-
+               based system and analytic judgments may differ regarding whether subjective criteria have
+               been met. Given these realities, the U.S. Government's watchlisting process attempts to
+               safeguard the American people from a TERRORIST attack while safeguarding privacy, civil
+               rights and civil liberties.
+
+      1.4      Thus, when reasonable minds could disagree on a record, a NOMINATOR will make a
+               determination in favor of sending the nomination to NCTC for consideration and additional
+               review. The TSC has the final decision authority regarding watchlisting determinations and
+               will add an individual's name to the TSDB, consistent with TSC Actions and Processes as
+               further described in Paragraph 1.56.
+
+II.          WATCHLISTING AUTHORITIES
+
+      1.5      On September 16, 2003, the President issued Homeland Security Presidential Directive 6
+               (HSPD-6), which directed the Attorney General to "establish an organization to consolidate
+               the U.S. Government's approach to TERRORISM SCREENING and provide for the appropriate
+               and lawful use of TERRORIST INFORMATION in screening processes."4 TERRORIST
+               INFORMATION was specifically defined to mean "information about individuals known or
+               appropriately suspected to be or have been engaged in conduct constituting, in preparation for,
+               in aid of, or related to TERRORISM." HSPD-6 also directed the heads of Executive
+               Departments and Agencies to provide to NCTC on an on-going basis, "all appropriate
+               TERRORIST INFORMATION in their possession, custody, or control," to the extent permitted by
+               law.
+
+      1.6      The intent of HSPD-6 was to consolidate all TERRORISM INFORMATION at the Terrorist Threat
+               Integration Center (TTIC) - whose functions were assumed by NCTC^ - in a classified
+               database that would then extract Unclassified, For Official Use Only (U//FOUO) TERRORIST
+               IDENTIFIERS for passage to the new organization created by the Attorney General. Thus,
+               concurrent with the issuance of HSPD-6, the TSC was established via the Memorandum of
+               Understanding on the Integration and Use of Screening Information to Protect Against
+               Terrorism {TSC MOU), which was signed by the Attorney General, the Secretaries of State
+               and Homeland Security, and the Director of Central Intelligence (on behalf of the IC).6
+
+
+      4
+          See Appendix 2, HSPD-6.
+      5
+          See FN 8, infra.
+      " See Appendix 3, TSC MOU\ see also Appendix 4, Addendum B to the TSC MOU. In 2004, the Secretaries of State,
+      Treasury, and Defense also became signatories to the Memorandum of Understanding between the Intelligence
+      Community, Federal Law Enforcement Agencies, and the Department of Homeland Security Concerning Information
+      Sharing, dated March 4, 2003 (Information Sharing MOU). Hy doing so, they agreed that all provisions of the TSC
+      MOU and the Information Sharing MOU apply to all entities that are or become a part of their respective Departments.
+
+
+          UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+      Page I 6
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+1.7   Under HSPD-6, consistent with the U.S. Constitution and applicable laws, including those
+      protecting the rights of all Americans, the TSC was to develop and maintain an unclassified
+      database containing the most thorough, accurate, and current identity information possible
+      about KNOWN or SUSPECTED TERRORISTS. The TSC created the TSDB to meet these goals.7
+      The TSDB is also known as the Terrorist Watchlist. The TSDB receives TERRORIST
+      IDENTIFIERS from two sources: NCTC's TIDE provides information concerning KNOWN or
+      SUSPECTED international TERRORISTS and the TSC's Terrorist Review and Examinations Unit
+      (TREX) provides the identities of KNOWN or SUSPECTED domestic TERRORISTS who have no
+      link to international TERRORISM. NCTC's TIDE contains identifying and substantive
+      DEROGATORY INFORMATION on KNOWN or SUSPECTED international TERRORISTS and the FBI's
+      Sentinel system contains supporting information regarding purely domestic TERRORISTS.
+
+1.8   Pursuant to Paragraph (2) of HSPD-6, the NCTC is mandated to "provide [TSC] with access
+      to all appropriate information or intelligence in the [NCTC's] custody, possession, or control
+      that [TSC] requires to perform its functions." NCTC fulfills this function by providing TSC's
+      TSDB with U//FOUO information about KNOWN or SUSPECTED TERRORISTS from NCTC's
+      TIDE and by providing access to TIDE Online, a read-only copy of the TIDE database, to
+      those in the watchlisting community who require access.
+
+1.9   NCTC's establishment by the President was codified by section 1021 of the Intelligence
+      Reform and Terrorism Prevention Act of 2004 (IRTPA).8 Pursuant to IRTPA, NCTC shall
+      "serve as the central and shared knowledge bank on KNOWN and SUSPECTED TERRORISTS and
+      international terror groups." In addition, NCTC "may, consistent with applicable law, the
+      direction of the President, and guidelines referred to in [the statute], receive intelligence
+      pertaining exclusively to domestic counterterrorism from any Federal, State, or local
+      government or other source necessary to fulfill its responsibilities and retain and disseminate
+      such intelligence."9
+
+       1.9.1   All Departments and Agencies arc required to provide NCTC with all T E R R O R I S M
+               I N F O R M A T I O N . Due to the amount of information involved, only a subset of this
+               information is provided in the NCTC prescribed format designed to facilitate direct
+               ingestion into the TIDE. N O M I N A T I N G D E P A R T M E N T S and A G E N C I E S , however, should
+               remain focused on reviewing and watchlisting TERRORISM I N F O R M A T I O N from datasets
+               most likely to contain information about K N O W N or S U S P E C T E D T E R R O R I S T S .
+
+Addendum B to the TSC MOV, which superseded Addendum A, incorporates by reference all provisions of the
+Information Sharing MOU. See Appendix 5.
+7
+  The TSDB consolidates the U.S. Government's TERRORISM screening and lookout databases into a single integrated
+TERRORIST identities database.
+8
+  NCTC initially was created by Executive Order 13354 (August 27, 2004) to serve as the primary organization in the
+U.S. Government for analyzing and integrating all intelligence possessed or acquired by the U.S. Government
+pertaining to TERRORISM and counterterrorism, excepting purely domestic counterterrorism information. Executive
+Order 13354 was revoked by Executive Order 13470 (July 30, 2008) after NCTC was codified in IRTPA section 1021.
+9
+  In addition to the provision of domestic KNOWN or SUSPECTED TERRORISTS directly to the TSC, the T S C ' s TREX unit
+also provides the identities of international KNOWN or SUSPECTED TERRORISTS to N C T C for inclusion in TIDE.
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                Page I 7
+
+
+     UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+1.10 On August 27, 2004, the President issued Homeland Security Presidential Directive 11
+     (HSPD-11), which "builds upon HSPD-6," to enhance TERRORLST-related screening to more
+     effectively detect and interdict SUSPECTED TERRORISTS and TERRORIST ACTIVITIES. HSPD-11
+     defines "SUSPECTED TERRORISTS" as "individuals known or reasonably suspected to be or have
+     been engaged in conduct constituting, in preparation for, in aid of, or related to TERRORISM . . .
+       a n d TERRORIST ACTIVITIES."
+
+
+1.11 To enhance information sharing, another key component of the consolidated terrorist
+     watchlisting system, the President issued Executive Order 13388, which provides that the
+     head of each Agency that possesses or acquires TERRORISM INFORMATION shall promptly give
+     access to that information to the head of cach other Agency that has counterterrorism
+     functions. 10
+
+1.12 On June 5, 2008, the President issued Homeland Security Presidential Directive 24 (HSPD-
+     24) to further build upon the TERRORIST screening policies announced in HSPD-6 and HSPD-
+      I I to protect the nation from TERRORISTS

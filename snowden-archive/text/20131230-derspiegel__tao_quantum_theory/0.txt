@@ -1,0 +1,335 @@
+                UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+Tailored Ac
+
+
+ OVERALL CLASSIFICATION: TOP SECRET//COMINT//REL to USA,FVEY
+
+
+                UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+wm                  ài
+                           A   '
+
+
+ Owivwjriur N SA/C SSM 1-62
+            Otfotf AHM) I OR
+     DodmuTy Or» HP91123
+
+
+              TOP SECRET//SI//REL USA, AUS, CAN, GBR, NZL
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+
+
+                         Internet Router
+
+
+    a.
+     Target
+                                                  Yahoo's
+                                                W e b   Server
+
+
+                            SSO Site
+
+
+                       TOP SECRET//SI//REL USA, AUS, CAN, GBR, NZL
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+
+     1. Target logs into his
+         Yahoo account            Internet Router
+
+
+                                                           Yahoo's
+     Target                                              W e b   Server
+
+
+                                     SSO Site
+
+
+                       TOP SECRET//SI//REL USA, AUS, CAN, GBR, NZL
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+
+     1. Target logs into his
+         Yahoo account              Internet Router
+
+
+    %Target
+                                                                 Yahoo's
+                                                                Web Server
+
+
+                                       SSO Site
+                                     2. SSO site sees the
+                                  QUANTUM tasked Yahoo
+                               selector's packet and forwards
+                                it to TAO"s FOXACID Server
+
+
+              TOP SECRET//SI//REL USA, AUS, CAN, GBR, NZL
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+                                            4. Yahoo server receives the
+                                           packet requesting email content
+
+                         Internet Router
+
+
+    a.
+     Target
+                                                      Yahoo's
+                                                     Web Server
+
+                                                                             NSA
+
+
+                            SSO Site
+                                                                TAO FOXACID
+                                                                     Server
+                                                        3. FOXACID injects a FOXACID url
+                                                        into the packet and sends it back to
+                                                                the target's computer
+
+
+                       TOP SECRET//SI//REL USA, AUS, CAN, GBR, NZL
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+
+
+                                  Internet Router
+
+
+                                                          Yahoo's
+      Target                                             Web Server
+
+   5. FOX ACID packet beats the                                           NSA
+      Yahoo packet back to the
+             endpoint
+
+                                     SSO Site
+                                                                 TAO FOXACID
+                                                                    Server
+
+
+                                                                      \
+
+
+                        TOP SECRET//SI//REL USA, AUS, CAN, GBR, NZL
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+
+
+                                   Internet Router
+
+
+                                                           Yahoo's
+        Target                                            Web Server
+6. The target's Yahoo webpage is
+loaded but in the background the                                            NSA
+   FOXACID URL loads which
+redirects to the FOXACID Exploit
+               Server.                SSO Site
+                                                                  TAO FOXACID
+                                                                     Server
+
+
+                                                                        1
+                                                                            Boo/ I AJten I Hanvlttt
+                                                                                   •tocxnenUSupport
+
+                                                     UHNJvJDT\Ji7Zir
+
+
+              TOP SECRET//SI//REL USA, AUS, CAN, GBR, NZL
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+
+
+                         Internet Router
+
+
+                                                 Yahoo's
+     Target                                     Web Server
+
+                                                                       NSA
+
+
+                            SSO Site
+                                                           TAO FOXACID
+                                                               Server
+                                                    7. If the browser is exploitable
+                                                   and the PSP is safe, FOXACID
+                                                   deploys a Stage 1 implant back
+                                                               to the target
+
+
+                 TOP SECRET//SI//REL USA, AUS, CAN, GBR, NZL
+
+
+What is QUANTUM?
+
+QUANTUM Generic Animation - High Level of How It Works
+
+
+                            Internet Router
+
+
+                                                    Yahoo's
+     Target                                        Web Server
+
+   Target Implanted!                                                      NSA
+
+
+                               SSO Site
+                                                              TAO F OXACID
+                                                                  Server
+                                                       7. If the browser is exploitable
+                                                      and the P S P i s safe, FOXACID
+                                                      deploys a Stage 1 implant back
+                                                                  to the target
+
+
+                                                                   I
+
+
+TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+        QUANTUM Capabilities - NSA
+      (TS//SI//REL) NSA QUANTUM has the greatest success against <yahoo>, <facebook>,
+      and Static IP Addresses. New QUANTUM realms are often changing, so check the GO
+      QUANTUM wiki page or the QUANTUM SpySpace page to get more up-to-date news.
+
+      NSA QUANTUM is capable of targeting the following realms:
+                IPv4_public     • mailruMrcu
+               alibabaForumUser • msnMailToken64
+               doubleclickID        • qq
+               emailAddr        • facebook
+               rocketmail       • simbarUuid
+               hi5Uid           • twitter
+               hotmailCID       • yahoo
+               linkedin       yahooBcookie
+               mail         • ymail
+               mailruMrcu       • youTube
+               msnMailToken64         WatcherlD
+
+
+TOP SECRET//COMINT//REL TO USA. FVEY                                                    5
+
+
+TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+           QUANTUMTHEORY - GCHQ
+      If a Partnering A g r e e m e n t Form (PAF) is set up with GCHQ for
+      the CNO project, then the R&T Analyst can utilize GCHQ
+      QUANTUMTHEORY to include additional capabilities such as:
+                • • ALIBABA             • AOL
+                • • BEBOEMAIL                  • DOUBLECLICK
+                • • FACEBOOKCUSER • GOOGLE PREFID
+                • • GMAIL                  • HI5
+                • • HOTMAIL                • LINKEDIN
+                • • MAIL_RU            • MICROSOFT_MUID
+                • • MICROSOFT_ANONA               • RAMBLER
+                • • RADIUS             • SIMBAR
+                • • TWITTER                • YAHOO_B
+                • • YAHOO_L/Y              • YANDEX_EMAIL
+                • • YOUTUBE                • IP Address
+                  More i n f o r m a t i o n on: h t t p s : / / w i k i . g c h q / r a " " m^i / Q U A N T U M B I S C U I T
+            If vou
+               «r
+                   cannot qet—•
+                                   to t h e link trv: http:// »
+
+                                                                                               ^L   •   • ^L   •   I Ik 1X 1 t"^   -1 ^ -   - -m I ^ .        •*
+
+
+TOP SECRET//COMINT//REL TO USA. FVEY                                                                                                                     16
+
+
+                              TOP SECRET//COMINT//MR
+
+
+                                           VALIDATOR
+
+V A L I D A T O R is a part of a backdoor access system under the FOXACID project. The
+V A L I D A T O R is a client/server-based system that provides unique backdoor access to
+personal computers of targets of national interest, including but not limited to terrorist
+targets. V A L I D A T O R is a small Trojan implant used as a back door against a variety of
+targeted Windows systems, which can be deployed remotely or via hands on access to
+any Windows box from Windows 98 through Windows Server 2003. The LP is on-line
+24/7 and tasking is 'queued', that is, jobs sit in a queue waiting for the target to 'call
+home', then the job(s) are sent one at a time to the target for it to process them.
+Commands are Put a file, get a file, Put, then execute a file, get system information,
+change V A L I D A T O R ID, and Remove itself. VALIDATOR'S are deployed to targeted
+systems and contact their Listening Post (LP) (each V A L I D A T O R is given a specific
+unique ID, specific IP address to call home to it's LP); SEPI analysts validate the target's
+identity and location (USSID-18 check), then provide a deployment list to Olympus
+operators to load a more sophisticated Trojan implant (currently OLYMPUS, future
+UNITEDRAKE). An OLYMPUS operator then queue up commands for the specific
+V A L I D A T O R ID's given by SEPI. Process repeats itself. Once target is hooked with the
+more sophisticated implant, V A L I D A T O R operators tend to cease. On occasion,
+operators are instructed by SEPI or the SWO to have V A I D A T O R delete itself.
+
+
+                                           OLYMPUSFIRE
+
+       OLYMPUSFIRE is an exploitation system that uses a software implant on a
+    Microsoft Windows based target PC to gain complete access to the targeted PC. The
+    target, when connected to the Internet, will contact a Listening Post (LP) located at an
+    NSA/USSS facilities, which is online 24/7, and get its commands automatically.
+    These commands include directory listings, retrieving files, performing netmaps, etc.
+    The results of the commands are then returned to the LP, where the data is collected
+    and forwarded to CES and analysis and production elements.
+
+
+                                          Usmn? Post 2
+
+                                          Lestcnrq Post I
+
+
+                                          Ustmng Post i
+ ONTARGET
+   COVERT                        c Cl
+                   Cisco 24-Port Switch   Ustfftrg Post 7
+CONNECTIVITY
+
+
+                                          Ltstprmq Posti
+
+                                          l«t**fiQ Post e
+FORESTPLACE
+  COVERT
+CONNECTIVITY       Cesco 24-Pon Switch    Ustertng Post 8
+
+
+                                                            Cisco 24Port SwtchSfc
+                                                                                    Caco 24*ort Srfrtch
+
+

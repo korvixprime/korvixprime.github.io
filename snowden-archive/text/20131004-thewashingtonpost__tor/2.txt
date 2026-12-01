@@ -1,0 +1,329 @@
+uilding a new one. Currently, the
+default period of time for this is 10 minutes, and Tor checks every 30 seconds to see if any
+circuits need torn down. So at best there are 10 minutes during which one can perform
+this analysis.
+
+(TS//SI) Second method: Black-box the Tor cloud In order for this attack to
+work, we only need to see connections entering and exiting the Tor cloud. When we see
+an exit server make a request of a service that we are interested in, we keep track of when
+information is sent back into the Tor cloud. We then keep track of each client connected
+to the Tor cloud that receives data afterward for an arbitrary amount of time, probably
+a TCP timeout. This will likely be an enormous number of clients. Each client will have
+a certain probability of being the one that made the request; for example, a client that
+receives information 2 seconds after the service sends back some data is more likely to
+be the one that requested it than a client that receives information 10 seconds after the
+service sends the data. Each time we see the service send information back to that same
+exit server, we track which clients receive data during the right time frame. Each iteration
+will give us a large number of clients, but we are only interested in the clients that receive
+information each time, that is, clients in the intersection of all the sets. The client making
+the requests must be in that intersection. The client with the highest total probability
+over all the iterations is the most likely to be the target.
+
+
+                                              14
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+       (TS//SI) This technique is essentially a wide-scale version of the circuit-tracing tech-
+nique, and is less precise. However, it should be easier to collect this information, as there
+are currently only around 450 publicly known exit servers, and it is easier to watch connec-
+tions from 450 machines to the outside of the Tor cloud than it is to watch all connections
+of all machines, as the circuit-tracing method requires. The hope is that the large amount
+of data we could collect for this method would compensate for its less precise nature.
+
+7.2.2   (S//SI) Locating known hidden services
+(S//SI) In the case of a hidden service, the most likely scenario is that we know about
+a hidden service and to want to know where (i.e. on what machine) it is located. We
+would use a Tor client and connect to the hidden service in order to set up a circuit. See
+appendix C for a description of hidden service circuits. For a normal hidden service circuit,
+circuit tracing would have to stretch across a circuit containing five servers, making it too
+complex, and we can not use the Tor black box approach. Things must be done somewhat
+differently.
+      (TS//SI) If we know the rendezvous point (RP), the analysis becomes more man-
+ageable. We can set a preferred RP using the configuration file of even a basic Tor client.
+This will work for our purposes, but if we do that, then we will be using a normal Tor
+server as a RP, meaning that it will have several connections through it at a given time.
+If we program a custom client to choose an arbitrary RP, perhaps even making the client
+box the RP (see section 8.1), then we can choose a RP outside of the Tor cloud, meaning
+that the only connections through it will be ones related to the hidden service. For this
+attack, assume that we know the RP, as well as the server that it is connected to for this
+circuit.
+      (S//SI) When the client makes a request, it will go to the RP, which will send it
+down another circuit to the hidden service. This gives us a chance to to see what node
+the RP is connected to (call it the first node). Then, we check the timing in the same
+manner as in the basic Tor circuit to see to which servers it is connected. We can ignore
+any connections that go outside of the Tor cloud. We now have a list of potential second
+nodes. In a similar fashion, we check the timing of all of these to see to which servers they
+are connected. One of these is the hidden service.
+      (S//SI) The hidden service will respond, so we will see data come back up the circuit
+to the RP. This gives us another chance to work with the timing to try and figure out
+the circuit. It would be easiest to figure out the second node during this step. One would
+have to see which machines are talking to the first node just before it talks to our RP, and
+correlate that list with our possible second nodes from when the request was sent down
+the circuit. The actual second node should be in the intersection of these two lists.
+      (S//SI) As with the normal Tor circuit, this will likely give us many potential circuits,
+and need to be iterated several times before the hidden service is located. There are two
+main advantages over the same analysis for a normal Tor circuit. The first is that there
+are fewer servers between the RP and the hidden service, meaning that we only need to
+keep track of two possible branches in the circuit, instead of three. The second is that we
+
+
+                                              15
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+can ask the hidden service to connect to the RP as many times as we want, whenever we
+want. This allows us to perform the correlation over and over again, albeit with different
+circuits each time. The more data we have, the more likely we are to locate the hidden
+service.
+      (S//SI) We know that the hidden service will never build a circuit to the RP that
+contains the hidden service machine, although it can be its own RP. Thus, whatever
+machine the hidden service is on will never be the machine that connects to the RP. Every
+time we ask the hidden service to build a circuit to the RP, we keep track of which machines
+are connecting to the RP. Eventually there will be a sizable list of machines that cannot be
+the hidden service. It is doubtful that we will narrow it all the way down to the machine
+on which the hidden service is located, but it will help us prune the possible branches from
+possible second nodes.
+      (S//SI) The hidden service may have a list of nodes that it will never use in a circuit
+(under ExcludeNodes in the configuration file); these will never show up as the machine
+that connects to the RP. It will, however, use a server listed under ExcludeNodes as an RP.
+Also, the hidden service may have set up one or more entry guards for its circuits, meaning
+that the first node from the hidden service (the second node in the above example) will
+always be one of those routers. If it has only set up one entry guard, that machine will
+also never be the one that connects to the rendezvous point. This is unlikely, because most
+of the time one sets up multiple entry guards. A fixed first node effectively shortens your
+circuit by one hop. So this analysis may turn up the hidden service’s excluded nodes and
+entry guards even if it does not locate the hidden service.
+
+7.3    (S//SI) Discovering unknown hidden services
+(S//SI) We did not discover any method to detect previously unknown hidden services.
+If a hidden service is being offered on a machine that is also a Tor server, there may be
+some noticeable difference between its traffic and that of a typical Tor server. However, a
+hidden service may be offered on a machine outside of the Tor cloud.
+       (S//SI) In our time in the lab, we found that running an nmap on a node that is
+offering a hidden service will turn up the port that the hidden service is using to deal with
+incoming connections. It can then be directly connected to, outside of Tor.
+       (TS//SI) There are several issues with this. We must already suspect the machine
+of housing a hidden service to decide to do the nmap, or alternately, nmap several servers
+in the hopes of turning up a hidden service. Then, the machine running the hidden service
+will likely have several ports open, and there is no way to tell which port is offering a
+hidden service just by looking at the list of open ports. A hidden service may even be
+offered on a well-known port such as port 80. We would have to try to connect to each of
+the ports we see open on a machine to determine if there is a hidden service being run. We
+would not even know which protocol the hidden service is running. It may be an HTTP
+server, an FTP server, an SMTP server, etc. The only thing we know is that the protocol
+must run over TCP. It is not enough to attempt to connect once to each port, using an
+HTTP GET request. Several protocols must be tried.
+
+
+                                             16
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+      (S//SI) Also, keep in mind that the people running these hidden services are gener-
+ally very careful, and all of these requests and nmaps are detectable by a canny system
+administrator. We can hide ourselves by using Tor to route our requests, even if we don’t
+try to access the hidden service the Tor way, but the attempt may well be detected. This,
+combined with the shot-in-the-dark nature of the whole enterprise, limits its usefulness.
+
+7.4    (U//FOUO) Man-in-the-middle attack
+(TS//SI) Because Tor’s X.509 certificates are self-signed, it may be possible to perform
+a man-in-the-middle attack using MJOLNIR to forge certificates. Assume that we wish
+to intercept traffic between two Tor servers with the nicknames Alice and Bob. They
+will send X.509 certificates that are structured in a very specific way; see section 5. We
+can use MJOLNIR to create our own Tor-style X.509 certificate with “Alice” or “Bob”
+in the correct location and appear to be the other machine. From here, we carry out a
+man-in-the-middle attack in the normal fashion.
+       (TS//SI) However, this only allows us to get under the layer of TLS encryption.
+As covered in section B.3.2, the client sets up a layer of encryption with the server (for
+example, Bob) by passing it an “onion skin”. Most of the time, this is done using a
+CREATE cell which contains half of a Diffie-Hellman handshake. The contents of this
+CREATE cell are encrypted to Bob’s publicly advertised RSA key. This means that we
+won’t be able to read the CREATE cell, and we still won’t be able to read the contents
+of the cells that go through the man-in-the-middle. All we will be able to see is 3 bytes of
+header on the cells that we would relay through.
+       (TS//SI) If the man-in-the-middle intercepts a CREATE FAST cell, it will be able
+to read the X value that it contains and create a shared secret with the client, in effect
+becoming the first server in the circuit. The intended first server can be completely removed
+from the circuit, and the man-in-the-middle will see which server is second in the client’s
+circuit.
+       (TS//SI) We did not test this in our work, so there may be issues with this attack
+that we did not foresee. At the very least, there is still the obstacle of the authoritative
+directory servers. They act in a fashion similar to a trusted third party. The directory
+listing weakly associates specific RSA public keys with specific server nicknames. If a
+server operator registers their Tor server with the authoritative directory server (this must
+be done out-of-band), then this becomes a strong association, and certificates with Alice’s
+name will not be accepted unless they have Alice’s listed public key. Thus, it may not
+always be possible to perform this attack. However, the authoritative directory servers
+appear vulnerable. See section 8.4 for further discussion.
+
+
+8     (U) Future areas of study
+(TS//SI) There are still many interesting and important areas of Tor functionality to ex-
+plore. As with any software project, there are always bugs to fix and features to add. There
+
+
+                                             17
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+are also two major avenues of exploration in the architecture of Tor itself that warrant
+further study because they may provide ways to discover important target information.
+
+8.1    (U//FOUO) Expanding MJOLNIR’s functionality
+(TS//SI) The Tor code provided a solid basis for our work on MJOLNIR, but every
+modification opens up the opportunity for bugs to arise. All of our work was done in a
+small lab with eight machines, so the MJOLNIR code must be tested on a larger network
+to see if it still behaves correctly, or if its response time is simply too long to be useful.
+There remain large portions of code that are only useful to servers that can safely be cut
+from the MJOLNIR main code. Unfortunately, we did not have enough time to completely
+divorce the client and server sides of Tor’s code.
+      (TS//SI) MJOLNIR still has one major deficiency: it cannot connect to hidden
+services. In order to successfully connect to one, the client must set up a circuit to a
+rendezvous point, then to an introduction point, then must request that the hidden service
+meet it at the rendezvous point. Doing this much is very important, and with the right
+modifications, it becomes possible to have a client be its own rendezvous point. As such,
+there will be only two servers between our client and the hidden service, making a traffic
+analysis attack easier, which may open the way for locating the identity and location of
+hidden services.
+
+8.2    (U) Privoxy
+(U//FOUO) Tor is useful only for rerouting traffic so that one’s location and/or browsing
+habits are kept secret. Tor does not examine the packets it sends for identifying information
+such as IP addresses. Because of this, Tor is packaged with Privoxy, a free software filtering
+proxy. Privoxy’s purpose is to scrub all identifying information from HTTP requests, etc.
+Any Tor user who is not using a filtering proxy like Privoxy is probably leaking identifying
+information, especially in DNS requests. There may be situations in which Privoxy does
+not hide all of the information that needs to be hidden for perfect anonymity. However,
+we did not have time to study the interaction between Tor and Privoxy, and it warrants
+some attention.
+
+8.3    (U) Tor remote control
+(TS//SI) One area of interest that we looked at briefly before turning to other, more useful,
+ideas was the possibility of using Tor’s control port to control a client or server. Tor offers
+the option to set up a control port. A control port would allow one to remotely control
+any standard configuration option of his Tor server as if he were directly editing Tor’s
+configuration file. However, this did not offer the flexibility or power that we needed to
+set up a custom client, so we abandoned the idea early on. This does not mean that there
+is no useful application of using the control port. For example, one may be able to set up
+a carefully selected set of entry guards or exit servers (or both) so that suspected target
+
+
+                                              18
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+traffic will always route through friendly servers. There may be other ways of exploiting
+the control port, including going so far as to modify the target’s list of trusted directory
+servers. This might send the target client to a directory server in which all of the servers
+are friendly.
+
+8.4     (TS//SI) Directory server exploitation
+(TS//SI) It may also be useful to study Tor directory servers in more detail. Our work
+focused solely on the client, but many attacks would be much easier with access to more
+Tor servers. The directory servers ultimately control which Tor servers are used by clients.
+We have found that a server can put itself on a directory server multiple times; all it takes
+is the server running several Tor processes, each having a different nickname, open port,
+fingerprint, and log file. This only requires different configuration files for the different
+processes, which are easy to set up. That machine will handle a disproportionate amount
+of traffic, since it is listed several times. This increases the density of friendly servers in
+the cloud without increasing the number of servers we have set up. Unfortunately, each
+listing has the same IP address, which would be very noticeable to anyone who inspecting
+the directories.
+       (TS//SI) A more useful attack would be to fool Tor clients into believing that a
+friendly box is actually someone else. This could potentially be accomplished by getting
+the directory servers to list the friendly box as the other machine. That may allow us
+to see more information than the target wants us to see. For example, if we know that
+a certain target has a list of preferred entry guards and exit servers, and if we can list
+our machines as those servers, then the target (or second node, respectively) will be very
+likely to send traffic through our machines, making it easier to correlate the traffic and
+determine what the target is requesting and/or where the target is.
+       (TS//SI) There may be many other applications of this type of attack, and for this
+reason, directory server exploitation should be looked into.
+
+
+9     (U) Acknowledgments
+(U//FOUO) We would like to thank the CES Summer Program for giving us the oppor-
+tunity to work on this problem. We would also like to the our mentor,           for his
+guidance and help with this problem. Also thanks to the CES Summer Program direc-
+tors,                                     and the other students in the program. Their
+questions and ideas provided us with several ideas for areas of study.
+
+
+10      (U) References
+    1. Dingledine, Roger. “TC: A Tor control protocol.” <http://tor.eff.org/cvs/tor/doc/
+       control-spec.txt>. Accessed 2006-03-10.
+
+
+                                              19
+
+             TOP SECRET//COMINT//20291123
+
+
+          TOP SECRET//COMINT//20291123
+
+2. Dingledine, Roger. “Tor directory protocol for 0.1.1.x series.” <http://tor.eff.org/
+   cvs/tor/doc/dir-spec.txt>. Accessed 2006-03-10.
+
+3. Dingledine, Roger. “Tor Rendezvous Specification.” <http://tor.eff.org/cvs/tor/
+   doc/rend-spec.txt>. Accessed 2006-03-10.
+
+4. R. Dingledine and N. Mathewson. “Tor: manpage.” <http://tor.eff.org/tor-manual-
+   cvs.html.en>. Accessed 2006-03-10.
+
+5. R. Dingledine, N. Mathewson, and P. Syverson. “Tor: The Second-Generation Onion
+   Router.” <http://tor.eff.org/cvs/tor/doc/design-paper/tor-design.html>. Accessed
+   2006-03-10.
+
+6. “TheOnionRouter/TorFAQ.” <http://wiki.noreply.org/noreply/TheOnionRouter/
+   TorFAQ>. Last edited 2006-03-10.
+
+7. “Tor Linux/BSD/Unix Install Instructions.”                 <http://tor.eff.org/doc/
+   tor-doc-unix.html>. Accessed 2006-03-10.
+
+8. “Tor Protocol Specification.” <http://tor.eff.org/cvs/tor/doc/tor-spec.txt>. Ac-
+   cessed 2006-03-10.
+
+9. “Tor    Server    Configuration   Instructions.”           <http://tor.eff.org/doc/
+   tor-doc-server.html>. Accessed 2006-03-10.
+
+
+                                        20
+
+          TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+A      (U//FOUO) Tor glossary
+Cell: Tor’s basic building block of communication. Any message either sent to or from a
+     client or server will communicate in cells, each of which is a fixed length (currently
+     512 bytes); any message longer than this is broken up into multiple cells.
+
+Circuit: a series of Tor servers that transfer data for a client to a destination. Each server
+     in the circuit has its own level of encryption so that no server can read the message
+     except the last one.
+
+Directory: the collection of information about servers that are available for use as Tor
+     nodes.
+
+Directory server: a server that keeps the directory information. These can be either
+     trusted (hard-coded into the client or specified in the configuration file), or mirrored
+     on normal Tor servers.
+
+Entry Guard: a client or server can specify servers that it

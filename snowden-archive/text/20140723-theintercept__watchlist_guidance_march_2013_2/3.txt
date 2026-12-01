@@ -1,0 +1,363 @@
+ includes TERRORISM INFORMATION
+on KNOWN or SUSPECTED TERRORISTS and may include additional TERRORISM INFORMATION
+beyond what meets the minimum substantive derogatory and identifying criteria required for
+nominations to the TSDB, as described in Paragraph 1.24. Upon conclusion of NCTC’s
+review, NCTC will either accept or reject the nomination:
+
+2’ See Appendix 7, DOJ Protocol on Terrorist Nominations.
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 21
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+1.52.1 Accept Nomination. If a nomination contains TERRORISM INFORMATION, NCTC
+will create or enhance the associated TIDE record with the data contained in the
+nomination. If the minimum substantive derogatory and identifying criteria are met,
+NCTC will forward the TERRORIST IDENTIFIERS to the TSC for placement in TSDB with
+the NOMINATOR’S watchlist recommendation.
+
+1.52.2 Reject Nomination. If a nomination does not contain TERRORISM INFORMATION,
+NCTC may reject the nomination. NCTC will review rejected nominations and search
+holdings for additional data that may support a TERRORISM INFORMATION finding. If no
+information is found to support the nomination, NCTC will notify the NOMINATING
+AGENCY of the rejection.
+
+1.53 Types of records in TIDE. There are two types of records in TIDE:
+
+1.53.1 TERRORIST Records. The vast majority of records in TIDE are for KNOWN or
+SUSPECTED international TERRORISTS. These records are labeled “TERRORISTS.” Only a
+small percentage of TERRORIST records in TIDE concern U.S. PERSONS.
+
+1.53.2 Non-TERRORIST Records. A small percentage of records in TIDE are identified and
+labeled “Non-TERRORISTS.” “* These records are generally of familial family members
+or associates of KNOWN or SUSPECTED TERRORISTS and assist DOS and DHS in, for
+example, adjudicating visas and immigration processing, or assist the IC in tracking
+KNOWN TERRORISTS. These “Non-TERRORISTS” include:
+
+1.53.2.1 Alien Spouses and Children of TERRORISTS. Based on section
+212(a)(3)(B)(iX LX) of the INA, alien spouses and children of TERRORISTS may be
+inadmissible to the United States.” TIDE exports records pertaining to alien
+spouses and children of alien international TERRORISTS (also known as TIDE
+Category Code 17) to support immigration and visa screening activities by DOS
+and DHS;
+
+1.53.2.2 Other Relatives. TIDE also includes “non-TERRORIST” records of
+individuals who have a close relationship to a KNOWN or SUSPECTED international
+
+** TIDE records for non-U.S. citizens, including LPRs, with insufficient DEROGATORY INFORMATION to meet the
+REASONABLE SUSPICION standard (TIDE Category Code 99) and records relating to an individual who has a defined
+relationship with the KNOWN or SUSPECTED TERRORIST, but whose involvement with the KNOWN or SUSPECTED
+TERRORIST’S activities is unknown (TIDE Category Code 50) are exported to the TSDB as TSDB exceptions to the
+REASONABLE SUSPICION standard. Additionally, individuals described by sources as “TERRORISTS”, “extremists”,
+“jihadists”, “militants”, “mujahideen” or “insurgents” (TIDE Category Code 03, also referred to as a “labels plus”
+nomination) will be accepted into the TSDB as exceptions for export to DHS and DOS for immigration and border
+processing. See Paragraph 3.14.6. A complete list of TIDE Category Codes can found under the “Watchlisting Criteria
+Guidance” section on the Intelink website at httpy//www. intelink gov/tse/legal htm.
+
+*° “Any alien who. . . . is the spouse or child of an alien who is inadmissible under this subparagraph, if the activity
+causing the alien to be found inadmissible occurred within the last 5 years, is inadmissible.” See INA §
+212(aX3(B)(iLX) [8 U.S.C, 1182(ay(3 (BG LX)).
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 22
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+TERRORIST but are not alien spouses or children of a TERRORIST. For instance, the
+father or brother of a TERRORIST could have a record in TIDE (also known as TIDE
+Category Code 160). Thus, these “other relatives” could be U.S. PERSONS or non-
+U.S. PERSONS. Identifiers for these other relations reside in TIDE but are not
+exported to the TSC for watchlisting, absent independent DEROGATORY
+INFORMATION. Instead, these records may be retained in TIDE for analytic
+
+purposes;
+1.53.2.3. Passports. Unrecovered lost or stolen passports in the hands of international
+TERRORISTS (also known as TIDE Category Code 89);
+
+1.53.2.4 Associates. Individuals who have a defined relationship with the KNOWN or
+SUSPECTED TERRORIST, but whose involvement with the KNOWN or SUSPECTED
+TERRORIST’ S activities is unknown (also known as TIDE Category Code 50);
+
+1.53.2.5 Individuals with a Possible Nexus to TERRORISM. Individuals with a
+possible nexus to TERRORISM and/or TERRORIST ACTIVITY but for whom additional
+DEROGATORY INFORMATION is needed to meet the REASONABLE SUSPICION standard
+(also known as TIDE Category Code 99).
+
+1.54 Identification of U.S. PERSON Status in TIDE, NCTC analysts will review the totality of
+information available on a subject to discern U.S. PERSON status prior to creating or
+enhancing a record in TIDE, whenever possible. For existing TIDE records, this status is
+available to the analyst in the first field of the TIDE record. In case of external
+nominations or ENHANCEMENTS from the IC, the standard nomination template provides a
+means for NOMINATORS to identify U.S. PERSON status pursuant to Executive Order 12333
+and the Agency’s specific guidelines. The U.S. PERSON status field on the standard
+nomination template is a required field and it is the responsibility of each NOMINATING
+AGENCY to ensure the field is properly annotated in accordance with established policy.
+
+1.55 Types of Records in TIDE and the TSDB, Not all records in TIDE are included in the
+TSDB. For example, records with FRAGMENTARY INFORMATION that do not meet the
+minimum derogatory standard or records that do not meet identifying information criteria
+remain in TIDE and are not included in the TSDB, absent direction for temporary, threat
+based categories pursuant to Paragraph 1.59. The nominations process for TIDE records
+that will be considered for entry in the TSDB begins with an automated data transfer process
+that moves an individual TIDE record containing the identity of a KNOWN or SUSPECTED
+TERRORIST or other exportable category or record nominated for watchlisting to the TSDB.
+
+1.56 TSC Actions and Processes. The TSC’s Single Review Queue (SRQ) enables the TSC’s
+Nominations and Data Integrity Unit (NDIU) to review each KNOWN or SUSPECTED TERRORIST
+
+© Certain categories of non-TERRORIST records (see Paragraph 1.53.2) or nominations to the No Fly and Selectee List
+based on an expedited waiver of “full date of birth” requirement (see Paragraph 4.18) may also be cligible for inclusion
+in the TSDB.
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 23
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+record nomination to ensure it meets the watchlisting standard.*'! The SRQ also helps ensure
+that all qualified records are made available to the appropriate SCREENERS for use in
+TERRORISM screening. During the SRQ process, every request to add, modify, or delete a
+TSDB record is reviewed by a TSC analyst to ensure the accuracy of watchlisting records and
+the removal of inaccurate records from TSDB.
+
+1.56.1 | Within the TSC’s NDIU, experienced analysts and/or designated Agency
+representatives serve as Subject Matter Experts (SMEs) with respect to specific
+databases (e.g, No Fly or Selectee List) that receive TSDB data for TERRORISM
+screening purposes. The NDIU currently has four types of SMEs who specialize in the
+information/systems from their respective organizations: DHS/Transportation Security
+Administration (TSA) for the No Fly, Selectee and Expanded Selectee Lists, FBI for
+National Crime Information Center (NCIC)/KNOWN or SUSPECTED TERRORIST File
+(KSTF), DOS for the Consular Consolidated Database (CCD) and DHS for TECS (and
+its components) and the Automated Targeting System (ATS). SMEs provide guidance
+regarding their specific information/systems to the TSC and watchlisting standards to
+their Agencies. In some cases, the SME coordinates the data export to the supported
+system, provides feedback to NOMINATORS, and responds to inquiries regarding their
+supported system from other TSC customer Agencies.
+
+1.56.2 Upon the conclusion of TSC’s review, TSC will either accept or reject the
+nomination:
+
+1.56.2.1_ Accept Nomination. Consistent with Paragraphs (7) and (8) of Addendum B
+to the 7SC MOU, if a nomination contains the minimum substantive derogatory
+criteria and the minimum identifying information, TSC will create a TSDB record,
+include the TERRORIST IDENTIFIERS from the TIDE record, and export the TSDB
+record to its supported systems (i.e., databases and systems eligible to receive
+records from the TSDB) for the benefit of SCREENERS that conduct TERRORISM
+screening. The current supported systems include, but are not limited to, the
+following:
+
+1.56.2.1.1 NCIC/KSTF;
+
+1,56.2.1.2_ DOS Consular Lookout and Support System (CLASS)-VISA and
+ccbD;
+
+1.56.2.1.3 DHS Watchlisting Service (WLS) (e.g., TECS, ATS, Secure Flight);
+1.56.2.1.4 TSA Transportation Security Vetting Center;
+
+1,56.2.1.5 | TSA-Office of Intelligence Analysis (OLA);
+
+1.56.2.1.6 Tipoff United States Canada (TUSCAN);
+
+*' See Chapter 1, Section VII, supra.
+* CCD is an application used by DOS to administer its visa and passport applications.
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 24
+
+
+UNCLASSIFTED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+1.56.2.1.7  Tipoff Australia Counterterrorism Information Control System
+(TACTICS).
+
+1.56.2.2 Reject Nomination. If a nomination lacks either the minimum substantive
+derogatory criteria or the minimum identifying information, and is not an
+exception to those requirements (e.g., TIDE Category Codes 50 or 99 as described
+in Paragraph 1.53.2), TSC will reject the nomination and notify NCTC directly of
+its determination or coordinate with NCTC to notify the NOMINATOR of its
+determination. Records nominated to TIDE that are ineligible for TERRORIST
+watchlisting may remain in TIDE until additional information is obtained to
+warrant either watchlisting or removal from TIDE. NCTC analysts will review all-
+source information for additional identifying or substantive DEROGATORY
+INFORMATION. If additional information is discovered, NCTC will enhance the
+TIDE record and submit the record to TSC for inclusion in the TSDB. The TIDE
+record will be reviewed again by the TSC to determine whether it is eligible for
+watchlisting in TSDB and export to certain supported screening systems.”
+
+1.57 The number of TSC’s supported systems will continue to grow as TSC, DHS, and DOS
+expand their domestic and international outreach efforts and finalize additional agreements to
+exchange TERRORISM SCREENING INFORMATION. TSC has modified the TSDB so that certain
+
+customers may query the TSDB remotely instead of receiving exports of TSDB data to their
+own systems,
+
+1.58 Expedited Nomination Procedures for Individual Nominations. If exigent
+circumstances exist (imminent travel and/or threat) where an individual nomination into the
+TSDB needs to be expedited after normal duty hours, a NOMINATOR, with coordination from
+NCTC, may contact the TSC’s TSOC directly. If a NOMINATOR coordinated with NCTC, the
+nomination will be received by the TSC via the SRQ in TSDB and the TSOC Watch
+Commander will coordinate with a NDIU Senior Analyst to process the nomination. A
+
+NOMINATOR may also contact the TSC directly and provide all relevant information using the
+following process:
+
+1.58.1 The NOMINATOR must first contact the TSOC at 866- EE (011 free number) or
+
+at 571
+
+1.58.2 The NOMINATOR will be instructed by a TSOC Specialist on how to telephonically
+complete a Terrorist Screening Center Expedited Nomination Request Form.
+
+1.58.3 In addition to basic identifying information, the NOMINATOR will be requested to
+provide a 24/7 point of contact should the KNOWN or SUSPECTED TERRORIST be
+encountered by a SCREENER.
+
+® See Paragraph 1.24.2 supra.
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 25
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+1.58.4 Within 72 hours of contacting the TSOC, the NOMINATOR must provide appropriate
+
+follow-up documentation that articulates, through either classified or unclassified means,
+the substantive DEROGATORY INFORMATION used to establish the basis for TERRORIST
+watchlisting.
+
+1.59 Expedited Nomination Procedures for Temporary, Threat-Based Categories. This
+provision is intended to enable categories of individuals to be temporarily upgraded in
+watchlist status based on current and credible intelligence information or a particular threat
+stream that indicates a certain category of individuals may be used to conduct an act of
+domestic or international TERRORISM. This temporary, threat-based expedited upgrade (TBU)
+is made at the direction of the Assistant to the President for Homeland Security and
+Counterterrorism or his/her designee (Appropriate Official) and should be narrowly tailored to
+address the threat.
+
+1.59.1 The goal of this provision is to fashion a watchlisting response that is appropriate to
+
+the nature, specificity, and severity of the threat. To achieve this goal, in addition to
+verifying the credibility of the threat intelligence, due consideration should be given to:
+
+1.59.1.1 The harm to public safety posed by the threat;
+
+1.59.1.2 The clarity and specificity of the information giving rise to the threat as to
+time, place, method, and identity of the suspected perpetrators;
+
+1.59.1.3. The anticipated impact on international and domestic travel, civil liberties,
+and foreign relations; and,
+
+1.59.1.4 The best available screening tools, other than the No Fly or Selectee Lists,
+given the type and specificity of identifiers and travel data.
+
+1.59.2 When necessitated by exigent circumstances, and where there is current and credible
+
+intelligence information or a particular threat stream that indicates a certain category of
+individuals may be used to conduct an act of domestic or international TERRORISM, the
+Appropriate Official may direct the TSC and NCTC to place categories of individuals
+from TIDE or TSDB on the No Fly List, Selectee List, or into the TSDB for up to 72
+hours before concurrence is obtained from the Deputies or Principals Committee. To the
+extent practicable, the initial direction to NCTC and TSC from the Appropriate Official
+will be in writing. Absent DEROGATORY INFORMATION supporting individual nomination
+or watchlist upgrade, if written concurrence is not obtained within 72 hours of the initial
+direction to TSC and NCTC, the TSC will automatically remove any individuals added
+to the No Fly List, Selectee List, or TSDB pursuant to the TBU, until such written
+direction is received.
+
+1.59.3 The addition of categories of individuals to the No Fly List, Selectee List, or TSDB
+
+pursuant to Paragraph 1.59.2 shall be effected for a period of time, consistent with the
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 26
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+nature of the threat involved, not to exceed 30 days but may be renewed for additional
+30-day periods upon written approval of the Deputies or Principals Committee. A TBU
+is valid until the threat no longer exists. To the extent that such threat recedes or is
+otherwise mitigated prior to the expiration of 30 days or during any extension approved
+by the Deputies or Principals Committee, TSC and NCTC and members of the
+watchlisting community shall immediately request of the Deputies or Principals
+Committee to downgrade these TBUs to their original or appropriate status. All threat-
+based records transmitted through automated mechanisms (i.e., WLS, CCD) will include
+a “TBU indicator” at the message level to differentiate this category of records from
+non-TBU records and to provide the TBU directive for which the record is upgraded.
+
+1.59.4 Until such time as the Deputies or Principals provide additional, written guidance,
+DOS will defer visa actions with respect to these expedited upgrades in watchlist status.
+
+1.59.5 Departments and Agencies will advise the Deputies or Principals of other
+consequences that may result from a change in watchlist status and seck guidance as to
+how to proceed.
+
+1.59.6 After these categorical moves are accomplished or renewed, there will be an
+expedited procedure for the review of all U.S. PERSONS that are part of the TBU to ensure
+their watchlisting status is appropriate (including whether continued categorical
+watchlisting may be warranted based on the nature of the threat).
+
+1.60 Arbitration of Watchlisting Disputes. If a NOMINATOR wishes to dispute TSC’s
+watchlisting determination, it may contact NCTC (for international TERRORIST nominations)
+to discuss the watchlisting status and/or submit additional substantive derogatory and
+identifying information to support its initial nomination. Additional information provided to
+NCTC by a NOMINATOR will be passed to the TSC for review and final watchlisting
+determination. In the case of an FBI dispute over the TSC’s watchlisting determination of an
+international TERRORIST’S nomination, a case agent must contact the TSC.
+
+1.61 In the case of domestic TERRORIST nominations, if the FBI wishes to dispute TSC’s
+watchlisting determination, it may contact the TSC to discuss the watchlisting status and/or
+submit additional substantive derogatory and identifying information to support its initial
+nomination.
+
+X. PROCEDURES TO REMOVE AN INDIVIDUAL FROM THE WATCHLIST
+
+1.62 A NOMINATOR desiring to remove an international TERRORIST identity record previously
+nominated to TIDE should contact NCTC and provide written justification for the request.
+NCTC will promptly process the request when received. NCTC will be the final arbiter of
+whether the identity is removed from TIDE and TSC will be the final arbiter of whether
+TERRORIST IDENTIFIERS are removed from TSDB.
+
+UNCLASSIFLED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 27
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+1.63 If the NOMINATOR requesting removal of an international TERRORIST identity record from
+TIDE is the only NOMINATOR to have provided information on that record, the removal request
+will be immediately processed by NCTC. The removal information is then sent to the TSC,
+which, in turn, makes a determination regarding removal of the TERRORIST identity from the
+TSDB.
+
+1.64 If multiple NOMINATORS have provided information on an international TERRORIST identity
+record, NCTC will coordinate with all relevant parties in an attempt to reach a consensus on
+the TERRORIST identity’s most appropriate watchlisting status.
+
+1.64.1 If the multiple NOMINATORS arrive at a consensus that the watchlisted identity is not
+reasonably suspected of engaging in TERRORISM and/or TERRORIST ACTIVITIES, or an
+applicable exception, the identity is removed from the TSDB and TIDE. In certain
+circumstances, NCTC may retain records in TIDE to prevent inappropriate re-
+watchlisting.
+
+1.64.2 If the multiple NOMINATORS cannot arrive at a consensus regarding the watchlisting
+status of an identity, TSC may decide to remove the identity from the TSDB, but NCTC
+may retain the identity in TIDE.
+
+1.64.3. For cases in which the FBI has conducted an investigation on an individual
+(independently nominated by another NOMINATOR) and has concluded that the
+watchlisted individual is not a KNOWN or SUSPECTED TERRORIST, the individual may be
+removed from the TSDB.™ In such cases, the TERRORIST IDENTIFIERS from the FBI's
+investigation may be used to supplement the TIDE record.
+

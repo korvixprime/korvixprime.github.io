@@ -1,0 +1,308 @@
+»
+                                                                                        ntnet ComnmjK R>IM |
+                         c^vr»*
+                                            *
+                                           IMS
+                                                                   »1       Of© Corxr:««- K'"
+                                                                                                                               ^ m ^ J J J j j l j
+
+
+      ( T S / / S I / / O R C O N / / R E L ) D e t a i l e d T u r m o i l DNC D e c r y p t i o n S e q u e n c e D i a g r a m
+
+
+      (TS//SI//REL) DNC S u r v e y F l o w
+
+          • (TS//SI//REL) The DNC Survey Flow detects, d e c r y p t s s e l e c t e d c o m m u n i c a t i o n s t h a t a r e e n c r y p t e d using IPsec; then
+            sessionizes t h e u n e n c r y p t e d p a c k e t s a n d s e n d s t h e sessions to XKEYSCORE. The DNC eventing (PPF) c o m p o n e n t s in
+            TURMOIL d e t e c t s all IKE/ISAKMP and ESP p a c k e t s and q u e r i e s KEYCARD for e a c h u n i q u e IKE e x c h a n g e session a n d e a c h
+            u n i q u e ESP session to d e t e r m i n e if t h e link should be s e l e c t e d for p r o c e s s i n g . Tasking is b a s e d on IP a d d r e s s . Decryption is
+            a t t e m p t e d if e i t h e r t h e s o u r c e o r the destination IP a d d r e s s is t a s k e d for decryption in KEYCARD (the KEYCARD tasking
+            action is labelled "TRANSFORM" so as not to u s e t h e t e r m "decrypt"). If KEYCARD r e t u r n s a hit for a n IKE p a c k e t , then t h e
+            IKE p a c k e t is sent to t h e P 0 1 S 0 N N U T ( D N C Attack O r c h e s t r a t i o n ) Service. If KEYCARD r e t u r n s a hit for a n ESP packet, a
+            key r e q u e s t is s e n t to POISONNUT. A POISONNUT r e s p o n s e m e s s a g e will e i t h e r r e t u r n the key o r indicate t h a t a key could
+            n o t b e r e c o v e r e d . If a key is r e c o v e r e d , t h e ESP p a c k e t s a r e d e c r y p t e d and re-injected into TURMOIL for sessionization. If
+            KEYCARD also a s s o c i a t e d a "SURVEY" action with t h e DNC Tunnel IP-Address the e n c a p s u l a t e d sessions a r e s e n t to
+            XKEYSCORE. The DNC Survey flow r e q u i r e s t h a t b o t h "TRANSFORM" and "SURVEY" actions a r e a s s i g n e d to a t a r g e t e d
+            IP-Address.
+
+          • (TS//SI//REL) All DNC Decryption f u n c t i o n s and c o m m u n i c a t i o n s with P 0 1 S 0 N N U T ( a n d a DNC Metrics service) a r e h o s t e d
+            on a specially c o n f i g u r e d TURMOIL p r o c e s s o r called a CA Server. All CA S e r v e r s o f t w a r e is loaded and a d m i n i s t e r e d by CES
+            a p p r o v e d and CA S e r v e r a u t h o r i z e d a d m i n i s t r a t o r s . The CA Server is firewalled and effectively f u n c t i o n s as an extension of
+            t h e CES enclave. In t h e f u t u r e all c o m m u n i c a t i o n s b e t w e e n the CA Server and the CES services (POISONNUT, DNC
+            Metrics) will u s e a s e c u r e JMS m e s s a g i n g service b a s e d on t h e ISLANDTRANSPORT/ ISLANDH1DEAWAY i n f r a s t r u c t u r e .
+
+                                                      TOP SECRET;/COMINT//REL TO USA, FVEY
+
+                            Internet KeyExchi         ie{IKE) ^InternetSecurity Association Key Management Protocol (ISAKf^)gg|
+                                                           Authenicatior^eade^AH^^n^^
+                                                                VPN1
+                                                                T soctet ccnnedicKi
+                                                 TURMOIL                   C Selector Hil Ouery ficspcnse
+                                                                     ^.(aWSY.,..
+                                                                           VPN1B
+                                                                           T secure socket (SSL)
+                                                                           C PIO Brade Management
+                  VPN7                                               ^     FWebSA _       _   _                        _
+                  T Soc*fi[ Conneclion
+                  c Encrypted ana oecrypleti
+                    App ii anon sessions
+                  F SOTF
+
+                                                                            VPN4                                        to
+                                                                                                                        >
+                                                       PIQ                  T it*
+                                                                            c IKE Messages                             1to
+                                                      Blade                                                                s®
+                                                                            F IHJSOAP)
+         XKEYSCORE                                                                                                     —I IT
+                                                                            VPN3                                          CO
+                                                                            T IT*                                      X UJ
+                                                                            C. ESP Key ReqrRes                         <0 o
+                                                                            F IH(SOAP)                                 UJ
+                                                                                                                       o
+
+      (TS//SI//REL) V P N S u r v e y D a t a f l o w
+
+
+                                                                                                                                                                                             6 of 13
+
+
+VALIANTSURF - Wikilnfo
+
+
+                                                               TOP SECRETOCOMINTWREL                         TO USA,    FVEY
+
+         AialYSt        Stage 0        TURMOIL            PIQ Blade      KEYCARD
+
+
+            L j P - A f l l i r e s s 1 Action = TRANSFORM & SURVEY             >
+
+                        rru,IKE -
+                        LU      Packet     ^ — I K E Taiga Query-—          .
+                                               —IKE Tergeí Response                 Q
+                   F [ TRANSFORM | ¡
+
+                                                         Sessiomze IKE
+                                         "D      IKE
+                                              "Session"
+
+
+                        L£J     Packet
+
+                                           0—ESP Target Query                                                                             Q     Socket
+
+                                                                                                                                          O     MAI LOROER
+                                       r .——tip Targe! Respon;
+                   IF[ TRANSFORM |                                                                                                        O     ISLANDTRANSPORT (JMS)
+
+                                                      Session ne ESP                                                                      ®     ISLANDHIOEAWAY
+                                                   esp     _                                                                              ( 0 ) Secure Socket (HTTPS)
+                                             i Session"
+                                                                                    -ESP Key Request—
+
+                                                                                ESP Key Response         j
+                               IF| Key Recovered |
+
+                                                                         Decrypt to recover encapsulated packets
+
+                                                                i •                   •VPN Meines (SOAP)
+                    Decompress,
+                   and Sesstontze
+                                                               "J Reinject recovered encapsuiafed (rackets
+                     Recovered
+                      Packets
+                                    err                  IF| SURVEY I
+
+
+                                           o —                    »Application Session—
+
+                                                               H-                                      - F i o Biade Monitoring—
+
+
+      (TS//SI//REL) V P N            S u r v e y   S e q u e n c e
+
+
+      (S//SI//REL) DNC A n a l y z e F l o w
+
+         • (TS//SI//REL) The DNC Analyze Flow selectively collects IKE/ISAKMP p a c k e t s and raw, e n c r y t e d ESP p a c k e t s t h a t a r e
+           sessionized and f o r w a r d e d to PRESSUREWAVE for analysis. The DNC eventing (PPF) c o m p o n e n t s in TURMOIL d e t e c t all
+           IKE/ISAKMP and ESP p a c k e t s and queries KEYCARD for each u n i q u e IKE e x c h a n g e a n d e a c h unique ESP session to
+           d e t e r m i n e if t h e link should b e s e l e c t e d for analysis. Tasking is b a s e d on IP a d d r e s s . If KEYCARD r e t u r n s an "ANALYZE"
+           action for any IPsec p a c k e t hit, t h e n t h e IPsec p a c k e t is sessionized a n d s e n t to PRESSUREWAVE.
+
+
+                                                                 SECRET//COMINT//REL TO USA,                         FVEY
+
+                                    Internet K e y E x c h a n g e ( I K E ) I Internet Security Association K e y M a n a g e m e n t Protocol ( I S A K M P )
+
+
+                                                                                              Encapsulating Security Payload (ESP)
+
+                                  VPK6                                                                 VPN1
+                                  T: Sockel Connection
+                                  C IPsoc Packets Saieded lor Analysis
+                                  F: SOTF
+                                                                                        n              T: Socket Connection
+                                                                                                       C: Selector Hit Query/Response
+                                                                                                     . F Binary                      h
+
+
+                                                                                                                                                                  "wrfrw Key
+                       VPN9
+                                                                                                                                                                  T - Transport
+                       T; MAILORDER
+                       C: IPsec Packeis Selected lar Analysis              VPN1I                                                                                  C = Content
+                                                                           T: IT« (JMS)                                                                           F = Format
+                       F: SOTF
+                                                                           C: IPSoc Pacfcols Solodod lor Analysts
+                                                                           F: XMUSOTF
+          EXQPUMP
+                                                                                                                                    PRESSURE-
+                                                                                                                                   _      WAVE
+
+
+                                                                  SECRET//COMINT//REL TO USA,                          FVEY
+
+      (TS//SI//REL) V P N           Analyze-        D a t a f l o w
+
+
+                                                                                                                                                                                  7 of 13
+
+
+VALIANTSURF - Wikilnfo
+
+
+                                                   SECRET//COMINT//REL TO USA, FVEY
+
+            Stage 0       TURMOIL               KEYCARD        TUBE                   EXOPUMP                   PWv
+
+                    IKE _
+           [Ih,    Packet -
+                                      k IKESelect^
+                                         Query                                        Q    Socket
+                                  L I K E Select         A
+                              "^Response                                               ( J ) MAILORDER
+        IF| ANALYZE j ;
+                                                                                       Q   ISLANDTRANSPORT (JMS)
+                                              Sessionize IKE                           (H) Secure Socket Layer (HTTPS)
+
+        IF[ ANALYZE
+                          ::t)    I
+                                                    •
+                                  I
+
+                                               IKE Sessioo
+                                                                      -IKE Sessior»
+                     ESP
+                            •r
+            Ih      Packet"
+                             &      SP Select
+                                     Query
+                                  ! ESP Selscl
+                                    Response'
+        IF| ANALYZE ) <
+
+
+        IF| ANALYZE } ;
+                         ,P                   Sesstanize ESP
+
+
+                                                     !
+                              ^
+                              Q                ESP Sessior     (J)    ESP Se
+                                                     1
+                                                                 I                              •ESP Session-
+                                                     I           I
+                                                   SECRET//COMINT//REL TO USA, FVEY
+      (TS//SI//REL) V P N A n a l y z e S e q u e n c e
+
+
+      (U) Requirements, Planning, and Reviews
+      (U) D e s i g n Details
+      (S//SI//REL) Architectural T a x o n o m y
+
+         • DNCA (Digital N e t w o r k Crypt Applications) - b r a n c h
+         • ROMULANALE - N a m e of p r o j e c t within DNCA t h a t develops capabilities for the CAServer
+         • GALLANTWAVE - DNSC p r o j e c t *and* t h r e a d on fielded systems, including TURMOIL and XKS (DeepDive)
+             • GW Mission App - legacy capability on CAServer for DNSC decryption
+             • ROMULANGAWK - ROMULANALE provided capability on CAServer for DNSC decryption in s o f t w a r e
+             • ROMULANGOWL - ROMULANALE provided capability on CAServer for DNSC decryption in h a r d w a r e (pending)
+
+         • VALIANTSURF - DNC p r o j e c t *and* t h r e a d on fielded systems, c u r r e n t l y including only TURMOIL
+             • MAL1BU - DNC p r o c e s s i n g a r c h i t e c t u r e for VALIANTSURF on TURMOIL using session b a s e d p r o c e s s i n g
+                  • PIQServices - capability on CAServer for DNC decryption u n d e r MAL1BU
+             • WAIMEA - DNC p r o c e s s i n g a r c h i t e c t u r e for VALIANTSURF on TURMOIL using p a c k e t s t r e a m b a s e d p r o c e s s i n g . This
+               covers all c o n f i g u r a t i o n s of t h e a r c h i t e c t u r e ( s o f t w a r e a n d h a r d w a r e )
+                  • WA1MEAVISAGE - DNC WAIMEA p r o c e s s i n g a r c h i t e c t u r e with decryption p e r f o r m e d in s o f t w a r e
+                       - ROMULANV1SAGE - ROMULANALE provided capability on CAServer for WA1MEAV1SAGE
+                  • WA1MEAVISE - DNC WAIMEA p r o c e s s i n g a r c h i t e c t u r e with decryption p e r f o r m e d in h a r d w a r e
+                       • ROMULANV1SE - ROMULANALE provided capability on CAServer for DNC WAIMEAVISE
+
+      (U//FOUO) Current DNC D e s i g n D o c u m e n t s
+
+         • MALIBU A r c h i t e c t u r e
+         • WAIMEA A r c h i t e c t u r e
+
+      (U) D e s i g n R e v i e w s a n d Technical E x c h a n g e s
+
+      (U) T e c h n i c a l D o c u m e n t s
+
+         • (S//SI//REL) IPsec Sessionization
+         • (S//SI//REL) HOOKED Sessionization
+         • (S//SI//REL) CINDER Sessionization
+         • (S//SI//REL) PPTP Sessionization
+         • (S//SI//REL) N e w Protocol (IPsecESP,PPTP,HOOKED,CINDER) Specification
+         • (TS//SI//REL) Turmoil Analysis for I n c r e m e n t 3
+         • (TS//SI//REL) VPN IKE ASDF d a t a flow J
+         • (TS//SI//REL) VPN IKE ASDF S e q u e n c e D i a g r a m ^
+         • (TS//SI//REL) APEXWPN Data Flow ^
+         • (TS//SI//REL) APEXWPN S e q u e n c e Diagram ^
+
+
+                                                                                                                                                                        8 of 13
+
+
+VALIANTSURF - Wikilnfo
+
+
+         • (TS//SI//REL) Turmoil VPN Decrypt S e q u e n c e Diagram
+
+
+         • (TS//SI//REL) SPIN 15 VPN Story 1 -
+         • (TS//SI//REL) Spin 15 TURMOIL Model
+         • (TS//SI//REL) S31322 Branch VPN Brief
+
+         • (TS//SI//REL) VS Monitoring
+
+      (U) DNC E n t e r p r i s e M e s s a g i n g Fabric
+
+         • (S//SI//REL) VPN AMF(lTx)Fabric Diagram
+
+      (S//SI//REL) DNC IKE SMG { R e p l a c e d Ike Analytic)
+         • (S) Description - The IKE SMG (Sesionized M e t a d a t a G e n e r a t o r ) i n h e r i t e d t h e i n t e r n a l b u s i n e s s logic of the IKE Analytic,
+           b u t w a s re-hosted as an iBridge service. T h e r e is no l o n g e r any connection to PRESSUREWAVE o r METROTUBE. The
+           IKESMG r u n s as a CCM g r a p h I P S E C J K E MDATA with input from IPSEC EVENT TO BME via IOPort.
+         • (S) Spin 17 - No Release. Initial version developed but not delivered to TURMOIL
+         • (S) Spin 18 - Initial Release. Patched Version had v e r b o s e logging.
+         • (S) Core 3.1 - Part of ValiantSurf Shark feather. APEX p r o c e s s i n g r e m o v e d . Sessionization by E x c h a n g e i n t r o d u c e d .
+         • (S) Core 4.x - F u t u r e r e l e a s e compliant with S c h e m a version 8.
+
+      (S//SI//REL) DNC IKE Analytic
+
+         • (S) Spin 15 - No Release. Verified Spin 14 VIAS r u n s successfully on M e t r o t u b e 2.3.1 ( M e t r o t u b e Spin 15 version).
+         • (U) O t h e r Wiki Links:
+              • ( U ^ ^ ^ 5 3 1 3 2 1 ( C O N ) Analytic Developer
+              • (S) VALIANTSURF Wiki
+              • (S) VPN M e t a d a t a Flow d i a g r a m
+              • (S) V p n l p s e c V p n L a r g e D a t a C h a r a c t e r i z a t i o n
+
+         • (S) Spin 14 - U p g r a d e d Spagic workflow to follow the r o b u s t PWV R e t r i e v e r Pattern.
+              • (S) P a t t e r n Comprises s e p a r a t e service a s s e m b l i e s for Listener, M e t a d a t a Retriever, DataRetriever, Throttler, and DNC
+                wrapper.
+              • (S) E r r o r handling and VIAS logging capabilities added.
+
+         • (S) APEX (DEMO) - Modified SOTF P a r s e r and TGIF R e c o r d Factory to p r o c e s s Apex m e t a d a t a .
+
+         • (S) Spin 13 - U p g r a d e d Spagic workflow to m a t c h M e t r o t u b e 2.1.
+              • (S) N u m e r o u s bug fixes relating to Toygrippe c o n t e n t including E x c h a n g e s Types, M e s s a g e Types, Phase2-Only,
+                missing t r a n s f o r m s ( s e e M a d F o r g e DNC-anal

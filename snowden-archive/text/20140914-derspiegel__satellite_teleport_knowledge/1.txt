@@ -1,0 +1,454 @@
+                             ' -:..c".:;.      ~( ..\::.4F.0::.07 TlC.nl~ ~JFT n: u-, -II": rJ~Nt:t
+                                                                                                                                                                          ;,"'---t..
+                                                                                                                                                                                                                      ...-u.
+                                                                                                                                                                                                                               1
+                                                                                                                                                                                                                                   •
+
+
+                                                                                                                ~'                                               /                     ~·---------------------'
+  ~-------------------------------~-~-----,--
+
+
+  /1 ": .; • .. .. L lur /I'': ! : l: l .c ~: . :: • ..~~~lliL'II luL .     • .. s .,. , Ji'- "" ''- ~ id<~~r
+           .. •o1L111.J Ul     ..   ..lp .N~ 'II ;.· • I    • J .J'i 'II .. .. L- J!i l5l.lrl
+ ... , ...... dlur U . :";',.8.         L'III'. dmnd .. ~· U~o L ' '"LuL'IIt ! 00! , 0-1..1L.:':' Prl
+
+
+From Serve rSn iff
+
+
+                                                                                                                      10 of 26
+
+
+                                                                                       TOP SECRET STRAPl
+
+
+              TOP SECRET STRAPl
+
+
+From Robtex
+
+
+                    11 of 26
+
+
+              TOP SECRET STRAPl
+
+
+                                                            TOP SECRET STRAPl
+                                                                                                                                                                               Creill
+                                                                                    392                                                                                        Mocil
+
+
+                                                                                                         2214
+                                                                     1157~ESNET -~~ r~Sc1ences
+                                                                                    -~-
+                                                                                1
+
+                                                                   BTN-A       y dThe
+                                                                    Network Am rica, Inc.
+
+
+                        Net works
+
+                                                                                                                                                              2791
+
+
+                                                                                                                                                    cw Cabe and Wireless
+                                                                                                                                                             pic
+
+
+PROLEXJC Prolexic Tecmologies,
+             Inc.           749
+
+
+                                                                                                                                !NTELSAT l ntelsat Global
+                        DT AG Deutsche Telekrrn                                                                                   BGP Rruting Pdicy
+                                                                                            - NTT Amerta, Inc.
+                                  AG
+
+
+                                                                                                             GAMEFORGE-ASGame forge
+                                                                                                                 Praducuans GmbH
+
+
+           Generated via TeasureMap
+
+
+                                                                                    12 of 26
+
+           This information is exempt from disclosure under the Freedom of lnform a i tliolniA
+                                                                                             iiclti2jOjojoialnldim
+                                                                                                                 iiiialylblel lsiuibl.elcltltol lelxielmlpltijolnlulnldlelrl
+          other UK information legislation. Refer disclosure requests to GCHQ on •11                                   •             1                   •
+
+
+                                                            TOP SECRET STRAPl
+
+
+                                      TOP SECRET STRAPl
+
+IP Ranges:
+
+91.151.157.0/24
+87.238.112.0/21
+87.238.118.0/24
+91.151.144.0/20
+85. 31. 80.0/20
+91.151.14 7.0/24
+87.238.119.0/24
+91.151.154.0/24
+95.128.16.0/21
+85.31.80.0/21
+85. 31. 88.0/21
+91.151.149.0/24
+195.69.163.0/24
+
+195.78.224.0/24 - CeTel network for PAKSAT
+
+
+Servers of Interest:
+
+Ns1.ce-tel.net - 87.238.1
+Ns2.ce-tel.net - 91.151.1
+Mail1.ce-tel. net - 87.238.
+Mail.ce-tel. net - 91.151.144
+
+
+Edge Routers:
+
+See attached file Cetel.jmz for more detail
+
+
+                                                       13 of 26
+
+other UK mformation legislation. Refer disclosure requests to GCHQ   o-nll·············
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+
+
+                                      TOP SECRET STRAPl
+
+
+                             TOP SECRET STRAPl
+
+Customers/Partners:
+
+
+                                  ....
+                                  -.,.,..111. Satelte
+                                    OV8 1SCP:
+                                  . Vutu; :."'ffif IP
+                                    Talklred :onnuwca11::n SoltlJons
+                                  - End to En:l CORmJn cn1on                          CuiiiDnle,.:
+   ..
+• !!IB.t--:tlnP.ra
+.~ ~                               • ~·lC.P. hP.g\TI'I caoaoty
+                                  • Wr)rlrwlrifo r hrP f)rfl~ r.~n-.."flm'l
+                                                                                      - ('.«:Joriltp ~rr;tr~Ylf'r;
+                                                                                      . c.I&Giil> lnuu>Ait
+. MCl'l.'or'dCom
+. Uarroute                        • ~- CoN_, nk ~l'VIces                              - l-18 nvl SitiVICt:i P ·~,~~~ [ISP)
+ PCCW                               Op&r.&:io1 of VSAT ~etN:rks                        CISil!lU:Or
+                                    F -=~- S<!l\'1~\l!!. ~.., . Wlbi~V 1\UII4JN tie   - Rc~J~r
+                                                                                      · AOen:s
+                                                                                      -Sa:elre DrM~tor-~
+                                                                                      . -ciPmmTIInrrhnnA(}PTP'i
+                                                                                      • -,.~~;~comruoco;J•on C ~mpanes
+                                                                                      - Gow nn·vrllll.l l n~tll.JJ UIIIO
+
+
+EuteiSat
+
+
+                                 Sesat- 2
+                                 Eurobird-2
+
+
+        • Talia
+        • Sat Link
+        • T -Systems/Telecom
+        • Etisalat
+        • IDirect Technologies
+        • Cable and Wireless
+        • Orange
+                                                14 of 26
+
+
+                             TOP SECRET STRAPl
+
+
+                                       TOP SECRET STRAPl
+     •    Newtech
+     •    TeliaSonera
+     •    Sematmn UK
+     •    Radyne
+     •    VSNL International
+     •    Global Crossing
+     •    NDSatCom
+     •    Reach
+     •    Satrexx
+     •    Equant
+     •    MCI
+     •    Paradise Datacom
+     •    Codan
+     •    Andrew
+     •    BT
+     •    Teleglobe
+     •    Uruk
+     •    Siemens
+
+
+                                                         15 of 26
+ This information is exempt from disclosure under the Freedom of lnfnrr=tir~n
+other UK mformation legislation. Refer disclosure requests to GCHQ
+
+
+                                       TOP SECRET STRAPl
+
+
+                   TOP SECRET STRAPl
+IABG
+
+Autonomous System: 29259
+
+
+From Robtex
+
+                           16 of 26
+
+
+                   TOP SECRET STRAPl
+
+
+                                       TOP SECRET STRAPl
+                                                  42
+
+
+                 simbanet-tz
+
+
+                     105
+                                                               1
+
+
+             KPN KPN Internet Backbone
+                                                   NSS-UK New Skies Satellites
+                                                            UKAS
+
+Generated via TreasureMap
+
+
+IP Ranges:
+
+196.44.170.0/24
+93.91.80.0/20
+41. 221.43 .0/24
+83.170.0.0/18
+84.11.0.0/16
+217.26.240.0/20
+212.6.46.0/23
+
+
+Servers of interest:
+
+Ns1.iabg.de - 84.11.16-
+
+
+                                                        17 of 26
+ This information is exempt from disclosure under the Freedom of I
+other UK information legislation. Refer disclosure requests to GCHQ
+
+
+                                       TOP SECRET STRAPl
+
+
+                                                    TOP SECRET STRAPl
+
+              Routers Found on Tidal Surge:
+Router
+                                         FastEthernet0/0            255.255.255.0              No Description              Router: 2610
+Interface
+Router
+                                          FastEthernetO             255.255.255.224 No Description                         Router: AS5300
+Interface
+Route r
+                                          Group-Async1              255.255.255.224 No Description                         Router: AS5300
+Interface
+Route r
+                                               SeriaiO              255.255.255.224 No Description                         Router: AS5300
+Interface
+Route r                                                                                                                    Router: AS5300-
+                                          FastEthernetO             255.255.255.0              No Description
+Interface                                                                                                                  Heraat
+Route r                                                                                                                    Router: AS5300-
+                                          Group-AsyncO              255.255.255.0              No Description
+Interface                                                                                                                  Heraat
+Route r                                                                                                                    Router: AS5300-
+                                             EthernetO              255.255.255.252 Multan DVB
+Interface                                                                                                                  Multan
+Route r                                                                                                                    Router:
+                                          FastEthernetO             255.255.255.224 No Description
+Interface                                                                                                                  AS5300 ghilas
+Route r                                                                                                                    Router:
+                                               SeriaiO              255.255.255.224 No Description
+Interface                                                                                                                  AS5300 ghilas
+Route r
+                                         FastEthernet0/0            255.255.255.224 No Description                         Router: AS5400-1
+Interface
+Route r
+                                             Seriai0/0/0            255.255.255.0              Intern etli nk              Router: ArbiiSite
+Interface
+Route r
+                                         F astEthernet0/0           255.255.255.0              Wanlink                     Router: ArbiiSite
+Interface
+Route r
+                                             EthernetO              255.255.255.0              No Description              Router: Atrak
+Interface
+Route r                                                                                                                    Router: DIG-
+                                          F astEthernetO            255.255.255.240 No Description
+Interface                                                                                                                  SCPC6
+Route r
+                                             Seriai0/0/0            255.255.255.0              DVB                         Router: DVB
+Interface
+Route r
+                                         FastEthernet0/0            255.255.255.0              No Description              Router: DVB
+Interface
+Route r
+                                         FastEthernet0/0            255.255.255.240 No Description                         Router: FTP
+Interface
+~n 1 1 fP r                                   Seriai0/0             255.255.255.240 No Description                         Router: FTP
+
+                                                                     18 of 26
+               This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+              other UK mformation legislation. Refer disclosure requests to GCHQ on
+
+
+                                                    TOP SECRET STRAPl
+
+
+                                                  TOP SECRET STRAPl
+
+Interface
+Router
+                                          Ethemet0/0              255.255.255.192 No Description     Router: GW2610
+Interface
+Router
+                                            Seriai0/0             255.255.255.192 No Description     Router: GW2610
+Interface
+Router
+                                       FastEthernet4/1            255.255.255.192 No Description     Router: GW3845
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.0     Gateway          Router: Gatewa~
+Interface
+Router
+                                           Seriai0/0/0            255.255.255.0     Sat              Router: Gatewa~
+Interface
+Router
+                                        FastEthernetO             255.255.255.0     No Description   Router: Gatewa~ 3
+Interface
+Router
+                                        FastEthernetO             255.255.255.0     No Description   Router: Gateway 4
+Interface
+Router
+                                        FastEthernetO             255.255.255.0     IPCALLER         Router: Gateway 5
+Interface
+Router                                                                              outside$ETH-
+                                       F astEthernet0/0           255.255.255.240                    Router: Hillah
+Interface                                                                           LAN$
+Router
+                                     GigabitEthernet0/2 255.255.255.192 No Description               Router: ISP-1
+Interface
+Router
+                                     GigabitEthernet0/1 255.255.255.224 No Description               Router: ISP-1
+Interface
+Router
+                                        FastEthernetO             255.255.255.240 No Description     Router: JT001
+Interface
+Router
+                                        F astEthernetO            255.255.255.240 No Description     Router: JT002
+Interface
+Router
+                                        F astEthernetO            255.255.255.240 No Description     Router: JT004
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.240 No Description     Router: JT004
+Interface
+Router
+                                        F astEthernetO            255.255.255.240 No Description     Router: JT005
+Interface
+Router
+                                        FastEthernetO             255.255.255.240 No Description     Router: JT006
+Interface
+Router
+                                       FastEthernet0/0            255.255.255.240 No Description     Router: JT006
+Interface
+
+                                                                   19 of 26
+             This information is exempt from disclosure under the Freedom of I
+            other UK mformation legislation. Refer disclosure requests to GCHQ
+
+
+                                                  TOP SECRET STRAPl
+
+
+                                                   TOP SECRET STRAPl
+
+Router
+                                            SeriaJ0/0/0            255.255.255.240 No Description   Router: JT006
+Int erface
+Route r
+                                         FastEthernetO             255.255.255.240 No Description   Router: JT008
+Int erface
+Route r
+                                        FastEthernet0/0            255.255.255.240 No Description   Router: JT009
+Int erface
+Route r
+                                         FastEthernetO             255.255.255.240 No Description   Router: JT013
+Int erface
+Route r
+                                              SeriaiO              255.255.255.240 No Description   Router: JT013
+Int erface
+Route r
+                                           Eth ern et0/0           255.255.255.240 No Description   Router: MAHMOD
+Int erface
+Route r
+                                            EthernetO              255.255.255.192 No Description   Router: ORANUS
+Int erface
+Route r
+                                              SeriaiO              255.255.255.192 No Description   Router: ORANUS
+Int erface
+                                                                                   $ETH-
+Route r                                                                            LAN$$ETH-SW- Router: PRESS-
+                                      G i gab itEthernet0/0 255.255.255.0
+Int erface                                                                         LAUN CH$$1NTF- Router
+                                                                                   INFO-GE 0/0$
+Route r
+                                           Eth ern et0/0           255.255.255.248 No Description   Router: Router
+Int erface
+Route r
+                                             Seriai0/0             255.255.255.248 No Description   Router: Router
+Int erface
+Route r
+                                         F astEthernetO            255.255.255.240 No Description   Router: Router
+Int erface
+Route r
+                                            EthernetO              255.255.255.192 No Description   Router: Router
+Int erface
+Router
+                                              SeriaiO              255.255.255.192 No Description   Router: Router
+Int erface
+Router
+                                           Eth ern et0/0           255.255.255.224 No Description   Router: Router
+Int erface
+Route r
+                                            EthernetO              255.255.255.0   No Description   Router: Router
+Int erface
+Router
+                                              SeriaiO              255.255.255.0   No Description   Router: Router
+Int erface
+RnufP. r                                 F astEthernetO            255.255.255.192 No Description   Router: Router
+
+
+                                                                     20 of 26
+              This information is 

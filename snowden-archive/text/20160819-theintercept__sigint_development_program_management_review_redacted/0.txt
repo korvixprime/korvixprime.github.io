@@ -1,0 +1,225 @@
+                                 TOP SECRET//SI//NOFORN
+
+
+         ~ 24 April 2013
+
+
+The overall classification of this brief is
+                                                                    Derived From : NSA/CSSM 1-52
+TOP SECRET//COMINT//NOFORN                                                        Dated : 20070108
+                                                                          Declass ify On : 20291123
+
+
+                                                          .,.....                            I         II
+
+
+                                 TOP SECRET//SI//NOFORN                                               <#>
+
+
+                             TOP SECRET//SI//NOFORN
+
+
+PMRAgenda
+
+~ Strategic   & Technical Overview -
+
+~ Placemats    & Highlights - Client Service Leads (CSLs) &
+
+                              Senior Mission Technical Leads (SMTLs)
+~ PMR Spotlight
+
+
+    ~ MONSTERMIND        -
+
+    ~ SOS Support    to CHELSEABLUE -
+
+~ Technical   Health -
+
+
+                                                          .,.....      I    II
+
+
+                             TOP SECRET//SI//NOFORN                        <#>
+
+
+                                         TOP SECRET//SI//NOFORN
+                                                                                               SIDPriority:Traditionally
+                                                                                                                      Inaccessible
+                                                                                                                                Network
+(TS//SI//RELTOUSA, FVEY)
+ SIGINTDevelopmentChallenge:Establish
+                                    a provenfoundation
+                                                     of targetsin Pakistan's
+                                                                           NationalTelecommunications
+                                                                                                  Corporation's
+ (NTC)VIPDivision.
+ MissionExampleand Result:Successfullyenabledpositiveidentification
+                                                                  of usersin NTC'sVIPdivisionwhofocuson maintaining
+ theGreenExchange.
+                 TheGreenExchange    branchhousesZXJ-10switches    , whicharethebackbone of Pakistan's
+                                                                                                     GreenLine
+ communications
+             network.Thisnetworkis usedby seniorPakistanicivilianandmilitaryleadership.Fourmachines in theVIPdivision
+ whohaveGreenExchange relateddocuments on theirmachines weresuccessfully  implanted.
+
+
+                                                                                                     0
+  OurApproach
+ • Evaluated
+           currentlytaskedselectorsrelatedto NTC'sVIPdivision.        D
+ • Conducted  SIGDEVagainstknownselectorsto identifyother         r·~
+                                                                      ••••DOOR
+
+   relatedtargets.                                                   \,
+                                                                     O ....
+                                                                          RML ¥ 11D
+
+
+                                                                     •         CHJIIR
+ • Collaborated
+              withR&Tto useSECONDDATE andQUANTUM   to
+   successfully
+             implantfournewCNEaccesses
+                                     withintheGreen              DTAII           LE                           .====-   ~.)
+                                                                 _        AluriniJn'l
+
+   Exchange.                                                     -faititioni       l"(I
+
+
+                                                                                          e
+                                                                 -         vtPll
+
+
+                                                                                              \
+                                                                                          ........
+
+
+ SIGINTDevelopmentOutcome:FournewCNEaccesses
+                                           weregainedfortheVIPDivisionanda baselineof collectionrelatedto the
+ GreenExchange
+             wasestablished.
+
+
+                                          TOP SECRET//SI//NOFORN
+                                                                                                         ;,   ·~        (TS//SI//RELTOUSA, FVEY)
+
+                                                                                                                                    .        ..
+                                                                                                                                           <#>
+
+
+                                                  TOP SECRET//SI//NOFORN
+                                                                                   ~~~~~~~~~~~~~~~~~~~~~-
+
+
+TS//SI/ NF)                                                                         SID Priority:TraditionallyInaccessibleTargetNetworks
+
+ SIGINTDevelopmentChallenge:Passiveaccessin Lebanonis limited,therebyhinderingSIGDEV , Discovery
+                                                                                               , andMobilityExploitation.TAO
+ projectREXKWONDO      successfully
+                                 enabledCountry-Wide
+                                                   ShapingandMan-in-the-Middle(MiTM)capabilities
+                                                                                               againstLebanon 's Internetraffic
+ for thefirsttimeever.
+ MissionExampleand Result: Combined     CTSIGDEVandCNEanalysiseffortwithinREXKWONDO,                   theLebaneseownedOGEROISP,
+ resultedin multiplesuccessfulCNEoperationsthatyieldedinitialaccessandcollectionfromLebanon'sInternational              Gatewayrouters.Currently
+ shapingHizballah-relatedtrafficto SSO-STORMBREW,  providingSIGDEVdiscoveryopportunities        for S21   , S2E, andSSG\NACvia
+ XKEYSCORE    andMARINA.                                                           M,Lo Proioo:I o...11y s;~·· Ap~;,.. ~ppio~on ApplD(""n;,,,p,;~o)
+                                                                                           U1           TCP            O            us.11o;S11                   ~                      ~1wfottd1«4W,Yll:t             CERT II
+                                                                                           8-t          TCP            9            US-310$$$                    http1>0et              ~heuri•tiee          ·eABHAl,tu•e•
+  Our Approach
+  • S2153CTSIGDEVSOSanalystsprovidedtechnicalsupporton varioushigh-interest
+                                                                                           U
+
+                                                                                           U
+                                                                                           ~
+                                                                                                        TCP
+
+                                                                                                        TCP
+                                                                                                        TCP
+                                                                                                                       g
+
+                                                                                                                       9
+                                                                                                                       9
+                                                                                                                                    US-310Sst
+
+                                                                                                                                    US·3IOS5'l
+                                                                                                                                    us3105S8
+                                                                                                                                                         Ec,.,olsFilter
+
+                                                                                                                                                           Cdunn:A
+                                                                                                                                                                                 r opicaticn                 :.:JD
+                                                                                                                                                                                                             tiJ
+                                                                                                                                                                                                                         f~l ia
+                                                                                                                                                                                                                               ~~
+  targetsandassistedin exploitation andimplantof the headof the OGERONOCand                u            TCP            •            US·3IOS5'l             Ea Ja~:                map;/googo _oi<ltl/10 ,pc L
+                                                                                                                                                                                                            v                  "
+                                                                                           U            TCP            g            US·$10S5'l             Aep~ Not:              «!"3ttim11ont)http /93t ~;                   ~
+  the corerouters.                                                                         u            TCP            9            us 11oist                                     oo,ertisement)http /gL                       !!!
+
+  • CollaborationbetweenmultipledivisionswithinTAOandS215led to the development            "            TCP            9            us.msst                                I     c "'~r tts)wetr/o:ro:il:       Ip        I el
+  of a custom-built
+                  routerexploitandnewHAMMERCORE          implantbuilds.                    ....
+                                                                                           U            TCP
+                                                                                                        TCP
+                                                                                                                       9            US·$10S5'l
+                                                                                                                                    US.J1-0SSJI                  Ntp •)k')!:f
+                                                                                                                                                                                   ctcrn;;n{gcogo
+                                                                                                                                                                                  http/got
+                                                                                                                                                                                                                _              ~
+                                                                                                                                                                                                                   8HAt11.'ll!tH
+
+
+  • TheOGEROISPgatewayrouter(RB)wasexploitedvia HAMREXto enable
+  SECONDDATE     MiTM.
+                                                                                           ..
+                                                                                           ..
+                                                                                                        TCP
+                                                                                                        TCP
+                                                                                                        TCP
+                                                                                                                                    us 310$$$
+                                                                                                                                    US·310Sst
+                                                                                                                                    US.l"ft!SSJI
+                                                                                                                                                                 http ·1>0et
+                                                                                                                                                                 http :'u0$l
+                                                                                                                                                                 ~
+                                                                                                                                                                                  http/he«!
+                                                                                                                                                                                  http/post
+                                                                                                                                                                                  htt p/post/oCO'.l
+                                                                                                                                                                                                <ea,est
+                                                                                                                                                                                                                   8HAlrl.·u•o•
+                                                                                                                                                                                                                   611Al,1:u$et
+                                                                                                                                                                                                                   ..,.,.,, .. ,
+                                                                                          1"1
+                                                                                            ,.r,-----n, ,.•,---,       9,--         ..,. ,, • .,.r---
+                                                                                                                                    0 -.mrn                    -.:
+                                                                                                                                                                m=• ~
+                                                                                                                                                                    =•m
+                                                                                                                                                                      =u..
+                                                                                                                                                                        :n
+                                                                                                                                                                         • http/po;t/>:·W\\IW·fo
+                                                                                                                                                                                            rm ..                  0 ,..tE>I
+  • TheOGEROupstreamLibanTelecomrouterswereexploitedwithCGDB,then
+  implantedwith HAMMERCORE      and HAMMERSTEIN      to enablesuccessfulShapingof          ..
+                                                                                           ?7S          TCP
+                                                                                                        TCP
+                                                                                                                                    US-310S5*
+                                                                                                                                    US-$10SS,t
+                                                                                                                                                                 ~
+                                                                                                                                                                 ~
+                                                                                                                                                                                  rrniVwetmafJhJtmal  :=•iw,,bPRJ
+                                                                                                                                                                                  m3iVwetmaiJwhdJwslYe ~
+                                                                                                                                                                                                                Lin
+
+
+  HizballahUnit 1800relatedtrafficfor multipleCT projects.                                 ..
+                                                                                           "            TCP
+                                                                                                        TCP
+                                                                                                                                    US-'HMS$
+                                                                                                                                    U$·3'10SS$
+                                                                                                                                                                 t1tte·,)4)t:t
+                                                                                                                                                                 http))4)st
+                                                                                                                                                                                  m3ps{ooaoe _ea-th}oet
+                                                                                                                                                                                  m;ps{ooooB_ea- th}rea..
+                                                                                                                                                                                  m;ps{goage_er th}res...       =
+                                                                                                                                                                                                                   StlMll ·uo,
+                                                                                                                                                      

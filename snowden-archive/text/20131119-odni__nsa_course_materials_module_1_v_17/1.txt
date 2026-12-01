@@ -1,0 +1,157 @@
+(TS//SI//NF) (OGC Attorney): It is also important to understand what the BR and PR/TT Bulk Metadata programs are not. You may have heard of SPCMA -
+the Supplemental Procedures Governing Communications Metadata Analysis. They allow NSA to treat communications metadata differently than content in
+the course of the analysis of communications metadata already lawfully collected under E.O. 12333, NSA FISA, FBI FISA, FAA 7 0 2 , 7 0 4 , a n d 7 0 5 ( b ^ ^ ^
+ authorities. Specifically, given a valid and documented foreign intelligence purpose, these new procedures permit contact chaining,
+^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ o m m u n i c a t i o n s metadata identifier, irrespective of nationality or location, in order to follow or discover valid foreign intelligence
+targets. What SPCMA and the BR and PR/TT programs have in common, then, is that they both exclusively involve metadata, and allow for queries of
+ identifiers belonging to U.S. persons.
+
+(TS//SI//NF) Unlike SPCMA, however, the BR and PR/TT Programs authorize the acquisition of unselected, bulk metadata. Because of the sensitivity of
+this metadata, it may only be queried with identifiers for which RAS exists to believe that the identifier is directly associated with the Foreign Powers
+specified in the Court Order granted by the FISC. You will learn much more about the RAS standard in Module 3.
+
+
+                                                              TOP SECRET//SI//NOFORN
+                                                                    Page 10 of 14
+
+
+                                                        TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                     Topic                         Page Classification                           Screen Number
+                                               (U) Knowledge                  TOP SECRET//SI//NOFORN                               10 of 12
+                                                   Check
+                                                   Home                Exit              Glossary                    Back                     Next
+FRAME ID: 1080                               (U) Knowledge Check
+
+                                             1. (TS//SI//NF) What is the purpose of the BR and PR/TT Bulk Metadata Programs?
+                                                      a) (TS//S!//NF) To permit NSA to learn more about a terrorist target's communications, even
+                                                          those terrorists potentially located in the United States
+NEXT FRAME ID: 1081                                   b) (TS//SI//NF) To give NSA the authority to collect and analyze the content of foreign and domestic
+                                                          terrorist telecommunications traffic
+                                                      c) (TS//SI//NF) To enable NSA to more effectively collect and analyze telephony and internet
+                                                          communications metadata associated with the|
+BACK FRAME ID: 1070                                   d) (U) All of the above
+
+ALT TAG:
+                                             2. (TS/ZSIZ/NF) The BR and PR/TT Bulk Metadata Programs enable NSA to query identifiers related to.
+GRAPHIC/AV:
+                                                      a) All terrorists regardless of their affiliation and origin.
+(U) Knowledge checks in the travel journal
+                                                      b) Terrorists/terrorist groups associated                     Foreign Powers,|
+                                                      c) Any foreign intelligence target.
+                                                      d) Terrorists/terrorist groups associated with
+
+
+(U) (OGC Attorney): Let's make a few notes in our travel journal and check to see what you remember from this topic!
+
+
+ANSWERS:
+Question 1: (TS//SI//NF) Correct! The purpose of the BR and PR/TT Bulk Metadata Programs is to permit NSA to learn more about a terrorist target's
+communications, even those terrorists potentially located in the United States.
+(TS//SI//NF) Incorrect. The correct answer is a). The purpose of the BR and PR/TT Bulk Metadata Programs is to permit NSA to learn more about a
+terrorist target's communications, even those terrorists potentially located in the United States.
+
+Question 2: (TS//SI//NF) Correct! The BR and PR/TT Bulk Metadata Programs enable NSA to query identifiers related to terrorists/terrorist groups who fall
+under      Foreign P o w e r s ^ ^ ^ ^ ^ ^ ^ ^ ^ l
+(TS//SI//NF) Incorrect. The correct answer is b). The BR and PR/TT Bulk Metadata Programs enable NSA to query identifiers related to terrorists/terrorist
+groups who fall under      Foreign Powers
+
+
+                                                        TOP SECRET//SI//NOFORN
+                                                              Page 11 of 14
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+DATE/PREPARER:                                     Topic                         Page Classification                           Screen Number
+                                               (U) Knowledge                  TOP SECRET//SI//NOFORN                               11 of 12
+                                                   Check
+                                                   Home                Exit              Glossary                   Back                     Next
+FRAME ID: 1081                               (U) Knowledge Check
+
+                                             3. (TS//SI//NF) One of the differences between BR and PR/TT is that the .        is composed of call detail
+                                             records delivered by the telecommunications providers, while the          must be processed/extracted from
+                                             live, streaming Internet communications.
+                                                       a) bulk metadata, PR/TT metadata
+NEXT FRAME ID: 1090
+                                                       b) PR/TT metadata, bulk metadata
+                                                       c) PR/TT metadata, BR metadata
+                                                       d) BR metadata, PR/TT metadata
+BACK FRAME ID: 1080
+
+ALT TAG:                                     4. (TS//SI//NF) Which of the following is true of BR and PR/TT and not other authorities?
+                                                      a) (TS//SI//NF) In the BR and PR/TT authorities, NSA is authorized to obtain metadata in bulk from
+GRAPHIC/AV:                                               U.S.-based telecommunications service providers that may not be available from other collection
+(U) Knowledge checks in the travel journal                sources, and NSA can only query that metadata for counter proliferation purposes.
+                                                      b) (TS//SI//NF) In the BR and PR/TT authorities, NSA is authorized to obtain content from U.S.-
+                                                          based telecommunications service providers that may not be available from other collection
+                                                          sources, and NSA can only query that content for counterterrorism purposes.
+                                                      c) (TS//S!//NF) In the BR and PR/TT authorities, NSA is authorized to obtain metadata in bulk
+                                                          from U.S.-based telecommunications service providers that may not be available from
+                                                          other collection sources, and NSA can only query that metadata for counterterrorism
+                                                          purposes.
+                                                      d) (TS//SI//NF) In the BR and PR/TT authorities, NSA is authorized to obtain metadata in bulk from
+                                                          foreign telecommunications service providers that may not be available from other collection
+                                                          sources, and NSA can query that intelligence for any foreign intelligence purpose.
+
+(No audio or transcript on this page)
+
+
+ANSWERS:
+Question 3: (TS//SI//NF) Correct! One of the differences between BR and PR/TT is I
+
+(TS//SI//NF) Incorrect. The correct answer is d). One of the differences between BR and PR/TT is that
+
+
+Question 4: ( T S / S / N F ) Correct! In the BR and PR/TT authorities, NSA is authorized to obtain metadata in bulk from U.S.-based telecommunications
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 12 of 14
+
+
+                                                       TOP SECRET//SI//NOFORN
+service providers that may not be available from other collection sources, and NSA can only query that metadata for counterterrorism purposes.
+(TS//SI//NF) Incorrect. The correct answer is c). In the BR and PR/TT authorities, NSA is authorized to obtain metadata in bulk from U.S.-based
+telecommunications service providers that may not be available from other collection sources, and NSA can only query that metadata for
+counterterrorism purposes.
+
+
+                                                       TOP SECRET//SI//NOFORN
+                                                             Page 13 of 14
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: TAP                                   Topic                         Page Classification                             Screen Number
+                                                 (U) Summary                    TOP SECR ET//SI//N OFORN                               12 of 12
+
+                                                       Home              Exit               Glossary                    Back
+FRAME ID: 1090
+                                               (U//FOUO) Now that we have completed this module, you should be able to:
+                                                   •    (TS//SI//NF) Identify the purpose of the BR and PR/TT Bulk Metadata Programs
+                                                   •    (TS//SI//NF) Identify t h e ^ ^ F o r e i g n Powers covered by the BR and PR/TT Foreign
+NEXT FRAME ID: N/A                                      Intelligence Surveillance Court (FISC) Orders
+                                                   •    (TS//SI//NF) Contrast the differences in the authorities granted between BR FISC
+                                                        Orders and PR/TT FISC Orders
+BACK FRAME ID: 1080                                •    (TS//SI//NF) Recognize the role of the Bulk Metadata Programs in the context of the
+                                                        broader set of SIGINT authorities
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Review learning objectives in the travel
+journal
+
+
+(U//FOUO) (OGC Attorney): Now that we have completed the first part of our road trip, you should be able to:
+    •   (TS//SI//NF) Identify the purpose of the BR and PR/TT Bulk Metadata Programs
+    •   (TS//SI//NF) Identify t h e ^ ^ F o r e i g n Powers covered by the BR and PR/TT Foreign Intelligence Surveillance Court (FISC) Orders
+    •   (TS//SI//NF) Contrast the differences in the authorities granted between BR FISC Orders and PR/TT FISC Orders
+    •   (TS//SI//NF) Recognize the role of the Bulk Metadata Programs in the context of the broader set of SIGINT authorities
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 14 of 14
+
+

@@ -1,0 +1,135 @@
+                                                                                  CERF-formatted ICDRs
+
+                                                                                                                                       Authority: Transit ICDRs
+Site Processing
+
+
+                                                                                                      Site Sending
+                                                                                                      MAILORDER
+
+
+                                                 FAIRVIEW LAN (HIGHDECIBEL)                                                      Corporate NSAW
+Processing - NSAW
+
+
+                                                 FAIRVIEW            UYCERVA
+                                   UYCERVA       Store & Forward                                                                  UYCERVA*
+                                                                                         FAIRVIEW                    CORPORATE
+                                                 Distribution
+Corporate
+
+
+                                                                                         MAILORDER                   MAILORDER
+                                                 (storage)                                                                                        FASCIA
+
+
+                                                                   TOP SECRET//COMINT//NOFORN
+
+
+                                                                   TOP SECRET//COMINT//NOFORN
+
+                                                                        FAIRVIEW NSA FISA IP
+
+                    Common                                                            PINECONE SCIF                 SIGAD: US-984T
+                    Back Bone
+Access-Partner
+
+
+                    (CBB)                                                                                           PDDG: AX
+Processing
+
+
+                                                                                                                    CASE: *IPC
+                                       Router                                           Router                      Routing Designator: VQW
+                     MESA
+                     Cable
+                                                                                                                    Data Classification:
+                     Access
+                                                                                                                    TS//SI//NF//RGT
+
+                                                                                                                    Data Type: Court-ordered
+                    TITANPOINTE SCIF
+                                                                                                                    IP ranges, All port, USSID124
+Site Processing
+
+
+                                                                                                                    Authority: NSA FISA
+                                                 WEALTHYCLUSTER2
+                    Site Sending                 Protocol Processing                     Router
+                    MAILORDER                    & Session Reassembly
+
+
+                                                BLARNEY LAN (HIGHDECIBEL)                                     Corporate NSAW
+Processing - NSAW
+
+
+                                                                          BLARNEY                 CORPORATE    PINWALE
+Corporate
+
+
+                                                                          MAILORDER               MAILORDER    (RAGTIME)
+
+
+                                                                   TOP SECRET//COMINT//NOFORN
+
+
+                                                                     TOP SECRET//COMINT//NOFORN
+
+                                                    UNITY FAA (Voice/Fax/Modem) DNR&VoIP
+
+                                                                              SAGUARO                                 SIGAD: US-984X2
+
+                                                                                                                      PDDG: 29
+Access-Partner
+  Processing
+
+
+                                                                                                                      CASE Root: TBD
+                                                                                     UNITY
+                                                                                                                      To BL Routing Designator: FLV, FLU, FLF, FLD
+
+                                                                                                                      Source System Digraph: L1, L2
+
+                                                                                                                      To Customer Routing Designator:
+                                                                                                                      BAV(Voice),LST (Fax), VFG (Modem), BAE (Failed Modem
+                        PINECONE SCIF                                                                                 or Fax to Josy)
+      Site Processing
+
+
+                                                                                                                      Data Classification: TS//SI//NF//RGT-A
+                                                                                   FAIRVIEW
+                                                                                    LOPERS                            Data Type: DNR (USSID 126, CSDF)
+                         Site Sending
+                         MAILORDER                                                                                    Authority: FAA
+                                                      Mission
+                                                    Management                     FAIRVIEW
+                                        Tasking       server     Tasking           KEYCARD                                           Partner Controlled
+                                                                                                                                     NSA Controlled
+
+
+                          Store &
+                                                                                                              CORPORATE NSAW
+Processing - NSAW
+
+
+                         Forward              FAIRVIEW
+                        Distribution
+                                                                                                                                             NUCLEON
+                                             MAILORDER
+                                                                                                      CONVEYANCE
+    Corporate
+
+
+                         (Storage)
+                                                                             CORPORATE                                                                        PINWALE
+                                                                             MAILORDER                                              SCISSORS
+                                     BLARNEY              BLARNEY                                                                (Data Scanning,
+                                 STONEGATE/TINSEL        MAILORDER                                                                Formatting, &
+                                                                                                         FISHWAY                   Distribution       SIGAD: US-984X2
+                                                                                                                                     System)
+                                                                           NOTE: Modem traffic is processed after SCISSORS at Corporate COURIERSKILL. Dictionary is DRIFTWOOD
+                                                                                                                                                Derived From: NSA/CSSM 1-52
+                                                                                                                                                              Dated: 20070108
+                                                                     TOP SECRET//COMINT//NOFORN                                                       Declassify On: 20361101
+
+

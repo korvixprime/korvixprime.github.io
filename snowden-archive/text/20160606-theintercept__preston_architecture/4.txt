@@ -1,0 +1,375 @@
+                                                 receiver
+
+
+The diode terminates NHIS streams on the input side, acting as a standards-
+compliant NHIS receiver. The NHIS streams transit the one-way network in an
+internal representation of the NHIS PDUs and are reconstructed on its output. The
+diode must act as an NHIS compliant sender on the output side.
+The status interface allows the diode to be monitored manually by operators.
+Alternatively, a monitoring facility such as HP Openview can be used.
+The diode software is a GCHQ-developed solution called the NHIS diode. It is
+currently managed by TPS, but is being transitioned to an external contract.
+
+
+                                                       30 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                      SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                              Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                          5 July 2007
+7.2.3 The stream router
+
+                                                                             <<subsyste m>>
+                                                                              Stream router
+                                                                           (from Design Mo del)
+
+
+          <<component>>                      <<component>>                    <<com ponent>>              <<component>>            <<comp onent>>
+        administration interface         NHIS router web interface             NHIS reception              NHIS routing           NHIS transmission
+
+
+      NHIS router adm inistrati on            NHIS router
+              interface                    management interface
+
+
+     The administration              The management interface
+     interface allows the router     allows users to administer the
+     to be managed by an             router using a web interface.
+     external software agent         This allows direct control of the
+     e.g. a mission                  router - destinations can be
+     management system.              added and removed, and LIIDs
+     This interface is not for       can be assigned to particular                    NHIS 1.1 receiver       NHIS 1.5 receiver           NHIS 2 recei ver
+     direct user use.                destinations.
+
+
+The stream router is implemented by the NHIS router product. The purpose of the
+router is to accept (terminate) NHIS streams on its input, and then copy the streams
+to one or more destinations as specified by an operator.
+The NHIS router presents an NHIS interface for NHIS 1.1, NHIS 1.5 and NHIS 2.0
+data. The NHIS connections are terminated on the NHIS router. New NHIS
+transports are used to deliver the NHIS input to destinations according to the routing
+rules, which are edited using a local web interface. The NHIS router is thus required
+to implement fully-compliant NHIS sender and receiver stacks to perform this role.
+The NHIS router can be configured to offer an alternative delivery mechanism which
+is raw Ethernet packets to an Ethernet network. This mode of operation is not
+intended for use in the operational system, but can be used in SD areas to deliver
+NHIS-packaged data to systems which can only accept raw Ethernet input.
+The stream router will be configured to deliver data to the following destinations:
+          Operational TERRAIN processing at HOTLINE or Benhall.
+          SD analysts in GTE survey. Two destinations will be configured – one for
+           NHIS 1.1, one for NHIS 1.5. These destinations will be on an NHIS router
+           deployed at GTE.
+          CESG intrusion detection. Two destinations will be configured – one for NHIS
+           1.1, one for NHIS 1.5. These destinations will be on a network endpoint to be
+           specified by CESG.
+
+                                                                         31 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                                      SECRET STRAP 1
+                                                         UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+         Applied Research. Two destinations will be configured – one for NHIS 1.1, one
+          for NHIS 1.5. These destinations will be on a network endpoint to be specified
+          by CESG.
+The stream router implements a buffering resource, which serves as part of the
+NHIS, features to replay data for failed connections. As this buffering resource is
+limited, it will be assigned only to the operational processing streams, so that data
+will not be buffered when streams to AR, GTE or CESG fail.
+The stream router is implemented by the NHIS router product, which is managed and
+developed for GCHQ by LogicaCMG.
+
+7.2.4 Intercept processing
+The intercept processing is performed by the TERRAIN system. The TERRAIN
+system is delivered with an LI configuration component, which contains configuration
+specific to the LI environment. TERRAIN supports processing of NHIS 1.1, NHIS 1.5
+and NHIS 2 intercept streams.
+The TERRAIN system can integrate with a number of systems at GCHQ: FARNDALE
+for survey data, BLACKNIGHT for selection, GDR/CE/IIB for delivery of collection
+data, BRIGHTON for legacy delivery. SALAMANCA, HAUSTORIUM, SAMDYCE,
+SAMBOK for events.
+
+7.3       Processed data subsystem
+
+7.3.1 Overview
+The purpose of the Processed data subsystem is to facilitate the delivery of
+processed intercept from the LI network Delivery Domain (DD) to GCHQ’s processing
+facilities.
+The data conforms to the GDR ICD, but the data model inside SPQR currently varies
+from that used in NTAC, so it is necessary for the data to be converted to conform to
+SPQR meta-data management.
+The connection between GCHQ and NTAC must be managed, therefore it is
+necessary for a security barrier to protect GCHQ’s networks.
+
+
+                                                       32 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                               Sigmod/00007CPO/4502/SIG011000/05
+                                                                                           5 July 2007
+
+
+                                                        <<subsystem >>
+                                                          PRESTON
+                                                        processed data
+                                                     (from Desi gn Model)
+
+
+                                                        <<subsystem >>
+                                                          PDO diode
+                                                     (from Desi gn Model)
+
+
+                                <<component>>         <<component>>            <<component>>
+                                 PDO receiver            PDO clien t             PDO output
+
+
+                                  PDO receiver     TERRAIN taskm gr cl ie nt     GDR client
+
+
+The processed data subsystem logically offers three components:
+     A PDO receiver accepts the data from NTAC it must offer an interface which
+      conforms to the PDO ICD.
+     A PDO client performs any alterations to the data so that it can be presented to
+      the GDR system.
+     A PDO output delivers the data to the GDR system.
+
+
+                                                        33 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+
+
+                                     input side                           output side
+
+                                     Sybard input                          Sybard output
+                                        proxy                                 proxy
+   Low security                                                                                           High security
+     network                                                                 Output                         network
+                                    Input processor
+                                                                            processor
+
+
+                                     HTTP server                            PDO client
+
+
+      transmitter                                                                                              GDR
+
+
+                                                                           TERRAIN
+
+
+The system is pictured in detail above. The system consists of two nodes connected
+by a one-way optical network. The one-way network is managed by the Sybard diode
+product which manages the delivery of files over the diode network.
+The PDO reception interface is implemented using a standard HTTP server (Apache)
+and a simple input processor which transfers the files from the HTTP server to the
+Sybard diode to deliver across the network.
+The delivery interface consists of the Output processor, which bridges the delivery
+from the Sybard diode to the PDO client. The PDO client performs the data
+conversion, and uses the tasking information from an operational TERRAIN to apply
+meta-data (case notation, PDDG etc.) that is needed for the data to conform to the
+SPQR data model.
+The reformatting of meta-data, and the use of the TERRAIN tasking information is a
+short-term measure which can be improved by aligning the GCHQ and NTAC
+intercept data models.
+Monitoring can be performed using HP Openview software on the output diode to
+monitor the Sybard software which allows the status of both sides of the diode to be
+ascertained.
+
+7.3.2 PDO client
+The collaboration diagram shows how the components interact to deliver the
+intercept items to the GDR.
+
+
+                                                       34 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                           SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                                     Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                                 5 July 2007
+                                            3: Process intercept
+
+              CSP                                                                                           8: Convert intercept
+                                                                                                            9: Appl y meta-data
+
+
+                                             NTAC processing
+
+
+                                                                                                                   PDO
+      1: Acquire
+                                                                                                                   cli ent
+       intercept
+                              2: Deliver
+                                                                   4: Deliver PDO                                                           10: Deliver in tercept
+                               intercept
+                                                                                          5: Deliver PDO
+
+
+                                                                                                                             6 : Get taski ng
+                                                                                                                              parameters                             GDR
+                                                                             PDO diode                7: Tasking
+                   ARSENIDE                                                                           parameters
+
+
+                                                                                                               TERRAIN
+
+
+7.4         Filtering and selection
+
+7.4.1 Overview
+PRESTON presents a considerable data management problem to GCHQ. On the
+face of it, the intercept data is well selected: a number of targets are selected, and
+only intercept from those targets is delivered to GCHQ. By definition, Strong
+Selectors are used to manage the volumes – we are only able to intercept targets for
+whom a strong business case (warrant application) can be made for cover, as
+mandated by RIPA.
+The PRESTON Volumetric Model (see ref [d]) describes the impact of accepting data
+from our warranted intercept targets. The intercept from that number of targets is
+considerably more than our databases can store. We are currently not able to put on
+cover the full set of desired broadband targets, for a number of reasons, a big one of
+which is bandwidth to the databases. FARNDALE is currently overloaded, but without
+selection, these feeds cannot be transferred directly to the IIB, as the network path to
+the IIB will not support the appropriate load.
+Dataflow have demonstrated that considerable bandwidth reduction can be gained by
+applying selection and filtering to the data streams. Two types of volume reduction
+are used:
+      Selection: Further strong selectors can be applied to the LI stream to select
+       particular targets. This can be used where the warranted entity is an
+       organisation, and the selection of particular targets within that organisation can
+       be particularly effective.
+                                                                           35 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                       SECRET STRAP 1
+                                                          UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+     Filtering: Filtering can be applied to remove items with low intelligence value.
+      Such data can include SPAM, adverts, viruses, pornography and open source
+      material which will not be of interest to us.
+It is thus necessary to apply both Selection and Filtering to the intercept to reduce the
+volumes to a manageable level. The volumetric model (ref [d]) used an estimate of
+95% de-selection rate to derive the data volumes to the collection repositories.
+Further study may be required to establish if this level is achievable.
+This approach is at odds with the generic MoMo approach, where positive strong
+selection is the only selection mechanism, and deselection is not a supported
+process.
+With warranted intercept, many of the filter/selector terms are derived from SD
+analysis of the target data during surveys – it is essential these selectors are derived
+before the intercept streams are transitioned to collection otherwise the data volumes
+cannot be managed.
+The diagram below gives a representation of a typical selector in the current
+PRESTON dictionary from CADENCE. Selectors are grouped and combined with
+defeats which are likely to detect traffic which is not of interest.
+Filtering terms are typically crafted as part of development of the processing
+configuration, and are thus specific to one target line. In the current dictionary, there
+is little category re-use, as categories are crafted for each target line. It isn’t clear if
+things would be managed when we have many more broadband targets intercepted
+under PRESTON.
+
+
+                                                     Category:
+                                                       499
+
+
+                                                       AND
+
+
+                                             OR                             NOT
+
+
+                                                                                     OR
+
+                    target1@domain.com         target3@domain.com
+
+                                                                           VIAGRA          spice girls
+                                 target2@domain.com
+
+                                                                               direct from the
+                                                                               manufacturer
+
+
+                                                       36 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+I look at the Filtering and Selection options available.
+
+7.4.2 Option 1: Current system
+
+                                                       FARNDALE
+
+
+                             TERRAIN
+                              TERRAIN                 BLACKNIGHT                  BRIGHTON
+
+
+                                                         selectors
+
+The current system uses BLACKNIGHT for selection. Survey data can be routed to
+either BRIGHTON or FARNDALE by the BLACKNIGHT system.
+Selectors are delivered to BLACKNIGHT using the CADENCE dictionary
+management system using an established dictionary management process.
+Pros: Established delivery path for selectors. Established business process for
+managing filtering.
+Cons: BLACKNIGHT is no longer supported. BLACKNIGHT will not support the data
+rates from high-bandwidth sources (high speed DSL, BT21c). BLACKNIGHT will not
+integrate with the SPQR systems (GDR, CE, IIB) and a convoluted delivery path (via
+BRIGHTON) is needed to deliver data to IIB.
+
+7.4.3 Option 2: Use TERRAIN to route
+                                        selectors
+
+
+                                      BLACKNIGHT               FARNDALE
+
+
+                                                                            CE
+
+                                        TERRAIN
+                                         TERRAIN
+
+
+                                                          

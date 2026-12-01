@@ -1,0 +1,104 @@
+TemplaterPOISONNUT Product - Wikilnfo
+
+
+       T h e a c c r e d i t e d s e c u r i t y l e v e l of t h i s s y s t e m i s : T O P S E C R E T / / S I - G A M M A / T A L E N T K E Y H O L E / / O R C O N / P R O P 1 N / R E L I D O / R E L T O U S A , F V E Y *
+                                                                                               TOP SECRET//SI//REL TO USA, FVEY
+
+
+      (U) Template:POISONNUT Product
+      From Wikilnfo
+
+
+       Contents
+            • 1 (TS//REL) Overview
+            • 2 (TS//REL) Design
+            • 3 (TS//REL) Capabilities
+                 • 3.1 (TS//REL) Can Attack
+                 • 3.2 (TS//REL) Submit Attack
+                 • 3.3 (TS//REL) Submission to Output Correlator
+                 • 3.4 (TS//REL) Cancel Attack
+                 • 3.5 (TS//REL) Attack Output Processor
+                 • 3.6 (TS//REL) Was Attack Successful
+            • 4 (U//FOUO) Infrastructure
+                 • 4.1 (U//FOUO) Channel Guide
+            • 5 (U//FOUO) Metrics
+            • 6 (U//FOUO) Issues
+
+
+      (TS//REL) Overview
+          • (TS//REL) Description: This complex element is responsible for scheduling ESP attacks.
+          • (U//FOUO) Input Channel(s): incomingESPAttack
+          • (S//REL) Output Channel(s): successfulESPAttack (successful attack)
+          • See the paisonriut-phaseprocessing-phaseattack Maven Project.
+
+      (TS//REL) Design
+
+
+       (TS//REL) ESP Attack Desgin
+
+
+      (TS//REL) Capabilities
+      (TS//REL) Can Attack
+          • (TS//REL) Description: Determines if the data that is available for the Phasel Attack is enough to do the current
+            attack in the attack plan. If it is not, it sets the result text and returns the cannotAttack route. The strategy is not
+            marked as failed, this is left for the object on the other side of the channel to decide how to handle the failure. If
+            no plan is set or the plan has no attacks, it returns the cannotAttack route. If there are strategies but all of them
+            have been exhausted, the plan will throw an IllegalStateException.
+
+      (TS//REL) Submit Attack
+          • (TS//REL) Description: Creates the Attack command and submits it to the VRI with the Resource of the Attack
+            Strategy. The VRI correlation id must be set with the Phasel data.
+
+      (TS//REL) Submission to Output Correlator
+          • (TS//REL) Description: Correlates the Phasel with it's VRI Output. The VRI Correlation id will be used for the
+            correlation. There will be a time out on the phasel that will indicate that we never got the VRI Output.
+
+
+                                                                                                                                                                                                                                    1 of 2
+
+
+TemplaterPOISONNUT Product - Wikilnfo
+
+
+      (TS//REL) Cancel Attack
+        • (TS//REL) Description: Sends a message to the VRI that the job has been canceled.
+
+      (TS//REL) Attack Output Processor
+        • (TS//REL) Description: Processes the output of the Attack. This output may not even be there if the Attack timed
+          out. The Attack Strategy needs to be marked as successful or failed based on the data the Attack gives back.
+
+      (TS//REL) Was Attack Successful
+        • (TS//REL) Description: Checks to see if the current Attack Strategy was successful. This component could use
+          the Has Phasel Key Material Content Based Router implementation with a different input channel/output
+          channel configuration.
+
+      (U//FOUO) Infrastructure
+      (U//FOUO) Channel Guide
+                        (TS//REL) Spring Integration Channel Guide
+                      Channel                      Name         Type                  Payload
+      CanAttack Input 1 (Channel L)        ine orni ngPhase Attack     Direct IKE Phasel
+      CanAttack Output 1                   canAttac kPhase 1           Direct IKE Phasel
+      CanAttack Output 2                   canno tAttackPhase 1        Direct IKE Phasel
+      RequestResponseCorrelator Input 1    attackRequestSubmitted Direct VRISubmission
+      RequestResponseCorrelator Input 2    attackResponseReceived Direct VRIResponse
+      RequestResponseCorrelator Output 1 attackCompleted               Direct VRISubmission
+      RequestResponseCorrelator Output 2 attackTimedOut                Direct VRISubmission
+
+      (U//FOUO) Metrics
+      {{{metrics}}}
+
+      (U//FOUO) Issues
+      {{{issues}}}
+                from
+      Category: POISONNUT products
+                                                                                                Derived From: SI Classification Guide, 0 2 - 0 1 . Dated: 2 0 0 6 0 7 1 1
+                                                                                                                      a n d N S A / C S S M 1-52. Dated: 2 0 0 7 0 1 0 8
+                                                                                                                                          Declassify On: 2 0 3 2 0 1 0 8
+
+
+                                                 TOP SECRETI/SI/IREL TO USA,   FVEY
+
+
+                                                                                                                                                                            2 Of 2
+
+

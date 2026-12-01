@@ -1,0 +1,213 @@
+ed by the
+details)                                                                                                    President, but not publicly
+                                                                                                            disclosed, remains
+                                                                                                            compartmented. Example:
+                                                                                                            Program Briefings, Program
+                                                                                                            Memos, NSA LAO & NSA
+                                                                                                            OGC summaries, etc.
+
+
+26. (U//FOUO) The fact of FBI collaboration                                                                 (SIINF) Operational details
+on the STELLARWIND program                                                                                  about collaboration between
+                                                                                                            NSA and FBI and FBI's
+            a.   (U//FOUO) The association       a. UNCLASSIFIEDII        Exemption 3         N/A           involvement in the STL W
+                 of the terms                    FOUO                                                       program (such as specific
+                 STELLARWIND and FBI                                                                        targets, specific sources,
+                                                                                                            methods, etc.) will raise the
+            b.   (U//FOUO) The fact that         b. UNCLASSIFIEDII        Exemption 3         N/A           classification to
+                 NSA provided the FBI            FOUO                                                       TOP SECRETIISTLW/SIII
+                 information collected under                                                                ORCONINOFORN
+                 the Presidentially Authorized
+                 program.
+
+            c.   (SIINF) The fact that FBI       c. SECRETIINOFORN           1.4(c)         25 Years*
+                 played an operational role in
+                 the program and details
+                 describing that role.
+
+
+                                                        TOP SECRETIISI//ORCONINOFORN                                                    11
+
+
+                                                        TOP SECRETIISI//ORCONINOFORN
+
+
+       Description of Information                 Classification          Reason       Declassification              Remarks
+                                                    IMarkings                               Date
+27. (U//FOUO) The fact of CIA                                                                             (SIINF) Operational details
+collaboration on the STELLARWIND                                                                          about collaboration between
+program                                                                                                   NSA and CIA and CIA's
+                                               a. UNCLASSIFIEDII        Exemption 3         N/A           involvement in the STL W
+          a.   (U//FOUO) The association       FOUO                                                       program (such as specific
+               of the terms                                                                               targets, specific sources,
+               STELLARWIND and CIA                                                                        methods, etc.) will raise the
+                                               b. UNCLASSIFIEDII        Exemption 3         N/A           classification to
+          b. (U//FOUO) The fact that           FOUO                                                       TOP SECRETIISTLW/SIII
+             NSA provided the CIA                                                                         ORCONINOFORN
+             information collected under
+             the Presidentially Authorized
+             program.
+                                               c. SECRETIINOFORN           1.4(c)         25 Years*
+          c.   (SIINF) The fact that CIA
+               played an operational role in
+               the program and details
+               describing that role.
+
+
+                                                      TOP SECRETIISI//ORCONINOFORN                                                    12
+
+
+                                                           TOP SECRETIISI//ORCONINOFORN
+
+
+        Description of Information                   Classification         Reason        Declassification              Remarks
+                                                       IMarkings                               Date
+28. (U) Information about communications                                                                     (U) " ... electronic
+providers.                                                                                                   communication service
+                                                                                                             providers play an important
+           a.   (U) The fact that                 UNCLASSIFIED               N/A               N/A           role in assisting intelligence
+                communications service                                                                       officials in national security
+                providers provide assistance                                                                 activities. Indeed, the
+                in national security activities                                                              intelligence community cannot
+                                                                                                             obtain the intelligence it needs
+                                                                                                             without assistance from these
+           b. (TSIISIIINF) Information            TOP SECRETIISTLWI          1.4(c)          25 Years*       companies."
+              revealing the cooperative           SII/ORCONINOFORN
+              relationships with, and                                                                        (U) From the 26 October 2007
+              identities of, U.S.                                                                            Senate Select Committee on
+              tel ecommunications                                                                            Intelligence report: "Foreign
+              providers under the                                                                            Intelligence Surveillance Act
+              STELLARWIND                                                                                    of 1978 Amendments Act of
+              authorities.                                                                                   2007."
+
+                                                                                                             (U) See also: Unclassified
+                                                                                                             testimony of Kenneth L.
+                                                                                                             Wainstein, Assistant Attorney
+                                                                                                             General, National Security
+                                                                                                             Division, before Senate
+                                                                                                             Committee on the Judiciary on
+                                                                                                             31 October 2007.
+
+
+                                                                                                             (U) Details may require
+                                                                                                             additional protection within an
+                                                                                                             ECI.
+
+
+29. (UIIFOUO) Aggregate program funding           TOP SECRETIISI!I           1.4(c)          25 Years*
+information associated only with the              NOFORN
+STELLAR WIND cover term.
+
+
+                                                          TOP SECRETIISI//ORCONINOFORN                                                    13
+
+
+                                                         TOP SECRETIISIIIORCONINOFORN
+
+
+         Description of Information                Classification         Reason        Declassification              Remarks
+                                                     IMarkings                               Date
+30. (U//FOUO) Detailed programmatic             TOP SECRETIISTLWI          1.4(c)          25 Years*       (U//FOUO) Information that
+information that reveals the overall cost of    SI!!ORCONINOFORN                                           would provide an
+the STELLARWIND program in context                                                                         understanding of the total
+with operational details.                                                                                  overall budget for the STL W
+                                                                                                           program remains
+                                                                                                           compartmented and is not
+                                                                                                           releasable to contractors.
+31. (U//FOUO) Budget submissions or             TOP SECRETIISTLWI          1.4(c)          25 Years*       (U//FOUO) Information that
+information that reveals the detailed           SIIIORCONINOFORN                                           would provide an
+technical characteristics of any individual                                                                understanding of the total
+items funded by the STELLARWIND                                                                            overall budget for the STL W
+program including size, capabilities, and                                                                  program remains
+functions.                                                                                                 compartmented and is not
+                                                                                                           releasable to contractors.
+
+
+32. (TSIISIIINF) Specific details identifying   SECRETIISI!!               1.4(c)          25 Years*       (CIISIIIREL TO USA, FVEY)
+collection capabilities or capacities without   REL TO USA, FVEY                                           May be TOP SECRET or
+revealing the methods of STELLARWIND                                                                       NOFORN if source details are
+counterterrorism target communications.         Ata minimum                                                provided. Special compartment
+                                                                                                           marking based on SSO
+                                                                                                           guidance (ECI WPG) required
+                                                                                                           if source details are included.
+
+
+                                                       TOP SECRETIISI//ORCONINOFORN                                                   14
+
+
+                                                          TOP SECRETIISI//ORCONINOFORN
+
+
+        Description of Information                  Classification         Reason        Declassification              Remarks
+                                                      IMarkin                                 Date
+33. (TS//SIIINF) Information that reveals in    TOP SECRETIISTLW/           1.4(c)          25 Years*       (C//SIIIREL TO USA, FVEY)
+any way the location of facilities that         SIIIORCONINOFORN                                            Information that would provide
+provided access and/or collection whether in                                                                an understanding of the
+summary or detailed terms and is associated                                                                 partnership/location for the
+with STELLAR WIND.                                                                                          program is covered by the ECI
+                                                                                                            WPG SSO compartment.
+
+                                                                                                            (C//SIIIREL TO USA, FVEY)
+                                                                                                            This information is also
+                                                                                                            protected by the S SO
+                                                                                                            compartment (ECI WPG).
+34. (TS//SIIINF) Dataflows or associated        TOP SECRETIISI//            1.4(c)          25 Years*       (TS//SIIINF) Clarifies that the
+data created to support collection derived      NOFORN                                                      sequence of transition events
+from STELLARWIND program without                                                                            leading up to PAA enactment
+revealing the details of the Presidential                                                                   and its associated operational
+authorization.                                                                                              considerations do not require
+                                                                                                            STL W compartmented
+                                                                                                            protection for LCF and PAA
+                                                                                                            data.
+35. (U//FOUO) Specific performance              TOP SECRET//SIII            1.4(c)          25 Years*       (TS//SIINF) For example,
+parameters for search analysis detection or     NOFORN                                                      response times, capacities, and
+selection.                                                                                                  loading would reveal
+                                                                                                            operational details of program.
+36. (S/INF) Descriptions, diagrams,             TOP SECRET//SIII            1.4(c)          25 Years*       (U//FOUO) Information may
+schematics, or other technical documentation    ORCONINOFORN                                                be otherwise controlled!
+that identifies specific SIGINT methods,                                                                    compartmented by SSO.
+techniques and devices used to select, filter                                                               Amplifying details may be
+and process STELLARWIND target                                                                              protected within an ECI.
+communications without specific reference to
+the authorization and details concerning the
+creation of the STELLARWIND program.
+
+
+                                                        TOP SECRETIISI//ORCONINOFORN                                                    15
+
+
+                                                         TOP SECRETIISI//ORCONINOFORN
+
+
+        Description of Information                 Classification         Reason        Declassification             Remarks
+                                                     IMarkings                               Date
+37. (TS//SI/INF) Metadata analysis and          TOP SECRET//SII/           1.4(c)          25 Years*       (U//FOUO) Information
+target development, techniques, and results     ORCONINOFORN                                               currently marked as STL W
+conducted under the STELLARWIND                                                                            (such as reports, database
+program, with no details about the special                                                                 records, etc.) remains
+authorization or the access points from which                                                              compartmented until
+we have gathered the data.                                                                                 appropriate action is taken
+                                                                                                           under Executive Order 12958,
+                                                                                                           as amended. Program specifics
+                                                                                                           concerning output and analytic
+                                                                                                           results may be downgraded to
+                                                                                                           TOP SECRET//SI//ORCON/
+                                                                                                           NOFORN, but information
+                                                                                                           may not be removed from the
+                                                                                                           STL W compartment without
+                                                                                                           approval from an appropriate
+                                                                                                           Original Classification
+                                                                                                           Authority and in coordination
+                                                                                                           with the appropriate SIGINT
+                                                                                                           authority (STL W Program
+                                                                                                           Manager (PM) or DIPM, S 12
+                                                                                                           Information Sharing Services,
+                                                                                                           and NSA OGC). The NSA
+                                                                                                           OGC can be used as an initial
+                                                                                                           POC/contact point.
+
+
+                                                        TOP SECRETIISI//ORCONINOFORN                                                 16
+
+
+                                           

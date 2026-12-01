@@ -1,0 +1,138 @@
+XKeyscoreTabs XKS Development
+
+J u m p tO: navigation. search
+
+
+               Getting
+                              Using                              XKS                 XKS                                      News
+  N'eivii          an                         Training                                               Requirements
+                            XKeyscure                         Develupment          Cuntacts                                  A n ; hive
+               Account
+
+
+                                                                          Quick Links
+
+                                                                             • X K E Y S C O R E M a i n Page
+     Contents                                                                • X K S @ sea In on SSE
+                                                                             • Getting St rong-Se looted Content into XKS
+                                                                             • Getting a n X K S A c c o u n t
+            • l XKS Uuofades
+                                                                             • Using XKEYS CO RE
+            • 2 G u i d a n t e un microplugins                              • XKEYSCORE Training
+            • 3 Type a of XKEY5CQ RE                                         • XKEYSCORE Development
+                 o         Traditional                                       . X K E Y S C O R E Contacts
+                 o 3.2 Stage 2                                               • XKS No wis Archive
+                 o 3.3 Deep Dive                                             • XKS Rogu Ire mentis
+            • 4 Skinny XKS                                                   • X K S Searches user guide
+                                                                             • XKS Rosuits user guide
+                                                                             • XKS Ainirovai nrocosn
+
+     fediti XKS Upgrades                                                     . N F V in X K S
+                                                                             • P r o m o t i o n from XKS
+                                                                             • A u t o m a t i c Promotion i r o m X K S
+     X K S is u p g r a d e d f u r t n i g h t l y u n T h u r s d a y      • XKS for CNE
+     m u m i n g s b e t w e e n 0900-1100- I F y u u c a n ' t Lug          • NSA XKoyscore Using XKS tor CNE
+     u n o r u s e t h e t o o l d u r i n g t h i s p e r i u d , its       • XKS Toch Dictionaries
+     because o f this.
+
+
+     [edit] Guidance on                                                   Useful Links
+     microplugins                                                            • Mastering The [nternet
+                                                                             • T ra nsform ing An a iy si s
+     A i you know, you can create microphigLns to d o                        • TINT
+     different things,: some perform advanced detection                      • GTE
+     techniques to find types of traffic which can't h e                     • SD Home
+     detected by keywords or regular expressions aio ne.
+                                                                                                                           v • d• o
+     Others identify and extract data fields into XKS's
+     metadata table.
+
+     In the latter case, the extracted content fragments are stored in the metadata table for 30 days.
+     It will depend on the precision and nature of the search criteria you have used as to how strongly
+     - or weakly - selected that content will be.
+
+     If you are g o i n g to use search criteria that will extract data about people and slore that in the
+     metadata table, please consult QPPLEG before doing so. They will wish lo understand the nature
+     and scope o f any data being stored in case it includes at least the names of individuals and the
+     majority o f the data is not believed to relate lo probable intelligence targets. This would make
+     this data particularly sensitive.
+
+     In addition, a quarterly check is now being m a d e on all new microplugins which add data to the
+
+
+                                                                                                                                          1 Of 4
+
+
+metadata table to ensure they meet UK legal and polity requirements.
+
+Please also be aware that usually mlcrophigtns are automatically shared with at least NSA and
+may also get deployed lo other 2P XKS. By mid-2011 a new version of XKS should have been
+deployed where individual microplugins will still be deployed lo every XKS, but they can be
+tagged not to run on certain XKS. The only exception is where you deploy a mic to plug in only to
+GTE's XKS fleet: these will not be visible to 2P partners.
+
+
+[edit] Types of XKEYSCORE
+There are currently three different types of XKS:
+
+   * Traditional
+   * Stage 2
+   * D e e p Dive
+
+They differ principally on where in the processing chain they sit. whether the data they receive
+has already been sessionised or not and whether they ingest all of the data they receive or
+whether they apply rules to only ingest some data.
+
+[editl   Traditional
+
+
+When XKS was first developed it was used to receive data from low data rate signals being
+processed through WEALTHYCLUSTER (WC). W C session ised all the data on the link and
+presented it all to XKS. All data was ingested into XKS.
+
+GCHQ has traditional XKS a t many of our sites, including all of our Comsat, Terrestrial and SMO
+sites. The EREPO XKS is also a traditional XKS, though in that case data has been softly selected
+at the implant and sessionisation takes place in TERRAIN, rather than WC.
+
+feditl   Stage   2
+
+
+For higher data rates, a "Stage 2" XKS was developed to ingest data from TURMOIL. TURMOIL
+passes 5% of the packets to XKS which XKS then sessionizes. TURMOIL decides which 5% of
+packets to pass based on the following criteria:
+
+   * strong selection
+   * subnet promotion
+   * technology promotion
+   * e-mail domains
+   * persona session promotion (where if a strong selector is seen, 10 minutes' or 10 MB of data
+     is collected)
+   * persona session collection (where the data is collected and forwarded to N S A s PIN WALE
+     but is also passed to the XKS)
+
+This data is then sent lo the Stage 2 XKS. All other data is lost.
+
+Only J PC (MUSCULAR) at GCHQ uses a Stage 2 XKS.
+
+[edit] D e e p   Dive
+
+
+Deep Dive XKS was developed to prove that sessionisation at 10G data rates was possible. First it
+sessionises all data on a link. Then it promotes data using the GENESIS selection language to
+identify data types where we assess there is potential intelligence value and ingests those. The
+promotion process can make one of three decisions:
+
+   * Block data that is legally not allowed to be in the system - ie UK-UK traffic
+   • Allow data that is known to be wanted through use of promotion rules
+   * And then to drop any data that doesn't meet either of these
+
+One of the experiments in TINT is seeking to identify where the best balance lies between what
+is kept and what is not. A factor in deciding how much data to keep is the scale of storage
+capacity that can be provided.
+
+GCHQ already operates a number of Deep Dive XKS:
+
+
+                                                                                                    2 of 4
+
+

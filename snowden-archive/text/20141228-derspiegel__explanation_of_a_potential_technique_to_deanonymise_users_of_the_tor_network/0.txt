@@ -1,0 +1,434 @@
+         UK TOP SECRET STRAP1 COMINT
+
+
+A potential technique to deanonymise
+      users of the TOR network
+
+
+                            OPC-MCR, GCHQ
+
+   This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+   other UK information legislation. Refer disclosure requests to GCHQ on
+
+   © Crown Copyright. All rights reserved.
+
+
+               UK TOP SECRET STRAP1 COMINT
+                                                   Outline
+• TOR and the need for deanonymisation
+• Data transformation
+• Scoring
+• Results
+• Current status
+• Software
+
+
+         This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+         other UK information legislation. Refer disclosure requests to GCHQ on|
+IGCHQ^   © Crown Copyright. All rights reserved.
+
+
+                  UK TOP SECRET STRAP1 COMINT
+                                       What is TOR?
+• "The Onion Router"
+• Hides source of traffic by passing encrypted
+  versions of your internet traffic between multiple
+  TOR routers
+• Notation:
+   - "Client" - the initiator of communication
+   - "Guard node" - the TOR router the client contacts
+   - "Exit node" - the TOR router that relays your traffic to
+     the final destination (with no extra encryption so this
+     link can be exploited by SIGINT system)
+
+            This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+            other UK information legislation. Refer disclosure requests to GCHQ
+G C H Q^^   © Crown Copyright. All rights reserved.
+
+
+                         UKTOPSECRET STRAP1 COMINT
+                                       What is TOR?
+                           Guard Node
+ Client
+                                      Onion                              / Onion \
+                                      Router                            T Router /
+
+
+                                                              Onion
+                                                                                            Onion
+                                                              Router
+                                                                                            Router               Exit Node
+
+                                              Onion
+                                              Router
+                                                                                                                Server
+
+
+            This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+            other UK information legislation. Refer disclosure requests to GCHQ or|
+G C H Q^^   © Crown Copyright. All rights reserved.
+
+
+               UK TOP SECRET STRAP1 COMINT
+                                Who uses TOR?
+• TOR was created by the US government and is
+  now maintained by the Electronic Frontier
+  Foundation (EFF)
+• EFF will tell you there are many pseudo-legitimate
+  uses for TOR
+• We're interested as bad people use TOR, in
+  particular:
+   - Terrorists
+   - Paedophiles
+
+
+         This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+         other UK information legislation. Refer disclosure requests to GCHQ or
+IGCHQ^   © Crown Copyright. All rights reserved.
+
+
+               UK TOP SECRET STRAP1 COMINT
+                                                    Aim
+• Find client IP address associated with TOR
+  exit node traffic
+• Attack based on externals - specifically packet
+  timings
+   - Strong crypt is being used
+
+
+         This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+         other UK information legislation. Refer disclosure requests to GCHQ on|
+IGCHQ^   © Crown Copyright. All rights reserved.
+
+
+                      UK TOP SECRET STRAP1 COMINT
+                                                           Aim
+• We'll make our task easier by assuming we own
+  the exit node being used
+     - Allows us to see all the traffic associated with a TOR
+       circuit
+     - Demultiplex traffic by (unknown) user
+
+
+      F
+          ^ ^   This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+                other UK information legislation. Refer disclosure requests to GCHQ on
+I G C H Q ^     © Crown Copyright. All rights reserved.
+
+
+               UK TOP SECRET STRAP1 COMINT
+                 Side note: Circuit tracing
+• One suggestion was to track packets through each
+  hop in the TOR network
+• We experimented with spotting all links in circuits
+  created by GCHQ
+• Visibility was too low to be a sensible approach
+   - 13 out of 8294 potential inter-TOR-router links were seen
+• We will directly correlate:
+   - exit node traffic, and
+   - traffic between client and guard node
+
+
+         This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+         other UK information legislation. Refer disclosure requests to GCHQ on|
+IGCHQ^   © Crown Copyright. All rights reserved.
+
+
+                      UKTOPSECRET STRAP1 COMINT
+
+                                                                                                            Own
+
+
+         This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+         other UK information legislation. Refer disclosure requests to GCHQ on|
+IGCHQ^   © Crown Copyright. All rights reserved.
+
+
+               UK TOP SECRET STRAP1 COMINT
+                          Test data collection
+• Used the standard "TOR button" web-browser
+  package to access TOR
+• Made minor changes to ensure we could collect exit
+  node traffic
+   1. "News": Search for news, visit news websites
+   2. "TOR": Browse the TOR website and then use a privacy
+      checking website
+          Split into 2a and 2b as TOR changed circuit mid-way through
+   1. "Download": visit to SlashDot followed by downloading a
+      large PDF file.
+   2. "Forum": Search on Google followed by browsing a PC
+      technical help forum.
+
+         This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+         other UK information legislation. Refer disclosure requests to GCHQ on|
+IGCHQ^   © Crown Copyright. All rights reserved.
+
+
+                         UK TOP SECRET STRAP1 COMINT
+                     Flattening of timing patterns
+      ^ ^ ^ ^ • ( I C T R - N E ) observed that TOR can
+      flatten out timing patterns
+      TOR uses a rate-limiting store-and-forward
+      procedure at each TOR router
+      Graph shows bytes of exit node traffic in green
+      and client traffic in red whilst downloading a 1MB
+      file (figure from
+                                                                                                                                       -5QQ00
+
+
+                                                                                                                                      — 250QQ
+
+
+  T                             T
+   Os                           50;                           100s                            15DS                           200s
+
+
+        F
+             ^ ^   This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+            ^ ^    other UK information legislation. Refer disclosure requests to GCHQ on
+I G C H Q ^        © Crown Copyright. All rights reserved.
+
+
+                  UK TOP SECRET STRAP1 COMINT
+                  Cumulative packet counts
+                                                                                                                 Exit
+                                                                                                                 Guard
+                                                                                                                          StoC
+Our new insight is to
+use cumulative packet                                                                                    l         r       T       1        1      1       1        1
+
+counts                                                                15:46   15:48   15:50   15:52    15:54    15:56    15:46   15:48   15:50   15:52   15:54    15:56
+
+
+Hope packets are
+approximately
+preserved
+ - Approximate as TOR
+   repacketises data
+See strong correlation
+
+                                                                                                                                                    1               r
+                                                                     16:22       16:24         16:26           16:28     15:22      15:24        16:26           16:2B
+
+                                                                                                                 Time (hh:mm)
+            This information is exempt from disclosure under the Freedom of Inforn
+            other UK information legislation. Refer disclosure requests to GCHQ or
+G C HoQ^^
+       i    © Crown Copyright. All rights reserved.
+
+
+                  UK TOP SECRET STRAP1 COMINT
+                              Scoring: basic idea
+  An idea of
+   - Bin time into intervals
+   - For each interval get a pair (E,, G,)
+       • Cumulative exit node packets upto time i
+       • Cumulative guard node packets upto time i
+   - Measure the correlation between these pairs
+  We use I s time-windows
+   - Easy for the SIGI NT system
+   - Seems to work
+
+
+            This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+            other UK information legislation. Refer disclosure requests to GCHQ on|
+G C H Q^^   © Crown Copyright. All rights reserved.
+
+
+                 UK TOP SECRET STRAP1 COMINT
+                          Scoring: refinements
+• We also expect counts to be similar
+   - Fit a linear model
+         . Gi = a+pE i
+   - Only accept sessions where V 2 <                                            ¡ 5 < 2
+
+
+           This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+           other UK information legislation. Refer disclosure requests to GCHQ on|
+IGCHQ^     © Crown Copyright. All rights reserved.
+
+
+                    UK TOP SECRET STRAP1 COMINT
+                             Scoring: refinements
+• There may be an unknown time-offset
+     - Traffic takes time to relay through the TOR network
+     - SIGINT clocks may not be synchronised
+     - We slide the traces against each other and find the best
+       match
+     - Truncate to exit node trace (we know that it is a
+       complete TOR circuit)
+
+
+              This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+              other UK information legislation. Refer disclosure requests to GCHQ on
+G C H Q ^ ^   © Crown Copyright. All rights reserved.
+
+
+                  UK TOP SECRET STRAP1 COMINT
+                                  Self-comparison                                                  beta                     r~2
+                                                                                                                            -500                  500
+
+
+  We show how the score                                                    2.0
+
+                                                                           1.5
+                                                                                     CtoS                             1   StoC                           1
+
+
+  behaviour as a function                                                  1.0
+
+                                                                           0,5
+
+
+  of time slide                                                                      CtoS                            2a   StoC                          2a
+
+
+  See high correlation                                                                        1\          il                       11        ft
+                                                                                     CtoS                            2b   StoC                          2b
+  (pink) at small time                                                     2.0
+
+                                                                           1.5
+
+
+                                                                                                                                    \
+                                                                           1.0 -
+
+
+  offset                                                                   0.5
+
+                                                                           0.0                 \
+                                                                                     CtoS                             3   StoC                           3
+
+
+  Also generally see (3                                                                               \
+  (blue) in a sensible                                                               CtoS                             4   StoC                           4
+
+
+  range
+                                                                           2.0 -
+
+                                                                           1.5
+
+                                                                           1.0
+
+                                                                           0.5   H
+
+                                                                           0.0
+                                                                                                                                        X\
+                                                                                       -500                    500
+
+                                                                                                               Time offset / s
+
+            This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+        ^   other UK information legislation. Refer disclosure requests to GCHQ on
+IGCHQ         Crown Copyright. All rights reserved.
+
+
+               UK TOP SECRET STRAP1 COMINT
+                                  False positives
+• Want an algorithm with very low false positive rate
+• Used 2 hours of (timestamp, source IP, destination
+  IP) tuples captured from 4 10G internet bearers
+• Filtered to tuples between a guard node and a non-
+  TOR node
+• Allow time to arbitrarily slide +/- 2 hours
+   - In real redeployment one would restrict this slide
+• Allow us to plot ROC curves for the technique
+
+
+         This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+         other UK information legislation. Refer disclosure requests to GCHQ on|
+IGCHQ^   © Crown Copyright. All rights reserved.
+
+
+                UK TOP SECRET STRAF                                                                           Server to client
+
+
+         False positives                                                                    OO
+                                                                                            Ö
+                                                                                  «
+                                                                                  £         CO
+
+
+  Linear - log ROC curve plot                                                     -i—'
+                                                                                  v>
+                                                                                  o
+                                                                                            o
+                                                                                  CL
+
+
+  Server-to-client good                                                           <D
+
+
+  - We miss the very short "2a"                                                             Ö
+                                                                                            CN
+
+
+    session with no false-positives                                                         Ö
+                                                                                            o
+                                                                                                      n         I              I
+
+
+  - Threshold r2=0.998                                                                               1e-06    1e-04          1e-02
+                                                                                                                                      1e+00
+      • High as comparing increasing                                                                           False positive rate
+
+        functions
+                                                                                                               Client to server
+
+  Client-to-server direction -
+  many false positives                                                                Ó         où
+
+
+  - There's less structure in data as
+                                                                                    jD
+
+
+                                                                                    I ö
+                                                                                     œ
+                                                                                                (O
+
+
+    less data flows in this direction                                                 ¡7)
+                                                                                      O
+
+    when web-browsing
+                                                                                      CL
+                                                                                                ö
+
+
+                                                                                                Ö
+                                                                                                (M
+
+
+                                                                                                ö
+                                                                                                O
+
+
+          This information is exempt from disclosure under the Freedom of Infoi                       1e-06    1e-04          1e-02   1e+00
+          other UK information legislation. Refer disclosure requests to GCHQ c
+IGCHQ^    © Crown Copyright. All rights reserved.
+                                                                                                                False positive rate
+
+
+                  UK TOP SECRET STRAP1 COMINT
+                             A larger experiment
+• We want to find some false hits to understand worst
+  case accuracy for the server-to-client direction
+• Let's open the aperture very wide
+   - 2027 bearer hours of logs with any time slide
+   - Filter to all traffic involving a TOR node
+         • Not just likely guard-to-client traffic as before
+• We find some false hits (540) but rate is assessed
+  to be low enough.
+• 92% of false hits are against the big download
+  session which has little structure
+
+
+            This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+            other UK information legislation. Refer disclosure requests to GCHQ on|
+IGCHQ^      © Crown Copyright. All rights reserved.
+
+
+              UK TOP SECRET STRAP1 COMINT
+            

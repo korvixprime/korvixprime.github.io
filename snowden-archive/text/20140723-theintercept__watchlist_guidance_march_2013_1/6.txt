@@ -1,0 +1,290 @@
+d in section 2339D(c)(1) of Title 18, United States Code) from or on behalf of any organization that, at the time
+       the training was received, was a terrorist organization as defined in clause (vi), is inadmissible. Note also that 18 U.S.C.
+       section 2339D criminalizes receiving military type training from a designated foreign terrorist organization.
+
+
+            UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                       Page I 35
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+               TERRORISM a n d / o r TERRORIST ACTIVITIES. 43
+
+
+3.11 Types of KNOWN TERRORISTS for Whom REASONABLE SUSPICION is Established by
+     Recognized Authority and for Whom Particularized Derogatory Information is Not
+     Required.
+
+       3.11.1 Arrested or Convicted TERRORISTS. 4 4 Individuals who have been arrested or
+             convicted for TERRORIST ACTIVITY are considered KNOWN TERRORISTS who should be
+             nominated. The arrest or conviction is presumed to meet the REASONABLE SUSPICION
+             standard for watchlisting unless there is reason to believe that the information is
+             questionable (e.g., faulty or erroneous), of dubious origin (e.g., poison pen, source
+             known to be unreliable, or politically motivated) or the result of an unreliable process
+             (e.g., conviction by a court that does not adhere to minimally acceptable due process
+             standards). Nominations should include the chargc, location, and date of the arrest or
+             conviction, if available.
+
+       3.1 1.2 Individuals Identified Pursuant to Statute or Executive Order.45 Pursuant to
+              Executive Order 13224, as amended, "Blocking Property and Prohibiting Transactions
+              with Persons who Commit, Threaten to Commit, or Support Terrorism," Executive
+              Order 12947, as amended, "Prohibiting Transactions with Terrorists Who Threaten to
+              Disrupt the Middle East Peace Process," and section 302 of the Antiterrorism and
+              Effective Death Penalty Act of 1996 (AEDPA), the U.S. Department of the Treasury's
+              Office of Foreign Assets Control (OFAC) publishes, updates, and maintains an
+              integrated and comprehensive list of designated parties with whom U.S. PERSONS are
+              prohibited from providing services or conducting transactions and whose assets are
+              blocked. The names on this list include persons designated under country-based and
+              list-based economic sanctions programs, as well as individuals and entities designated
+              under the various Executive Orders and Statutes aimed at TERRORISM. Persons
+              designated under Executive Order 13224, Executive Order 12947, or the AEDPA are
+              included on this integrated and comprehensive list and are 'Specially Designated Global
+              Terrorists' (SDGTs), 'Specially Designated Terrorists' (SDTs), or 'Foreign Terrorist
+
+43
+   TERRORISM and/or TERRORIST ACTIVITIES include acts that the actor knows or reasonably should know affords
+material support to any individual who the actor knows or reasonably should know, has committed or plans to commit a
+terrorist activity, to a terrorist organization or to any member of such an organization. Material support includes
+providing a safe house, transportation, communications, funds, transfer of funds or other material benefit, false
+documentation or identification, weapons (including chemical, biological, or radiological weapons), explosives, or
+training for t h e c o m m i s s i o n o f an act o f TERRORISM a n d / o r TERRORIST ACTIVITY.
+44
+   See Paragraph 3.13.1 for situations involving individuals who are acquitted or against whom charges are dismissed
+for a crime related to TERRORISM.
+45
+   These authorities generally authorize the Secretary of State (in consultation with either the Secretary of the Treasury,
+the Attorney General, the Secretary of Homeland Security, or a combination thereof) to designate and block the assets
+of foreign individuals and entities that commit, or pose a significant risk of committing, acts of TERRORISM that threaten
+the security of U.S. nationals or the national security, foreign policy, or economy of the United States. Additionally,
+leaders or members of a Foreign Terrorist Organization (FTO), an Specially Designated Global Terrorist (SDGT) under
+Executive Order 13224, or an organization named to the Terrorist Exclusion List (TEL) may be designated as a terrorist
+organization by the Secretary of State for immigration purposes pursuant to 1NA section 212(a)(3)(B)(vi)(II) [8 U.S.C.
+ 1 l89(a)(3)(B)(vi)(II)].
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 36
+
+
+       UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                   Organizations' (FTOs), respectively, and should be nominated accordingly. 46
+                   NOMINATORS should regularly check the Specially Designated Nationals List (SDNL) as
+                   individuals are added and dropped as new information becomes available.
+
+            3.11.3 Individuals Identified as TERRORISTS Pursuant to a United Nations Security
+                  Council Resolutions (UNSCR) Concerning Al-Qaida and Associated Individuals
+                  and Entities. Under UNSCR resolution 1267 (1999), modified and strengthened by
+                  subsequent resolutions, including resolutions 1333 (2000), 1390 (2002), 1445 (2003),
+                  1526 (2004), 1617 (2005), 1735 (2006), 1822 (2008), 1904 (2009), and resolution 1989
+                  (2011), sanctions measures now apply to designated individuals and entities associated
+                  with Al-Qaida, wherever locatcd. The names of the targeted individuals and entities are
+                  placed on the Al-Qaida Sanctions List.47 Under the UNSCR sanctions regime, the
+                  United States has an international legal obligation to prevent the entry into or transit
+                  through its territory of designated individuals listed on the Al-Qaida Sanctions List.48
+                  NOMINATORS should regularly check the Al-Qaida Sanctions List as individuals are
+                  added and dropped as new information becomes available.
+
+            3.11.4 Individuals Identified as TERRORISTS Pursuant to the National Intelligence
+                  Priorities Framework of Counterterrorism. Members of groups (not support entities)
+                  that are identified on the National Intelligence Priorities Framework of
+                  Counterterrorism, (NIPF-CT) are presumed to meet the REASONABLE SUSPICION standard
+                  so long as the group name is not just a regional or activity-based characterization.
+                  Neutral associations such as janitorial, repair, or delivery services of commercial goods
+                  do not meet the REASONABLE SUSPICION standard.
+
+IV.        SUSPECTED TERRORISTS
+
+      3.12 Definition.
+
+            3.12.1 A SUSPECTED TERRORIST is an individual who is REASONABLY SUSPECTED to be, or
+                  has been, engaged in conduct constituting, in preparation for, in aid of, or related to
+                  TERRORISM and/or TERRORIST ACTIVITIES based on an articulable and REASONABLE
+                   SUSPICION.
+
+
+      3.13 Types of SUSPECTED TERRORISTS.
+
+
+      46
+         The comprehensive list of SDGTs and SDTs is accessible through the OFAC website at the following URL:
+      http://www.treasurv.gov/resourcc-centcr/sanctions/SDN-List/Pages/default.aspx
+      17
+         Narrative summaries of the reasons for listing individuals, groups, undertakings and entities on the Al-Qaida
+      Sanctions List (where available) can be found at the following URL:
+      http://www.un.org/sc/committees/l267/narrativc.slitml.
+      48
+         Many persons designated under UNSCR 1267 and Executive Order 13224 are or have been engaged in financial
+      support, facilitation, and other activities in support of TERRORISM. They often, however, do not meet the current criteria
+      for placement on the No Fly List. DHS and DOS will review the information provided about these individuals and take
+      actions, as appropriate.
+
+
+       UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                     Page I 37
+
+
+ UNCL ASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+         3.13.1    Individuals Who are Acquitted or for Whom Charges are Dismissed. An
+               individual who is acquitted or against whom charges arc dismissed for a crime related to
+               TERRORISM may nevertheless meet the REASONABLE SUSPICION standard and
+               appropriately remain on, or be nominated to, the Terrorist Watchlist. 49 Each case should
+               be evaluated based on the facts of the underlying activities, the circumstances
+               surrounding the acquittal or dismissal, and all known DEROGATORY INFORMA TION to
+               determine if the individual should remain on the Terrorist Watchlist.
+
+         3.13.2 Individuals Identified as T E R R O R I S T S Pursuant to Other Internal Department or
+               Agency Processes. Departments or Agencies that nominate individuals associated with
+               a terrorist group that is not designated by Statute or Executive Order (see Paragraph
+               3.11.2) or groups that fall outside of the NIPF-CT construct (see Paragraph 3.11.4) must
+               have internal processes to review the activities of TERRORISTS and terrorist
+               organizations. So long as a Department's or Agency's internal process has determined
+               that a group is engaging in TERRORISM and/or TERRORIST ACTIVITIES, REASONABLE
+               SUSPICION can be met for members of the group, or active participants in, that group's
+               TERRORIST ACTIVITIES. Departments and Agencies that use this clause to recommend
+               subjects for watchlisting arc required to provide written notice to NCTC and TSC (an
+               email will suffice) of the Department or Agency's determination. While members or
+               active participants of such groups may be nominated without PARTICULARIZED
+               DEROGATORY INFORMATION, the watchlisting of an individual pursuant to this clause
+               must be based on the determination by a Department or Agency's internal processes that
+               the group is engaging in TERRORISM and/or TERRORIST ACTIVITIES. Neutral associations
+               like janitorial, repair, or delivery services of commercial goods do not meet the
+               R E A S O N A B L E SUSPICION standard.
+
+
+          3.13.3 Individuals Identified as T E R R O R I S T S Pursuant to Agreements by U.S.
+                Government Agencies/Foreign Governments for Sharing of T E R R O R I S T Identity
+                Data. The U.S. Government may enter into agreements with foreign governments for
+                the sharing of TERRORIST identity information. Pursuant to such agreements, data will
+                be provided to the TSC for TERRORIST screening, as required under HSPD-6. The
+                Information Sharing and Access (ISA) Interagency Policy Committee (IPC) or an IPC-
+                designated interagency body, will make a determination, country by country, prior to the
+                final agreement on whether the data provided will (1) be presumed to meet the standard
+                for inclusion in TSDB; or (2) undergo the Foreign Partner Vetting Process.
+
+          3.13.4        Individuals Identified as Associates or Affiliates of K N O W N or S U S P E C T E D
+                                                                   50
+                    T E R R O R I S T S or T E R R O R I S T Cells or Networks.
+                                                                       Individuals who are associated or
+                    affiliated with a KNOWN or SUSPECTED TERRORIST, or TERRORIST cells or networks
+                    should be nominated when there is PAR TICULARIZED DEROGATORY INFORMATION
+
+49
+    B e c a u s e t h e REASONABLE SUSPICION standard r e q u i r e d f o r w a t c h l i s t i n g is l o w e r than that r e q u i r e d f o r a criminal
+c o n v i c t i o n (i.e., b e y o n d a r e a s o n a b l e d o u b t ) , an individual that is a c q u i t t e d o r f o r w h o m c h a r g e s a r c d i s m i s s e d m a y
+q u a l i f y f o r w a t c h l i s t i n g b a s e d on t h e f a c t s and c i r c u m s t a n c e s s u r r o u n d i n g the acquittal o r d i s m i s s a l .
+50
+    T h i s section a p p l i e s as w e l l to p e r s o n s " l i n k e d t o , " " r e l a t e d " and o t h e r similar d e s c r i p t o r s to a KNOWN o r SUSPECTED
+TERRORIST, TERRORIST c c l l s o r n e t w o r k s .
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page|38
+
+
+UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+        regarding the context of the relationship that gives rise to a REASONABLE SUSPICION that
+        the individual is engaging or has engaged in conduct constituting, in preparation for, in
+        aid of, or related to TERRORISM and/or TERRORIST ACTIVITIES. Neutral associations such
+        as janitorial, repair, or delivery services of commercial goods are not sufficient.
+        Information about the pertinent activities of the KNOWN or SUSPECTED TERRORIST,
+        TERRORIST cell or network should be included in the nomination. These nominations
+        should include context or content to demonstrate the membership, association, or
+        affiliation to the KNOWN or SUSPECTED TERRORIST, TERRORIST cell or network.
+        Individuals who merely "may be" members, associates or affiliates to a terrorist
+        organization may not be accepted into the TSDB, unless the REASONABLE SUSPICION
+        standard is met and PARTICULARIZED DEROGATORY INFORMA TION accompanies the
+        nomination.
+
+        3.13.4.1 Inferences that Support R E A S O N A B L E S U S P I C I O N , REASONABLE SUSPICION
+              may be rationally inferred from the context of the relationship with the KNOWN or
+              SUSPECTED TERRORIST. The following factors should be considered when
+              determining whether REASONABLE SUSPICION may be inferred:
+
+              3.13.4.1.1    The nature of the activity engaged in with the KNOWN or SUSPECTED
+                    TERRORIST;
+
+              3.13.4.1.2    The frequency, duration, or manner of their contact;
+              3.13.4.1.3    A close, continuing, or direct relationship with a KNOWN or
+                    SUSPECTED TERRORIST that reasonably suggests the individual is knowingly
+                    involved in or willfully supporting the KNOWN or SUSPECTED TERRORIST'S
+                    TERRORIST ACTIVITIES; o r ,
+
+              3.13.4.1.4 Other malevolent or illicit factors that can be articulated that would
+                    support a REASONABLE SUSPICION that the individual is engaging in
+                    TERRORISM and/or TERRORIST ACTIVITIES.
+
+
+   3.13.5 Individuals Identified as T E R R O R I S T Facilitators. TERRORIST facilitators arc
+         presumed to meet the REASONABLE SUSPICION standard. The nomination should include
+         PARTICULARIZED DEROGATORY INFORMATION concerning the type of "facilitation"
+         involved and the role of the facilitator when this information is known. Individuals who
+         are considered facilitators include, but are not limited to, financial fundraisers, document
+         forgers, travel facilitators, money launderers, and arms merchants. There must be
+         REASONABLE SUSPICION that the facilitator knew that his or her actions would aid in the
+         furtherance of TERRORISM and/or TERRORIST ACTIVITIES.
+
+        3.13.5.1    Criminal Activity Supporting T E R R O R I S M . If intelligence or information
+              indicates that the individual is engaging in criminal activity related to smuggling,
+              providing safe houses, forging documents, or any other support to TERRORISTS or
+              terrorist groups, NOMINATORS should presume that the individual is knowingly
+              engaging in criminal activity that supports TERRORISM and/ or TERRORIST
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                             Page I 39
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                   ACTIVI TIES.   In these circumstances, REASONABLE SUSPICION is based on the
+                   TERRORIST criminal activity and should be described in the nomination.
+
+
+       3.13.6 Individuals who Incite Others to Commit Acts of T E R R O R I S M . M Inciting an
+             individual to commit an act of TERRORISM and/or TERRORIST ACTIVITIES under
+             circumstances that indicate an intention to cause death or serious bodily harm is
+             considered engaging in TERRORIST ACTIVITY and is sufficient to meet the REASONABLE
+             SUSPICION standard. The nomination should include PARTICULARIZED DEROGATORY
+             INFORMATION concerning the type of "incitement" involved and the role of the
+             individual when this information is known. Normally, speech will not rise to the level of
+             "inciting" unless there is a clear link between the speech and an actual effort to
+             undertake the TERRORIST ACTIVITY. The individual may have incited TERRORIST
+             ACTIVITY, even if a terrorist attack does not actually occur (e.g., because an attempt to
+             commit such activity is thwarted). Speech advocating a violent or dangerous TERRORIST
+             ACTIVITY is incitement if such advocacy is directed to inciting or producing imminent
+             lawless action and is likely to incite or produce such action. 52
+
+       3.13.7 Individuals Who Solicit Others to Engage in TERRORIST ACTIVITIES. In an
+             individual capacity or as a member of an organization, any individual who solicits
+             another to engage in a TERRORIST ACTIVITY and/or for membership in a terrorist
+             organization is considered to be engaging in TERRORIST ACTIVITY. Nominations that
+             include PARTICULARIZED DEROGATORY INFORMATION concerning the type of solicitation
+             involved and the role of the individual are sufficient to meet the REASONABLE SUSPICION
+             standard. An individual may fall outside the scope of engaging in the solicitation of an
+             individual for membership in a terrorist organization if there is information that
+             demonstrates that the individual did not know and should not have reasonably known
+             that the organization was a terrorist organization.
+
+       3.13.8   Individuals Identified as Sympathizers and Supporters of a Designated Terrorist
+                Organization. 53 Sympathizers and supporters of a designated terrorist organization
+                (DTO) (see Paragraph 3 . 1 1 . 2 ) may be watchlisted when the REASONABLE SUSPICION
+                standard is met, and the nomination includes PARTICULARIZED DEROGATORY
+                INFORMATION concerning the how the individual's activities warrant watchlisting, as
+                opposed to information about why the organization is a DTO.
+
+             3.13.8.1    A sympathizer or supporter of TERRORISM should be nominated if the support
+                   is operational in nature. If support is merely ideological, the individual should 

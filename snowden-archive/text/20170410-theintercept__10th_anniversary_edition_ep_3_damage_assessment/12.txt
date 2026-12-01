@@ -1,0 +1,373 @@
+c. VQ-1 TACELINT reports for
+                                                  October - December 2000 from
+                                                  CENTCOM AOR
+
+1.4.3 (U) ELINT Systems
+
+       (S) The bulk of the ELINT systems are off-the-shelf devices that, although
+designed for the ELINT mission, contain no particularly sensitive technologies. Two
+systems that represent a specific concern include the AN/ULQ-16 and the AN/ALQ-108.
+
+                           Item                              Description
+          A      AN/ALQ-108                  -   Passive and active exploitation of early
+                                                 Soviet IFF and range extension signals
+          B      AN/ULQ-16                   -   Precise radar pulse timing
+                                                 measurements
+
+
+2.            (U) COMSEC Material and Equipment
+
+2.1           (U) COMSEC Material
+
+       (S) Keying material and other cryptographic material were taken onboard the
+EP-3E. The following items were hand-torn, remained onboard the aircraft, and are
+considered compromised. All keying material (with the exception of GPS world wide
+key) was superseded within 15 hours. The GPS was superseded within 11 days.
+
+
+                                 Item                           Dates/Segment
+     A.         AKAA 283 MARK XII Mode 3/A                  31 Mar, 01 Apr
+     B.         AKAC 1553 TRIAD Numeral Cipher              31 Mar, 01 Apr
+     C.         AKAC L506USAF TRIAD Cipher                  31 Mar, 01 Apr
+     D.         AKAL L506 USAF Strategic Operations         31 Mar, 01 Apr
+                TRIAD Airborne MATRIX Authentication
+                System
+     E.         USKAC 374 USPACOM OPSCODE                   April
+     F.         AKAK A4001 PACAF KL-43 Key                  31 Mar, 01 Apr
+     G.         AKAT 3662 KI-1B/1C Punched tape             31 Mar, A&B
+     H.         AKAT A5523 KG-40A OP KEY                    31 Mar, 01 Apr
+     I.         AKAT G2747 KY-57/58 OP KEY                  Segments 3 & 4
+     J.         AKAT G2748 KY-57/58 OP KEY                  Segments 3 & 4
+     K.         USKAT 1105 KY-57/58 OP KEY                  31 Mar, 01 Apr
+     L.         USKAT 1619 KY-57/58 OP KEY                  31 Mar, 01 Apr
+
+                          TOP SECRET//COMINT//NOFORN//X1
+                                        85
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+  M.      USKAT 20415 ANDVT OPKEY                          31 Mar, 01 Apr
+  N.      USKAT A5503     KG-40A OP KEY                    31 Mar
+  O.      USKAT B5697     KYV-5 OP KEY                     31 Mar, 01 Apr
+  P.      USKAT 12228     KG-84 OP KEY                     31 Mar, 01 Apr
+
+
+2.2    (U) COMSEC Equipment
+
+        (S) The following equipment was left onboard the aircraft. The recovery team
+determined that the equipment was at a minimum examined by the PRC. There were
+signs of PRC intrusion into many pieces of equipment that could indicate PRC attempts
+at reverse engineering.
+
+
+                        Title                              Description
+  A.      KY58 - 8 units                     Secure Voice encryption device
+  B.      KG-84 - 2 units                    Secure Data encryption device
+  C.      KL-43 - 1 unit                     Off-line encryption device
+  D.      KIR-1C - 1 unit                    Identify Friend or Foe (IFF)
+  E.      KIT-1C - 1 unit                    Identify Friend or Foe (IFF)
+  F.      KG-40 - 1 unit                     Secure Data encryption device
+  G.      KGX-40 - 1 unit                    Remote control unit for KG-40
+  H.      KOI-18 - 2 units                   Common fill device
+  I.      KYV-5 - 2 units                    VACTOR Secure Voice encryption
+                                             device (ANDVT)
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    86
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+Appendix C
+
+               (U//FOUO) Cryptologic Foreign Partner Impact
+       (C) The EP-3 Assessment Team requested that NSA's Office of Foreign Relations
+provide information on the impact of the EP-3E compromise to NSA's cryptologic
+foreign partners. This appendix provides NSA's response and identifies internal actions
+that NSA will take to notify foreign partners.
+
+(U) NSA Office of Foreign Relations Determinations
+
+        (TS//SI) After reviewing materials provided by the EP-3 Assessment Team, the
+Office of Foreign Relations has determined that the impact to NSA’s foreign relations
+program is low. We have identified below areas of potential compromise, recommended
+actions, and due dates for those actions. No prior coordination with other Intelligence
+Community or other US government officials, unless otherwise noted in the
+recommended action, is required. The Office of Foreign Relations will advise the
+DCI/Special Assistant for Foreign Intelligence Relationships of this information. The
+Office of Foreign Relations and the Director, NSA will coordinate the release of this
+information to other national civilian, military and Intelligence Community authorities in
+any summary reports, briefings, or presentations.
+
+(U//FOUO) Areas of Potential Compromise and Recommended Actions
+
+1. (TS//SI) Fact of the following SIGINT relationships and associated releasability
+caveats:
+        * South Korea (KAMPUS, SETTEE, SEABOOT)
+        * Japan (RORIPA)
+        * Taiwan
+        * Canada
+        * Australia
+        * New Zealand
+        * United Kingdom
+
+Action: (TS//SI) The Office of Foreign Relations will request via formal message that
+incountry NSA SIGINT representatives meet with partner agency counterparts to advise
+them of the compromise, in the cases of South Korea, Taiwan, and Japan, since those
+relationships are classified and protected in those nations. The Commonwealth
+relationships are unclassified. DUE: NLT 31 July 2001
+
+2. (S//SI) Existence of airborne reconnaissance sharing programs with:
+        * United Kingdom (NIMROD)
+        * Japan (Project ARIEL)
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     87
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+Action: (S//SI) The Office of Foreign Relations will request via formal message that
+incountry NSA SIGINT representatives coordinate with in-country USN representatives
+an approach to the host-nation SIGINT and naval partners. In the case of Japan, in-
+country coordination with COS Tokyo is also recommended. The Office of Foreign
+Relations will request a summary from in-country representatives of their activities in this
+regard. DUE: NLT 31 August 2001
+
+3. (C) NSA procedures for targeting of host nation communications (USSID 9).
+
+Action: (C) The Office of Foreign Relations recommends no action be initiated with
+foreign governments. If leaked, the Office of Foreign Relations recommends in general
+that a position of not commenting on the details of US intelligence activities be
+maintained, but reserves the right to respond on a case-by-case basis to certain partner
+nations. DUE: N/A
+
+4. (TS//SI) Specific EP-3 targeting of Taiwan:
+
+Action: (TS//SI) The Office of Foreign Relations will request via formal message that the
+in- country NSA SIGINT representative in Taiwan advise the partner and other pertinent
+Taiwanese intelligence and intelligence policy leadership that signals information
+regarding Taiwanese military forces were compromised. The in-country representative
+will emphasize to the partner that this type of information was on-board for situational
+awareness reasons. The Office of Foreign Relations will request via email that the
+SIGINT Directorate coordinate with the Naval Security Group for the compilation of a
+list of the specific information compromised. The SIGINT Directorate will provide via
+appropriate means this information to the in-country NSA representative for passage to
+the Taiwanese partner. Concurrently, the Director of Foreign Relations will advise the
+senior Taiwanese representative in the United States of the compromise. DUE: NLT 31
+July 2001
+
+5. (S//SI) Targeting of PROFORMA signals of a multitude of nations
+
+Action: (S//SI) The Office of Foreign Relations recommends no action be initiated with
+foreign governments. If leaked, the Office of Foreign Relations recommends in general
+that a position of not commenting on the details of US intelligence activities be
+maintained, but reserves the right to respond on a case-by-case basis to certain partner or
+Allied nations. The Office of Foreign Relations on a case-by-case basis may advise
+them that this type of information was on- board to provide situational / threat awareness
+information to the aircraft. We may note that US and other Allied PROFORMA data was
+included in the equipment. DUE: N/A
+
+6. (S//SI) Fact of staging of US Navy EP-3 missions from Thailand and associated targets
+(India/ Pakistan)
+
+Action: (TS//SI) The Office of Foreign Relations will request via formal message that the
+NSA representative in Thailand advise the US Embassy country team of this
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     88
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+compromise. We do not believe the Thai partner SIGINT agency or government should
+be advised of the compromise, because of the newness of the current partner leadership
+and the tenuous political situation in Thailand. The Office of Foreign Relations
+recommends no action be initiated with Indian or Pakistani partner governments
+regarding the existence or origination of these flights or of the targeting of their
+communications. In-country NSA representatives in India and Pakistan will be apprised
+via email of the compromise and asked to advise respective COS’s and US Embassy
+country teams for their background. If leaked, the Office of Foreign Relations
+recommends that a position of not commenting on the details of US intelligence activities
+be maintained. DUE: NLT 31 July 2001
+
+7. (S//SI) PRC target data routinely shared with Asian and other partners
+
+Action: (S//SI) The Office of Foreign Relations will request via email that the SIGINT
+Directorate, using appropriate means, advise foreign partners involved in the targeting of
+PRC communications of the compromise of PRC target data, in order to prepare these
+partners for potential SOI changes. DUE: NLT 31 July 2001
+
+8. (S//SI) EP-3-based collection technology possibly also on partner EP-3 platforms
+
+Action: (S//SI) The Office of Foreign Relations will request that the EP-3 Assessment
+Team with the Naval Security Group identify compromised equipment similar to that on-
+board partner EP-3 aircraft and develop appropriate presentations for foreign SIGINT and
+naval partners. At that time an assessment regarding foreign partner approaches can be
+made together with the EP-3 Assessment Team and the Naval Security Group. DUE:
+NLT 31 July 2001
+
+9. (U//FOUO) Australian SIGINT partner tasking message
+
+Action: (U//FOUO) The Office of Foreign Relations has already advised DSD via email
+to in- country US liaison personnel, as to the particular compromise. No further action
+required. DUE: N/A
+
+10. (C) Fact of US SIGINT System and/or EP-3 targeting of India, Pakistan, Malaysia,
+Philippines, and Sri Lanka
+
+Action: (S//SI) The Office of Foreign Relations recommends no action be initiated with
+these foreign governments, only two of which are SIGINT partners. We will request via
+email that in- country NSA representatives in India and Pakistan advise their respective
+COS’s and Embassy country teams, but not the partner governments, of the potential
+compromise. No further action is required. If leaked, the Office of Foreign Relations
+recommends that a position of not commenting on the details of US intelligence activities
+be maintained. DUE: NLT 31 July 2001
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     89
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+11. (C) Fact of geographic areas of DSD, GCHQ, and CSE TEXTA authority;
+Compromise of GCHQ RASIN Manual Working Aid; CSE Telegraphic Codes Manual;
+DSD document on AN/ULQ-16 Operations at Kangaroo 95 (ADF exercise).
+
+Action: (S//SI) The Office of Foreign Relations will request via email that NSA in-
+country representatives advise these Second Party partners of these compromises. No
+further action is required. DUE: 31 July 2001
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    90
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+Appendix D
+
+                       (U) Destruction Testing Procedures
+
+        (C) This appendix provides the destruction testing procedures used in an attempt
+to recreate the crew's destruction of three pieces of equipment: the SCARAB computer,
+which was loaded with the LUNCHBOX PROFORMA system, the MARTES laptop, and
+the COMINT Supervisor's laptop. Conclusions drawn from the testing are also
+discussed.
+
+I. (U//FOUO) General Practices
+      a. An Aberdeen Test Center staff member served as the Test Director.
+      b. The Test Director will instrument and measure the shock inflicted on the
+         devices under test (DUT) as well as possible given the size of the different
+         devices and the severity of the destruction. A video record will be captured of
+         the tests.
+      c. The physical structures involved in the destruction (the floor, chairs, tabletops)
+         have been recreated. Some care has been taken to assure that the DUTs will not
+         fly off the test platforms and benefit from any unintended shock.
+      d. At each juncture of the test, the computer hard disks will be replaced with fresh
+         disks to determine at what point most damage was inflicted. The disks will be
+         returned for analysis immediately following the test. At that time, a preliminary
+         examination will determine if the disks will be viable for recovery.
+
+II. (C) SCARAB Computer
+      e. For the SCARAB re-creation, we have procured a single SCARAB computer.
+          We have a series of four tests to perform on the SCARAB, and will have to
+          perform them on the same housing, although we will be trading out disks at
+          various stages of the test.
+      f. The SCARAB will never be powered up during the test sequence.
+      g. There will be a series of accelerated drop tests performed in the following
+          manner:
+               i. The DUT will be manually lifted to approximately 5ft and sent to the
+                  floor with positive force. The exact amount of force will be hard to
+                  duplicate but will be measured by the instrumentation.
+              ii. After the first drop, the computer disk will be removed and replaced.
+             iii. Then a series of four accelerated drops will be performed, after which
+                  the computer disk will be removed.
+             iv. Then repeat the single and quad drops, totaling four tests (four disks for
+                  analysis).
+              v. If at anytime the SCARAB is damaged to the point that similar
+                  mechanical stresses cannot be re-created, the testing will cease.
+      h. In each of the accelerated drop tests, the SCARAB will always land on its
+          bottom or back edge. In particular, the first drop will land on the bottom edge
+          where the removable drive is mounted.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     91
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+     i. The test will not attempt to recreate the kicking that occurred between drops.
+     j. The following hard drives will be used in the following sequences:
+            i. Test – 1: Seagate MEDALIST ST34520W; S#AYQ30730
+           ii. Test – 2: Seagate MEDALIST ST34520W; S#AYS24316
+          iii. Test – 3: Seagate MEDALIST ST34520W; S#AYS55957
+
+III. (C) MARTES Laptop – Tadpole Ultrabook IIi
+       k. For the POS20 laptop re-creation, we have traded new Tadpole Ultrabook
+          laptops for used inventory, which were of the same generation as the computer
+          in question. Record the laptop serial number and identity of each of the hard
+          disks, noting which disks are used for each of the two tests. There are two disks
+          in the Tadpole. Refer to disk1 as the disk closest to the front left side, and disk2
+          as the disk in the middle left of the computer. Note disk1 will be the bootable
+          disk and disk2 will be a “data” disk.
+                i. Laptop S# U40-1347
+               ii. Test-1; Hard disk1 S# GZLE1332
+              iii. Test-1; Hard disk2 S# GZLE8015
+              iv. Test-2; Hard disk1 S# GZLD6396
+               v. Test-2; Hard disk2 S# GZLE4022
+       l. There are two basic tests that will be performed on one of the laptops. The
+          second laptop will be held in spare as well as used to verify the operation of the
+          disks after they have been tested and analyzed for the purposes of recovery.
+       m. The laptop will have been powered-on, and the lid closed with a user logged
+          into the computer, for five minutes prior to the recreation. The intent is to allow
+          the computer to reach any suspended state, which would have occurred after the
+          laptop lid had closed and other activities had taken place.
+       n. Test sequence:
+                i. Tabletop drop to the floor after bouncing off the seat of a chair.
+               ii. Replace the hard disks.
+              iii. Leaning the closed laptop against a simulated chair rail, where the laptop
+                   is the hypotenuse of a triangle formed with the floor and the chair rail.
+                   Bottom of the laptop touching the rail.
+              iv. Stomp with one foot on the keyboard until the laptop is broken into
+                   pieces. Should be performed by person weighing 180 to 200 pounds.
+               v. Remove the hard disks for analysis.
+
+IV. (C) COMINT Supervisor's Laptop – Gateway Solo 2500
+      o. For the POIC laptop re-creation, we have procured two refurbished Gateway
+         Solo 2550 laptops. They differ in a few areas such as processor speed and
+         amount of RAM. The battery, floppy, and hard disk are mounted in the same
+         locations on the test systems as with the fielded system, but are secured in
+         slightly difference fashion. Specifically, it is described that with the removal of
+         the single screw visible on the bottom surface of the laptop, the hard disk can
+         slide from the side of the Solo 2500. This same action on the Solo 2550 only
+         removes a plastic cover and requires the removal of two more screws before the
+         drive will slide out. This is not expected to have much of an impact on the
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     92
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+          re-creation, but it is likely to prevent the hard disk from coming loose during the
+          stomping tests.
+     p.   Record the laptop serial number and identity of each of the hard disks, noting
+          which disks are used for each of the two tests.
+               i. Laptop S# B2500380397
+              ii. Test-1; Hard disk S# T607E59247
+             iii. Test-2; Hard disk S# 5J08870645
+     q.   There are two basic tests that will be performed on one of the laptops. The
+          second laptop will be held in spare as well as used to verify the operation of the
+          disks after they have been tested and analyzed for the purposes of recovery.
+     r.   The laptop will have been powered-on, and the lid open with a user logged into
+          the computer, for five minutes prior to the recreation. The intent is to allow the
+          computer to reach any suspended state, which would have oc

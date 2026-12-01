@@ -1,0 +1,386 @@
+SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+          NATIONAL SECURITY AGENCY
+          CENTRAL SECURITY SERVICE
+
+
+         (U) CLASSIFICATION GUIDE FOR
+                USS Liberty Incident
+                       10-10
+
+
+                                          Effective Date: 8 November 2006
+
+
+                                         CLASSIFIED BY: Louis F. Giles,
+                                             Associate Director for Policy
+
+
+                                           Reason for Classification: 1.4(c)
+                                                  Declassify on: 20320108
+
+
+SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+           SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+                                     (U) Change Register
+
+Change                                  Change                                 Date Made   By
+  No.
+   1     (U) Formatted to standard, fixed spelling errors, added reason for     12/14/06   gjh
+         FOUO, added REL to classified portions- B.25 reworded from “not
+         good enough” to “2nd response, if needed,” A.3, A.4 and A.7 remarks
+         chanced to (C), B.29 changed to (U) with remark added and changed
+         B.30 description to (U). OK with DC35
+  2      (U) B25 changed to U as per C/DC3                                       1/25/07   gjh
+  3      (U) Changed declass date to new 1-52 as per POC – C/DJ2                 3/27/07   gjh
+
+
+           SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+              SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+CLASSIFICATION GUIDE TITLE/NUMBER: USS Liberty Incident, 10-10
+
+PUBLICATION DATE: 8 November 2006
+
+OFFICE OF ORIGIN: DC32
+
+POC:
+
+PHONE:
+
+ORIGINAL CLASSIFICATION AUTHORITY: Louis F. Giles, Associate Director for
+Policy
+
+   Description of Information             Classification/      Reason       Declass                Remarks
+                                            Markings
+(U) Guidance regarding activities “during the mission” refers to the time period of 24 May 1967 through 8 June
+1967. Information declassified in the release of U.S.S. Liberty materials only applies to the time of the Liberty
+mission.
+
+(U) This guide reflects a number of separate OCA decisions made over a period of time.
+
+(U) The U.S.S. Liberty was commissioned in May 1945 as a victory ship and later converted into a (TRS) technical
+research ship (December 1964). She had an overall length of 455 feet, a maximum speed of 18 knots with an
+allowable personnel complement of 9 officers and 151 enlisted men along with an additional 6 officers and 128
+enlisted men from the Naval Security Group.
+(U) A. Targets
+A.1. (U) The fact that a SIGINT                                                     (S//SI//REL) The fact that
+Readiness “ALFA” was called by                                                      NSA declared a SIGINT
+NSA for Middle East targets and                                                     Readiness ALFA for Yemen
+                                       UNCLASSIFIED            N/A         N/A
+terminated three days later (April                                                  (April 1967) and extended it
+1967).                                                                              to the Saudi situation (May
+                                                                                    1967) remains classified.
+A.2. (U) The fact that NSA raised
+its ALFA to SIGINT Readiness
+“BRAVO CRAYON” for all                 UNCLASSIFIED            N/A         N/A
+Middle East communications (May
+1967).
+A.3. (U) The fact that NSA                                                          (C//SI//REL) The fact that            So,
+instituted a SIGINT Readiness                                                       the ALFA extended to any         intercepting
+                                                                                                                    communicatio
+ALFA to watch Soviet moves on 5        UNCLASSIFIED            N/A         N/A      other country or to European    ns from all of
+June 1967.                                                                          Communist countries                  these
+                                                                                                                       countries
+                                                                                    remains classified.
+A.4. (U) The fact that NSA                                                          (C//SI//REL) The fact that
+extended the BRAVO CRAYON to                                                        the BRAVO CRAYON
+Soviet targets (10 June 1967).                                                      extended to any other
+                                       UNCLASSIFIED            N/A         N/A
+                                                                                    country or to European
+                                                                                    Communist countries
+                                                                                    remains classified.
+A.5. (U) The fact of the Liberty       UNCLASSIFIED                                 (U) Details of plain language
+targeting Moroccan HF, VHF, UHF                                N/A         N/A      intercept of Moroccan
+
+
+              SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+                      SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+       and radioprinter communications.                                  communications related to
+                                                                         the USS Liberty incident
+                                                                         from 5 – 8 June 1967 may be
+                                                                         released.
+
+       A.6. (U) The fact of the Liberty                                  (U) Details of plain language
+       targeting Algerian HF, VHF, UHF,       UNCLASSIFIED   N/A   N/A   intercept of Algerian
+       and possible VHF multichannel                                     communications related to
+       communications.                                                   the USS Liberty incident
+                                                                         from 5 – 8 June 1967 may be
+                                                                         released.
+       A.7. (U) The fact that technical                                  (C//SI//REL) The fact that
+       summaries of Moroccan and                                         information copies of the
+       Algerian communications were                                      technical summaries of
+       forwarded to NSA’s Middle East                                    Moroccan and Algerian
+                                              UNCLASSIFIED   N/A   N/A
+       Office, G6.                                                       communications were sent to
+                                                                         USN-24 (Rota) and USN-12
+                                                                         (Morocco) remains
+                                                                         classified.
+       A.8. (U) The fact that the Liberty                                (U) Details of plain language
+       targeted U.A.R., Algeria and           UNCLASSIFIED   N/A   N/A   intercept of U.A.R.,
+       Morocco communications.                                           Algerian, and Moroccan
+                                                                         communications related to
+                                                                         the USS Liberty incident
+                                                                         from 5 – 8 June may be
+                                                                         released.
+       (U) B. Miscellaneous
+       B.1. (U) The fact that NSA actions
+       to improve SIGINT collection,
+Text
+       processing, and reporting in the
+                                              UNCLASSIFIED   N/A   N/A
+       weeks before the Six Day War
+       included requesting the Liberty’s
+       deployment on 23 May 1967.
+       B.2. (U) The fact that other
+       SIGINT collectors at this time
+       included the U.S.S. Oxford and
+       Jamestown in Southeast Asia, the
+       U.S.S. Georgetown and Belmont in       UNCLASSIFIED   N/A   N/A
+       South America, the U.S.N.S.
+       Muller off Cuba, and the U.S.N.S.
+       Valdez enroute to the U.S. from the
+       Mediterranean.
+       B.3. (U) The fact that the NSA
+       action office, G6, began round-the-
+                                              UNCLASSIFIED   N/A   N/A
+       clock SIGINT operation at Fort
+       Meade
+       B.4. (U) The fact that the                                        (U) Any further details
+       intelligence requirements took on a                               concerning the growing
+       sense of urgency in late May-early     UNCLASSIFIED   N/A   N/A   requirements from U.S.
+       June 1967.                                                        intelligence users remain
+                                                                         classified.
+       B.5. (U) The fact that the choice of
+       ship narrowed between the              UNCLASSIFIED   N/A   N/A
+       U.S.N.S. Valdez, then near
+
+
+                      SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+               SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+Gibraltar, and the Liberty in port at
+Abidjan, Ivory Coast.
+B.6. (U) The fact that the Liberty
+had undertaken five separate
+missions off the west coast of          UNCLASSIFIED   N/A   N/A
+Africa in the two years prior to
+deployment to the Mediterranean.
+B.7. (U) The operational locations
+of the Liberty in the eastern           UNCLASSIFIED   N/A   N/A
+Mediterranean.
+B.8. (U) The fact that the Liberty
+received orders and departed            UNCLASSIFIED   N/A   N/A
+Abidjan at 0530Z, 24 May 1967.
+B.9. (U) The fact that the SIGINT                                  (U) References to all other
+unit USN-855 was on board the           UNCLASSIFIED   N/A   N/A   SIGINT units remain
+U.S.S. Liberty.                                                    classified.
+B.10. (U) The fact that USN-855
+had the following equipment: full
+duplex radiotelephone circuit, a
+secure one-channel moon-relay
+                                        UNCLASSIFIED   N/A   N/A
+system, technical research ship
+special communications system
+(TRSSCOMM), and a receive-only
+terminal.
+B.11. (U) The fact that the SIGINT
+collection positions included: one
+for direction finding, 17 for
+radiotelephone, 20 for manual           UNCLASSIFIED   N/A   N/A
+Morse, 7 for electronic
+countermeasures, and 33 for non-
+morse search and development.
+B.12. (U) The fact that
+communications between
+INSCOM, U.S. Army
+Communications Support Units and
+NSA were via U.S. Army Strategic        UNCLASSIFIED   N/A   N/A
+Communication Command
+facilities and encrypted on KL-7A
+equipment using the Adonis system
+(KAK-199).
+B.13. (U) The fact that the U.S.S.
+Liberty was under the management        UNCLASSIFIED   N/A   N/A
+of NSA and control of DIRNSA.
+B.14. (U) The fact that daily Sitreps
+were sent to CINC USN Europe            UNCLASSIFIED   N/A   N/A
+and NSA.
+B.15. (U) The fact that SIGINT                                     (U) Each area measuring
+managers had designated five                                       about 50-by-50 miles.
+operational areas numbered west to
+east in the eastern Mediterranean
+                                        UNCLASSIFIED   N/A   N/A
+near the coastline of the U.A.R.,
+Israel, Lebanon, and Syria to
+facilitate USN-855’s collection
+management.
+
+
+               SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+              SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+B.16. (U) The fact that the Davis,
+Massey and Papago escorted the        UNCLASSIFIED   N/A   N/A
+Liberty to Malta
+B.17. (U) The fact that the Davis,                               (U) Total materials
+Masey, or Papago trailed in           UNCLASSIFIED   N/A   N/A   recovered by the Papago
+Liberty’s wake to recover papers.                                weighed eight pounds.
+B.18. (U) The fact that by 19 June
+1967, all classified matter
+(including 168 large canvas bags)     UNCLASSIFIED   N/A   N/A
+had been stowed under guard in a
+secure space aboard the Liberty.
+B.19. (U) Preliminary estimates
+indicated that the cost to
+reconfigure the platform would        UNCLASSIFIED   N/A   N/A
+range between four and six million
+dollars.
+B.20. (U) The fact that the Liberty
+had:
+
+    a.   (U) Extensive reserve, on-
+         board cryptographic
+         keying materials.
+
+    b.   (U) TEXTA, Techins
+         (Technical Instructions),
+         Informal Technical Notes
+         (ITNs), MUSSO
+                                      UNCLASSIFIED   N/A   N/A
+         documents, and COMINT
+         Technical Reports for
+         Middle Eastern countries
+         and the USSR.
+
+    c.  (U) Collection
+        Management records
+        recapitulating intercept
+        assignments by case
+        notation at U. S. SIGINT
+        sites worldwide.
+B.21. (U) The fact that NSA
+determined that there was only
+minimal security damage and no        UNCLASSIFIED   N/A   N/A
+compromise had occurred.
+
+B.22. (U) The fact that the Israeli
+attack had taken the lives of 34
+                                      UNCLASSIFIED   N/A   N/A
+Americans – 25 from the SIGINT
+unit.
+B.23. (U) The fact that the Liberty
+held technical materials which
+would reveal the mission of the       UNCLASSIFIED   N/A   N/A
+ship and that it had electronic
+equipment which would
+compromise U.S. success in
+
+
+              SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+               SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+demultiplexing VHF and UHF
+multichannel communications.
+B.24. (U) On 8 June 1967, NSA
+confirmed that the U.S. airborne
+collection flights out of Athens         UNCLASSIFIED      N/A       N/A
+would continue without
+interruption.
+B.25. (U) The fact that Dr. Tordella
+discussed Liberty’s cover story
+with the Director, Naval Security
+Group. They agreed that on
+questions concerning civilians, the
+first response should be that they
+                                         UNCLASSIFIED      N/A
+were “DoD communications
+technicians.” A second response, if
+needed, is that they were
+communications security
+technicians assisting the USN in its
+operation of the Liberty.
+B.26. (U) The fact that USN-855                                               (U) Countless records were
+held comprehensive documentation         UNCLASSIFIED      N/A       N/A      not specific to USN’855’s
+and was NSA in microcosm.                                                     eastern Mediterranean
+                                                                              mission.
+B.27. (U) The Liberty’s experience,                                           (U) Fact that NSA had
+together with the Pueblo capture,                                             appraised the JCS of
+led to some emphasis on file                                                  SIGINT from North Korean
+reduction and on measures to             UNCLASSIFIED      N/A       N/A      communications portending
+facilitate destruction of cryptologic                                         difficulties for the Pueblo
+materials and equipment.                                                      (consistent with the released
+                                                                              NK comms in case 41796.)
+B.28. (S//SI//REL) Information that                                           (S//SI//REL) The Hebrew
+would show the use of the Hebrew                                              transliteration system is still
+transliteration system that is used at   SECRET//COMINT   1.4(c)   20320108   in use today and is a system
+NSA remains classified.                       //REL                           unique to NSA and the
+                                                                              intelligence mission.
+B.29. (U) The Values, i.e., B VAL                                             (U//FOUO) SIGINT reports
+and, C VAL (which are terms still                                             containing these values are
+                                         SECRET//COMINT
+in use today and remain classified)                       1.4(c)   20320108   classified.
+                                              //REL
+shows how well we interpret or do
+not interpret collected information.
+B.30. (U) Intelligence Source                                                 (C//REL) Product serial
+Indicators (ISIs), found in product                                           example: “2/IN/ISA/R146-
+serial numbers, are classified.                                               67” The Producer
+                                                                              Designator Digraphs
+                                                                              (PDDGs) are U//FOUO,
+                                         CONFIDENTIAL//                       except for “00” and “0”. In
+                                                          1.4(c)   20320108
+                                              REL                             the above example, the
+                                                                              PDDG “IN” is U//FOUO,
+                                                                              and the ISI “ISA” is
+                                                                              classified. The remainder of
+                                                                              the Product Serial is
+                                                                              releasable.
+B.32. (U//FOUO) Y Routers                UNCLASSIFIED//    FOIA
+                                                                     N/A
+                                          FOR OFFICIAL    Exemp-
+
+
+               SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+               SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+                                           USE ONLY       tion 3
+(U) C. Second Party Cooperation
+
+C.1. (S//SI//REL) The fact of            SECRET//COMINT   1.4(c)   20320108
+GCHQ/U.K. involvement with the                //REL
+U.S.S. Liberty.
+C.2. (S//SI//REL) U.S. - U.K. overt                                           (U) Any further details
+collection sites during 1967 remain      SECRET//COMINT                       concerning the activities and
+                                                          1.4(c)   20320108
+classified.                                   //REL                           locations of the collection
+                                                                              sites remain classified.
+C.3. (S//SI//REL) U.S. – U.K. overt                                           (U) Any further details
+and covert ground sites remain           SECRET//COMINT                       concerning the activities and
+                                                          1.4(c)   20320108
+classified.                                   //REL                           locations of the ground sites
+                                                                              remain classified.
+(U) D. Collection
+D.1. (U) The fact that U.S.                                                   (U) Applies to the time
+intelligence had growing                                                      preceding the Liberty
+requirements f

@@ -1,0 +1,190 @@
+23,665
+            Enterprise Management Total                                                  451,198     416,106     412,102       -4,004
+            Facilities & Logistics               Facilities                              516,506     219,792     112,716     -107,076
+                                                 Logistics                                 2,632       2,902       2,754         -148
+            Facilities & Logistics Total                                                 519,138     222,694     115,470     -107,224
+            GEOINT Data                          Commercial Imagery                           —           —      189,744     189,744
+                                                 Source Assessment & ERM                      —           —      347,335     347,335
+            GEOINT Data Total                                                                 —           —      537,079     537,079
+            Mission Management / Tasking         GEOINT Functional Management                 —           —       23,406       23,406
+                                                 International Operations                     —           —       37,657       37,657
+                                                 Mission Readiness                        17,227      15,348      11,107       -4,241
+                                                 Source Assessment & ERM                 364,828     330,725          —      -330,725
+                                                 Source Tasking Operations &
+                                                                                         117,364     148,201     120,802      -27,399
+                                                 Management
+            Mission Management / Tasking Total                                           499,419     494,274     192,972     -301,302
+                                                 Compartmented GEOINT Enterprise
+            Mission Processing & Exploitation                                             69,539      92,148      68,499      -23,649
+                                                 Services (CGES)
+                                                 NSG Enterprise Modernization            261,759     202,416     218,695       16,279
+                                                 NSG Integrated Architecture Services    119,781     185,238     213,519       28,281
+                                                 NSG Operational Systems                 446,191     415,591     516,352     100,761
+                                                 NSG Sensor Integration                  146,665     138,948     133,328       -5,620
+                                                 NSG Systems Engineering                 220,717     215,872     222,910        7,038
+                                                 STIL                                     22,817      34,484      42,648        8,164
+            Mission Processing & Exploitation
+                                                                                        1,287,469   1,284,697   1,415,951    131,254
+            Total
+            Research & Technology                Advanced Radar GEOINT                     7,105          —           —           —
+                                                 GEOINT Advanced Technology
+                                                                                          85,550      93,341      94,405        1,064
+                                                 Development
+                                                 GEOINT Basic & Applied Research          70,631      74,867      70,591       -4,276
+                                                 GEOINT Research and Technology
+                                                                                          56,695      53,257      51,948       -1,309
+                                                 Enablers
+            Research & Technology Total                                                  219,981     221,465     216,944       -4,521
+NGP Total                                                                               5,227,945   5,041,569   4,878,930    -162,639
+NRP         Enterprise IT Systems                Connectivity                            545,666     456,333     486,588       30,255
+                                                 Enterprise Architecture & Planning       22,710      36,653      36,215         -438
+                                                 Information Assurance                    18,118      18,042      13,264       -4,778
+            Enterprise IT Systems Total                                                  586,494     511,028     536,067       25,039
+            Enterprise Management                Acquisition Management                   38,641      28,831      26,114       -2,717
+                                                 COOP                                      7,545       7,001       6,070         -931
+                                                 Education & Training                      2,612       1,646       1,524         -122
+                                                 Finance                                  18,202      18,648      19,794        1,146
+                                                 HQ Management                            46,261      42,834      37,043       -5,791
+                                                 Human Resources                         219,727     226,992     233,560        6,568
+
+
+166                                              TOP SECRET//SI/TK//NOFORN
+
+
+                                                 TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 13 (continued)                                                                       (Dollars in Thousands)
+National Intelligence Program
+Budget Authority by Program, Expenditure Center, and Project
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                                                           FY 2012 -
+                                                                                                                            FY 2013
+Program   Expenditure Center                     Project                               FY 2011     FY 2012     FY 2013      Change
+                                                 NRO Mission Support                     60,739      45,050      88,312       43,262
+                                                 Security                                81,499      94,393      86,481       -7,912
+                                                 Spectrum Management                      7,931       7,922       8,280         358
+                                                 Systems Engineering                    131,492     153,980     137,970      -16,010
+          Enterprise Management Total                                                   614,649     627,297     645,148       17,851
+          Facilities & Logistics                 Facilities                              98,964     169,761     165,382       -4,379
+                                                 Logistics                               49,840      46,229      54,476        8,247
+          Facilities & Logistics Total                                                  148,804     215,990     219,858        3,868
+          GEOINT EO                              Enhanced Imagery System               1,527,603    225,101     186,701      -38,400
+                                                 EO Integration & Support                45,094      30,478      91,235       60,757
+                                                 Evolved Enhanced CRYSTAL System             —     1,246,345   1,549,148    302,803
+          GEOINT EO Total                                                              1,572,697   1,501,924   1,827,084    325,160
+          GEOINT Radar                           GEOINT Radar Sustainment                    —       10,000          —       -10,000
+                                                 Radar Integration & Support             82,493     123,264      85,785      -37,479
+                                                 TOPAZ (1-5)                            594,020     429,823      67,686     -362,137
+                                                 TOPAZ Block 2                               —           —      124,789     124,789
+          GEOINT Radar Total                                                            676,513     563,087     278,260     -284,827
+          GEOINT/SIGINT Integrated
+          Ground Development Engineering &       Command & Control                      246,469     179,965      54,850     -125,115
+          Management
+                                                 Ground Integration & Support           212,455     204,316     183,199      -21,117
+                                                 Mission Control                             —           —      362,173     362,173
+                                                 Mission Framework                      268,307     351,013     198,814     -152,199
+                                                 Mission Management                     175,776     149,761      35,913     -113,848
+                                                 Mission Processing                     648,756     559,002     638,850       79,848
+          GEOINT/SIGINT Integrated
+          Ground Development Engineering &                                             1,551,763   1,444,057   1,473,799      29,742
+          Management Total
+          Launch                                 Launch Capability Infrastructure       282,051     269,500     286,000       16,500
+                                                 Launch Operations & Engineering        288,344     303,301     295,414       -7,887
+                                                 Launch Vehicles                        330,092     377,771     679,073     301,302
+          Launch Total                                                                  900,487     950,572    1,260,487    309,915
+          Mission Ground Stations                CONUS Operations                       792,345     804,687     700,673     -104,014
+                                                 OCONUS Operations                      271,709     280,233     276,593       -3,640
+                                                 Station Integration & Support           42,288      41,121      31,684       -9,437
+          Mission Ground Stations Total                                                1,106,342   1,126,041   1,008,950    -117,091
+          Research & Technology                  Research & Technology Development      352,634     353,665     391,110       37,445
+                                                 Research & Technology Support           11,333       7,365      10,250        2,885
+          Research & Technology Total                                                   363,967     361,030     401,360       40,330
+          Sensitive Technical Collection         NRO Compartmented Programs             653,027     750,955     482,027     -268,928
+          Sensitive Technical Collection Total                                          653,027     750,955     482,027     -268,928
+          SIGINT High                            High Altitude Integration & Support    127,402     126,674     105,152      -21,522
+                                                 NEMESIS 2                              502,433          —           —           —
+                                                 ORION 7                                  9,130          —           —           —
+                                                 ORION 8                                182,277     130,383      37,967      -92,416
+                                                 RAVEN 5/6                                   —           —           —           —
+
+
+                                                 TOP SECRET//SI/TK//NOFORN                                                     167
+
+
+                                                     TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 13 (continued)                                                                            (Dollars in Thousands)
+National Intelligence Program
+Budget Authority by Program, Expenditure Center, and Project
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                                                                 FY 2012 -
+                                                                                                                                  FY 2013
+Program       Expenditure Center                     Project                                FY 2011      FY 2012      FY 2013     Change
+                                                     SIGINT High Altitude Replenishment
+                                                                                            948,443      832,977      784,338      -48,639
+                                                     Program (SHARP)
+              SIGINT High Total                                                            1,769,685    1,090,034     927,457     -162,577
+              SIGINT Low                             INTRUDER 11/12                              —            —            —           —
+                                                     INTRUDER 5/6                           231,484      112,570           —      -112,570
+                                                     INTRUDER 7/8                           489,969      439,948      323,427     -116,521
+                                                     Low Altitude Integration & Support     122,197      113,563      122,932        9,369
+              SIGINT Low Total                                                              843,650      666,081      446,359     -219,722
+              Space Communications                   Mission System Encryption               26,425       29,174       30,073         899
+                                                     QUASAR R/S - 17/18                      26,143           —            —           —
+                                                     QUASAR R/S - 19                          7,223           —            —           —
+                                                     QUASAR R/S 20/21                       252,337      263,603      435,300     171,697
+                                                     QUASAR R/S 22/23                            —        27,573       80,781       53,208
+                                                     Relay Readiness and Launch              80,264       42,216       16,919      -25,297
+                                                     Space Communications Integration &
+                                                                                             91,351       78,791       99,914       21,123
+                                                     Support
+                                                     Space Operations Development
+                                                                                            129,924      161,882      152,080       -9,802
+                                                     Segment
+              Space Communications Total                                                    613,667      603,239      815,067     211,828
+NRP Total                                                                                 11,401,745   10,411,335   10,321,923     -89,412
+SRP           Enterprise Management                  (Project P_MA)                          31,955       28,326       28,682         356
+                                                     COOP                                     3,441          500          500          —
+              Enterprise Management Total                                                    35,396       28,826       29,182         356
+              Research & Technology                  (Project P_APP)                         81,255       65,330       56,377       -8,953
+              Research & Technology Total                                                    81,255       65,330       56,377       -8,953
+              Sensitive Technical Collection         (Project P_GBG)                        109,463      123,712      119,918       -3,794
+                                                     (Project P_O_ST)                        95,625      107,695      103,258       -4,437
+                                                     (Project P_RUSH)                       198,086      195,263      197,312        2,049
+                                                     (Project P_SRC)                        129,486       90,695       90,159         -536
+              Sensitive Technical Collection Total                                          532,660      517,365      510,647       -6,718
+              Special Source Access                  (Project P_AC)                         424,291      329,096      239,779      -89,317
+                                                     (Project P_CCBS)                        24,978           —            —           —
+                                                     (Project P_O_SA)                        51,727       48,480       49,357         877
+                                                     (Project P_SCOL)                       316,485      278,654      248,262      -30,392
+              Special Source Access Total                                                   817,481      656,230      537,398     -118,832
+SRP Total                                                                                  1,466,792    1,267,751    1,133,604    -134,147
+State         Analysis                               Analytic Integrity & Standards             143          143          144           1
+                                                     Transnational                           44,715       44,552       44,968         416
+              Analysis Total                                                                 44,858       44,695       45,112         417
+              Analysis Enabling                      Mission Support                         13,299       13,241       13,930         689
+              Analysis Enabling Total                                                        13,299       13,241       13,930         689
+              Enterprise IT Systems                  Management & Support                    10,616       10,267       13,613        3,346
+              Enterprise IT Systems Total                                                    10,616       10,267       13,613        3,346
+State Total                                                                                  68,773       68,203       72,655        4,452
+Treasury      Analysis                               Transnational                           22,568       22,569       22,743         174
+              Analysis Total                                                                 22,568       22,569       22,743         174
+
+
+168                                                  TOP SECRET//SI/TK//NOFORN
+
+
+                                           TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 13 (continued)                                                         (Dollars in Thousands)
+National Intelligence Program
+Budget Authority by Program, Expenditure Center, and Project
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                                              FY 2012 -
+                                                                        

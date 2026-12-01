@@ -1,0 +1,317 @@
+DEV.
+       x - Forward all decrypted packets to WC2.0 for additional application processing.
+
+          • Process only Tunnel mode ESP packets.
+
+TOP RFnRFT//CDMIMT//RFI   IJfiA A U S H A M H R R N7I / / ? f l 3 ? r i 1 flfi                                                        18
+
+
+                                                                       TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                VPN Spin 9 Fielded Capability Upgrade
+
+    (U) What Spin 9 VPN will not do
+
+       (S//SI//REL) Will not process IPsec in other protocol implementations
+           • Will not perform pattern-based IKE / ESP detection.
+           • Will not process TCP/500, UDP/4500, or TCP/4500 implementations.
+           • Will not process IKEv2 (RFC4306).
+
+       (S//SI//REL) Will not process non-IPsec based VPNs
+         • TU VPN capability will only process IPsec based VPNs.
+
+
+TOP SFr.RFT//COMIMT//RFI   USA AUS HAM   GRR   N 7 I //?fl3?ri1 flfi                                                        19
+
+
+                                                                           TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                VPN Spin 9 Fielded Capability Upgrade
+
+    (U) End-to-end test
+    • (TS//SI//REL) IKE and ESP test packets must use coordinated security
+      associations
+    • (S//SI//REL) Use both synthetic (lab generated) and live collect test data
+
+    • (S//SI//REL) Live test data may only be processed through PIQ blade
+
+    • (TS//SI//REL) Test data characterization must include:
+           • 5-tuples (sourcelP, destinationIP, protocol, sourcePort, destinationPort)
+           • Number of IKE packets
+           • Number of ESP packets
+           • Unencrypted ESP payload content
+
+
+TOP SFr.RFT//COMIMT//RFI   U S A A U S HAM G R R   N 7 I //?fl3?ri1 flfi                                                        20
+
+
+                                                                      TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+               VPN Spin 9 Fielded Capability Upgrade
+
+    (U) Test Scenarios
+    •(S//SI//REL) "Sunny Day" Scenarios. Single VPN with all IKE/ESP packets
+     available and VPN Match. Exercise KEYCARD tasking option combinations.
+        • (TS//SI//REL) Transform - Decrypt to PRESSUREWAVE; IKE to TOYGRIPPE
+        • (TS//SI//REL) Transform & Survey - Decrypt to PRESSUREWAVE &
+        XKEYSCORE; IKE to TOYGRIPPE
+      • (TS//SI//REL) Transform & Forward - Decrypt to PRESSUREWAVE &
+     XWEALTHYCLUSTER 2.0; IKE to TOYGRIPPE
+        • (TS//SI//REL) Transform & Survev & Forward - Decrypt to PRESSUREWAVE,
+        XKEYSCORE, WEALTH YCLUSTER 2.0; IKE to TOYGRIPPE
+        • (S//SI//REL) Not Transform - IKE to TOYGRIPPE
+
+
+TOP SFnRFT//CDMIMT//RFI   USA AUS HAM H R R   N 7 I //?fl3?ri1 flfi                                                        21
+
+
+                                                                  TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZU/20320108
+
+
+                VPN Spin 9 Fielded Capability Upgrade
+
+    (U) Test Scenarios (continued)
+    • (U) Failure Scenarios.
+
+        • (TS//SI//REL) ESP Decryption fails because bad key is returned by VAO.
+        • (S//SI//REL) VAO responds with no key recovered.
+
+        • (S//SI//REL) VAO key response timeout.
+        • (S//SI//REL) VAO key response received after response timeout.
+        • (S//SI//REL) VAO response received after TDS hold time expires and ESP is
+          not available.
+        • (S//SI//REL) Phase 1 and Phase 2 IKE is complete, but no ESP is collected.
+        • (S//SI//REL) ESP is collected, but no IKE is collected.
+
+
+TOP SFCRFT//r.nMINT//RFI   USA AUS CAN   fiRR   N7I //?n3?fl108                                                       22
+
+
+                                                            TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+               VPN Spin 9 Fielded Capability Upgrade
+
+    (U) Test Scenarios (continued)
+    • (S//SI//REL) Miscellaneous Scenarios.
+         • (S//SI//REL) Multiple, rapid (< 30 second) Phase 2 re-keys for same initiator/
+           responder pair.
+         • (S//SI//REL) Two VPN sessions collected concurrently for same IP source.
+         • (TS//SI//REL) Decryption flow can be disabled.
+         • (S//SI//REL) IKE Metadata flow can be disabled.
+
+
+TOP SFnRFT//CDMIMT//RFI   USA AUS HAM H R R   N7l//?nS?mm                                                        23
+
+
+                                                                                       TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+               VPN Spin 9
+               Development & Integration Activities
+
+
+                                                                                                                              Metadata Flow
+
+
+       Decryption Subflow: IKE & ESP Sessions to TDS                                                                         Decryption Flow
+
+
+                                                                                           ML l&T (TML + APP)
+                                                                                                                                            TU l&T
+
+
+                                                                                                                              ft                         D
+
+
+                                                                                                                                   LegencML l&T(TMll + APP
+                                                                                                                      /                              /
+
+                                                                                                                      v._.
+
+
+                                                                Decrypt (APP) ~ 19 Oct
+                                                                                                           TML l&T    (                          V
+
+                                                                   v a o
+                                                                           i c f m à ? ) PPF App (APP) & Sessionize   11
+                                                                                                                       or IKEJESP (TIVILJ        I)
+                                                                 VPN Metrics (CES)
+                                                                     TDS (TML)
+TOP SFnRFT//COMIMT//RFI   USA AUS HAM H R R   N7I //?rtt?mr>8      ¡Bridge ( T M L )            TMI   IÄT fTMl + A P P I                                 24
+
+
+                                                                       TOP SECRET//COMINT//20320108
+
+                                                    VPN SPIN 9 Dataflows
+                                                                                                Internet Key Exchange (IKE)
+                                                                                         Encapsulating Security Payload (ESP)1
+
+                                                                                                         Interface Key                    Dataflow Key
+    XKEYSCORE                                                                          KEYCARD           T = Transport
+                                                                                                                                       Selector Lookup
+                                                                                                         C = Content                   VPN Metrics
+                                                                                                         F = Format                    PIQ Blade Monitoring
+                          _VPN7
+                           T: Socket Connection                                        VPN1                                            ESP Key Request/Response
+                                                                                       T: Socket Connection                            IKE Messages
+                           C: Sessionized Decrypted Packets
+                                                                                                                                       Selected Application Sessions
+                           F: SOTF                                                     C: Selector Hit Query/Response
+                                                                                                                                       IKE Records
+                                                                                       F: Binary                                       Sessionized Decrypted Packets
+                          _VPN5
+                           ' Socket Connection
+                           C: IKE Records
+                           F: SOTF                                                    _VPN2                         _
+
+                          •
+                              VPN6                                »•
+                                                                                      "T: Secure Socket (SSL)
+                                                                                       C: VPN Metrics
+                                                                                                                                   -             H    VPN Metrics
+
+                              T: Socket Connection                                     F: SOAP
+                              C: Selected Application Sessions*                                                              <T3
+                                                                                       VPN 18                               tD
+                              F: SOTF                                                                                                    to
+                                                                                       T: Secure Socket (SSL)"              to
+            VPN9*                                                                                                                        CD
+                                                                                       C: PIQ Blade Monitoring              O
+            T: MAILORDER
+                                                                                       F: WebSA
+            C: Selected Application Sessons*
+                                                                                                                                        w
+            F: SOTF                                                                                                         X           LLl
+                                                                                       VPN 3
+VPN8
+                                              Note                                    *T: Secure Socket (SSL)
+                                                                                                                            CO          o
+                                                                                                                            LLl
+T: MAILORDER                                                                                                                o
+                               * Selected Application Sessions                         C: ESP Key Requet/Response
+C: IKE Records
+                               are identified and selected from
+                                                                                                                                                             VAO
+                                                                                       F: SOAP
+F: SOTF
+                               the decrypted packets extracted
+                              from the VPN tunnel and inserted                         VPN4                         _
+
+    I                          into the TURMOIL input stream.                         *T: Secure Socket (SSL)"™
+                                                                                       C: IKE Messages
+                                                                                       F: SOAP
+     EXOPUMP
+
+                                                                                                                 METROTUBE                            TOYGRIPPE
+                        VPN11
+                      ' T: ITx (JMS)
+                                                                                      VPN12                                                 VPN 13
+                        C: Selected Appi Sessions*                                                                VPN Analytic
+                                                                        PRESSURE-     T: ITx (JMS)                                          T: MAILORDER
+                        F: XML/SOTF
+                                                                          WAVE        C: IKE Records                                        C: IKE Records
+        _VPN10                                                                        F: SOTF                                               F: TGIF
+         T: ITx (JMS)
+         C: IKE Records
+                                                                                                                                                                   25
+                                                                       TOP SECRET//COMINT//20320108
+
+
+                                             TOP SECRET//COMINT//20320108
+
+                            VPN SPIN 9 Metadata Dataflows
+                                             o                      Internet Key Exchange (IKE)
+
+
+                                                                            Interface Key           Dataflow Key
+                                                                            T = Transport
+                                              TURMOIL                       C = Content
+                                                                            F = Format
+
+
+                                                                                                  IKE Records
+
+                     .VPN 5
+                      T: Socket Connection
+                      C: IKE Records
+                      F: SOTF
+
+
+VPN8
+T: MAILORDER
+C: IKE Records
+F: SOTF
+
+
+    L
+     EXOPUMP
+
+                                                                                 METROTUBE                      TOYGRIPPE,
+
+
+         VPN10
+                                             PRESSURE-
+                                                           VPN12
+                                                           T: ITx (JMS)
+                                                                                  VPN Analytic       VPN13
+                                                                                                     T: MAILORDER
+                                                                                                                      T
+                                               WAVE        C: IKE Records                            C: IKE Records
+         T: ITx (JMS)
+                                                           F: SOTF                                   F: TGIF
+         C: IKE Records
+         F: XML/SOTF
+                                                                                                                          26
+                                             TOP SECRET//COMINT//20320108
+
+
+                                                       TOP SECRET//COMINT//20320108
+
+                            VPN SPIN 9 Decrypt Dataflows
+                                                                               Internet Key Exchange (IKE)
+                                                                        Encapsulating Security Payload (ESP)
+
+
+XKEYSCORE                                               n .
+                                                       TURMOIL
+                                                                      KEYCARD
+                                                                                        Interface Key
+                                                                                        T = Transport
+                                                                                        C = Content
+                                                                                                                   Dataflow Key
+                                                                                                                Selector Lookup
+                                                                                                                VPN Metrics
+                                                                                        F = Format              PIQ Blade Monitoring
+                                                                      VPN1                                      ESP Key Request/Response
+                   T: Socket Connection
+                                                                      T: Socket Connection                      IKE Messages
+                   C: Sessionized Decrypted Packets
+                   F: SOTF                                            C: Selector Hit Query/Response            Selected Application Sessions
+                                                                      F: Binary
+                                                                                                                Sessionized Decrypted Packets
+
+
+                                                                     _VPN2                       _
+                                                                                                 —
+                                                                     "T: Secure Socket (SSL)
+                                                                                                                               VPN Metrics
+                   VPN6 a s « »                                       C: VPN Metrics
+               •
+                   T: Socket Connection                               F: SOAP
+                   C: Selected Application Sessions'
+                                                                                                         ro
+                                                                     VPN18
+                   F: SOTF                                                                              -+C
+                                                                                                          —D'     co           CES Watch
+    VPN9                                                             T: Secure Socket (SSL)             co
+                                                            PIQ      C: PIQ Blade Monitoring            O         CD
+    T: MAILORDER
+    C: Selected Application Sessons*                       Blade     F: WebSA
+                                                                                                                 W
+    F: SOTF                                                                                             X        ILI
+                                                                     t VPN3                             CD       (J
+                                   Note                              *T: Secure Socket (SSL)            LU
+                    " Selected Application Sessions                   C: ESP Key Requet/Response        o
+                    are identified and selected from                  F:

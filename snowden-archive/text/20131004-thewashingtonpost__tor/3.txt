@@ -1,0 +1,309 @@
+ wants as its first node in its
+    circuits. These are entry guards.
+
+Exit Server: the last server in a circuit. Clients can specify preferred exit servers.
+
+Hidden Service: A service hosted anonymously using Tor. The IP of said service need
+    not be revealed to anyone accessing it. For more details, see appendix C.
+
+Server/Router/Hop/Node: a computer running Tor that is connected to the Tor cloud.
+     Servers have nicknames and should be known from the directory.
+
+Tor Cloud: the set of servers running Tor. When a client or server builds a circuit, it is
+    connecting to the Tor cloud.
+
+
+B     (U) Programming details
+B.1     (U) Building circuits
+(U) The most important structure in Tor is the circuit, that is, the list of machines that
+a client will send its traffic through. Information regarding this circuit is maintained in
+the circuit t structure. This structure stores information regarding the connections and
+encryption used by the machine when sending information along the circuit. For the client,
+it also contains a list of the servers along the path and the encryption information to use
+with each server.
+      (U) When a user wants to build a circuit, most of the work happens in the func-
+tion circuit establish circuit. It is passed five parameters: purpose, need capacity,
+need uptime, internal, and a pointer to info. These parameters contain information used to
+determine several aspects of the circuit that is ultimately built. In particular, info contains
+
+
+                                              21
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+information for connecting to a specific exit server if one has already been chosen. (This
+only happens when attempting to access one of Tor’s hidden services; see appendix C
+below.) circuit establish circuit is a small function, consisting of only 20 lines. All
+of the real work happens in 4 function calls that it makes.
+       (U) First, circuit establish circuit calls circuit init, to which it passes pur-
+pose, need uptime, need capacity, and internal. Right away, this function calls another
+function, circuit new. This function allocates memory for the circuit t structure, ini-
+tializes several fields of the structure, calls circuit add to add the new circuit to the
+global circuit list, and returns. Back in circuit init, the parameters are used to ini-
+tialize more fields in the circuit t structure. Next, it sets the state of the circuit to
+CIRCUIT STATE OR WAIT, indicating that it is waiting to establish a connection to the next
+server in the path before it sends along any packets. Finally, circuit init returns a
+pointer to the newly-created circuit t structure.
+       (U) Back in circuit establish circuit, the function onion pick cpath exit is
+called and passed the pointer to the new circuit t from circuit init and the parameter
+info originally passed to circuit establish circuit. onion pick cpath exit starts
+by getting the list of available routers using the function router get routerlist. This
+router list is created using information obtained from the directory servers. The process
+is not covered in this paper; see section 8.4.
+       (U) Next, the function new route len is called to determine the number of servers
+that should be in the circuit. This number is based on the purpose of the circuit and
+whether or not info is NULL, but for most Tor circuits, it will be three. After a number
+has been decided on, the function count acceptable routers checks how many servers it
+thinks can route traffic. If the number of acceptable routers is less than two, the function
+returns failure, and no circuit is built. If the number of available routers is two or more,
+but less then what was decided on, this becomes the length of the circuit.
+       (U) One of two things can happen next. If info is not NULL, then the server with that
+information will be used as an exit, and the program moves on. Otherwise, the program
+picks a good exit server. This is done in the function choose good exit server, which
+takes parameters purpose, dir (a router list), need uptime, need capacity, and is internal.
+Three of these are parameters originally sent to circuit establish circuit. There are
+two cases, based on the circuit’s purpose. For general purpose circuits, if is internal is set
+(meaning the circuit is intended to be used to connect to a server within the Tor cloud,
+most likely as a rendezvous point for a hidden service), then the exit server is chosen
+using router choose random node (see Choosing a hop, section B.1.1). Otherwise,
+choose good exit server general chooses the exit server. This function takes a list of
+all available exit servers, discards any that are currently unsuitable (for example, those
+servers that are listed as down), and selects from those remaining one that can handle the
+most pending connections. It then returns the router information necessary to connect to
+the selected server.
+       (U) After initializing the circuit and picking out an exit, the other hops in the circuit
+must be chosen. To do this, the program calls onion populate cpath. This function
+repeatedly calls another function, onion extend cpath, until the whole circuit is built. In
+
+
+                                              22
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+onion extend cpath, choose good entry server is called to select the first node in the
+circuit. This takes the entire list of available servers, gets rid of those unsuitable (already
+chosen as the exit, listening on wrong port, etc.), and from the remainder, chooses a
+random node using router choose random node.
+      (U) For the middle hop, choose good middle server is called. Essentially, this is
+the same routine as choose good entry server except that it also excludes from the list
+of possible routers those that have already been chosen as other hops in the circuit.
+      (U) For each hop along the circuit, once a good router is chosen, the choice is re-
+turned to the calling function. The router is then appended onto the circuit by call-
+ing onion append hop. This function first calls onion append to cpath which adds this
+router to the list of routers in the circuit. How does the program keep track of this list?
+One of the elements of the circuit t structure is cpath, which is actually a pointer to a
+crypt path t structure. All of the information necessary to connect to each router, in-
+cluding the IP address and cryptovariables between the two machines, can be found in this
+structure, as well as a few simple bandwidth accounting fields. cpath points to the first
+router in the circuit, but it also maintains next and prev members in the crypt path t
+structure, which, unsurprisingly, point to the next and previous routers in the circuit,
+respectively. It is important to note that not only is this a doubly linked list, but it is also
+circular.
+      (U) After all three routers in the circuit have been chosen and appended to the
+circuit, the program returns all the way back to circuit establish circuit and moves
+on to the next important step, establishing connections to all of the routers.
+
+B.1.1    (U) Choosing a server
+(U) Most of the time, router choose random node is called to choose which server will be
+used. Despite its name, the choice is not exactly random, and the function is passed several
+parameters to help with its decision. The most important arguments would be the list of
+preferred servers, and the lists of excluded servers. For some reason, two lists of excluded
+servers are passed: a character string containing server nicknames, and a smartlist t
+structure see below containing server information. The lists do not necessarily overlap.
+Several flags indicating user preferences regarding server capacity, uptime, and the like are
+also passed. One of the arguments, strict, is set if the user will only accept a choice from
+their list of preferred servers.
+      (U) The function begins by creating a smartlist of the preferred servers, from which
+it removes any excluded servers. It will then call smartlist choose to select a random
+element of that list.
+      (TS//SI) smartlist choose is a very simple function. In Tor, the smartlist t
+structure is essentially a resizable array, and several functions are provided to manage
+them. (See appendix E, MJOLNIR API for more on smartlists.) smartlist choose
+generates a random index and returns the element of the smartlist with that index. The
+random index is generated using the OpenSSL RAND bytes function. Care is taken to
+avoid bias in the random numbers, by making sure that the maximum value returned by
+
+
+                                              23
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+RAND bytes is a multiple of the size of the smartlist. For example, suppose the size of
+the array is 10 and RAND bytes could return any value up to 25. Then when computing a
+random index for the smartlist, the function would generate a value less than 25 and take
+it mod 10. Because 25 is not a multiple of 10, the numbers 0, 1, 2, 3, and 4 would occur
+more often than 5, 6, 7, 8, and 9.
+       (U) If for some reason no preferred server is chosen (for instance, no preferred servers
+were specified), two things can happen. If strict is set, the function returns NULL, indicat-
+ing failure. Otherwise, the program continues by attempting to find servers that meet the
+preferences indicated by the flags. This is done by creating a smartlist containing all run-
+ning routers that meet the preferences, which is passed to smartlist choose. The only ex-
+ception      is    if  the    parameter      need capacity    is    set,   in    which     case
+routerlist sl choose by bandwidth is called, which makes its random choice slightly
+differently.
+       (U) routerlist sl choose by bandwidth works differently than smartlist choose.
+For the given list of servers, it adds up all of the bandwidths. At the same time, it creates
+a separate smartlist of each server’s bandwidth. For example if the first three servers can
+handle 200 bytes/s, 450 bytes/s, and 1000 bytes/s respectively, then the smartlist will have
+entries 200, 450, and 1000. Then, a random number between 0 and the total bandwidth
+is selected (using the same OpenSSL function as in smartlist choose). It steps through
+the smartlist of bandwidths, summing the bandwidths, and chooses the first server where
+the bandwidth sum is greater than the random number. Again returning to the example,
+if the random number was 412, the second server would be chosen, because 200 + 450 =
+650, and 650 > 412. If the number was 70, the first server would be chosen. We see that
+higher bandwidth servers are more likely to be chosen than lower bandwidth servers, as
+one would expect.
+       (U) If the function is still unsuccessful in finding an acceptable server, the program
+tries one more time to find a next hop, this time without setting any preferences. This is
+the last resort; if no server can be found, then the function returns NULL and the circuit
+fails.
+
+B.2     (U) Connecting the circuit
+(U) Recall that a client records all of the servers in its circuit using the crypt path t
+structure. Once it has decided upon a complete circuit, the client must now connect the
+servers in the circuit so they can send information back and forth. In Tor, the connec-
+tion t structure holds the information needed to set up such a connection, such as the
+IP address of the node it connects to, the port it should connect on, and a lot of other
+information. A connection is specified by an id number. Connections and circuits are
+related in complex ways. A single connection may be part of several different circuits, and
+each circuit t structure holds information on a previous and next connection (p conn and
+n conn, respectively).
+      (U) After all the servers that will make up the circuit have been determined,
+circuit establish circuit calls circuit handle first hop. First, this function re-
+
+
+                                              24
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+trieves information regarding the first server from the circuit’s cpath variable. This infor-
+mation is used to see if there is already a connection to that server. If so, that connection
+will be used for the circuit’s n conn. The appropriate fields of the circuit t structure
+are set to hold information about that connection, and circuit send next onion skin
+is called to set up the cryptovariables between the two routers. See B.3, Encryption for
+more about the information sent in an “onion skin”.
+       (U) If there is no pre-existing connection to the first server, the function
+connection or connect is called. It takes as arguments the address, port, and iden-
+tity digest of the server being connected to. The identity digest is a SHA-1 hash of the
+server’s public RSA key, and is often used to uniquely identify a particular router. A lot
+of things happen in this function, with the ultimate goal of returning a fully initialized
+connection. First, it calls connection new, which allocates memory for a new connection
+and initializes various members of the connection t structure.
+       (U) Next, connection or connect calls connection or init conn from address,
+which is passed the newly created connection t structure, and the address, port, and
+identity digest of the server being connected to. It tries to retrieve the server’s information
+based on its identity digest, which, if found, is used to fill in more variables in n conn. If it
+could not find the server information, then the function will fill in the necessary information
+itself, occasionally using more generic information than would have been retrieved based
+on the identity digest. With all of these things initialized, the function will return to
+connection or connect.
+       (U) The next important step is that connection connect is called. This attempts to
+create a non-blocking socket connected to the IP address:port combination it was passed.
+Most of what goes on in here is basic C socket calls. If successful, the connection is added
+to the global connection array, and read and write events for the connection are set up,
+using libevent. The events on the connection are initially set to be non-reading and non-
+writing, but as the program continues, the events will be changed to handle reads and
+writes.
+       (U) Finally, connection or connect will call connection or finished connecting,
+which will start the TLS handshake between the two servers. After the TLS hand-
+shake completes, the client will send a CREATE cell to set up encryption between it-
+self and the first server. All of this will be discussed in the next section, Encryption.
+So once connection or finished connecting returns, everything up to and including
+circuit establish circuit returns.
+       (U) At this point, the circuit is still not fully connected. The client has set up
+its connection to the first server, and is waiting for a CREATED cell in response to the
+CREATE cell it just sent. Once a CREATED cell is received, the client and the first
+server have finished agreeing on their cryptovariables, and can communicate freely under
+a layer of encryption. At this point, the client will make an EXTEND cell, which contains
+all of the information necessary to connect to the second server in the circuit as well as
+cryptovariable information for the layer of encryption between the client and the second
+server, and send it encrypted to the first server.
+       (U) The first server will decrypt the cell, and read the information for connect-
+
+
+                                               25
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+ing to the second server. If there is already an existing connection between the two
+servers, that connection will be used for communication along this circuit. If not, then
+connection or connect is called to open a connection between the two; see above. Once a
+connection is open, the first server packages the cryptovariable information for the second
+hop in a CREATE cell and sends it to the second server. Upon receiving a CREATED
+cell from the second hop, the first server packages the necessary information into an EX-
+TENDED cell, which it sends back to the client.
+       (U) This whole process is repeated one more time, as the client sends an encrypted
+EXTEND cell through the first server to the second server, which will send a corresponding
+CREATE cell to the third server. Again, an EXTENDED cell gets sent back to the client
+after the third server sends back a CREATED cell. Once the client has finished setting up
+the cryptovariables between itself and the third server, all of the connections in the circuit
+have been made, and it is considered open. Any applications waiting to send packets
+through Tor are notified that there is a new circuit available to use.
+
+B.3     (U) Encryption
+(U) Tor packets are sent under several layers of encryption. Each connection between two
+machines is under TLS encryption. Additionally, each Tor payload is encrypted by the
+client once for each hop in the circuit, using a symmetric cipher.
+       (U) In Tor, all information to set up the symmetric cipher between the client and
+the servers in the circuit is sent in what is known as an “onion skin”. In a basic Tor
+circuit, three onion skins are sent from the client, one for each server in the circuit. Each
+server reads its onion skin, sets up its cryptovariables, and sends back information to the
+client to allow the two machines to share cryptovariables. In this way, the client gets the
+necessary information to put its data under one layer of encryption for each server in the
+circuit. All cells across a typical Tor circuit will be under three layers of encryption when
+it is sent, and each server will strip off one layer. See figure B.3 for a visual representation
+of this process. It is these layers of encryption that give Tor its designation as an “Onion
+Routing Network”. The last server in the circuit will have the cell in the clear and be able
+to pass along the request found inside.
+
+B.3.1    (U)TLS encryption
+(U) Tor’s TLS handshake is carried out in 3 main phases.                      The function
+connection or finished connecting (see above, Connecting the circuit) calls
+connection tls start handshake, which allocates memory for a new Tor TLS context
+and initializes several of its fields, including the socket that will be written to and the
+SSL CTX that will be used for communication. The SSL CTX is initialized at Tor startup,
+and is changed every 2 hours. It is this structure that contains the certificates that are
+used during the TLS handshake, as well as the list of cipher suites to be used. Tor’s cer-
+tificates are discussed in more detail in section 5, Tor’s X.509 certificates. By default,
+Tor supports 2 cipher suites:
+
+
+                                              26
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+
+         Figure 2: (U//FOUO) Layers of encryption on a normal GET.
+
+     TLS EDH RSA WITH DES 192 CBC3 SHA
+
+     TLS DHE RSA WITH AES 128 CBC SHA (this is preferred)
+
+      (U) Once the TLS context is properly initialized, the TLS handshake continues in
+connection tls continue handshake, which calls tor tls handshake.              This calls
+SSL connect or SSL accept, depending on which side of the handshake this is on. As-
+suming there are no errors, the program moves on to connection tls finish handshake,
+which validates the handshake and extracts the identity key from the certificate. If every-
+thing checks out, then the server is considered authenticated and future communications
+will take place under TLS encryption.
+
+B.3.2   (U) Onion skins
+(U) After the client picks out its circuit and sets up 

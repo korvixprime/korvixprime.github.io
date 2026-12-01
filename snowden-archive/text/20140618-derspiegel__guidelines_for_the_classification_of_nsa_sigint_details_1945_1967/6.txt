@@ -1,0 +1,214 @@
+                                                        devices, and in some cases,
+                                                                                   knowledge it received from
+                                                                                   sensitive HUMINT sources.
+                                                                                   (U) Various levels of harm to
+                                                                                   national security can be
+                                                                                   expected if this material were
+                                                                                   to be declassified, depending
+                                                                                   on the particular information
+                                                                                   being revealed.
+34. (U//FOUO) Signal designators CONFIDENTIAL//SI//REL TO 50X1       *75 years     (U//FOUO) Examples of
+    when combined with any details USA, FVEY at a minimum 50X3       from date     signal designators include
+    that would reveal a target                            50X6       of material   RASIN Manual designators
+    user/country or when associated                                                and TEXSIGs.
+    with cryptanalytically relevant
+    information, such as UKUSA
+    nicknames, coverterms, or any                                                  (U//FOUO) Signal
+    targeting, collection, or                                                      designators with no
+    exploitation details                                                           indication of target user or
+                                                                                   country are
+                                                                                   UNCLASSIFIED.
+                                                                                   (U) This information is
+                                                                                   directly linked to NSA/CSS
+                                                                                   sources and methods for
+                                                                                   collection and processing.
+                                                                                   The Second Party standards
+                                                                                   and notation developed under
+                                                                                   UKUSA are still in use today.
+                                                                                   (U) Various levels of harm to
+                                                                                   national security can be
+                                                                                   expected if this material were
+                                                                                   to be declassified, depending
+                                      TOP SECRLT//SI/TK//N OFORN
+
+
+                                             TOP SECRET//S1/T K//NOFORN
+                                                                                        on the particular information
+                                                                                        being revealed.
+35, (U//FOUO) Documents dated           CONFIDENTI AL//SI//REL TO 50X1    *75 years
+    after December 31,1956 that         USA, FVEY at a minimum    50X3    from date
+    demonstrate or inelude the                                    50X6    of material
+    application of a signals analytic
+    technique to any digital or
+    digitized system
+
+
+36. (S//REL TO USA, FVEY)            SECRET// RHL TO USA,         50X1    *75 years     (U) These organizations may
+    Information identifying specific FVEY                         50X3    from date     be U.S. companies, specific
+    organizations or government                                           of material   units within a U.S.
+    agencies that facilitated                                                           government agency, U.S.
+    NSA/CSS close access                                                                national laboratories, or U.S.
+    operations                                                                          academic institutions.
+                                                                                        (S//RLL TO USA, hVEY)
+                                                                                        Revealing the organizations
+                                                                                        that facilitated close access
+                                                                                        operations would have a high
+                                                                                        probability of causing harm
+                                                                                        to current operations in which
+                                                                                        those organizations continue
+                                                                                        to have a role or had a role in
+                                                                                        the past (even if the
+                                                                                        organization is now defunct).
+                                                                                        (U) Serious damage to
+                                                                                        national security can be
+                                                                                        expected if this material were
+                                                                                        to be declassified.
+37. (S//REL TO US A, FVEY ) The         SECRET// RHL TO USA,      50X3    *75 years     (S//RLL TO USA, FVEY)
+    fact that NSA/CSS has               FVEY                              from date     The exact eollection and
+    successfully conducted and has                                        of material   exploitation methods used
+    an organization devoted to                                                          prior to 1%8 are still being
+    close access operations                                                             used successfully today,
+                                                                                        Declassifying close access
+                                             TOP SECRET//S1/T K//NOFORN
+
+
+TOP SECRET//SI/TK//N OFORN
+
+                             material thai is 50 years old
+                             (and older) will enable targets
+                             to adopt blanket denial
+                             praetiees not used today
+                             beeause they simply do riot
+                             appreciate how well their
+                             signals ace currently being
+                             exploited by NSA/t'SS.
+                             (U) Serious damage to
+                             national security can be
+                             expected if this material were
+                             to be declassified.
+
+
+TOP SECRLT//SI/TK//N OFORN
+
+
+                                           TOP SECRET//SI/TK//N OFORN
+                                                                                      magnetometers,
+                                                                                      accelerometers, and
+                                                                                      commercial microphones.
+                                                                                      This includes information
+                                                                                      dealing with receivers and the
+                                                                                      use of radar systems against
+                                                                                      mechanical or
+                                                                                      electromechanical office
+                                                                                      equipment, as well as
+                                                                                      tools/techniques no longer
+                                                                                      being used (such as
+                                                                                      magnetometers,
+                                                                                      accelerometers, audio signals,
+                                                                                      power and/or signal line
+                                                                                      clamps) and that have little
+                                                                                      chance of future use.
+                                                                                      (S//REL TO USA, FVEY)
+                                                                                      Indications that NSA has
+                                                                                      knowledge of specific and/or
+                                                                                      unusual parameters, or of
+                                                                                      NSA's capabilities, could
+                                                                                      provide information that
+                                                                                      could be used to understand
+                                                                                      and counter the collection
+                                                                                      capability.
+                                                                                      (U) Serious or exceptionally
+                                                                                      grave damage to national
+                                                                                      security can be expected if
+                                                                                      this material were to be
+                                                                                      declassified, depending on
+                                                                                      the particular information
+                                                                                      being revealed.
+39. (S//REL TO USA, FVEY)            SECRET//SI// REL TO USA,   50X3    *75 years     (U) While removal of such
+    Information describing           FVEY at a minimum          50X6    from date     sensors/systems is desired
+    concealment /camouflage                                             of material   once a facility is no longer of
+    techniques for sensors/systems                                                    interest, is not always
+    used in NSA/CSS close access                                                      feasible. Inadvertent
+    operations                                                                        discovery of such
+                                                                                      systems/sensors could
+                                                                                      jeopardize future operations
+                                                                                      and/or raise questions about
+                                                                                      or point to NSA's
+                                                                                      involvement.
+                                                                                      (U) Serious or exceptionally
+                                                                                      grave damage to national
+                                                                                      security can be expected if
+                                                                                      this material were to be
+                                                                                      declassified, depending on
+                                                                                      the particular information
+                                                                                      being revealed.
+40. (S//REL TO USA, FVEY)            TOP SECRET//SI// REL TO    50X3    *75 years     (S//REL TO USA, FVEY)
+    Information that identifies a    USA, FVEY at a minimum     50X6    from date     Covert or clandestine
+                                           TOP SECRLT//SI/TK//N OFORN
+
+
+                                             TOP SECRET//SI/TK//N OFORN
+    specific target, contains details                                     of material   Listening Posts (LPs) are
+    or parameters relating to                                                           physical locations that are
+    specific targets, and/or contains                                                   close to the target facility and
+    details that could possibly                                                         serve as a collection point for
+    identify a covert or clandestine                                                    the signals of interest.
+    listening post used by                                                              Identification of a LP could
+    NSA/CSS                                                                             result in the identification of
+                                                                                        information such as the
+                                                                                        identities of cooperating
+                                                                                        parties/people. Exposure of
+                                                                                        such information could
+                                                                                        adversely impact current and
+                                                                                        future operations by revealing
+                                                                                        information about partner
+                                                                                        relationships.
+                                                                                        (U) Exceptionally grave
+                                                                                        damage to national security
+                                                                                        can be expected if this
+                                                                                        material were to be
+                                                                                        declassified.
+41. (S//SI//REL TO USA, FVEY)           SECRET//SI//REL TO USA,   50X3    *75 years     (S//SI//REL TO USA,
+    Details, including the "fact of,"   FVEY                      50X6    from date     FVEY) The methods used to
+    regarding NSA/CSS collection                                          of material   exploit SDS signals and radio
+    capability against Short                                                            fingerprinting are basically
+    Duration Signals (SDS)                                                              the same today as they have
+                                                                                        been during the period of
+                                                                                        interest. Specific details
+                                                                                        regarding how NSA/CSS
+                                                                                        exploits such signals, as well
+                                                                                        as the physical locations
+                                                                                        where it may access them,
+                                                                                        would provide adversaries
+                                                                                        information they need to deny
+                                                                                        them to NSA/CSS. Targets of
+                                                                                        interest could develop
+                                                                                        countermeasures that would
+                                                                                        render NSA/CSS's current
+                                                                                        capability to collect SDS
+                                                                                        ineffective.
+                                                                                        (U) Serious damage to
+                                                                                        national security can be
+                                                                                        expected if this material were
+                                                                                        to be declassified.
+42. (U//FOUO) Details regarding         SECRET//SI//REL TO USA,   50X3    *75 years     (S//REL TO USA, FVEY)
+    NSA/CSS ability to perform          FVEY                      50X6    from date     The methods used to perform
+    radio fingerprinting                                                  of material   radio fingerprinting are
+                                                                                        basically the same today as
+                                                                                        they have been during the
+                                                                                        period of interest. Specific
+                                                                                        details regarding how
+                                                                                        NSA/CSS exploits such
+                                                                                        signals, as well as the
+                                                                                        physical locations where it
+                                             TOP SECRLT//SI/TK//N OFORN
+
+
+TOP SECRET//SI/TK//N OFORN
+
+                             may am;ss them, would
+                             provide adversaries
+                             information they need to deny
+                             them to N S A O S .
+                             Exception:
+                             The fact 

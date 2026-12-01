@@ -1,0 +1,255 @@
+ process that should properly anticipate, plan for, equip, train for, and oversee these
+operations.
+
+         (C) In this case, there was a lack of current guidance regarding a situation that
+was growing increasingly hazardous. Although the United States had delivered a
+demarche to the PRC in December 2000 declaring its concern for the actions of the PRC
+pilots, this concern was not translated by theater- and Washington-level organizations
+into specific issuance of updated guidance to aircrews.
+
+         (S) There was no guidance to the Navy aircrew regarding procedures to be
+followed should the SRO aircraft be forced by circumstances to land in a target country.
+In this case, the relatively junior officer in charge of the mission was left to make his best
+estimate of the correct response. Guidance to crews should be developed and frequently
+reviewed to ensure the most appropriate response, should a platform be forced to recover
+in a potentially unfriendly location. Although not a factor in this case, the Navy aircrew
+was not required to complete peacetime detention training, leaving them less well
+prepared to deal with the circumstances in which they found themselves.
+
+        (C) That the crew was untrained and untested in emergency destruction speaks
+directly to the process by which the providing commands, in this case VQ-1 and NSGA
+Misawa, prepared and certified the crew for deployment. Active command oversight of
+training by experienced, knowledgeable personnel is a prerequisite for success. Review
+of the procedures by which crews prepare technical materials for onboard support,
+inventory those materials, and train for their destruction or protection is a fundamental
+command responsibility. Commander, Naval Security Group Command and the
+Commanders of Patrol and Reconnaissance Forces should vigorously review and assess
+these procedures on a regular basis.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     59
+
+
+                        TOP SECRET//COMINT//NOFORN//X1
+
+        (U) It is routine for aircrews to be comprised of personnel from multiple
+commands, given the range of technical skills and experience needed to successfully
+meet the complex requirements set for most crews. This places a special burden on
+providing commands to ensure that crews are trained to the highest state of preparedness.
+If manning and training cannot be accomplished within the commands’ resources (e.g.,
+flight hours available for in-flight emergency destruction training, travel funds for
+Aircrew Coordination Training), the organizations charged with resourcing those
+commands must engage and resolve the issue.
+
+       (C) Policy for emergency destruction is inadequate and does not account for
+today’s rapidly evolving technologies and the equipments and capabilities being routinely
+deployed in risky environments. DCI and DIRNSA guidance addresses the requirements
+for end-state destruction in rigorous detail, but does not address destruction in emergency
+circumstances, other than to direct that it be accomplished.
+
+        (S) New guidance is required that incorporates modern methods of data protection
+or eradication. Increasingly, our capabilities are not embedded in hardware but reside in
+software. The U.S. requires a response that changes the paradigm from destruction of
+equipments and materials to safeguarding information with modern techniques such as
+encryption and rapid overwriting of hard disks. While destruction may always be
+preferred, it may not always be possible. Several Intelligence Community organizations
+are currently working on such applications and have deployed these capabilities on a
+limited scale. These efforts should be crosswalked, melded into a coherent program, and
+migrated into operational platforms and missions. This is imperative given that more
+classified and sensitive capability, not less, will find its way into risky environments
+where compromise is possible and where destruction is impractical or not possible.
+
+         (C) Focused interest and active regard for the protection of classified information
+should not have to result from substantial, public losses. Complacency is in itself a risk
+factor. At a time when the intelligence and technical superiority enjoyed by the United
+States is challenged, we can ill afford to risk this superiority through inattention to the
+protection of what we do have. The protection of classified information should be on a
+par with any other emergency procedure that we must be proficient in. This incident has,
+to this point, energized the Intelligence Community and many actions have already been
+taken to correct deficiencies. However, follow-through and institutionalization of lessons
+learned, at all levels, are required to avoid the tendency for loss of focus as incidents
+recede, memories fade, and emergent issues strain resources. Failure to address these
+issues decisively will not just continue the likelihood of future losses, it will guarantee it.
+
+9.3    (U) Recommendation
+
+          (U) Implement, track, and institutionalize the study's recommendations.
+
+
+                        TOP SECRET//COMINT//NOFORN//X1
+                                      60
+
+
+                    TOP SECRET//COMINT//NOFORN//X1
+
+
+                                    (U) Glossary
+
+Term                 Expansion                           Definition/Description
+
+ADCI                 Assistant Director of Central                                  n/a
+                     Intelligence
+AN/ALD-9                              n/a                (U) A direction finder set that calculates the direction
+                                                         of arrival for received HF, VHF, and UHF signals.
+                                                         Installed on the EP-3E.
+AN/ALQ-108                           n/a                 (U) An enemy IFF interrogation system used to
+                                                         actively and passively exploit early Russian IFF and
+                                                         range extension signals. Installed on the EP-3E.
+AN/CYZ-10                            n/a                 (U) The Data Transfer Device currently used in the
+                                                         U.S. Electronic Key Management System.
+AN/ULQ-16                            n/a                 (U) A computerized pulse processor, used to make
+                                                         radar signal measurements. Installed on the EP-3E.
+CINCPAC              Commander-in-Chief, Pacific                                    n/a
+                     Command
+CINCPACFLT           Commander-in-Chief, Pacific Fleet                             n/a
+CMS Box              COMSEC Material System Box        (U) A locking metal case used to secure and transport
+                                                       cryptographic codebooks, keying material and
+                                                       cryptographic devices on the EP-3E.
+COMEVAL              COMINT Evaluator                  (C) The senior COMINT authority aboard Naval
+                                                       reconnaissance aircraft. The COMEVAL supervises
+                                                       COMINT collection and provides interface with the
+                                                       ELINT collection effort for fused reporting.
+COMINT               Communications Intelligence       (U) Technical and intelligence information derived
+                                                       from foreign communications by other than intended
+                                                       recipients.
+COMINT Supervisor                     n/a              (C) An experienced enlisted COMINT operator
+                                                       responsible for monitoring and directing the activities
+                                                       of the COMINT operators on the EP-3.
+COMNAVSECGRU         Commander, Naval Security Group                               n/a
+COMSEC               Communications Security           (U) Technology for securing/protecting voice/data
+                                                       communications
+COMSEVENTHFLT        Commander, Seventh Fleet                                      n/a
+CRITIC               Critical Information              (U//FOUO) A report of critical information
+                                                       concerning possible foreign threats to U.S. national
+                                                       security that is so significant that it requires the
+                                                       immediate attention of the President and the National
+                                                       Security Council. CRITICs are delivered within 10
+                                                       minutes to appropriate intelligence organizations,
+                                                       military components, and other recipients as the DCI
+                                                       may designate.
+CTEGM                Collector Technical ELINT         (C) NSA collection guidance associated with target
+                     Guidance Manual                   emitters and systems of technical interest.
+DCI                  Director of Central Intelligence                              n/a
+DCID                 Director of Central Intelligence  (U) Directives that serve as the principal means by
+                     Directive                         which the DCI provides guidance, policy, and
+                                                       direction to the Intelligence Community.
+
+
+                    TOP SECRET//COMINT//NOFORN//X1
+                                  61
+
+
+                  TOP SECRET//COMINT//NOFORN//X1
+
+Term               Expansion                           Definition/Description
+
+DCMS               Digital Communications            (U//FOUO) The EP-3E internal system that provides
+                   Management System                 audio communications between crew members as well
+                                                     as routing of audio signals between transmitters,
+                                                     receivers, navigation instruments and the PA system.
+DoD                Department of Defense                                         n/a
+DTD                Data Transfer Device              (U) Fill device designed to securely store, transport,
+                                                     and electronically transfer key.
+EDP                Emergency Destruction Procedures (U) Predefined procedures dealing with the
+                                                     destruction of sensitive material (e.g., computers,
+                                                     documentation, COMSEC keying material).
+ELINT              Electronic Intelligence           (U) Technical and intelligence information obtained
+                                                     from the intercept and analysis of non-
+                                                     communication, electromagnetic radiations.
+EOB                Electronic Order of Battle        (U) A list of radar sites and the radar sets or systems
+                                                     that are located at these sites.
+EPL                ELINT Parameter Limits            (S) A technical reference document designed,
+                                                     maintained, and promulgated as a national-level guide
+                                                     to support ELINT collection, signal identification and
+                                                     signal analysis activities.
+FISINT             Foreign Instrumentation Signals   (U) Technical and intelligence information derived
+                   Intelligence                      from intercept of foreign instrumentation signals
+                                                     which include, but are not limited to, telemetry,
+                                                     beaconry, and electronic interrogators.
+GHFS               Global High Frequency System      (U//FOUO) A worldwide network of high-power HF
+                                                     radio stations that provide air/ground HF command
+                                                     and control radio communications between ground
+                                                     agencies and US military aircraft and ships.
+HULTEC Database    Hull-to-Emitter Correlation       (C) A database of information that fingerprints naval
+                   Database                          platforms by emitter (ELINT) to platform correlation.
+HUNTER                                               (U) U.S. unmanned aerial vehicle
+IA                 Information Assurance                                         n/a
+IAD                Information Assurance Directorate                             n/a
+JPRA               Joint Personnel Recovery Agency (U) The DoD office of primary responsibility for
+                                                     DoD-wide personnel recovery matters.
+JQR                Job Qualifications Requirements   (U) Positional qualification system that establishes the
+                                                     minimum knowledge and skill level required to
+                                                     function effectively at a specific watchstation.
+KG-84                                n/a             (U) A device that provides for encryption and
+                                                     decryption of data traffic.
+KL-43                                n/a             (U) A portable off-line text encryption/decryption
+                                                     system ruggedized and intended for use in a tactical
+                                                     environment. Used aboard PACOM SRO aircraft to
+                                                     encrypt short messages for HF transmission.
+KLIEGLIGHT                           n/a             (U//FOUO) Reporting vehicle used to forward time-
+                                                     sensitive SIGINT technical information to NSOC,
+                                                     SIGINT producers, and Cryptologic Support Groups.
+KOI-18                               n/a             (U) A small, hand-carried device that reads a standard
+                                                     punched tape and converts the information to a serial
+                                                     output. Used to provide cryptovariables to the KYK-
+                                                     13 or any other compatible equipment
+
+
+                  TOP SECRET//COMINT//NOFORN//X1
+                                62
+
+
+                    TOP SECRET//COMINT//NOFORN//X1
+
+Term                 Expansion                            Definition/Description
+
+KY-58                                n/a                 (U) A small device that provides secure voice digital
+                                                         communications with FM, AM, VHF, and UHF
+                                                         radios. Designed for mounting in an aircraft
+                                                         instrument panel or radio console.
+KYK-13                                n/a                (U) A device that stores cryptovariables for transfer to
+                                                         other equipments.
+LUNCHBOX                              n/a                (U//FOUO) The unclassified nickname for a U.S.
+                                                         Navy PROFORMA processor.
+MARTES                                n/a                (U//FOUO) Unclassified reference to a collection of
+                                                         software tools for collecting, analyzing and processing
+                                                         signals.
+Mission Commander                     n/a                (U) An electronic warfare-qualified naval aviator or
+                                                         naval flight officer responsible for all phases of the
+                                                         assigned mission except for matters affecting safety of
+                                                         flight, which remain the exclusive responsibility of the
+                                                         pilot in command.
+NATOPS               Naval Air Training and Operating (U) A program governing general flight and operating
+                     Procedures Standardization          instructions and procedures applicable to the operation
+                                                         of naval aircraft and related activities.
+NICKELBACK                            n/a                (U//FOUO) The Joint Chiefs of Staff (JCS)
+                                                         unclassified nickname assigned to COMINT advisory
+                                                         support.
+NOIWON               National Operations and             (U//FOUO) Network of senior watch officers in the
+                     Intelligence Watch Officers         Washington area. The NSOC SOO convenes
+                     Network                             NOIWON conference calls during CRITIC events.
+NSG                  Naval Security Group                (U) Organization responsible for conducting U.S.
+                                                         Navy Cryptologic operations.
+NSGA                 Naval Security Group Activity       (U) Third echelon command under Commander,
+                                                         Naval Security Group, e.g., NSGA Misawa.
+                                                         Responsibilities include providing operators in
+                                                         support of air, surface and subsurface collection
+                                                         requirements.
+NSOC                 National Security Operations Center (U) 7-day/24-hour watch center for U.S. Cryptologic
+                                                         System activities. Director, NSA/CSS' command-
+                                                         and-control center for time-sensitive operations and
+                                                         focal point for crisis response.
+OPNAVINST 3710.7R    Naval Operations Instruction        (U) Chief of Naval Operations instruction that
+                     3710.7R                             promulgates NATOPS General Flight and Operating
+                                                         Instructions
+PA                   Public Address                      (U) A system of loudspeakers in the EP-3E, driven by
+                                                         the DCMS.
+PACROC                Pacific Reconnaissance Operations (U) USCINCPAC coordinating authority for all
+                     Center                              Sensitive Reconnaissance Operations.
+PLA                  People's Liberation Army            (U) The entire PRC Military is contained in the
+                                                         People's Liberation Army.
+PRC                  People's Republic of China                                        n/a
+PREDATOR                              n/a                (U) U.S. unmanned aerial vehicle
+PROFORMA                              n/a                (C) Digital command and control data
+                                                         communications that relay infor

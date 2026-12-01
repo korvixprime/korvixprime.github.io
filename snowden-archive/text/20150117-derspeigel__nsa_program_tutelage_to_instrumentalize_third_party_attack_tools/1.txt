@@ -1,0 +1,395 @@
+                                                 1 7
+                           SECRET//COMINT//REL T O USA, FVEY
+
+
+                            SECRET//COMINT//REL T O USA,
+
+
+    L3 t e £u*wre TUTELAGE Capability
+
+
+(S//SI//REL TO USA, FVEY)
+TCP Reset prevents malicious activity by breaking the
+connection.
+
+
+                       SECRET//COMINT//REL T O USA, FVEY
+
+
+                                   SECRET//COMINT//REL T O USA,
+                                              FVEY
+                   Future TUTELAGE Capabilities
+
+                    Sideline for Session Analysis
+
+
+                                                   »
+                                                                         •   ife;
+                                               [IBI
+                                                                                    A •
+
+                                               Analysis
+                                                                        Continue On?
+
+   Sideline                                     ' A                          Quarantine?
+                            http://.
+Infrastructure
+
+                                                                     Decision
+                                                                      Logic
+
+         (S//REL TO USA, FVEY)
+         Sidelining is an intentional redirection of an activity to
+         a secondary level of intervention where an intermediate
+         host(s) (e.g. Listening Post, Quarantine, etc.) is staged
+         to provide additional processing/manipulation to better
+         engage and/or thwart adversarial activity.
+
+                                                                                           1 9
+                                 SECRET//COMINT//REL T O USA, FVEY
+
+
+                            SECRET//COMINT//REL T O USA,
+                                       FVEY
+          Future TUTELAGE Capabilities
+
+             Sideline for Listening Posts
+
+
+        Listening H L i s t ™ ^ o s t s   jj]   Physical
+                                                Servers
+
+
+(S//REL TO USA, FVEY)
+Sidelining is an intentional redirection of an activity to
+a secondary level of intervention where an intermediate
+host(s) (e.g. Listening Post, Quarantine, etc.) is staged
+to provide additional processing/manipulation to better
+engage and/or thwart adversarial activity.
+
+                                                             2 0
+                         SECRET//COMINT//REL T O USA, FVEY
+
+
+                             SECRET//COMINT//REL T O USA,
+                                        FVEY
+            Future TUTELAGE Capabilities
+
+                        HBSS Integration
+                     Adversarial
+                     C2 Request
+
+Remote i                                                    HBSS
+ Server 3                                                   Enabled
+                                                            Endpoint
+
+
+             Substitution/Redirection
+               to Deliver Payload
+                                                Detailed
+                                                 Alerts
+
+
+ (S//SI//REL TO USA, FVEY)
+ Integrating with the DOD's Host-Based Security System
+ allows malicious activity detected through classified
+ signatures in TUTELAGE to be dealt with at the host
+ level. Using HBSS, TUTELAGE can trigger less
+ sensitive alerts to local network administrators.
+
+                        SECRET//COMINT//REL T O USA, FVEY
+
+
+                          T O P SECRET//COMINT//REL T O USA,
+                                         FVEY
+                  Future TUTELAGE Capabilities
+
+                                Quantum Tip
+
+
+'one
+,01 OK                                              PANDORAS
+                                                     MAYHEM
+       Injector
+                     Quantum
+                       Tip
+
+                                                © T U R B I N E
+
+
+   (TS//SI//REL TO USA, FVEY)
+   TUTELAGE can tip QUANTUM to enable offensive
+   action in adversary space.
+
+
+                                                                  2 2
+                          T O P SECRET//COMINT//REL T O USA,
+
+
+                       T O P SECRET//COMINT//REL T O USA,
+                                      FVEY
+          Future TUTELAGE Capabilities
+
+                     Quantum Shooter
+
+                             Injector
+
+
+                                        -   V   •
+
+
+                    Sensor xSL              S B     (PANDORAS
+                                                      MAYHEM
+                 Quantum
+                   Tip
+
+                                  ^ / ( Ç T î j R ç r N E
+
+
+(TS//SI//REL TO USA, FVEY)
+TUTELAGE can tip QUANTUM to enable offensive
+action in adversary space.
+
+
+                                                                2 3
+                       T O P SECRET//COMINT//REL T O USA,
+
+
+                       T O P SECRET//COMINT//REL T O USA,
+                                      FVEY
+          Future TUTELAGE Capabilities
+
+              Real Time Cryptanalytics
+
+
+                              g I
+                                      Cryptanalytics
+
+
+(TS//SI//REL TO USA, FVEY)
+Real-time cryptanalytics allows Quantum operations to
+take place at net-speed.
+
+
+                                                            2 4
+                       T O P SECRET//COMINT//REL T O USA,
+
+
+         UNCLASSIFIED//FOUO
+
+
+OPS SUCCESS STORIES
+
+
+                              2 5
+         UNCLASSIFIED//FOUO
+
+
+                       SECRET//REL T O USA, FVEY
+
+         U.S. Military Leaders Defended
+
+
+           BYZANTINE                  • Based on information from SIGINT
+           HADES                        collection, a TUTELAGE
+                                        countermeasure was developed and
+                                        deployed in 2009 for a particular
+SIGINT                                  BYZANTINE HADES attack.
+
+                                      •On October 21st and 22nd 2010, the
+                                       spear-phishing attack was
+                                       launched. The attack targeted four
+                                       users, including the Chairman of the
+                                       Joint Chiefs of Staff and the Chief of
+                                       Naval Operations, with a carefully
+                                       disguised malicious PDF.
+
+                                      •NTOC operated the countermeasure
+                                       and the attack was thwarted.
+
+
+                        SECRET//REL T O USA, FVEY 26
+
+
+                        SECRET//REL T O USA, FVEY
+
+   WAG Attempts to Deliver Holiday Present to DoD
+
+
+23 December
+• NTOC-TX calls ops center advising of phishing campaign with
+  "Merry Christmas" subject associated with WAG actors
+• WAG actors attempted to use ZEUS malware to exfiltrate
+  documents
+• NTOC-TX did malware analysis and identified 2 new callback
+  domains
+• In < 3 hours, received CyberCommand approval and plpce '
+  domains on DNS interdiction                     A        ^ ^
+
+                                                     A 9 1
+30 December
+• NTOC-TX notices new spike in WAG mail signature
+• NTOC-TX discovers new callback domain
+• In < 20 minutes, received approval and placed domain on DNS
+  interdiction
+• NTOC-W confirmed same malware from Xmas themed event
+
+                         SECRET//REL T O USA, FVEY               2 7
+
+
+                 TOP SECRET//COMINT//REL TO USA, FVEY
+
+AMULETSTELLAR Spearphishing... Trying to Make New
+                   Friends
+
+                               In SIGINT, NTOC observed
+                               AMULETSTELLAR use of
+                                            §)yahoo.com email account
+                               On Christmas Day, account was used to
+                               generated Linkedln requests to 10
+                               general and flag grade officers
+                               NTOC leveraged TUTELAGE and SIGINT
+                               for further discovery of activity
+                               In coordination with CyberCommand,
+                                   • Published 10 advisories
+
+                                   • Identified 2 additional Linkedln accounts
+
+                                   • Deployed 4 countermeasures
+
+                                   • Intercepted over 2000 emails from
+                                     AMULETSTELLAR actors
+
+
+                 TOP SECRET/fCOMINT/fREL TO USA, FVEY
+
+
+                                  SECRET//REL T O USA, FVEY
+
+          Combating the Low Orbit Ion Cannon (LOIC)
+
+The open-source LOIC tool has
+been used by "Anonymous" and             t j laoBtream - op-winxpv11 -13.Dp.n1oc.ric - P.emoa
+                                                                                            l Dutktap
+                                        I ID TUTELAGE CVBBRWATCH:TCDLQIC_DEFflLLT_C0NTEM2_UDP- Mozila Frefou
+                                                                                                               \ SECRETJ/REL TO USA, ACGU/fNS f.
+                                                                                                                  II ShOUb U/lihL IO USA HVLY II
+
+others in several DDoS attacks.
+
+NTOC developed signatures to                 1
+
+
+                                             2
+                                                   View
+
+
+                                                   View
+                                                           2011/03/06 07 19 35
+
+
+                                                           2011/03/06            07 19
+                                                                                            26376S
+
+
+                                                                                         35.26376S
+                                                                                                                                   83
+                                                                                                                                   83
+                                                                                                                                           udp
+                                                                                                                                           Udp
+                                                                                                                                                   LS~-994QL
+                                                                                                                                                   IS~-9940L
+
+detect specific content strings              3     View    2011/03/06            07 19   35.263765                                 83      Uljp    LS~-9940L
+
+                                                   am       ioiwooop                                                                       —
+
+generated by this tool.                      5     View    2011/03/06            07                                                03      LI      l.G~-9940L
+
+                                            •s-^^yswiTHTwn"                                                                      —F—
+
+                                             7     V/ew    2011/03/06            07 10   35.26376?                                 83      udp     L?~-9940L
+
+For example, for packets                     3
+
+
+                                             3
+                                                   U e a
+
+
+                                                   View
+                                                           2011/03/06
+
+
+                                                           2011/03/06
+                                                                                 07 19
+
+
+                                                                                 07
+                                                                                         35.26376S                                 83
+                                                                                                                                   83
+                                                                                                                                           udp
+                                                                                                                                           udp
+                                                                                                                                                   l.S~-9940L
+                                                                                                                                                   l.S~-9940L
+
+containing the string                        10    View    2011/03/06            07                                                83      ujp     l.S~-9940L
+                                             11    Vew     2011/03/06            07                                                03      udp     LG"-9940L
+"Sweet_dreams_from_AnonOPs"                  12    Wow     2011/03/06            07                                                83      udp     LS"-'3940L
+                                                                                                                                   83      udp     LS~-9940L
+TUTELAGE will perform an ACL
+                                             13    Vfew    2011/03/06            07
+
+
+                                             U     View    7011/03/06            07                                                83      udp     1.3--9940i
+
+Block against the offending IP               15
+
+
+                                             16
+                                                   View
+
+
+                                                   View
+                                                           2011/03/06
+
+
+                                                           2011/03/06
+                                                                                 0/
+
+
+                                                                                 07
+                                                                                                                                   83
+                                                                                                                                   83
+                                                                                                                                           udp
+                                                                                                                                           udp
+                                                                                                                                                   1.8 -9940L
+                                                                                                                                                   l.S~-9940L
+
+once a threshold is met.                     17    View    2011/03/06            07                                                83
+                                                                                                                                   S3
+                                                                                                                                           udp
+                                                                                                                                           udp
+                                                                                                                                                   l.S~-9940L
+                                             IS    View    2011/03/06            07                                                                LS~-M40L
+                                             19    View    2011/03/06            07                                                S3      udp     LS~-9940L
+                                             20    View    201 1 / 0 3 / 0 6     07                                                83      udp     1 .S~-9940i
+Observed here is traffic from an             21    View    2011/03/06            0/                                                83      udp     LS -994UL
+                                            ^^Wsrarlcn                 I       ..r. :•
+ongoing DDoS against several
+DoD IPs. TUTELAGE is blocking
+the malicious IP from
+communicating with any DoD
+machines.                      SECRET//REL T O
+
+
+        UNCLASSIFIED//FOUO
+
+
+QUESTIONS?
+
+
+                             3 0
+        UNCLASSIFIED//FOUO
+
+

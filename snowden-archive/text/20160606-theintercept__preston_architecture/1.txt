@@ -1,0 +1,392 @@
+EAT16          The system will support application of VPN                                Highly             NEED7
+                decryption techniques.                                                    Desirable
+FEAT17          The system will have processing for IP                                    Desirable          NEED7
+                multimedia services.
+FEAT18          A Memorandum of Understanding will be agreed Desirable                                       NEED9
+                with other agencies to support sharing of LI
+                processing products which are sharable.
+FEAT19          LI processing solutions will be made available to                         Highly             NEED9
+                NTAC so that NTAC can provide LI services to                              Desirable
+                all the UK intelligence and law enforcement
+                agencies.
+FEAT107 The system will support delivery of events to                                     Desirable          NEED7
+        event repositories in accordance with defined
+        events interfaces.
+
+
+3.2      Volumetric requirements
+Ref [d] presents a volumetric model for PRESTON, which describes the volumetric
+and performance requirements on the system. It is useful to present the findings from
+that document. The document describes a requirement for egress to deliver at up to
+72 Mb/s:
+
+   Totals                Long-term average bandwidth:                              6.3 Mb/s
+                         Max bandwidth:                                           71.7 Mb/s
+
+   Fractions             % of bandwidth which is broadband:                       50.1 %
+                         % of bandwidth which is voice:                           48.8 %
+                         % of bandwidth which is mobile:                           1.1 %
+
+
+Clearly this quantity of data will be a considerable problem for processing and
+storage, and so the volumetric model makes an assumption of 95% filtering of
+collected C2C intercept.
+                                          9 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+
+     Collection              Voice filtering rate:                             0%
+                             Voice collect:                                 1.40 Mb/s                35.00 Mb/s
+                             C2C filtering rate:                              95 %
+                             C2C collect:                                   0.24 Mb/s                 1.83 Mb/s
+
+
+95% de-selection is a reasonable estimate of what is possible based on current
+understanding of how BLACKNIGHT selectors can be used to reduce data rates.
+This allows us to reduce the collection rate of C2C rate to around 1.9Mb/s. For
+further discussion of selection and filtering see section 7.4 on page 35.
+The following storage volumes were also presented in the volumetric model, derived
+from the other statistics.
+
+
+     C2C collection             Storage duration:                                6 months
+                                Storage rate:                                  2.6 GB/day
+                                Storage required:                            461.6 GB
+
+     Voice collection           Storage duration:                                6 months
+                                Storage rate:                                 14.8 GB/day
+                                Storage required:                           2657.8 GB
+
+     Survey store               Storage duration:                                6 months
+                                Storage rate:                                  4.2 GB/day
+                                Storage required:                            748.8 GB
+
+
+                                                       10 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                     SECRET STRAP 1 UK EYES
+PRESTON Architecture                                               Sigmod/00007CPO/4502/SIG011000/05
+                                                                                           5 July 2007
+4      USE-CASE VIEW
+This section discusses the use case requirements gathered, and describes how they
+contribute to shape the architecture.
+The use cases are contained in two documents:
+     Business use cases and analysis were presented in the PRESTON Business
+      Processes document. Use cases for the Collection system and Stream routing
+      functions were thus derived from the business use cases.
+     Use cases for the Collection system and Stream routing were presented in the
+      PRESTON System Requirement Specification document.
+
+4.1      Enable interception
+The Enable interception use case describes how an intelligence analyst can achieve
+interception against a target.
+
+
+                                                      Enable interception
+            Interception authority                                                             Intelligence analyst
+
+
+The use case describes how the actors apply a formal process to achieve the
+interception. In short, the process covers preparing a case for interception,
+application for a warrant, warrant review, and (if successful) the provisioning of the
+communication intercept.
+It is immediately clear that this process completely covers the legality requirements:
+The process is compliant with RIPA, as no communication interception can occur
+without a warrant in place. The RIPA requirements ensure compliance with HRA, in
+particular, the case for interception must be strong for the warrant to be obtained.
+For reference, a collaboration diagram representing the Enable interception use
+cases is given below.
+
+
+                                                       11 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                         SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                   Sigmod/00007CPO/4502/SIG011000/05
+                                                                                               5 July 2007
+
+
+                       : Intelligence analyst            : Interception authority       : Inter ception capa bil ity
+
+
+                     Identify communication
+                              address
+
+               Intention to               no
+               target?
+                                       yes
+
+                               Request
+                               feasibi li ty
+
+
+                           Draft warrant                                               Conduct
+                                                                                    feas ibi li ty check
+
+
+                                               no
+                Feasi b le ?
+
+
+                                Add to
+                               schedule
+
+
+                               Comp lete                          Consider
+                                warrant                            warrant
+
+
+                                                       Approval               no
+                                                       granted?
+                                                                        yes
+
+
+                         Prepare collection                        Advise
+                              request
+
+
+                                                                                     Provisi on communi catio n
+                                                                                              address
+
+
+4.2      Business process detail
+It is worth looking at a few aspects of the business process in detail (see ref [b]). The
+business process used in GCHQ differs considerably from the process employed in
+the other UK agencies. Some LI streams can be transitioned to collection processing
+immediately if the structure of the data is well understood, and no survey is
+necessary. For instance, a voice call warrant which delivers only VoIP is likely to
+need no survey, as the structure of the delivered stream (64k timeslot) needs no
+analysis.
+Other streams, such as broadband lines need analysis, as there is no obvious default
+processing configuration which can be applied to these lines. All users use of a
+broadband line is different. The internet is flexible, and supports a myriad of
+                                                          12 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                    SECRET STRAP 1
+                                                       UK EYES
+
+
+                                             SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                                      Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                                  5 July 2007
+protocols, and so a more complex process is used.
+The sequence diagram for the grant of a warrant is shown below:
+
+
+           : Intelligence analyst                  : Interception a utho rity
+                                                                                          : Interception capability             : Ta sking manage r
+
+
+                        Identify target( )
+
+
+                          Identify interception case( )
+
+
+                           Coll ate s upporting evidence( )
+
+
+                                 Produce warrant( )
+
+
+                                             Review warrant( )
+
+
+                                                                    Manage add task request( )
+
+
+                                                                                                                                          Raise warrant schedule( )
+
+
+                                                                                                             Enable interception( )
+
+
+                                                                                                                                           Che ck intercept de li very( )
+
+
+This part of the business process takes the warrant management as far as ensuring
+that the new intercept stream is delivered to GCHQ correctly. Once stream delivery
+has been configured, the stream can be routed to collection or survey. Configuration
+of collection processing is shown in the sequence diagram below:
+
+
+                                                                                13 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                                            SECRET STRAP 1
+                                                               UK EYES
+
+
+                                           SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                                  Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                              5 July 2007
+
+
+               : Tasking manager                      : Stream routing                            : Collection manager                   : Collection system
+
+
+                         Update LIID tasking( )
+
+
+                            Add tas king request( )
+
+
+                                                                              Implement collection task( )
+
+
+                                                                                                                  Begin stream processing( )
+
+
+                                                                           Add stream route( )
+
+
+                                                                          Route to
+                                                                          collection system
+
+
+Putting a stream onto collection is a simple process. The Collection manager
+manages the Stream routing and Collection system at the request of the Collection
+manager. The fulfilment of the Tasking manager and Collection manager roles at
+GCHQ is likely to be PRESTON ops, and GSOC, respectively.
+Putting a stream through a survey is a key part of the process. This is depicted in the
+sequence diagram below:
+
+
+                                                                         14 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                      SECRET STRAP 1
+                                                         UK EYES
+
+
+                                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                                        Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                                    5 July 2007
+
+
+                                                                    Route to SD
+          : Intelli gence ana lyst                                  analyst
+                                               : Tasking manager                                : Stream routing   : SD anal ys t
+
+
+                                                                   Add stream route( )
+
+
+                                                                                    Conduct survey( )
+
+
+                           Assess intelligence value( )
+
+
+                                                                                                                               Develop processing configuration( )
+
+
+The stream is routed to the SD analyst who performs a survey (technical
+characterisation). The Intelligence analyst is consulted to assess the intelligence
+value which is used to assess whether the warrant is maintained.
+If the warrant is to be maintained, the stream is migrated onto the collection
+processing. A key product from the survey process is the processing configuration to
+be used for collection processing. This is developed by the SD analyst – it is derived
+from the technical characterisation of the new stream.
+The survey process and intelligence assessment is what GCHQ provides a high
+quality approach to ensuring that warrants are maintained only for appropriate
+sources of intercept.
+The development of the processing configuration is also a key part of managing the
+data volumes. GCHQ maintains a considerably high level of volume reduction by
+applying selectors and filters developed at this stage. To compare with a similar
+operation, volume reduction is not a feature offered by the NTAC DPC. The DPC
+applies some basic filters to eliminate protocols (such as file sharing) that none of the
+agencies could possibly want. No doubt offering a filtering service for all agencies for
+all targets would require a significant amount of management time.
+When intercept is initially enabled, the selector or filter terms are not well understood.
+They are thus developed during the survey phase, by Intelligence analysts (as part of
+intelligence assessment) or by SD analysts (as part of the development of the
+processing configuration). Filters developed by SD analysts are more likely to be
+technology filters, whereas those developed by Intelligence analysts are likely to be
+target selectors. Selectors and filters are currently managed using CORINTH.
+
+                                                                              15 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                               SECRET STRAP 1
+                                                                  UK EYES
+
+
+                                 SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                          Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                      5 July 2007
+
+4.3       Collection system
+The use case model for the Collection system is pictured below:
+                                                                <<include>>                              The Add collection Task
+                                                                                                         and Delete collection
+                                                                                                         task use cases are from
+                                                                                                         the TERRAIN model.
+                                     Begin stream processi ng                        Ad d task
+
+
+         Co ll ectio n                                          <<include>>
+         manager
+
+                                     End stream processing                          Delete task
+
+
+                                          Process intercept
+       Stream routing                                                            Intelligence analyst
+
+
+The Begin stream processing use case is illustrated below. The Collection manager
+is required to manage a number of things in order to successfully implement a stream
+processing task:
+      The stream addresses assigned to each task must be managed to ensure each
+       collection task has a unique address.
+      The collection resources must be managed.
+      The LI database maps LIIDs in the input streams to metadata for GCHQ’s
+       processing.
+
+                                                                                  New collection
+                                                                                  resource required?
+
+
+                                                                                                   no
+                                                                                       yes
+
+
+                                Re view col lecti on
+                                                                                  Allocate colle ction
+                                 requirements
+                                                                                       resource
+
+
+                              Update LI processing                                Allocate LI strea m
+                                   database                                            address
+
+
+                                                                                       Ad d task
+
+
+     

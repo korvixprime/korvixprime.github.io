@@ -1,0 +1,285 @@
+ K N O W N or S U S P E C T E D
+           TERRORIST and nominates that individual to TIDE and the TSDB based on information that
+           originated with that Agency.
+
+      1.27 While all N O M I N A T O R S have the duty of upholding informational standards, the NCTC and
+           TSC are distinctly responsible for ensuring data quality and the integrity of their respective
+           repositories. NCTC and TSC are themselves potential N O M I N A T O R S . Analysts from the
+
+
+      18
+          P l e a s e n o t e that t h e r e are a l s o certain e x c e p t i o n s to the m i n i m u m b i o g r a p h i c i n f o r m a t i o n a n d m i n i m u m s u b s t a n t i v e
+      d e r o g a t o r y criteria r e q u i r e d f o r T e r r o r i s t W a t c h l i s t n o m i n a t i o n s that s u p p o r t i m m i g r a t i o n a n d v i s a s c r e e n i n g activities
+      c o n d u c t e d by D H S a n d D O S . See C h a p t e r 2, Section 111 a n d C h a p t e r 3, Section V .
+
+
+           UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                                                                                         Page| 13
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+       NCTC may discover an individual who is eligible for watchlisting while reviewing all-source
+       information. In these cases, NCTC analysts will request that the ORIGINATOR submit a
+       nomination for inclusion into TIDE; or, on a limited basis or during exigent circumstances,
+       NCTC analysts may update TIDE directly with a disseminated report and noticc to the
+       ORIGINATOR(S). In instances where disseminated reporting is used to enhance TIDE, NCTC
+       will provide notice back to the collecting agency via TIDE. TSC may also nominate
+       TERRORISM INFORMATION received pursuant to TERRORISM screening conducted by foreign
+       governments.
+
+1.28 NCTC and I SC are responsible for reviewing both newly nominated individuals, as well as
+     subsets of existing records, to determine if additional and/or enhancement (research) is
+     required to locate missing information critical to the watchlisting process. In some cases, this
+     will require research to locate additional DEROGATORY INFORMATION to meet the minimum
+     substantive derogatory criteria for watchlisting. In other cases, this will require research to
+     locate additional biographic or biometric identifiers, in order to provide a comprehensive
+     record maximizing the probability of confirming a POSITIVE MATCH to an identity contained in
+     the TSDB.
+
+1.29 AGGREGATORS are those who receive and hold TERRORISM INFORMA H O N and certain other
+     non-TERRORLSM INFORMATION they are authorized to receive and retain. For example, two of
+     NCTC's main statutory missions are to serve as the (1) central and shared knowledge bank on
+     KNOWN or SUSPECTED TERRORISTS and (2) primary organization in the U.S. Government for
+     analyzing and integrating all intelligence information possessed or acquired by the U.S.
+     Government pertaining to TERRORISM and counterterrorism.19
+
+1.30 TSC takes on the role of an AGGREGATOR when a KNOWN or SUSPECTED TERRORIST is
+     encountered and the individual's record is enhanced or updated with ENCOUNTER-related
+     information. As noted in Paragraphs 1.1 and 1.7, the TSC manages the watchlisting process
+     and plays a key role in helping Departments and Agencies determine whether an ENCOUNTER
+     with a member of the public is one with a KNOWN or SUSPECTED TERRORIST. Additional
+     TERRORISM INFORMATION or TERRORIST IDENTIFIERS are generated during ENCOUNTERS and the
+     Encounter Management Application (EMA) 20 uses that information to update records of
+       KNOWN o r SUSPECTED TERRORISTS.
+
+
+1.31   SCREENERS vet against the TSDB to determine if an individual is a possible match to a KNOWN
+       or SUSPECTED TERRORIST in the TSDB. SCREENERS can include federal, state, local, tribal,
+       territorial, or foreign governments and certain private entities. Screening officials include
+       homeland security officers, consular affairs officers, transportation safety personnel, and
+       officials of foreign governments with whom the United States has entered into a TERRORISM
+       SCREENING INFORMATION sharing agreement pursuant to HSPD-6. Certain Departments and
+       Agencies have components which perform both screening and law enforcement duties. If a
+
+" S e e 50 U.S.C. §404o.
+30
+   E M A is an application used by t h e T S C to administer ENCOUNTER i n f o r m a t i o n .
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page| 14
+
+
+UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+     S C R E E N E R believes an individual may be on the Watchlist, the screener contacts the TSC's
+     Terrorist Screening Operations Center (TSOC). The TSOC will determine whether the
+     individual the S C R E E N E R has encountered is, in fact, a POSITIVE M A T C H to the individual who
+     is on the Terrorist Watchlist. The TSOC may also notify the FBI's Counterterrorism Division
+     (CTD) that there has been a positive E N C O U N T E R with a watchlistcd subject. TSC's Terrorist
+     Screening Operations Unit (TSOU) coordinates the appropriate operational response to the
+     E N C O U N T E R . Based on the TERRORISM I N F O R M A T I O N made available by the O R I G I N A T I N G
+     A G E N C Y , the S C R E E N E R will take action based upon its specific authorities (e.g., requiring
+     additional screening at an airport checkpoint, denying a visa application, determining
+     admissibility into the United States) and follow appropriate E N C O U N T E R procedures, as set
+     forth in Chapter 5.
+
+1.32 Collection, Nomination, Consolidation and the Use of the Terrorist Watchlist to Perform
+     Screening Processes. The following is a chart depicting the collection, T E R R O R I S T
+     nomination, consolidation and screening processes:
+                                                                                                          Immigration
+                                                                                                           Screening
+                                                                                                        U.S. IminigijfQnand
+                                                                                                      Customs Entarcementand
+                                                                                                         U.S Citienshipand
+                                                                                                        Immigrait*» Servie«
+
+
+                                                                                                      State/Local/Trlbal
+                                                                                                          National Crime
+                                                                                                        Information Center
+
+
+                                                                                                           Borders
+
+                                                                                                     U.S. Custornsand Border
+                                                                                                            Protection
+                                                                   Terrorist
+                                                                  Screening                          Jo Fly/Selectee/TSDB
+                                                                  Database                           Transportation Security
+                                                                                                         Administration
+                                                                    (TSDB)
+                                                                                                        Passport/VISA
+
+                                                                                                       Departmentof State
+                                                                                                       ConsularLookoutfc
+                                                                                                        Support System
+
+                                                                                                              FBI
+
+                                                                                                             Sentinel
+
+
+                                                                                                           Foreign
+                                                                                                           Partners
+
+
+                                                                                                       Department of
+                                                                                                          Defense
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                        Page I 15
+
+
+            UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+       1.33 The arrows fade inside the TSDB cylinder because not every nomination from NCTC (for
+            international TERRORISM) or the FBI (for domestic TERRORISM) is exported from the TSDB to
+                                                                                               21
+            SCREENERS (represented by the multi-colored blocks at the far right of the chart).    For
+            example, certain categories of individuals that do not meet the minimum identifying criteria
+            (,see Chapter 2, Section II) or the REASONABLE SUSPICION standard (see Chapter 3, Section II)
+            can be watchlisted to support immigration and visa screening activities by DHS and DOS (see
+            Chapter 3, Section V) but are not exported to state/local/tribal SCREENERS or foreign partners.
+            Similarly, when ORIGINATORS provide FRAGMENTARY INFORMATION to NCTC for inclusion in
+            TIDE, such information will not be exported from TIDE to the TSDB, unless the NOMINATING
+            AGENCY believes there is REASONABLE SUSPICION to believe that the individual is a KNOWN or
+            SUSPECTED TERRORIST. FRAGMENTARY INFORMATION is provided to NCTC where it can be
+            further analyzed, connected to existing information, and added to TIDE for export to TSDB
+            because NCTC, and not individual ORIGINATORS, has access to all the information available to
+            the U.S. Government on a KNOWN or SUSPECTED TERRORIST.
+
+VII.         ROLES AND RESPONSIBILITES FOR THE WATCHLISTING AND SCREENING
+             COMMUNITY
+
+       1.34 Delineation of roles and responsibilities of NOMINATING AGENCIES, SCREENERS, NC TC, and
+            the TSC is critical to provide for an effective and efficient integrated Terrorist Watchlist
+            enterprise. While IISPD-6 describes the broad mandate of developing an integrated watchlist
+            system, and the TSC MOU provides a level of detail needed to fulfill that mandate, further
+            clarification is required to ensure there are neither gaps in the nomination process, nor
+            wasteful redundancies.
+
+       1.35 Pursuant to USPD-6, Departments and Agencies in the Executive Branch are required, to the
+            extent permitted by law, to provide TERRORIST INFORMATION to NCTC. This process will be
+            accomplished either through direct nomination to NCTC, or through a specific component
+            designated by a Federal Department or Agency head for doing so (e.g., all DOJ components
+            are directed to nominate through the FBI; DHS Intelligence and Analysis (l&A) has oversight
+            responsibility for all DHS nominations). Except as detailed in the sections applicable to
+            expedited nominations (see Paragraphs 1.58 and 1.59), NOMINATING AGENCIES will endeavor
+            to provide comprehensive nominations and include the maximum amount of identifying and
+            DEROGATORY INFORMATION. 2 2 NOMINATING DEPARTMENTS AND AGENCIES should prioritize
+
+
+       ?l
+          The Terrorist Screening Database Annex D to the FBI Memorandum of Understanding with Department of Defense
+       (DoD), signed February 22, 2012, established DoD as a screening agency customer of the TSC. The dashed line in the
+       latter chart represents that DoD is finalizing procedures to receive and use information from the TSDB for its screening
+       processes.
+       22
+          In May 2010, the Deputies asked that NOMINATING AGENCIES "ensure that nominations are comprehensive and
+       include the maximum amount of identifying and DEROGATORY INFORMATION." In 2012, the Interagency Policy
+       Committee (IPC), in coordination with NOMINATORS, SCREENERS, NCTC and TSC, developed a prioritized list of data
+       identifiers that arc critical to screening and identity resolution activities. This Identity Resolution and Enhancement
+       Tiers document is available on N C T C ' s Watchlisting Community of Interest portal on the Joint Worldwide Intelligence
+       Communications System (JWICS).
+
+
+            UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+       Page I 16
+
+
+         UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+              the identification of new K N O W N or S U S P E C T E D TERRORISTS who meet the R E A S O N A B L E
+              SUSPICION standard, along with the identifying and DEROGATORY INFORMATION most useful to
+              watchlisting, and screening effort, as well as assisting in identity resolution.
+
+        1.36 Each Department or Agency that nominates a K N O W N or SUSPECTED TERRORIST to NCTC for
+             watchlisting is under a continuing obligation to provide NCTC with newly identified
+             D E R O G A T O R Y INFORMATION or exculpatory information obtained by that Department or
+             Agency. Each Department or Agency also has the responsibility to provide NCTC with newly
+             identified identifying and DEROGATORY INFORMATION obtained from their Department or
+             Agency, regardless if they were the original N O M I N A T I N G A G E N C Y .
+
+        1.37 With the noted exception of the Visa Viper Program, Departments and Agencies should not
+             nominate K N O W N or S U S P E C T E D TERRORISTS to NCTC based on information that they do not
+             originate without first coordinating with the ORIGINATOR.
+
+VIII.      QUALITY CONTROL MEASURES
+
+        1.38 In order to produce and maintain the most reliable and accurate information in TIDE, TSDB,
+             and screening databases, quality control is considered a responsibility of all entities.
+             N O M I N A T I N G D E P A R T M E N T S A N D AGENCIES must establish and maintain processes, including
+             appropriate training and guidance, to ensure information transmitted to NCTC is consistent
+             with the source of the information.
+
+        1.39 HSPD-6 Requirements. 1ISPD-6 requires the TSC to maintain thorough, accurate, and
+             current information concerning K N O W N or S U S P E C T E D TERRORISTS. For watchlisting purposes,
+             "current" means information that the N O M I N A T I N G A G E N C Y reasonably believes is valid and
+             accurate. The requirement that information be current does not necessarily preclude
+             information that is several years old from being included in the TSDB if there is no reason to
+             believe the information may have changed (e.g., information regarding an individual's date of
+             birth or TERRORIST ACTIVITY was collected 20 years ago but has not been superseded by
+             additional information is still relevant). N O M I N A T O R S should consider the date of the
+             D E R O G A T O R Y INFORMATION in the context of analyzing the overall quality of the data, as well
+             as the severity of the threat, to determine whether the individual warrants watchlisting. The
+             date of the D E R O G A T O R Y INFORMATION may refer to both the date the information is collected
+             (such as a report that was collected 50 years ago) as well as the date of the information that is
+             referenced in the reporting (such as a recent report that references an event that occurred 50
+             years ago).
+
+        1.40 TSC MOV Obligations. Paragraph 15 of the TSC MOU provides that the TSC "will
+             determine, according to criteria established jointly with the entity responsible for each
+             supported system, which supported screening processes will query that entry in the
+             consolidated TERRORIST screening database." Pursuant to that paragraph, the TSC is required
+             to "make these determinations based on criteria and procedures developed in coordination
+             with the Parties to this Memorandum and in consultation with the heads of appropriate Federal
+
+
+        UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                             Page I 17
+
+
+     UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+          Departments and Agencies based on factors, including but not limited to, the following:
+
+                     1.40.1              t h e n a t u r e o f t h e p e r s o n ' s a s s o c i a t i o n w i t h TERRORISM;
+
+
+                    1.40.2     the quality of the data, including credibility, reliability, and extent of
+                    corroboration; and,
+                                                                    •            •       •    •                       9*1
+                     1.40.3             the extent of uniquely identifying data.. . . "
+
+ 1.41 Provide Guidance and Training. Each Agency will provide guidance on the watchlisting
+      business process. Analysts will receive periodic refresher training, as needed.
+
+ 1.42 N O M I N A T I N G A G E N C Y Procedures. Each N O M I N A T O R providing international T E R R O R I S T
+      watchlisting nominations to NCTC is responsible for the accuracy of its information and has a
+      continuing responsibility to notify NCTC of any changes that affect the validity or reliability
+      of such information. 24 NCTC analysts will review each nomination for T E R R O R I S T
+      watchlisting prior to its inclusion into TIDE and its export to the TSDB.
+
+ 1.43 Each N O M I N A T I N G A G E N C Y should implement processes designed to ensure that nominations
+      are free from errors, that recalled or revised information is reviewed regularly, and that
+      necessary corrections to nominations based on those revisions/retractions are made.
+      N O M I N A T I N G A G E N C I E S should, to the extent possible given the nature of the reporting, verify
+      the accuracy and reliability of the information included in nominations. The following
+      represents the type of processes that each N O M I N A T I N G A G E N C Y shall develop that arc tailored
+      to each Agency's particular mission and operational environment:
+
+           1.43.1    Develop Adequate Factual Predicate. Each N O M I N A T I N G A G E N C Y will seek to
+                 obtain as much D E R O G A T O R Y I N F O R M A T I O N and identifying information as 

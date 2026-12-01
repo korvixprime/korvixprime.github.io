@@ -1,0 +1,413 @@
+   Prr.YÍd<^ Rel^bl D ÖP0 Un re lo                                   TCP
+                                                                     [ÍLII ivijiv :iiiij 1 i r LI r Gfltr ; I: : 1 • :• 11             UHI1
+ TCP Headtr •AU                                                                            7                                 1
+1                                                       Lay^f 3      Providea Logicai AddresEinn                                         IF
+           1                                                         UàQtì by P.II-III:-:;                                              I P X
+  IP Harter Chrtü
+                                                        Layer 2   Arcgsi E ncpoinii yvi( r.                                           ?<r¿f?.
+ LLC Header   Daca FCS                                            .A'Jdrtiifi L T Ö I D u C ü C J Í ü ' 1 C c i r f c t U O I I       HDLC
+                                              Cabling
+MAÇ Header Data FC5              Phyakal                Layer 1 Sputili™ Vohior WJf.u 5|: iwd.                                    ElA/Ttf ?33
+                                                                rtfid Pih-O'jt Cal.iei                                                V.35
+              tlMIQlffl 1U1 u                                                                                                                                   IIHIQIDmiO
+
+
+      NAVIOCOM Maryland                                                       Center of Excellence for Non-Kinetic Options —
+                                       SECRET//REL      TO USA, AUS, CAN, GBR,                                      NZL                                                     53
+
+
+                         SECRET//REL   TO USA, AUS, CAN, GBR,      NZL
+
+
+                                TCP/IP Model
+
+ List and describe the 4 layers of the TCP/IP Model to include how they
+ relate to the OSI Model:
+
+                                                    TCP/IP                      OSI
+    - The TCP/IP model combines
+    the Session and Presentation                                          Application Layer
+
+    layers with the Application                  APPLICATIONS
+    layer. It is assumed if a                                            Presen tat ton Layer
+    program has need of layer 5 or
+    6 functionality, then the                                              Session Layer
+    program will have to provide it.
+                                                 Transport Layar          Transport Layer       4
+                                                 TCP and UDP
+
+                                                 Network Layer            Network Layer         3
+                                                      IP
+
+
+                                                 Data Link Layer          Data Link Layer       2
+
+
+                                                 Physical Layer           Physical Layer
+
+
+NAVIOCOM Maryland                                Center of Excellence for Non-Kinetic Options —
+                         SECRET//REL   TO USA, AUS, CAN, GBR,      NZL                              53
+
+
+                          SECRET//REL   TO USA, AUS, CAN, GBR,          NZL
+
+
+                         TCP 3- Way Handshake
+
+•    Define and illustrate the TCP 3-Way Handshake
+
+
+        - The 3-Way handshake is the method
+        that all TCP sessions use to initialize
+        connections and session parameters. It       Computer A sends 5         Computer E
+                                                    synchronize message         acknowledges
+        follows the sequence SYN, SYN-ACK,              to B conteirHFiçi a     that it received
+        ACK. Application data can begin sending        ¿é-quHEKtì ilurïibËT.'   Ihii            by
+                                                                                incremHniiny
+        with the final ACK packet.                                              ihi? segi^rKe
+                                                                                n u m b e r {called
+                                                                                an "ACK"i It also
+                                                     Computer A receives        sends its o w n
+                                                   the £ck ¡t expects and       seqLmntBj
+                                                   i h e connection is n o w    sck=1D1. svn=3D0.
+                                                              esta^ishBd,
+                                                  All cbairnun I cation win
+                                                  nnw send incremented
+                                                  syns arid ackf to ensure
+                                                       a Good -connection:
+
+
+    NAVIOCOM Maryland                             Center of Excellence for Non-Kinetic Options —
+                          SECRET//REL   TO USA, AUS, CAN, GBR,          NZL                           53
+
+
+                        SECRET//REL    TO USA, AUS, CAN, GBR,      NZL
+
+
+                                   TCP Flags
+
+ Define and briefly describe the use of the following TCP flags:
+
+  -   SYN: Used to initialize the TCP by setting the packet sequence number
+  -   ACK: Used to acknowledge receipt of all package sequences up the number indicated
+  -   PSH: Indicates that that all data already received should be given to the application as soon
+      as possible. Flushes the buffer.
+  -   URG: Urgent Data. Commonly used for interrupts.
+  -   FIN: Indicates there is no more data to send from that end of the connection.   Session
+      closes after both ends acknowledge FINs
+  -   RST: Immediate termination of connection.    Commonly used to indicate    unavailable
+      service.
+
+
+NAVIOCOM Maryland                                  Center of Excellence for Non-Kinetic Options —
+                        SECRET//REL    TO USA, AUS, CAN, GBR,      NZL                                53
+
+
+                        SECRET//REL              TO USA, AUS, CAN, GBR,                            NZL
+
+
+                             Protocol Headers
+
+ Define and describe the structure of the following protocol headers:
+
+  -   IP            o                                                         15 16                                            Î1
+                         4-tlt    1-bit huiler     •(Hiit type of service
+                        verston       ledili
+                                                                                           ]6-bil iniaL length (in bytee)
+                                                           "(TOS)
+
+
+                                    16-bi.t   utenti   fitiLtinn                                    13-bit irajjjnent oJfjçt
+
+
+                                                                                      II
+                         8-bit time lu Live-
+                                                          fi-bit prtMutul                     1-6'bit bea Jer checksum              2J0byies
+                              (TTL)
+                                                                                 1
+                                                                     32-bdt soufte]PaddtfK&
+
+
+                                                                   32-bit destination TP add ws*
+
+
+                                                                                                                                i
+                    /                                                          data                                             /
+
+
+NAVIOCOM Maryland                                                         Center of Excellence for Non-Kinetic Options —
+                        SECRET//REL              TO USA, AUS, CAN, GBR,                            NZL                                         53
+
+
+                        SECRET//REL           TO USA, AUS, CAN, GBR,                    NZL
+
+
+                            Protocol Headers
+
+ Define and describe the structure of the foliowing protocol headers:
+
+  -   TCP                                                            15 1ÎS                                               31
+                                   16-bit source- port number                       lfr-bit döstiriEitinn. pttrt number
+
+
+                                                            32'frit st^uenec number
+
+
+                                                        32-bft *ckno«kilglcfiöi1 number                                        ¿Obvie*;
+
+                                                      U A i1 R S
+                           hndtf        re screed
+                         k"nj([h         (6 bits)
+                                                      K   S 5 Y                           1^6-bit window sâae
+                                                      GK H T N
+
+                                     1-6-bil TCP chocteum                                Ifrblt iirponi fioinlor
+
+
+                    I                                            options (if Any)                                          /
+
+
+                    1                                                                                                      ?
+
+
+NAVIOCOM Maryland                                               Center of Excellence for Non-Kinetic Options —
+                        SECRET//REL           TO USA, AUS, CAN, GBR,                    NZL                                               53
+
+
+                                 SECRET//REL       TO USA, AUS, CAN, GBR,          NZL
+
+
+                                      Protocol Headers
+
+•    Define and describe the structure of the following protocol headers:
+
+      -       UDP
+
+
+          0                                            15 16                                         31
+
+                    U r b i l source port number                    16-bil destination port number
+                                                                                                          & bytes
+                        Ifr-bilLOP length                               l-6-b-Lb (JDP ctottkiurtl
+                                                                                                           1
+       2                                            d m (if iiny)                                     1
+
+
+    NAVIOCOM Maryland                                           Center of Excellence for Non-Kinetic Options —
+                                 SECRET//REL       TO USA, AUS, CAN, GBR,          NZL                              53
+
+
+                                  SECRET//REL         TO USA, AUS, CAN, GBR,         NZL
+
+
+                                        MAC Addressing
+
+•    Discuss the following as it pertains to MAC Addressing:
+
+      -   LENGTH OF MAC ADDRESS IN BITS: 48
+      -   DISPLA Y OF MAC ADDRESS: Hexadecimal                      Format      00:8e:f0:59:31:ae
+      -   LOCATION OF MAC ADDRESS: First 48 bits in                       message
+      -   MANUFACTURER              SPECIFIC BITS: First 3 Octets
+      -   HOST SPECIFIC BITS: Last 3 Octets
+
+
+                                 OLII
+      r
+          i s i octet         2nd oc let         •ir I OC l i I.   4 ih octet       !Jil octet      6th oitel
+          1011111 1 —        01110101            iiooin            01011111         Q1Ö03101        0111101ft
+
+                                  r./l tyrnip/lnclirirtinl] hJ
+
+                   y \n (global,local) bit
+
+
+    NAVIOCOM Maryland                                              Center of Excellence for Non-Kinetic Options —
+                                  SECRET//REL         TO USA, AUS, CAN, GBR,         NZL                        53
+
+
+                      SECRET//REL   TO USA, AUS, CAN, GBR,    NZL
+
+
+                                    ARP
+
+ Discuss the following as it pertains to ARP:
+
+  -   ADDRESS   RESOLUTION:
+
+
+         ARP (Address Resolution Protocol) facilitates the mapping between hardware
+         addresses (MAC Address) and logical network addresses (IP Addresses). This
+         mapping can be stored in a file or can determined through ARP broadcast requests on
+         a local network.
+
+
+NAVIOCOM Maryland                              Center of Excellence for Non-Kinetic Options —
+                      SECRET//REL   TO USA, AUS, CAN, GBR,    NZL                              53
+
+
+                                        ICMP
+
+ Discuss the following as it pertains to ICMP:
+
+  -   ICMP is a protocol that defines a collection of message types commonly used for network
+      diagnostics.
+
+
+        •   Layer of the OSI model: ICMP (usually) consists of Layer 3 (Network)   messages
+            transported by IP.
+        •   Ping: Message Type 8 (request) and 0 (reply). Used to determine if a device is active
+            on the network.
+        •   Traceroute: Uses a combination of the IP time-to-live (TTL) field and the ICMP
+            messages 11 (time exceeded) and 3.3 (port unreachable) to determine the route a
+            packet takes through the network.
+
+
+NAVIOCOM Maryland                                  Center of Excellence for Non-Kinetic Options —
+                         SECRET//REL   TO USA, AUS, CAN, GBR,      NZL                              47
+
+
+                             SECRET//REL     TO USA, AUS, CAN, GBR,               NZL
+
+
+                                   Routing Table
+
+ Discuss the routing table as it pertains to the router:
+
+  -   The Routing Table Stores what networks are reachable through each interface along with
+      metadata about that route.
+
+
+               10.1.0.0                10.2.0.0                   10.3.0.0    —^ ^ ^ 10.4.0.0
+                                                                                c W
+                    E0            so
+                                       — Z
+                                              SO
+                                                       B   * S1   - z
+                                                                         so
+                                                                                     EO
+
+
+             Routing Table                        Routing Tabfe                     Routing Table
+        10.1.0.0   EO         0           10.2.0.0      SO        0            10.3.0.0   SO        0
+        10.2.0.0   SO         0           10.3.0.0      S1        0            10.4.0.0   EO        0
+        10.3.0.0   SO         1           10.4.0.0      S1        1            10.2.0.0   SO        1
+        10.4.0.0   SO         2           10.1.0.0      SO        1            10.1.0.0   so        2
+
+
+NAVIOCOM Maryland                                            Center of Excellence for Non-Kinetic Options —
+                             SECRET//REL     TO USA, AUS, CAN, GBR,               NZL                   53
+
+
+                       SECRET//REL     TO USA, AUS, CAN, GBR,        NZL
+
+
+                              IP Addressing
+
+ Discuss the following as it pertains to ranges of IP addressing:
+
+
+     Classful networks were the original method of
+     distributing address groups to organizations.
+
+          Class A: First 8 bits for Network ID and the last
+          24 bits for Host ID.
+                126 Networks : 16,277,214   Hosts/net
+
+          Class B: First 16 bits for Network ID and the last
+          16 bits for Host ID.
+                16,384 Networks : 65,534 Hosts/net
+
+          Class C: First 24 bits for Network ID and the last
+          8 bits for the Host ID.
+                2,097,152 Networks : 254 Hosts/net
+
+
+NAVIOCOM Maryland                                       Center of Excellence for Non-Kinetic Options —
+                       SECRET//REL     TO USA, AUS, CAN, GBR,        NZL                         53
+
+
+                                          SECRET//REL              TO USA, AUS, CAN, GBR,                       NZL
+
+
+                                                               TCP/IP
+
+Discuss the following as it pertains to TCP/IP:
+
+ -   Number of bits in an IP address:                               32
+ -   Number of octets contained in an IP address:                                            4
+
+        0                             0                      16                        2 i                 22
+                                                            _L_                       „L.                  -4
+                  hJfrtworfc II";                                         Homo
+                  M i 2 to                                                (2-3 Slil                             Ctasi A Address
+
+
+                                     Mtmorl! ID                                       Hail lb
+            1 0                     (bill 3 is U\                                     Itthil:]                  Cb       B Add
+
+
+                                                    Ntfwwtf IP
+            1]                                          d kt 241                                 IS bit)        CFCJSJ   C   Address
+
+
+                                                         WjriOUSl GlO(jp /VlilfHI
+                                                                                                                Cln5i D A d d r ^ i
+                                                                   (2fl bil:.)
+
+
+                                                         BqMrllWftd ¿ddrttt ID
+                                                            IbHs 5 lo                                           CEqes E A d d r e s s
+
+
+                                          SECRET//REL              TO USA, AUS, CAN, GBR,                       NZL
+
+
+                    SECRET//REL   TO USA, AUS, CAN, GBR,   NZL
+
+
+                Networking Fundamentals
+
+ Discuss the following as it pertains to the following protocols:
+
+  -   TCP
+  -   UDP
+
+
+NAVIOCOM Maryland                           Center of Excellence for Non-Kinetic Options —
+                    SECRET//REL   TO USA, AUS, CAN, GBR,   NZL                        53
+
+
+                                SECRET//REL      TO USA, AUS, CAN, GBR,     NZL
+
+
+                                          IP Subnets
+
+•    Discuss the following as it pertains to IP Subnets:
+
+      -       Number of bits used in a subnet mask.
+      -       How the subnet mask identifies the network portion of the of the IP address.
+      -       Borrowing bits from the host portion of the address.
+      -       Benefits of subnetting.
+
+
+          o                a               I 6            2A                32
+                                                                 HW1 ¡D          Clow        C
+                  2QO              :3               9-d          \B bifi]        ZOO
+
+
+          E3 0 10 0 0 0 0 0
+          1
+                  255             255
+                                        0 0 00 0 0   m0
+                                                   255
+                                                            |Ci 0 Ö 0 0 O 0 o
+                                                                    o
+                                                                                 O Subii tri 3b bil:
+                                                                                 6 H o a l I » Hill
+                                                                                 | I ijutmol.
+                                                                                 2h4 Hodi)
+                                                                                  I l i l l h n n-l l b E C t
+          E000 10 0 0 00 0 0 1 1 00 0 0 0 0 E11 0 0 J O - Q O O - O O O          7 H n i l i n Rili
+          j       255             255              255            tzä       1 r? ^Uwwrtv.
+                                            

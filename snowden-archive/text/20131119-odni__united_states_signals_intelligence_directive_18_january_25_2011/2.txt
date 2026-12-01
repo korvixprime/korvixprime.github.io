@@ -1,0 +1,313 @@
+- (U) PROCESSING
+
+
+    (U) Selection Terms 5. 1. (3i'i'3tHREL) Use of Selection Terms During Processing. When a
+                         SELECTION TERM is intended to INTERCEPT a communication on the
+                         basis of the content of the communication, or becau se a communication is
+                         enciphered, rather than on the basis ofthe identity of the COMMUNICANT or
+                         the fact that the communi cation mentions a particular individu al, the fo llowing
+                         rules apply:
+
+                                a. (SHSIHREL) No SELECTION TERM that is reasonably likely to
+                                result in the INTERCEPTION of co mmuni cations to or fi·om a US.
+                                PERSON wherever located                                                '''''""'"'"""(6)(1 )
+                               ~~~~~~~~~~~~------~------~----~----~
+                                                                        nay--be"ii.sed unless there is
+                               ~----~~~~~~~~~~~~~-
+                                reason to believe that FOREIGN INTELLIGENCE will be obtained by
+                                use of such SELECTION TERM.
+
+                                b. (U/IfOUO? No SELECTION TERM that has resulted in the
+                                INTERCEPTION of a signifi cant number of communications to or
+                                from such persons or entities may be used unless there is reason to
+                                believe that FOREIGN INTELLIGENCE will be obtained.
+
+                                c. (U//FOUO) SELECTION TERMS that have resulted or are
+                                reasonably likely to result in the INTERCEPTION of communications
+                                to or from such persons or entities shall be designed to defeat, to the
+                                greatest extent practicable und er the circumstances, the
+                                INTERCEPTION ofthose communi cations whi ch do not contain
+                                FOREIGN INTELLIGENCE.
+
+                         5.2. (U/i'FOUO) Annual Review by the Signals Intelligence Director:
+
+                                a. (U//FOUO? All SELECTION TERMS that are reasonably likely to
+                                result in the INTERCEPTION of communications to or from a US.
+                                PERSON or terms that have resu lted in the INTERCEPTION of a
+                                significant number of such communications shall be reviewed amlllally
+                                by the Signals Intelligence Director or a designee.
+
+
+                                   8EGRET//8IHR£L TO USA, 'F VEY
+
+
+DOCID: 4086222
+                                 SECRET//SI//REL TO USA FVEY
+                             b. (U//FOUO) The purpose of the review shall be to determine whether
+                             there is reason to believe that FOREIGN INTELLIGENCE will be
+                             obtained , or will continue to be obtained , by the use of these
+                             SELECTION TERMS.
+
+                             c. (U//FOUO} A copy of the results ofthe review will be provided to
+                             the Inspector General (IG) and the GC.
+
+
+    (U) Intercepted   5.3. (U) Forwarding oflntercepted Material. FOREIGN
+    Material          COMMUNICATIONS col lected by the USSS may be forwarded as
+                      intercepted to NSA, intermediate processing facilities, and collaborating
+                      centers.
+
+                      5.4. (U) Non-foreign Communications.
+
+                             a. (U) Communications between persons in the UNITED STATES.
+                             Private communications solely between persons in the UNITED
+                             STATES inadve1iently intercepted during the COLLECTION of
+                             FOREIGN COMMUNICATIONS will be promptly destroyed unless
+                             the Attorney General determines that the contents indicate a threat of
+                             death or serious bodily harm to any person.
+
+                             b. (0) Co mmunications between U.S. PERSONS. Communications
+                             solely between U.S. PERSONS will be treated as follows:
+
+                                     (1) (U) Communications solely between U.S. PERSONS
+                                     inadvertently intercepted during the COLLECTION of
+                                     FOREIGN COMMUNICATIONS will be destroyed upon
+                                     recognition, if technically possible, except as provided in
+                                     paragraph 5.4.d. below.
+
+                                     (2) (U) Notwithstanding the preceding provision, cryptologic
+                                     data (e.g., signal and encipherment information) and technical
+                                     communications data (e.g. , circuit usage) may be extracted and
+                                     retained fi·om those communications ifnecessary to:
+
+                                            (a) (U) Establish or maintain intercept, or
+
+                                            (b) (U) Minimize unwanted intercept, or
+
+                                            (c) (U) Suppo1i cryptologic operations related to
+                                            FOREIGN COMMUNICATIONS.
+
+                             c. (U) Communications Involving an Officer or Employee of the U.S.
+                             Government. Communications to or fi·om any officer or employee of
+                                SECRET/ISI//REL TO USA, .FVIZY
+
+
+DOCID: 4086222
+                                          SECRET//Slh'R:EL TO U8A F\f"EY
+                                      the U.S. Government, or any state or local government, wi II not be
+                                      intentionally intercepted. Inadvertent INTERCEPTIONS ofsuch
+                                      communications (including those between foreign TARGETS and U.S.
+                                      officials) will be treated as indicated in paragraphs 5.4.a. and b. , above.
+
+                                      d. (0) Exceptions: Notwithstanding the provisions ofparagraphs 5.4.b.
+                                      and c., the DIRNSA/CHCSS may waive the destruction requirement
+                                      for international communications containing, inter alia, the following
+                                      types of information:
+
+                                              {1) Significant FOREIGN INTELLIGENCE, or
+
+                                              (2) Evidence of a crime or threat of death or serious bodily
+                                              harm to any person, or
+
+                                              (3) Anomalies that reveal a potential vulnerabi lity to U.S.
+                                              communications security. Communications for which the
+                                              Attorney General or DIRNSA/CHCSS's waiver is sought
+                                              shou ld be forwarded to NSA/CSS, Attn: Signals Intelligence
+                                              Directorate Office of Oversight & Compliance (SV).
+
+
+    (U) Radio                  5.5. (0) Radio Communications with a Terminal in the UNITED STATES.
+    Communications
+                                     a. (8//8l/fR:EL} All radio communications that pass over channels with a
+                                     terminal in the UNITED STATES must be processed through a
+                                     computer scan dictiona1y or similar device unless those communications
+                                     occur over channels used exclusively by a FOREIGN POWER
+
+                                     b. (SHSIHREL) International common -access radio communications that
+                                     pass over channels with a terminal in the UNITED STATES, other than
+     <bR1r· ········H·······                                               comunications, may be processed
+                                    ~~~~----~------------~
+     (b)(3)-P.L. 86-36               without the use of a computer scan dictionary or similar device if
+     (b)(3)-50 usc 3024(i)           necessary to determine whether a chatmel contains communications of
+     (b)(3)-18 usc 798               FOREIGN INTELLIGENCE interest which NSA may wish to collect.
+                                     Such processing may not exceed two hours without the specific prior
+                                     written approval of the Signals Intelligence Director or a designee and ,
+                                     in any event, shall be limited to the minimum amount of time necessary
+                                     to determine the nature of communications on the channel and the
+                                     amount of such communications that include FOREIGN
+                                     INTELLIGENCE. Once it is determined that the channel contains
+                                     sufficient communications ofFOREIGN INTELLIGENCE interest to
+                                     warrant COLLECTION and exploitation to produce FOREIGN
+                                     INTELLIGENCE, a computer scan dictiona1y or similar device must be
+                                     used for additional processing.
+
+                                     c. (U/IFOUO) Copies of all written approvals made pursuant to 5.5.b.
+                                     must be provided to the GC and the IG.
+
+                                         SECRET//81//REL TO USA, 'P rnY
+
+
+DOCID: 4086222
+                                 3:ECR:E'f//3Ih'REL 'fO U3A, FVT:Y
+
+
+                                 SECTION 6- (U) RETENTION
+
+
+    (U) Retention of   6. 1. (U) Retention ofCommuni cations to, from or About U.S. PERSONS.
+    Communication s
+                             a. (U) Except as otherwise provided in Annex A, Append ix I , Section 4,
+                             communi cations to, fro m or about U.S. PERSONS that are intercepted
+                             by the USSS may be retained in their original or transcribed form only
+                             as follows:
+
+                                    ( 1) (U//FOU01 Unenciphered communications not thought to
+                                    contain secret meaning may be retained for fi ve years unl ess the
+                                    Signals Intelligence Director determines in writing that retention
+                                    for a longer period is required to respond to authorized
+                                    FOREIGN INTELLIGENCE requirements.
+
+                                    (2) (U//FOUO? Communications necessary to maintain technical
+                                    data bases fo r c1yptanalyti c or traffi c analyti c purposes may be
+                                    retained for a period sufficient to allow a thorough exploitation
+                                    and to permit access to data that are, or are reasonably believed
+                                    likely to become, relevant to a current or future FOREIGN
+                                    INTELLIGENCE requirement. Sufficient duration may vary
+                                    with the nature of the exploitation and may consist of any period
+                                    of time during which the technical data base is subj ect to, or of
+                                    use in, c1y ptanalysis. If a U.S. PERSON'S identity is not
+                                    necessa1y to maintaining technical data bases, it should be
+                                    deleted or replaced by a generic term when practicable.
+
+                             b. (U) Conununications which could be disseminated under Section 7,
+                             below (i.e. , without elimination of references to U.S. PERSONS) may be
+                             retained in their original or transcribed fo rm.
+
+
+                                 SECRET//81//REL TO USA, 'FVEY
+
+
+DOCID: 4086222
+                                   ~t!CU'fi/~I/7'1tE:L fO U~A; 'FV~:Y
+    (U) Access         6.2. (U) Access to raw traffic storage systems which contain identities ofU.S.
+                       PERSONS must be limited to SIGINT production personnel or other persons
+                       who conduct signals intelligence activities under the direction, authority, or
+                       control ofDIRNSNCHCSS . For more information on access to SIGINT, refer
+                       to USSID CR1610, 2.3.
+
+
+                               SECTION 7- (U) DISSEMINATION
+
+
+    (U) Focus of       7.1. (U) All SIGINT reports will be written so as to focus solely on the activities
+    SIGINT Reports     of foreign entities and persons and their agents. Except as provided in Section
+                       7.2., FOREIGN INTELLIGENCE information concerning U.S. PERSONS
+                       must be disseminated in a matmer which does not identify the U.S. PERSON.
+                       Generic or general terms or phrases must be substituted for the identity (e.g.,
+                       "U.S. firm" for the specific name of a U.S. CORPORATION or "U.S.
+                       PERSON" for the specific name of a U.S. PERSON). Files containing the
+                       identities ofU.S. persons deleted from SIGINT repotis will be maintained for a
+                       maximum period of one year and any requests fl-om SIGINT customers for such
+                       identities should be referred to the Signals Intelligence Directorate's Office of
+                       Information Sharing Services (SI2).
+
+
+    (U) Dissemination 7.2. (U) SIGINT repo1is may include the identification of a U.S. PERSON only
+    ofU.S. PERSON      if one ofthe following conditions is met and a determination is made by the
+    Identities         appropriate approval authority that the recipient has a need for the identity for
+                       the performance ofhis official duties:
+
+                              a. (U) The U.S. PERSON has CONSENTED to the dissemination of
+                              communications of, or about , him or her and has executed the
+                              CONSENT form found in Atmex H of this USSID, or
+
+                              b. (U) The information is PUBLICLY AVAILABLE (i.e., the
+                              information is derived from unclassified information available to the
+                              general public), or
+
+                              c. (U) The identity ofthe U.S. PERSON is necessary to understand the
+                              FOREIGN INTELLIGENCE information or assess its importance. The
+                              following nonexclusive list contains examples of the type of infonnation
+                              that meet this standard:
+
+                                      (1) (U) FOREIGN POWER or AGENT OF A FOREIGN
+                                      POWER The information indicates that the U.S. PERSON is a
+                                      FOREIGN POWER or an AGENT OF A FOREIGN POWER
+
+                                      (2) (U) Unauthorized Disclosure ofClassified Information. The
+
+                                   SECRET//81//REL TO USA, 'P rnY
+
+
+DOCID: 4086222
+                               S:ECRE'f//81//REL 'fO USA F\TY
+                                  information indicates that the U.S. PERSON may be engaged in
+                                  the unauthorized di sclosure of classified information.
+
+                                  (3) (U) Internati onal Narcotics Activity. The information
+                                  indicates that the individual may be engaged in international
+                                  narcotics trafficking activities. (See Annex J of thi s USSID for
+                                  further information concerning individuals involved in
+                                  international narcotics trafficking).
+
+                                  (4) (U) Criminal Activity. The information is evidence that the
+                                  individual may be involved in a crime that has been, is being, or
+                                  is about to be committed, provided that the di ssemination is for
+                                  law enforcement purposes.
+
+                                  (5) (U) Intelligence TARGET. The informati on indicates that the
+                                  U.S. PERSON may be the TARGET of hostile intelligence
+                                  activities of a FOREIGN POWER.
+
+                                  (6) (U) Threat to Safety. The information indicates that the
+                                  identity ofthe U.S. PERSON is pertinent to a possible threat to
+                                  the safety of any person or organization, including those who are
+                                  TARGETS, victims or hostages of iNTERNATIONAL
+                                  TERRORIST organizations. Reporting units shall identi fy to S 12
+                                  any report containing the identity ofa U.S. PERSON rep01ied
+                                  under tlli.s subsection (6). Field reporting to Sl2 should be in the
+                                  form of a CRITICOMM message and includ e the report date-
+                                  time-group (DTG), product serial number and the reason for
+                                  inclusion of the U.S. PERSONS identity.
+
+                                  (7) (U) Senior Executi ve Branch Officials. The identity is that of
+                                  a senior offi cial of the Executive Branch ofthe U.S.
+                                  Government. In tlli.s case only the official's title will be
+                                  disseminated. Domesti c political or personal information on such
+                                  individu als will be neither disseminated nor retained.
+
+
+    (U) Approval   7.3. (0) Approval authorities for the release of identities ofU.S. persons under
+    Authorities    Section 7 are as follows:
+
+                          a. (U) DIRNSNCHCSS. DIRNSNCHCSS mu st approve dissemination
+                          of:
+
+                                  ( 1) The identities of any senator, congressman, officer, or
+                                  employee ofthe Legislative Branch ofthe U.S. Government.
+
+
+                               ~E::CitET//~1//ltE::t TO U~A, f?V'E:i'
+
+
+DOCID: 4086222
+                                   SECRE'f//31//:R EL 'fO USA FVT:Y
+                                     (2) The identity of any person fo r law enforcement purposes.
+
+                              b. (U) Field Units and NSA Headqua1iers Elements. AJI SIGINT
+                              production organizations are authorized to disseminate the id entities of
+                              U.S. PERSONS when:
+
+                                      ( 1) The identity is petiinent to the safety of any person or
+                                      organization;
+
+                                      (2) The identity is that of a senior offi cial of the Executi ve
+                                      Branch; or
+
+                                      (3) The U.S. PERSON has CONSENTED under paragraph 7.2.a.
+                                      above.
+
+                              c. (U) Signals Intelligence Director and Designees.
+
+                                      ( 1) In all other cases, U.S. PERSON identities may be released
+                                    

@@ -1,0 +1,363 @@
+t be unusual for the PRC to
+modify some of the signal parameters on its military radars. If the PRC changes ELINT
+signal parameters, complete recovery would take relatively little time –probably a few
+days– but would be labor intensive, since each entity would have to be analyzed and
+recovered separately. NSA monitoring of PRC communications would also reveal
+changes in the target's air surveillance PROFORMA signals. The rapidity of recovery
+from a change would depend upon the extent of PRC signal modifications.
+
+6.2.2          (U) PRC Non-military Communications
+
+        (S//SI) Intelligence on PRC non-military targets is gleaned from a wide variety of
+collection sources, none of which is likely to be affected by the compromises associated
+with the PRC’s ability to exploit the collection systems and working aids onboard the
+EP-3E mission aircraft.
+
+6.3     (U) Cryptologic Foreign Partner Impact
+
+6.3.1          (U) Findings
+
+           (C) The EP-3E carried no data that would reveal Second or Third Party
+            sources or methods.
+           (C) Tactical Signals Operating Instructions that enabled cryptologic
+            technicians to monitor allied airspace for situational awareness and safety of
+            transit purposes were compromised.
+           (C) One of the EP-3E's avionics systems, the AN/ULQ-16 radar pulse
+            processor that is used by several foreign partners, was compromised.
+           (S//SI) The compromised LUNCHBOX PROFORMA processor (see
+            Section 4.2) included weapons systems command and control signaling
+            information of foreign partners.
+           (S) The compromised ELINT Parameters List included detailed emitter
+            parameters for many radars and weapons systems of foreign partners.
+           (S) The compromised ELINT Order of Battle included information on foreign
+            partners' radar systems.
+           (TS//SI) U.S. cryptologic relationships with the United Kingdom, Australia,
+            Japan, South Korea, Taiwan and Thailand were identified in crew technical
+            notes. Although the relationships with the UK and Australia are unclassified,
+            the fact of relationships with Japan, South Korea, and Thailand are classified
+            SECRET//COMINT and the fact of a relationship with Taiwan is classified
+            TOP SECRET//COMINT.
+
+
+6.3.2          (U) Introduction
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     30
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+       (S) Several cryptologic foreign partner relationships were compromised to the
+PRC. These losses are not judged to be significant, however, and the overall potential
+foreign relations impact of the compromised EP-3E materials is assessed to be low.
+Information on cryptologic foreign partner impacts and notification strategy is located in
+Appendix C.
+
+         (TS//SI) Compromised information included data acknowledging U.S. cryptologic
+relationships with Taiwan, Japan, South Korea, and Thailand; SOI related to the airspace
+of some partners, such as Taiwan; and PROFORMA data from some partner countries.
+This information was located onboard the EP-3E in software tools and hardcopy notes
+used by the cryptologic technicians. Information such as SOI enabled the aircraft to
+transit safely to its area of responsibility, conduct its mission, and return safely to its
+staging base. Other information was used to exploit communications of the PRC and
+several neighboring countries.
+
+6.3.3          (U) Second and Third Party Disclosures
+
+         (TS//SI) The EP-3E carried no materials that would jeopardize any Second or
+Third Party sources and methods. U.S. cryptologic relationships with the United
+Kingdom, Australia, Japan, South Korea, Taiwan and Thailand were identified and
+compromised in crew technical notes. Although the relationships with the UK and
+Australia are unclassified, the fact of relationships with Japan, South Korea, and Thailand
+is classified SECRET//COMINT and the fact of a relationship with Taiwan is classified
+TOP SECRET//COMINT. Crew notes also compromised the relationship between the
+U.S. and Japanese airborne reconnaissance programs.
+
+        (S//SI) One of the duties of the EP-3E's technicians was to support the safe transit
+of the aircraft to its area of responsibility through the monitoring of friendly and
+potentially unfriendly communications and radar. To accomplish this task, the aircraft
+carried significant technical data on target nations such as Russia, North Korea, and
+Vietnam, as well as data on friendly nations such as Taiwan. The aircraft's cryptologic
+technicians monitored Taiwanese tactical communications to provide situational
+awareness data to the EP-3E's cockpit crew as necessary.
+
+         (S) Compromised technical information included PROFORMA data for nearly
+50 nations. Additionally, the Electronic Order of Battle (EOB) database carried on the
+EP-3E provided information on the location, number, and type of radars worldwide. The
+EOB did not, however, contain parametric data (e.g., frequency, pulse information, power
+levels).
+
+6.3.4          (U) Disclosure Impact
+
+       (TS//SI) The U.S. government's intelligence relationship with the UK and
+Australian government is unclassified, and the fact that U.S. reconnaissance aircraft
+monitor the external environment, e.g., Taiwan, for safe transit purposes is not a major
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     31
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+cause for concern by U.S. partners or allies. The potential impact of the compromise of
+the relationship between Japan and the U.S. EP-3E program (U.S. aircraft stage from
+Japanese territory) is considered to be low. We assess the impact of compromising U.S.
+relationships with South Korea and Taiwan as low for similar reasons. Regarding the
+U.S. relationship with Thailand, the impact of that compromise is also considered low,
+given the lack of any U.S. basing in country and the overt landing of U.S. reconnaissance
+aircraft in Thailand.
+
+        (S) As it pertains to the EP-3E platform, the potential impact of the compromise
+of avionics systems and its impact on foreign relations is assessed to be low. The
+AN/ULQ-16, a radar pulse processor, was the only compromised system known to be in
+use by foreign nations. This early 1980s vintage system employs techniques similar to
+those now common in commercial telephony applications. Australia, Taiwan, Japan,
+South Korea, Italy and Norway are among the nations that still use this system. The
+AN/ULQ-16 is designed to analyze the pulse characteristics of radars, and is particularly
+well suited for older tactical systems still widely used in the Former Soviet Union, the
+PRC, and Korea.
+
+         (S//SI) The potential impact from PRC disclosure of the LUNCHBOX data to
+other countries is a concern. From a SIGINT perspective, the PRC's exploitation of
+LUNCHBOX and the disclosure of its PROFORMA capabilities to foreign partners could
+result in a loss of access to some foreign PROFORMA signals by the U.S. and its allies
+(see section 4.2). From a foreign relations perspective, the fact that the U.S. has the
+ability to monitor the command and control environment of friendly and unfriendly
+nations would be of minor concern to some countries. NSA has developed notification
+procedures and will coordinate notification of foreign partners with appropriate
+Intelligence Community partners.
+
+         (S) The ELINT Parameter Limits (EPL) details the radar characteristics of many
+U.S. and allied weapon systems, including most of those in use by Taiwan. For most
+emitters in use by potential PRC adversaries, the PRC likely already has collected most
+of this information. Potential foreign partner impact from the loss of the EPL, therefore,
+is considered low.
+
+         (S) Regarding the EOB, the compromised information could provide the PRC
+with a good starting point for identifying the total electronic threat posed by a country,
+but it is information that in all likelihood the PRC already has. Potential foreign partner
+impact from the loss of the EOB, therefore, is considered low.
+
+6.3.5          (U) Recommendation
+
+           (U) Coordinate notification procedures and notify foreign partners of pertinent
+            information compromised to the PRC.
+
+
+6.4     (U) PRC Sharing and Previous Access to Compromised Data
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     32
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+6.4.1          (U) Other Potential Recipients of EP-3E Compromised Data
+
+         (C) The PRC's leadership will undoubtedly examine its political and economic
+objectives and then determine the cost-benefit of sharing the intelligence data with other
+countries. The PRC, as with all sovereign states, will take steps necessary to safeguard
+its national security interests. Therefore the information, if shared, will probably be
+shared on a case-by-case basis.
+
+        (S//SI) At a minimum, eight countries bear close scrutiny by the U.S. Cryptologic
+System and the Intelligence Community. These countries include North Korea, Vietnam,
+Cuba (all deemed to be fraternal Communist states), Russia, the Ukraine, Iraq, Belarus
+(which engage in military sales and technology transfer with the PRC), and Pakistan (a
+strategic partner). Changes in the communications infrastructure of these nations could
+pose significant challenges for the U.S. Cryptologic System and its ability to support
+policymakers. This list of countries, while not exhaustive, represents a starting point for
+community analytic efforts.
+
+6.4.2          (U) Previous Cryptologic Compromises to the PRC
+
+        (TS//SI//NF) The EP-3E incident was not the first compromise of U.S. tactical
+cryptologic sources and methods or other sensitive information to the PRC or its closest
+partners. North Korea's seizure of the USS Pueblo in 1968 and espionage cases in the
+1980s and 1990s provided the PRC with insight into the U.S. Cryptologic System's
+targeting of its tactical and encrypted communications. There are indications that PRC
+operatives have actively sought to acquire U.S. COMSEC equipments and manuals.
+Additionally, one of the PRC's closest partners, Russia, has acquired similar information
+on U.S. targeting of special submarine communications, PROFORMA, and many of the
+USSIDs that were onboard the EP-3E. Although there is no direct evidence that Russia
+has shared any of this information with the PRC, the PRC has probably benefited from
+information gleaned from previously compromised equipment.
+
+        (S//SI) The impact of these past compromises on U.S. intelligence efforts has
+been mixed. In some instances, targeted communications have disappeared, i.e., either
+ceased transmitting or migrated to other modes of communications, and in others there
+were no target changes at all. Regardless of detected target changes, previous
+compromises have heightened the PRC's awareness of its communications vulnerabilities
+and increased the probability of the U.S. facing a constantly evolving and more
+sophisticated PRC communications target.
+
+
+6.5     (U) Counterintelligence Issues
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     33
+
+
+                        TOP SECRET//COMINT//NOFORN//X1
+
+
+6.5.1           (U) Findings
+
+           (C) Names and organizations of Intelligence Community and foreign partner
+            personnel were disclosed in documentation onboard the EP-3E.
+           (C) Much of the information regarding individual identities was contained in
+            the forwarding instructions for NSA's tasking database and in the MARTES
+            source code.
+           (C) A substantial amount of personnel data unnecessary for the mission was
+            onboard.
+           (C) Initial inspection of the recovered aircraft at Dobbins Air Reserve Base in
+            Marietta, Georgia, found no evidence of PRC implants.
+           (S) No cryptologic information was compromised as a result of the PRC's
+            interrogation of the EP-3E crew.
+
+6.5.2           (U) Compromise of Personnel
+
+        (S//SI) As a result of the incident, individual identities and their affiliations with
+U.S. intelligence operations were revealed to the PRC. Most names were located in
+SIGINT documentation or software, including several dozen individuals identified as
+employees of NSA and NSGA Misawa.
+
+       (C) Additionally, extensive personnel information was carried onboard by the
+crew. Names, addresses, social security numbers and official duties of crew members
+and personnel not on the aircraft were disclosed on travel orders and other documents.
+
+        (U//FOUO) The NSA Office of Security has contacted all individuals to discuss
+these counterintelligence concerns. For some personnel, future assignments and travel
+may be adversely affected.
+
+6.5.3           (U) Inspection of Recovered Aircraft
+
+        (C) Experts in counterintelligence and reverse engineering inspected the returned
+aircraft and its contents for equipment tampering and evidence of reverse engineering.
+No evidence was found of PRC implants or bugging devices, although it is possible that
+an implant could have been undetectable. There were signs of PRC intrusion into many
+pieces of equipment that could indicate PRC attempts at reverse engineering.
+
+       (S) The team conducted extensive searches of the interior of the aircraft. These
+searches recovered a laptop computer hard drive and several fragments of cryptographic
+key, cassette tape, and classified paper documents. During the search process, the team
+removed floorboards, insulation and all soft panels, and used borescopes to inspect areas
+beyond physical access. Further analysis of component parts continues.
+
+        (S) In all, the team removed and examined over 500 pieces of equipment from the
+aircraft and inspected roughly 300 items for evidence of tampering. In some cases, the
+
+                        TOP SECRET//COMINT//NOFORN//X1
+                                      34
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+PRC made little or no effort to conceal its inspection efforts, replacing equipment with
+obvious indications that it had been removed and examined (e.g., one piece was mounted
+upside down, some equipment was not secured with screws, connectors were not
+reattached). In other cases, the PRC's efforts to reverse engineer some computer boards
+and chips were detectable only with a microscope.
+
+6.5.4          (U) PRC Interaction with the Crew
+
+        (C) The crew did not reveal any cryptologic information during its 11-day
+detention. PRC personnel interacted daily with the crew and questioned crew members
+regarding their duties and their mission. Responses from the crew, no matter how
+unbelievable or mundane, were not challenged, and PRC personnel did not pressure the
+crew to provide information beyond what was offered. Questioning focused on the
+incident, and PRC personnel attempted to gain admissions of guilt or remorse for the
+collision. Secondarily, the PRC personnel used the sessions to make political statements
+regarding the humane nature of the treatment provided and the peaceful wishes of the
+PRC. These statements were often cited in conjunction with alleged "crimes" that the
+EP-3E had committed, such as causing the collision, violating PRC airspace, landing
+without permission, and spying. The PRC personnel also used the sessions as an
+opportunity to lecture crew members on PRC and world history. None of the crew
+expressed the view that they felt obligated or intimidated to provide information.
+
+       (U//FOUO) A detailed report on the crew's activities and experiences during is
+being prepared by the Joint Personnel Recovery Agency.
+
+6.5.5          (U) Recommendations
+
+           (U//FOUO) Remove names of all individuals and organizations from
+            forwarding instructions, technical material, and software carried on SRO or
+            other sensitive SIGINT operations.
+           (U//FOUO) Reduce the amount of personnel information in mission materials
+            to the minimum possible. Do not reference organizations, offices, or names of
+            personnel.
+
+6.6     (U) Potential for Recovery of Jettisoned Equipment
+
+        (S) There is a very low probability that the PRC would be able to recover items
+jettisoned from the EP-3E. Jettisoning took place over a wide area as the aircraft flew
+toward Hainan Island, and consisted of physically small objects. Jettisoned items were
+limited to COMSEC and ELINT materials, including a metal box with COMSEC keying
+material and codebooks, some COMSEC electronic fill devices, and two ELINT laptop
+computers. There is no evidence that the PRC observed the jettisoning of materials.
+
+       (S//NF) The most reliable way to locate small, widely dispersed objects on the
+seafloor is through use of a side-scan sonar search system. The PRC has access to these
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     35
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+systems, but the large search area, bottom topography, and small size of the objects
+makes location and recovery of any material very unlikely.
+
+         (S//NF) There have been no indications of any PRC recovery efforts other than
+initial search and recovery attempts focusing on the F-8 II and its pilot. The Office of
+Naval Intelligence is monitoring the area for signs of recovery activity, but limited U.S.
+collection assets in the region mean that it is possible that the PRC could conduct such a
+search without being detected.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     36
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+7.0     (U) U.S. Cryptologic System Crisis Response
+7.1     (U) Key Findings
+
+           (C) The EP-3E incident was multifaceted (e.g., military operational,
+            diplomatic, intelligence compromise) but data flow beyond the normal
+            military audience was initially limited.
+           (C) Restrictions on dissemination of "raw" SIGINT led to frustration and
+            misunderstanding among some customers.
+
+7.1.1          (U) Introduction
+
+        (U) This section reviews the crisis response activities of the U.S. Cryptologic
+System from the EP-3E collision through repatriation of the crew. It is based on
+interviews with officials from NSA, JCS, OSD, USCINCPAC, CIA, State, ONI, KRSOC,
+and the White House (see Appendix H for a complete list). The interviews revealed what
+worked well during the crisis, what did not work well, and areas for improvement. The
+findings are separated into eight areas: intelligence support, IA crisis response, crisis
+management, communications and interagency coordination, SIGINT policy issues,
+customer views, the crew debriefing process, and damage assessment procedures.
+
+7.1.2          (U) Findings
+
+           (S//SI) SIGINT support to the EP-3E via NICKELBACK advisory support
+            procedures was good.
+           (C) The initial CRITIC series reporting the known facts of the collision met
+            timeliness requirements.
+           (C) Within hours of the incident, the IA system moved to supersede all keying
+            materials.
+           (C) International distress frequencies were not tasked for SIGINT collection
+            during reconnaissance missions.
+           (C) At the time of the event, there was no record or playback capability for the
+            Pacific Tributary Network (PTN).
+           (U//FOUO) NSA lacks the ability to immediately surge all available SIGINT
+            collection assets.
+           (U//FOUO) Customers generally gave SIGINT support good marks.
+           (U//FOUO) Interag

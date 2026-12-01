@@ -1,0 +1,170 @@
+Outputs
+    • (U) SOTF objects.
+TOP SFnRFT//COMIMT//RFI   USA AUS HAM H R R   N7I / / ? r t t ? m m                                                        3 9
+
+
+                                                                     TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                TUBE (Metadata)
+    (U) Inputs
+    • (U) SOTF objects.
+
+    (U) Processing
+    • (C//SI//REL) Examines the BME to determine if the session should go to PWV.
+    • (U) Determines appropriate routing (MAILORDER FDI) and forwards the new
+      SOTF object to EXOPUMP via MAILORDER.
+    • (U) Optionally (configurable) wrap multiple objects destined for EXOPUMP/PWV
+      into one MAILORDER file to reduce the number of individual files transmitted.
+    (U) Outputs
+    • (U) SOTF objects.
+
+
+TOP SFnRFT//ODMIMT//RFI   U S A A U S GAM G R R   N7I //?n3?flinfi                                                       40
+
+
+                                                                       TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+    Hi             EXOPUMP
+
+     (U) Inputs
+     • (U) SOTF object from TUBE via MAILORDER.
+
+     (U) Processing
+     • (U) Extracts metadata from SOTF records for PWV XML metadata.
+
+     • (U) Inserts SOTF objects and XML metadata into PWV.
+
+     (U) Outputs
+
+     • (U) PRESSUREWAVE metadata object.
+
+
+TOP SFr.RFT//COMIMT//RFI   USA AUS HAM   GRR   N 7 I //?fl3?ri1 flfi                                                       41
+
+
+                                                                            TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                  PRESSUREWAVE
+
+     (U) Inputs
+     •    (S//SI//REL) VPN metadata including IKE payload objects with associated
+          metadata represented in XML.
+     •    (U//FOUO) Selected application data objects with associated metadata
+          represented in xml.
+     (U) Processing
+     •    (S//SI//REL) PWV hosts a persistent (or standing) query created by the VPN
+          analytic. When new metadata arrives that matches the query, the VPN analytic
+          is notified and pulls the associated metadata and IKE packets for further
+          processing.
+     •    (U//FOUO) PWV serves as data store for TU analytics
+     (U) Outputs
+     •    (S//SI//REL) The metadata and IKE packets are forwarded to VPN analytic via
+          ITx (JMS messaging service).
+
+
+TOP RFnRFT//CDMIMT//RFI   IJfiA A U S H A M H R R   N 7 I //?fl3?ri1 flfi                                                       42
+
+
+                                                               TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZU/20320108
+
+
+                VPN Analytic
+
+    (U) Inputs
+    • (S//SI//REL) Persistent query to detect VPN metadata/IKE packets in
+      PRESSUREWAVE
+    • (S//SI//REL) SOTF files containing IKE packets
+    (U) Processing
+    • (U//FOUO) Convert SOTF to TGIF records
+    (U) Outputs
+    • (S//SI//REL) MAILORDER files with TGIF records containing intercepted IKE
+      packets
+
+
+TOP SFGRFT//GGMINT//RFI   USA AUS CAN GRR   N 7 I //?03?01OR                                                       43
+
+
+                                                                 TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                 TOYGRIPPE
+
+    (U) Inputs
+    • (U//FOUO) TGIF ("The Grand Input Format") records based on TML collected
+    metadata.
+    (U) Processing
+    • (U//FOUO) TOYGRIPPE 3.2 system accepts TGIF files sent by MAILORDER as
+    bundled "tar" files.
+    • (TS//SI//REL) TOYGRIPPE unbundles, validates, and stores the VPN metadata
+    from the TGIF files into a database for later access by Analysts primarily through a
+    web browser interface. TOYGRIPPE supports data processing and storage for
+    PPTP and IPSec VPN metadata records.
+
+
+TOP SFnRFT//CDMIMT//RFI   USA AUS HAM H R R   N7I //?n3?flinfi                                                       44
+
+
+                                                                    TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                 VAO
+
+     (U) Inputs
+     • (S//SI//REL) IKE packets
+     • (S//SI//REL) ESP Crypto-variable (CV) Requests
+
+     (U) Processing
+     • (S//SI//REL) Generates ESP SA CV's from IKE packets
+     • (S//SI//REL) Matches ESP SA CV requests with generated CV's
+     • (S//SI//REL) Responds to ESP SA CV requests
+     (U) Outputs*
+     • (S//SI//REL) ESP Crypto-variable Response
+
+
+      * Note: VAO requests that multiple ESP packets also be sent for each session
+
+
+TOP SFGRFT//GnMIMT//RFI   U S A AIJS GAM G R R   N7I //?n3?flinfi                                                       45
+
+
+                                                           TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                 VPN Metrics
+
+     (U) Inputs
+     • (S//SI//REL) PIQ Blade VPN Processing Metrics
+      (U) Processing
+     • (S//SI//REL) Internal to CES/CA Enclave
+
+
+TOP SFCRFT//COMINT//RFI USA AUS P.AN GRR N7I //?r)3?m 08
+                                                                                                                46
+
+
+                                                               TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                  WEALTHYCLUSTER 2.0
+
+      (U) Inputs
+     • (S//SI//REL) Bundled decrypted packets in SOTF format via MAILORDER.
+      (U) Processing
+      • (U) Signal identification
+      • (S//SI//REL) Protocol recognition, processing and sessionization
+      • (C//SI//REL) Application identification and processing
+      • (C//SI//REL) Link characterization aggregation
+      • (U//FOUO) Filtering, selection, and forwarding
+      • (U//FOUO) Strong selection
+      • (S//SI//REL) Persona session association
+      • (S//SI//REL) Session association
+      • (S//SI//REL) IP Decompression
+      • (S//SI//REL) Contact chaining
+
+
+TOP SFP.RFT//COMINT//RFI   USA AUS CAM GRR   N 7 I //PCMPnma                                                        47
+
+

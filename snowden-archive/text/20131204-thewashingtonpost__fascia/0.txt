@@ -1,0 +1,54 @@
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+      Example of Current Volumes and Limits
+
+   25.000,000.000
+
+
+                                                             • Total
+                                                               MetaDNI
+   20,000,000.000
+                                                               Records
+                                                               Deleted
+                                                             • Total Records
+                                                               Transferred
+   15,000,000,000                                              t o MARINA
+
+                                                             • Records in
+                                                               DPS FIVE
+                                                               Backlog
+   10,000,000,000
+                                                             • Total DNR
+                                                               Records
+                                                               Received by
+                                                               FASCIA
+    5,000,000,000
+
+
+               0
+
+
+                    5                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Dupe Methodology
+      Compare records within various time windows that share
+        identical selectors and locations, specifically:
+      LAC            CelllD         VLR             DesigChannellD
+      IMEI                             ESN       IMSI     MIN
+      TMSI                             MDN       CLI      ODN
+      MSI SDN                          RegFMID   CdFMID   CgFMID
+      RegGID                           CdGID     RegllD   Kc
+      CdllD                            CgHD      MSRN     Rand
+      Sres                             Opcode    RQ1      XR1
+      QCKl                             QIKl      AU1      NewPTMSI
+      OSME                             DSME      RTMSI    PDPAddress
+      TEID                             TLLI      PTMSI    PDDG
+                   28
+                                                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+

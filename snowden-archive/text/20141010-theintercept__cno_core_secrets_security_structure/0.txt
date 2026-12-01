@@ -1,0 +1,87 @@
+                                    TOP SECRET//COMINT//NOFORN
+
+                                                                  SENTRY EAGLE
+                                                      National Initiative- Security Framework
+                                     •   Information Released to the                                                         CNO
+                                         Public
+                                                                                                                             CORE SECRETS - ECIISAP
+                                     •   Information Released to
+                                           U.S. Government
+                                          U.S. Industry
+                                          U.S. Academia
+                                          Selected Foreign Governments
+
+                                     •   Information Released to selected
+                                     •     U.S. Government and f oreign
+                                     •     Governments (e.g. 5-eyes)
+                                                                                                             SECRET
+                                     -   Information Released to very
+                                           select U.S . Government
+                                           Indiv iduals
+
+
+                                    DERIVED FROM: NSNCSS Manual 1-52, Dated: 20041 123,
+                                    Declassify On: 20291123
+
+
+(TS//SI//NF) This slide depiciS the theoretical construct for a national security framework.
+a. The black area depiciS a small set of facts that will need special protection at the Exceptionally Controlled Information (ECI) (NSA) and Special Access Program (SAP) for the res t of the Executive Branch. Normally, these
+   ECI/SAP facts will remain within each Department/Agency and will represent Computer Network Operations (CNO) Core SecreiS.
+b. The red (Top Secret), orange (Secret) and yellow (Confidential) areas depict a set of facts that will be shared amongst National Initiative elements. General facts related to the National Initiative should be kept at these
+   classification levels in order to facilitate maximum information sharing amongst all National Initiative elements (U.S. and foreign governments).
+c. The blue (Unclassified/For Official Use Only) area depicts a set of facts and operational resuiiS that will be shared/released to U.S. and foreign governments, State and Local gov ernments, industry and academia related
+   to the National Initiative.
+d. The green (Unclassified) area depicts a set of faciS and operational resuiiS that will be shared/released to the public.
+
+
+Normal View                                                                                                                                                                Slide 1 of 3
+
+
+                                   TOP SECRET//COMINT//NOFORN
+
+
+                                                                                    SENTRY-EAGLE
+                                                                                {National Initiative Program)
+                                                                               {Non-Special Access Program)
+
+
+                                                                                                       ooo*
+                                                                                                 Sub-Programs
+
+
+                                            *May contain special access programs
+
+
+                                    DERIVED FROM: NSNCSS Manual 1-52, Dated: 20041 123.
+                                    Declassify On: 20291123
+
+
+ (S//NF) This slide depicts the overarching (umbrella) program Sentry Eagle.. Which is envisioned to be the program name for the National Initiative. The Sentry Eagle program and its facts will be general TS and below
+ information about the program that could be readily shared with appropriately cleared individuals. The Sentry Eagle program would not contain ECI or SAP information.
+ The red, gold and blue boxes depict the Department of Homeland Security (DHS). Department of Defense (DOD) and Director of National Intelligence (DN I) sub-programs of Sentry Eagle that will contain specific Departmenv
+ Agency facts related only to that DepartmenVAgency. These sub-programs may contain SAP information and will only be shared on a •need to know" basis with other Departments/Agencies.
+
+
+I Normal View                                                                                                                                                         Slide 2 of 3        116%    = < ! ) -m           X
+                                                                                                                                                                                                                              A
+
+
+                                   TOP SECRET//COMINT/INOFORN
+
+
+                                                                             SENTRY EAGLE-NSA
+                                                                            {NSA Portion of National Initiative)
+
+
+                                    DERIVED FROM: NSNCSS Manual 1-52, Dated: 20041 123.
+                                    Declassi fy On: 20291123
+
+
+(TS//SI//NF) This slide depiciS the NSNJFCC-NW portion of the National Initiative - Sentry Eagle. Currendy, NSA envisions seven sets of facts: General faciS related to NSA:s roleJoperations/participation (depicted in the
+red/orange/yellow/blue/green box - TS and below information). and six Exceptionally Controlled Information sets (Sentry - Haw< (Computer Network Exploitation); Falcon (Compute r Network Defense); Osprey (Human
+Intelligence enabled SIGINT); Raven (Exploitation of Encipherment); Condor (General Computer Network Operat ions); and Owl (Relationships with Industry).
+
+
+Normal View                                                                                                                                                              Slide 3 of 3
+
+

@@ -1,0 +1,635 @@
+http://www.theglobeandmail.com/news/politics/read-a-csec-document-on-brazil-that-was-first-acquired-by-edward-snowden/article15699941/
+
+Read a CSEC document that was first acquired by Edward Snowden
+
+COLIN FREEZE
+The Globe and Mail
+Published S aturday, Nov. 30 2013, 7:58 AM EST
+
+Last updated Saturday, Nov. 30 2013, 7:58 AM EST
+The Globe is making available a copy of a leaked CSEC presentation, in collaboration with Brazil-based American journalist Glenn Greenwald
+
+
+AND THEY SAID TO THE
+TITANS: « WATCH OUT
+OLYMPIANS IN THE
+
+© HOUSE! »
+
+e & CSEC - Advanced Network Tradecraft
+a SD Conference June 2012
+
+Overall Classification: TOP SECRET//SI
+
+
+OLYMPIA & THE CASE STUDY
+
+CSEC’s Network Knowledge Engine
+
+Various data sources
+Chained enrichments
+Automated analysis
+
+OLYMPIA
+
+Brazilian Ministry of Mines and Energy (MME)
+
+New target to develop
+Limited access/target knowledge
+
+
+QUESTIONS
+
+© How can [ use the information available in
+SIGINT data sources to learn about the target?
+
+o What can I find that would help me inform access
+development efforts?
+
+o Can I automate the analytical process and/or re-
+use analytics designed for other purposes?
+
+
+OLYMPIA AT A GLANCE
+
+0 ee aa
+= on oe
+
+oem | 4
+
+Stk it Monee Mere —_ —
+eer oe
+
+tet Ont seve
+
+fete te mn
+
+ences) Meemeia Gemesiemen shone tines time Sem
+1 eneNr CARROTS EL AE SUNT
+) nana me ACR MHRA DAE CTT Ie
+
+ae |sen mage :
+
+Be et aeemee PRRET HOI P savnoennn sae tances Civencres 9
+Condectle PUPTEN beh I tes me
+Bite ce theses raoamien to? Ome
+
+OH om LOTUL tee =. ..._.-
+
+CMY cane TRATES te
+
+9 tt cannes ot ne a
+5 Te
+A henitemene A108 oP
+
+tamer INO TAOS tr
+
+heer Cray (8 DR NP
+
+1 oy nae AUN
+
+3 aero tans mbt
+
+3 Sree foes CEI Aw
+
+nyt Frente 1" *
+cre rg Raman POMPEI tos
+
+Bom TO OP
+
+Bee nactOre trent Hoste fog fepteprinn
+
+1h rt ineets FET —==
+
+Kcr neers Orem aw a
+
+WORT Toerenae PRET TDAAA| Ps —
+
+DW bremten RN te
+
+Poorest are)
+
+re
+=<
+
+ent et Soe Gee etyineen ley hee
+fervent tat
+
+Jem Rory: Pet evs Prem OM I tea ge Bb ees Oe aL aad
+| ‘ a Ce ta | - - — eet eee ne — tot hoe
+eee ~ (en, Waa press 4 casei rn
+eel?) OL . ” ee pene, J eter teeta ire ty _ es ce
+— --- va sss
+ome. pean SS = m on seed
+- a — Oro
+= —_ ATP GOO mRNA 4 eR NOMENA RAL nA
+
+
+OLYMPIA AT A GLANCE
+
+Ll a eT a | aw aux ae Tr ne
+- * : —<- - Sosa sos Ss P mae taowane ae
+ead *
+ee
+
+6 Be een Sree EEE
+proqeenreeree
+§ Lemon cuns?
+H anew cmng Te tat 2
+1 Na ee ACETEAN te
+5 reve toe eee
+
+CNG Event Summanes PROMETHEUS)
+(Coedentiats (PEITHO)
+
+End Product Reports (SUNGSHOT)
+FRU Everts (LEVITATE)
+
+ae nen 3 RS
+Py A ON
+ee DM te
+
+cntin ACHAEA So
+
+GPRS Events (STRATOS) : is
+Geclocation (EMLOUVE) 2 ee pe ee
+
+Portas coca Geclocatien (GCHQ Geefuscn! es a = soastnany stan leo
+Gonna Grolocation Hep COA) os eS
+Qt a Ca ee Gectocation and Network Information (ATLAS)
+GeC Netti Infenmanon (ATLAS)
+1B-1E Communication Suenmanes (HYPENON)
+Poets kermation (ATHEDNA)
+Beverte DANS (ANAL)
+Router Config (TIDALSURGE) 9"
+Bou. Ss bg 31 = =: Survey Infermesion (BLACKPEARL)
+— =a : TOI Gnitne Everts (MARINA)
+—— TDL Oniine Everts (PETHO)
+_——— Target Knoreledye STARSEARCH)
+_ |—-] Targeting Requests (PEPPERBOX)
+— == —- — Tor Nodes (THITON)
+- = = Tracetoutes (PACKAGEDGCODS/ARK)
+Toe — —— YPN Detaded Events (TOVGRPPR
+TR NOB ET — i— —] YPN Events GFRBARTUCK)
+aes =i VPN Events (TOVGRIPPE)
+— --4 \VSAAT Terrnraps (MASTERSHAKE
+—S oes
+
+WHO information (COE)
+Wet Feruen Everts (STALKER)
+
+
+OLYMPIA - AUTOMATION
+
+Pian’? FHSH BF wx -
+
+TC Inn Dynamic Configuration Contact Chains (MAINWAY) Date Ra
+Dummy (do acthing)
+(To Phone Numer Quaty
+Step Bate Network Regstretion (GNDE): ITU L164
+Enable cache?
+rere boway (ih ~ ow
+Paraneter Magpuag | Result >
+* Fold Name Parameter Name Parameter Type Requeed = Baty
+i ~_phoneNumber ube yes. 1
+Lact Seen -
+[Original Selector City
+Original Setector Country
+Original Selector Fis |
+| + (i [Oviginat Selecter iertity =. J .
+
+Numerous enrichment and data manipulation nodes
+
+Tredeciat Nacrgator Output
+
+‘Steps
+
+(+ FASCIA PCS Events (SFDB): Date Range, MSISDIN
+* FASCIA PCS Events (SEDB® Date Range, TMS!
+
+FASCIA PCS Events (SEDB}: DNR Selector, Date Range
+ih FASCIA PSTN Everts (SEDB): Date Range ITU £364
+(@& FFU Everts (LEVITATES Date Range Free Tet
+@ FFU Events (LEVITATED Date Range IP Range
+© Forwend DNS (DANAUS): Downsue
+® Forward DNS (DANAUS): Howinarne
+@ Geotocation EVROLIVE:
+8B Geotocatton (GCHQ Geofuser): P Range
+EE Geolocation end Network Itormmation (ATLAS) Date Range F Range
+EX Geolocstion end Network Information (QUOVA) ASN
+"} Gealocation Map (QUOVAX Date Range, Range
+Pel Gol Network Information (ATLAS) IP Range
+(GD GPRS Everts (STRATOS: Date Range
+OD GPRS Events (STRATOS: Date Range FZ
+OO GPRS Events (STRATOS) Date Range. LAIC
+OD GPRS Events (STRATOS) Date Range, TO
+(@D GPRS Everts (STRATOS: DNR Selector, Date Range
+DF GSM calls (OCTSKYWARD: LAIC
+Of GSM colts (OCTSKYWARDE Mee
+FS PP Communication Saonmaries (HYPERION: Date Range P Range
+TS Mobite Network Operation (GND): MSI
+Tl Mobile Network Operates (GNDE): LARC
+[Co Network Regatration (GUIDE): ITU £164
+") Open IP Ranges
+1B Phone Book (THANSERPENT): DIR Sekector
+
+GQ Phone Book (TWANSERPENT): Free Text
+
+=f
+
+Drag and drop each node
+
+Create links between nodes
+Hit the Play button
+
+
+ANALYSIS — CASE STUDY
+
+What we know about the target:
+- Domain: @mme.gov.br
+- 9 DNR selectors
+
+- Very little collection
+
+
+ANALYSIS — DETERMINE TARGET’S
+IPs AND ISPs
+
+Datnce ome — Optional Vataet —Fiaktteme = FaatdlTipe |
+tee te emem —— Hhanthlre
+
+Her eneeee whonrmanan phowet eet he (ite Page
+
+
+ANALYSIS — DETERMINE TARGET’S
+IPs AND ISPs
+
+Mail Servers Output
+
+Response MIX Hostname Source
+corerosmme gov. br
+comein2onmegeske comtin2immes.gow.tr SE QUOVA
+
+Domain’s IPs Output
+
+3
+
+Serpe bre bp eb be
+
+oe ee es
+
+] sl nme gave
+
+Hemmarne
+
+werweoenene quent
+nalmmegevte
+NOEL rene qor be
+Come meme game
+oceaiovprummne,. treat
+nsLinme gav.te
+commied. mme.gae be
+weenie mere gery bat
+ne2inne gewibe
+ROLL mene.gere br
+prodbeen sree gov.br
+VAL rene gor br
+Correo emer be
+catalegourine. gor St
+Corres. rene. gare
+
+urene rene ger bt
+terre gewte
+were mene gers lat
+cahalengourrene gue ®
+webrpec.eomm eager ler
+prodwarst sree gov. bt
+Lurking erat gery by
+treamimegow.te
+One. Pree. ore at
+
+Vee a
+
+First Seen
+
+Ceurtry ASN
+trent lee
+tenet ve
+beast jest
+wes 18881
+trek ast
+teat <0
+ua pre]
+teat —
+brad <™
+tra =
+brant mm
+trad on
+brave 2m
+bad —
+brat 120
+wan 10m
+trast 10054
+bran 14
+owas Lal
+at Le]
+teed —™
+brat <n
+brat bre
+trate ors)
+trast 0
+at Dn
+veae <n
+
+Onvener
+Commte gestor de internet no bexsil
+carmte getter da internet no brasil
+certs geaton da internet no beast!
+corwte gestion do intemet ne bens!
+correte gestor ns intemet no brasil
+Cormie gettoe da internet me beaiil
+Cente Gestor da internet No Bras!
+corms geetot dis internet mo treet
+conte gests do internet mv bess!
+Corte gesteu dy internet no beaut
+camete gectne cts internet no bres!
+Comite gestoy ha internet so beam!
+comet gestoy de intemet no brasil
+corte gusto: da imtamet no beam!
+carmte geator da mternet ne bea!
+carrete gestor do wtemet ne bean!
+camete gectey da intemet no bran!
+‘Lertete @estow da iteret no bray!
+compte gestov de interet ne brani!
+‘corre peat) cbs intervie ves toca!
+connate getter do internet ny bens!
+carmete geste do internet oo bean!
+correte geatos ha internet mo tatau
+correte estos che tterreet mo boas!
+carrete gwetis tho internet no bray!
+Carrele qeaton ile internet ne bea}
+Camete qestes da internet io bean!
+
+Last Seen
+comeva.mene gov.br Poa EQNSLUE Weel hun 17052M:23 GMT 2K@ = Mon Fels 15. 124053 GMT 2010
+Mon Jun 21124209 GMT 2010 Sat Nov 19 01:54:18 GT ant
+
+Comer
+fotel village telecom
+Gorvel village telecom
+global lage telecom
+giotel viege Lefeven
+intel via ge telecom
+ernpratet
+
+erntrate
+
+eo
+
+vere
+190
+rity att
+frnibrotel
+
+ernbratad
+ervity ote
+
+ernibrotet
+went ated
+
+Source:
+EONELUE
+CONDE
+EONELUE
+ONE
+CONE GE
+quow,
+EONELE
+CONsLuE
+EQNELUE
+EONELUE
+FONFLUE
+qQuowa
+PONE
+CON
+quows
+quows
+Qquawa
+QuoWA
+Quo
+qua
+qua
+quows,
+quowa
+Qquowa
+Quon
+qua
+quowa
+
+First Seen
+Wed Dec 21 6427-57 GMT 2011
+Thy Dec 22 22,0955 GMT 2073
+Wed Oc 23 04:27:57 GMT aut
+Wed Dec Zi 04.27.57 GMT MLL
+Thu Dec 22 16262 GMT 2903
+Mon ast 23 134000 Gea 2000
+Tue Sep D4 1203364 GeT 2980
+Tue Sep ta 1292-04 On4T 288
+‘Thu Feb 21 £91547 GMT 2010
+Wed Sep LS 220168 GT 20
+‘Tvas bor 03 DTG GMT tt
+Mon Jun 25 13408 GMT 2000
+Wes Feb 10 123214 GMT 2000
+Fn Feb32 224425 GMT 200
+Man dun 23 13:45:20) GMT 2080
+The Feb 19 28.3708 GAT 28
+Fri Mar 27 240047 GMT 2000
+Fri Mat 27 MORO GMT 208
+ty Mar JT 4.0008 Gla? ang
+Tue May 19 11.2909 GPT 2008
+Mon May 03 150841 GMT 2010
+Tue Mvy 19 127009 GMT 288
+Mon May 15 180043 GMT 2010
+Tue May 19 11-2708 GT Jee
+Men Agr 20 ttd06 GMT 2000
+Tue Moy 19 110709 GT ee
+Mon May 08 L004) GMT m0
+
+Hostname
+[Py4
+Country
+
+sak een
+Tue May 08 7-28-27 GMT 2012
+Sot May 06 1 GMT a2
+Tus May 08 17.2822 GMT 22
+Wed Apr 5 045502 GMT M12
+Wed May 02 2tdt8) GMT an?
+Sat Now 19:00:54.4 GMT Wit
+Tue Dex 20 14015 GMT 203
+Sat Dec 17 09-1816 CMT amp
+Mon Dex 1919.40.43 GMT 201!
+Tue Dew 20 154018 GT 2083
+Tue Dee 2) 158018 GT 20nd
+Sat New 19 01-5408 GIT 20CL
+Tue Sep 01 092835 GMT a0
+Sat Dec 17 07:86 CMT Jaa8
+Sat Mow 19 01-5408 GMT J0LE
+Sat New 19 Ohadaed GPAT JES
+Sat New 19 O8-Sae64 GeAT ME
+‘San New 19 00:53:44 GMT OLE
+Sat Now 19 00.3504 GraT QOL
+Sat Mow 19 00-5298 Gra Wit
+Set New 15 09.52.58 GPT JOE
+‘Tot Now 19 :00:52:58 GMT Ot
+Sut Mow 19 01-5258 GMT 2OCt
+‘Sat Now 19 01-5258 GMT ZIT
+Sat Mow 18 Ob8258 GT uy
+ban Poow 19 O28 GMT JOE
+Sat Now 10: Cahs8 Gr4T Juk
+
+
+ANALYSIS — DISCOVER TARGET’S
+PROXY
+
+°} Dyrarrac Conigareton = e eo
+
+Sepnme ESS ——s
+= }
+* ~— Confighame Value Defeut Valve = OptionalValve? = Fede Meme = File Type
+1 Hghe fate khgip  P |
+Prange tc
+i lowe
+
+REMOTE PORT contains 80
+REMOTE PORT contains 443
+
+
+ANALYSIS — DISCOVER TARGET’S
+PROXY
+
+remote
+6:47367:FC (1);
+- Ip F 6:443:TS (1); 6:27973:FC (1);
+Entity ! 6:443:TS (1) 6:48329:FC (1);
+6:443:TS (2); §:47950-FC (1);6:48
+
+6:443:TS (2); 6:54695:FC (1);6:435
+“ “ ss 6:443:TS (4); 6:31670:FC (1);6:343
+Remote IP : various 6:443:TS (5); 6:1263:FC (1);6:4115
+
+* 6:443:FS (12); 6:48927:TC (1);6:489
+Remote Port : 443 6:443:TS (179);6:80:1 6:26704:FC (1);6:267
+6:443;TS (1); 6;11217:FC (1);
+6:443:TS (165); 6:12946:FC (1);
+6:443:TS (1); 6:60657:FC (1);
+6:443:TS (1); 6:45811:FC (1);
+6:443:TS (14);6:80:TS 6:19170:FC (2);6:536
+
+
+ANALYSIS — DETERMINE IPs MY
+TARGET COMMUNICATES WITH
+
+[96 | Sane |
+
+
+ANALYSIS — DETERMINE IPs MY
+TARGET COMMUNICATES WITH
+
+IP starting domain Carrier of IP contact
+IP in contact with starting ASN of IP contact
+domain Country of IP contact
+Port used by starting domain IP range for IP
+
+
+ANALYSIS —- IDENTIFY POTENTIAL
+MAN ON THE SIDE OPERATION
+AGAINST MY TARGET
+
+
+ANALYSIS — IDENTIFY POTENTIAL
+MAN ON THE SIDE OPERATION
+AGAINST MY TARGET
+
+Results
+
+target_hostname target contact target_port contact_port Case Notations Country Digraph
+7 MA10099 (1); brazil br
+
+acessovpn.mme.gov.br [x 6:30141:1C
+
+peeved Se =
+P  WASLI2
+
+Country contact # IPs contact Sue Type Modine Hostname Doroded Ltd
+toma 4 woneten nat be conternet by a
+fontiue 4 imagthn 1am ar ogeghincom. br ——s
+brazil COMELUE A tedermadomonetcimts Rett
+CONELIE A peceferahete <a
+brazil BONELUE A metyitecom.br ——S
+b I SONRLUE A hateneeepoe enh by Kotex dequst eubele es
+razl EOWMUE A ebaloecemiae dbs ler com bt ==
+brazil ; et fetencienal org by ——es
+tome A tale (cts dobingcom be ——
+india CONBLUE A pitence combr sdvore.cambe Wee
+brazil toma 4 metipte iomor rretehnecombr a
+= COMBLUE 8 qriastere combs geredooecer by =
+brazil 2 COMELIE A ntagenmir stngcombe <a
+EONELUE 4 Paterprenacern be fategemus come te —
+276 brazil COMELUE <A tabeidguconse Weenayers.cemae ey
+13878 brazil EOWRLUE 8 Mephandce comin aieptardot cen be ae
+COMME 4 3 cron be comb ——
+14080 colomais : EOMBLUE =A Batcomse thats cemmsy (sees
+mexico « A FONBLUE =A gaime.cemite gaesncorm hy eT
+16509 brazil ROMBLUE 8 edipashvemen der chert cen he al
+7379 brazil CONBLUE =A inttutodepreow less depet 019 ——
+
+28311 brazil
+
+brazil
+brazil
+
+hina
+brazil
+
+brazil
+
+
+ANALYSIS — DISCOVER CONTACTS OF
+MY TARGET AND COLLECTION SITES I
+SEE MY TARGET ON
+
+Parorvation [Wept The Remactawents —  Catpid Chemeny a modhing) $
+
+PS cree omer.
+
+Mages mpetrpaticter
+
+Step mapang aecrptcn
+
+
+SUMMARY
+
+Based on the information collected, I am better
+positioned to analyse my target’s telecoms
+
+environment.
+
+| Poa
+
+=
+
+
+MOVING FORWARD
+
+o I have identified MX servers which have been
+targeted to passive collection by the Intel
+analysts, who are assessing the value,
+provenance, etc. of the traffic generated by the
+mail servers.
+
+o lam working with TAO to further examine the
+possibility for a Man on the Side operation.
+
+o Based on the network information gathered, the
+NAC has started a BPoA analysis on the MME.

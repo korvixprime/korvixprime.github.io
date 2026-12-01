@@ -1,0 +1,117 @@
+ANDJV
+
+                                                       Take captured ma I w-are and
+                                                                  OOZOlfi 65 «J 7+ S9 t r CE fi il        «5 «E «     H      «   18    ectiow.
+
+
+                                                       executg||S|r!ìr^^l                                       «• 3 !    Cl 7 1 vsino STOMI». t-sr
+                                                                                               6? CE 67 2 0 53 79 7: li « Î St> c ; , .\izivf Syï'-çiD
+
+                                                       environment.                            « 67 31 OD OA 75 7} 69 61 57
+                                                                                               tb 2t £4 ÌS ?S 74 35 09 DJ. ?S
+                                                                                                                                  . D r w s n j : . uring
+                                                                                                                                   S7St«tp.lest: . . u
+                                                                                               19 1) 7H i f if> SE S ' S9 f t 54 « Iftg              i t Ad
+                                                                                                •t éD 73 18 OD OA 75 71 69 SE v W . r u i u i . . U l u
+
+                                                       Allow f $ r f f f & j p ë 8 1 î p t t i n i ô u à H : ^    *
+
+
+                                                       QUANTUM technique with outside
+                                                                  I H H k : 6E i ' 20 53 -"S 73 74 6S 6 1 ^            3& 03 Oi 75     i,a S r s t i a ,
+                                                       world      BJiflft: 7 ì <59 6t (.7 Ì 0 SS '
+                                                                  aiiar.: 75       bj i s t j jB 0£> o * ^
+                                                                                                                       SS tS lì if
+                                                                                                                       « ¡0 53 7S
+                                                                                                                                        sing
+                                                                                                                                        i i r r e 3 j . . v o i n w Sy
+                                                                  Ûl40h! 7Î        05 6: :E £2 75 61 7hJJ              2E 4? s i 74    j c c a , Ruacite, In:
+                                                                  OlSOh; 65 lm 6f 7C S3 {5 72 75 J                     SB DI' Oi 75      «ggS«mm;,.'j
+                                                                  OliOfc: fJ ir il ei : 0 S3 7&                        Spi«"     3B       IliaiïHf
+                                                                                                                           mg, get
+                                                                                                                                                   I : .:.>
+                                                                                                                      TE 0L 56        e+pss»             -."fl
+                                                                                                                      £F    55 b      . . . a'T          rfrtc«
+                                                                                                                      65 73 65 BE     sur Fed tur ePr essi i
+                                                                                                                                      t . . .KERMEL35....
+                                                                                                                                      ItQhRM.ililHf...
+                                                                                                                                      3 i l K > , .. 18SNHN..
+                                                                                                                                      RSPS-
+
+
+               T O P SECRET//COMINT//REL USA, FVEY
+
+
+               TOP SECRET//COMINT//REL USA, FVEY
+
+(U) Future Work
+
+• (U//FOUO) Develop lower latency guards
+• (S//REL) Use TUTELAGE inline devices as our
+  "shooter"
+• (U//FOUO) Push decision logic to the edge
+
+
+• (U//FOUO) Identify more mission opportunities
+• (U//FOUO) Continue developing and deploying
+  additional QUANTUM capabilities
+
+
+      (U) There is MmfgETh«ifriO'ffëuWSiy to
+      I
+TS//SI//REL
+              Name                      Description                       Inceptio    Status            Operational
+                                                                             n                           Success
+                                                                            Date
+                                                              CNE
+    QUANTUM INSERT    • Man-on-the-Side technique                         2005       Operatio   Highly Successful
+                      • Briefly hi-jacks connections to a terrorist                  nal        (In 2010, 300 TAO implants
+                      website                                                                   were d e p l o y e d via
+                                                                                                QUANTUMINSERT to targets that
+                      • Re-directs the target to a TA0 server (F0XACID)
+                                                                                                were un-exploitable by any
+                      for implantation                                                          other means)
+
+
+    QUANTUMBOT        • Takes control of idle IRC bots                    Aug 2007   Operatio   Highly Successful
+                      • Finds computers belonging to botnets, and                    nal        (over 1 4 0 , 0 0 0 bots co-opted)
+                      hijacks the command and control channel
+
+    QUANTUM BISCUIT   • Enhances QUANTUMINSERT's man-on-the-side          Dec 2007   Operatio   Limited success at
+                      technique of exploitation                                      nal        NSAW due to high
+                      • Motivated by the need to Ql targets that are                            latency on passive
+                      behind large proxies, lack predictable source                             access
+                      addresses, and have insufficient unique web                               (GCHQ uses technique for 8 0 %
+                      activity.                                                                 of CNE accesses)
+
+
+    QUANTUMDNS        • DNS injection/redirection based off of A Record   Dec 2008   Operatio   Successful
+                      queries.                                                       nal        (High priority CCI t a r g e t
+                      • Targets single hosts or caching name servers.                           exploited)
+
+
+    QUANTUMHAND       Exploits the computer of a target who uses          Oct 2010   Operatio   Successful
+                      Facebook                                                       nal
+    QUANTUMPHANTO     Hijacks any IP on QUANTUMable passive coverage to   Oct 2010   Live       N/A
+                      use as covert infrastructure.
+    M                                                                                Tested
+
+                                                             CNA
+    QUANTUMSKY        Denies access to a webpage through RST packet       2004       Operatio   Successful
+                      spoofing.
+                                                                                     nal                                   TS//SI//REL
+ I QUANTUMCOPPER      File download/upload disruption and corruption.     Dec 2008   Live       N/A
+
+
+              (U) QUESTIONS?
+
+For more information, please contact:
+
+ TUTELAGE              vs
+ QUANTUM - ^ ^ m         S32X
+ TURBINE         1 T1412
+ BOXINGRUMBLE - |           F22
+
+                   T O P SECRET//COMINT//REL USA, FVEY   18
+
+

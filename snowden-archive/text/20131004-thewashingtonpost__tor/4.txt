@@ -1,0 +1,326 @@
+a connection to the first server in the
+circuit, it will send an onion skin to the first server. This is held in the payload of either
+a CREATE or a CREATE FAST cell. What’s the difference? When the client connects
+to the first server, it does so using TLS. This means that it has already authenticated the
+first server’s identity and negotiated a key. This allows it to send a CREATE FAST cell,
+which does not require an RSA operation nor a Diffie-Hellman operation, since most of
+the necessary information has already been established. Note that a CREATE FAST cell
+can only be sent between a client and the first server in the path, because all other servers
+need to be authenticated, and the client has no TLS connection directly to them. For this
+reason, CREATE cells are sent for all other servers in a circuit.
+       (U) CREATE FAST cells are simple. The cell contains only a random X value,
+created using Tor’s crypto rand function, which calls the OpenSSL function RAND bytes.
+The client sends this to the first server in its circuit. When a server receives a CRE-
+ATE FAST cell, it extracts the X value and calculates a random Y value using crypto rand.
+
+
+                                             27
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+It sends the Y value back in a CREATED FAST cell, along with a SHA-1 hash based on
+X|Y , where | denotes concatenation. X|Y is the shared secret and will be used to generate
+the keys between the two machines. When the client receives the CREATED FAST cell, it
+will perform the same hash based on X|Y that the first server should have and compare it
+to the value in the cell. If the two values agree, then the keys for communication between
+the two machines are set up. (see Keys, below.)
+      (U) An onion skin in a CREATE cell is more complex. The first 42 bytes are OAEP
+padding, the next 16 bytes are a symmetric key. This is done using OpenSSL calls. The
+last 128 bytes of payload are the g x value for a Diffie-Hellman handshake. The first 128
+bytes of this cell (which goes up to about halfway through the g x value) are encrypted
+using the second server’s public RSA key. The rest of the cell is encrypted with AES in
+counter mode, using the symmetric key from the first half of the cell.
+      (U) When a server receives a CREATE cell, it extracts g x , generates a random g y ,
+computes the shared secret g xy , and sends back a CREATED cell containing g y as well as
+a SHA-1 hash based on g xy . If a machine other than the client gets a CREATED cell (e.g.
+the first hop receives a CREATED cell from the second hop), it puts the information in
+an EXTENDED cell, and sends it to the client. When the client gets a CREATED cell or
+an EXTENDED cell, it calculates g xy and checks that the accompanying hash is correct.
+The client uses g xy to set up the keys that will be used when it communicates with that
+node. Note that this key exchange required expensive RSA and Diffie-Hellman operations,
+in contrast to the simple random number generation of the CREATE FAST exchange.
+
+(U) Keys (U) When a CREATED or CREATED FAST cell is received, the function
+circuit finish handshake is called. It will extract the shared secret and use it to create
+keys for communication. Recall that for a CREATED cell the shared secret is g xy , and for
+a CREATED FAST cell the shared secret is X|Y . Denote the shared secret as K0 .
+      (U) Regardless of which type of cell is received,                      the function
+crypto expand key material is passed the shared secret. It does a series of hashes to get
+K = H(K0 |[00])|H(K0 |[01])|H(K0 |[02])| ..., where | denotes concatenation. This should
+not include more than 5 hashes (each hash is 20 bytes long). Any extra bytes are ignored.
+      (U) The first 20 bytes of K form KH , the handshake digest. This is used to make
+sure the other node’s handshake checks out. The next 20 bytes become Df , the forward
+digest, and the next 20 bytes become Db , the backward digest. These digests are used for
+integrity-checking purposes. They seed a hash that is used by machines to to determine
+whether or not a cell has been decrypted all the way or not. Df is used for client to server
+streams, and Db is used for server to client streams. The next 16 bytes of K become Kf ,
+and the next 16 bytes of K become Kb . Kf and Kb are the keys used to encrypt and
+decrypt the streams of data between the two machines. Kf is used for client to server
+streams, and Kb is used for server to client streams. All other bytes are discarded.
+
+
+                                            28
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+C      (U) Hidden services
+C.1     (U) Offering a hidden service
+(U) In order to offer a hidden service, the operator of the service (whom we will call
+Bob) must first add lines to their Tor configuration file indicating the directory containing
+information regarding the hidden service and the port on which the hidden service will
+be advertised. After Tor starts up with this new configuration file, it will automatically
+generate an RSA public/private key pair, and create a .onion address for the service. The
+address is of the form x.onion, where x is based on the service’s public key. Specifically,
+x is the base-32 encoding of the first 80 bits of the SHA-1 hash of the public key.
+       (U) At this point, Tor picks out at least 3 servers in the cloud to act as introduction
+points. Bob may use the configuration file to specify particular servers that he wants to act
+as intro points, but if he does not, Tor will simply choose a servers randomly. Once the intro
+points have been decided upon, Bob does two things. He will generate a service descriptor,
+which contains information about his public key and how to connect to his introduction
+points. This service descriptor can be uploaded to the public directory servers, but it
+need not be if Bob does not wish to have his service publicly known. Bob will also create
+circuits to his introduction points. Once the circuit is connected, he will send along cells
+which contain his public key, a hash based on KH (see Keys, in B.3, Encryption), and
+a signature based on that data. These are called RELAY ESTABLISH INTRO cells.
+       (U) When an intended introduction point receives the RELAY ESTABLISH INTRO
+cell, it checks that the information is well-formed and correctly signed. If so, it sends a cell
+back to Bob acknowledging that it will act as an introduction point for his hidden service.
+It also makes note that the circuit on which it received the RELAY ESTABLISH INTRO
+cell will be used when dealing with requests for Bob’s hidden service, and associates it
+with Bob’s public key.
+       (U) When Bob receives acknowledgment from his introduction points, he considers
+the introduction circuits open, he will advertise his service descriptors to the Tor directory
+servers if he so desires, and he is now ready to receive requests to access the hidden service.
+
+C.2     (U) Accessing a hidden service
+(U) There are several ways that a client (whom we will call Alice) can become aware of
+Bob’s hidden service. At the very least, she must receive Bob’s public key somehow, most
+likely through some out-of-band communication such as a phone conversation or encrypted
+e-mail. Using this, she can request Bob’s service descriptor from the Tor directory servers
+if Bob has chosen to advertise his service publicly. Otherwise, Alice must know Bob’s
+entire service descriptor through some other means.
+       (U) Once Alice has the descriptor and decides to talk to Bob’s hidden service, she
+must first set up a circuit to some server in the Tor cloud, known as a rendezvous point
+(RP). This point is chosen randomly, although Alice can add a line to her Tor configuration
+file that will indicate preferred RPs. Once the circuit is established, Alice sends a RE-
+
+
+                                              29
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+LAY ESTABLISH RENDEZVOUS cell to the RP, which contains a randomly generated
+number referred to as a rendezvous cookie (RC).
+       (U) When the RP receives the RELAY ESTABLISH RENDEZVOUS cell, it will
+send an acknowledgment back to Alice, and make note that the circuit the cell came in on
+is to be used for a rendezvous, and is associated with that RC.
+       (U) After Alice receives acknowledgment from the RP, she builds a circuit to one of
+the introduction points listed in Bob’s service descriptor. Once connected, she will send
+a RELAY INTRODUCE1 cell to the intro point, which contains a hash of Bob’s public
+key, as well as information intended for Bob that is encrypted to his public key. When
+the introduction point sees the RELAY INTRODUCE1 cell, it checks the hash against the
+hashes of the hidden service public keys that it knows and finds the circuit associated with
+that public key. It then sends the cell (now encapsulated as a RELAY INTRODUCE2
+cell, with the same payload) down that circuit, to Bob. Afterward, it sends Alice acknowl-
+edgment that her cell was sent, and Alice will shut down her circuit to the introduction
+point.
+       (U) When Bob receives a RELAY INTRODUCE2 cell, he decrypts it and pulls out
+the data Alice sent. This includes information for connecting to the RP, the RC, and
+Alice’s half of a Diffie-Hellman handshake, g x . If Bob decides to talk to Alice, he will
+create a circuit to the specified RP. Bob sends the RP a RELAY RENDEZVOUS1 cell,
+which contains the RC, Bob’s half of the Diffie-Hellman handshake g y , and the KH for his
+interaction with Alice.
+       (U) When the RP receives a RELAY RENDEZVOUS1 cell, it finds the circuit as-
+sociated with the given RC. It then sends g y and KH in a RELAY RENDEZVOUS2 cell
+down that circuit to Alice. It makes note of the fact that the circuit from Alice and the
+circuit from Bob are linked, and zeroes out the RC so no one else can attempt to connect
+to Alice’s circuit.
+       (U) Finally, Alice receives the RELAY RENDEZVOUS2 cell and uses it to complete
+the Diffie-Hellman handshake and initialize the cryptovariables between her and Bob. Now
+Alice and Bob can talk across this newly-formed rendezvous circuit in almost the exact
+same way as a normal circuit. Neither knows what is on the other side of the RP, so they
+don’t know where the other person’s machine is located. The content of their messages is
+under the normal circuit encryption as well as one more layer based on their shared secret.
+
+
+D     (U) Information at the nodes
+(S//SI) It is possible for us to have a friendly computer in the Tor cloud. For example, we
+can set up a server and advertise it to the Tor directory servers, like all other users. We
+might compromise another server in the Tor cloud through other means. So how much do
+we know about the traffic that we are sending and receiving across circuits? Tor does a
+good job of hiding information about the circuit from all of the nodes in the circuit, in
+most cases allowing nodes to know only about the machines to which they are directly
+connected. However, some information is still leaked simply by being a part of the circuit,
+
+
+                                            30
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+and there are some instances where Tor gives the machines slightly more information than
+is needed. The following section attempts to provide a list of information known by each
+server (here referred to as a node) along the circuit.
+
+D.1     (U) First node
+(U) The first node in the circuit is the only node that knows the location of the machine
+originating the request. It sets up a circuit t variable with a particular p circ id and
+arranges a shared secret with the originating node. (See section B.3.2). When the client
+extends the circuit to the second node, the first node receives an EXTEND cell with the
+address, port, and identity fingerprint of the second node. It sets up a connection to the
+second node and sets n circ id in its circuit t variable with a new circuit ID. The second
+node will send back a cell containing its half of a Diffie-Hellman handshake (that is, g y ),
+and KH (see Keys in section B.3.2 for an explanation of KH ). After this, the first node
+should not receive any cells that it will be able to recognize, because the cells will be
+encrypted. In short, the first node knows:
+
+   • The location of the client that connected to it.
+
+   • Cryptovariables used for communication with the client, which allow it to perform
+     one layer of encryption/decryption on cells to/from the client.
+
+   • The ID of the circuit from which the client is sending information. This is p circ id
+     in the first node’s circuit t structure.
+
+   • The location of the second node in the circuit.
+
+   • The ID of the circuit on which it sends information to the second node. This is
+     n circ id in the first node’s circuit t structure, and will be different from p circ id.
+
+   • g y in the Diffie-Hellman handshake between the client and the second node, and KH .
+
+       (S//SI) However, a machine may not know that it is the entry node. If the common-
+Name on the X.509 certificate passed during the TLS handshake is “client <identity>”,
+then it is definitely an entry node, because it is talking directly to the client. This is
+sufficient, but not necessary. If the machine receives a CREATE FAST cell, then it is
+the entry node, as clients will never send a CREATE FAST cell farther down the circuit.
+There is an option in the configuration file that can be set so that a Tor client will never
+use a CREATE FAST cell, and Tor servers will never use them, but this still appears to
+be the most common way that the entry node is set up. Otherwise, a CREATE cell is
+used. If the node receives a CREATE cell, followed by an EXTEND cell, it may be the
+entry node. The only guarantee for such a pattern is that it is not the exit server, which
+will never see an EXTEND cell.
+       (TS//SI) This knowledge would be useless unless we can induce the client to pick
+one of our machines as its entry node. In the configuration file, there is an option called
+
+
+                                             31
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+EntryNodes, which is a comma-separated list of server nicknames. Any servers on that
+list will be preferred when choosing an entry node. If the option StrictEntryNodes is true,
+then only servers from that list can be chosen as entry nodes. If the configuration file can
+be changed to have a client always use a friendly machine for an entry node, then we can
+discover who is using Tor, if not what they are requesting.
+
+D.2     (U) Second node
+(U) The second node has the least information of any node in the circuit. It does not know
+who or where the client is, nor does it know what or where the client is connecting to. It
+does know:
+
+   • The location of the machine connected to it.
+
+   • Cryptovariables used for communication with the client, which allow it to perform
+     one layer of encryption/decryption on cells to/from the client.
+
+   • The ID of the circuit from which the first node is sending information. This is
+     p circ id in the second node’s circuit t structure, and should be equal to n circ id
+     in the first node’s circuit t structure.
+
+   • The location of the third node in the circuit.
+
+   • The ID of the circuit on which it sends information to the third node. This is n circ id
+     in the second node’s circuit t structure, and will be different from p circ id.
+
+   • g y in the Diffie-Hellman handshake between the client and the third node, and KH .
+
+      (S//SI) A machine cannot definitely know that it is the second node in a circuit. If
+it receives a CREATE cell followed by an EXTEND cell on the same circuit, then there
+is a good chance it is the second node. However, this same pattern is possible for the first
+node. Because first nodes often see CREATE FAST cells instead of CREATE cells, it is
+more likely that if a machine sees such a pattern, it is the second node.
+      (TS//SI) It is not possible to induce a client to pick our machine as a second node.
+The second node is chosen using router choose random node, with no list of preferred
+nodes passed to it. The only possible way is to edit the client’s configuration file so
+that their list of excluded servers excludes all boxes except friendly ones, but that seems
+unrealistic, since that would probably entail listing hundreds of server nicknames in their
+configuration file.
+
+D.3     (U) Third node
+(U) The third node is the exit node for a basic Tor circuit. This means that it sees request
+that the client makes in the clear, which is useful information. The downside is that the
+third node has no idea who or where the client is. The exit node knows:
+
+
+                                             32
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+   • The location of the machine connected to it.
+
+   • The ID of the circuit from which the second node is sending information. This is
+     p circ id in the third node’s circuit t structure, and should be equal to n circ id in
+     the second node’s circuit t structure.
+
+   • Cryptovariables shared with the client, which allows it to perform one layer of en-
+     cryption/decryption on cells to/from the client.
+
+   • The exit node can see the data the client is sending, such as an HTTP request or
+     POST data for a form.
+
+      (S//SI) A machine can know it is the exit node very easily. There are several functions
+only called by exit nodes, such as connection exit begin conn. There is even a macro,
+CONN IS EDGE that will return true if it is passed an exit connection (or an AP connection,
+which only appears at the client side of the circuit).
+      (TS//SI) Similar to entry nodes, a client can set up preferred exit nodes in their
+torrc file. There is an option called ExitNodes that is a comma-separated list of server
+nicknames, and any servers on that list will be preferred when choosing an exit node. If
+the option StrictExitNodes is true, then only nodes from that list can be chosen as exit
+nodes. So the configuration file can be changed to have a client always come to a friendly
+machine for an exit server.
+      (TS//SI) There is one other way to influence a client to choose a specific machine
+for the exit. Servers have exit policies, which are lists of types of requests that a server
+will handle. For example, by default, all servers reject traffic sent to port 25 (SMTP) in
+order to discourage spammers from using Tor’s network to hide their activities. One can
+even set up a server that will reject all exit traffic, and only act as a first or second node.
+So if we set up a server with a more permissive exit policy than most other machines, we
+will be chosen more often to handle the sort of traffic that other machines will not allow.
+For example, if we were to allow connections to port 25, our server would be chosen to
+send e-mail with higher probability than it would for sending other types of traffic. We
+have no specific statistics regarding common exit policies, and even if we offer a certain
+exit policy, that doesn’t mean that people will think to try to send such traffic through
+Tor. Still, this option is more attractive than altering a client configuration file, because
+it only requires a change on a machine that we own.
+
+D.4     (U) Hidden service nodes
+(U) As covered in appendix C, Tor uses special nodes when accessing hidden services.
+
+D.4.1    (U) Introduction points
+(U) The introduction point is the third node in a circuit that starts at the hidden service,
+so it knows the information listed under Third Node above. It is also, briefly, the third
+
+
+                                              33
+
+             TOP SECRET//COMINT//20291123
+
+
+        

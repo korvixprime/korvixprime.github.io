@@ -1,0 +1,328 @@
+       SUBJECT TO THE ATTORNEY-CLIENT PRIVILEGE AND THE ATTORNEY WORK-PRODUCT DOCTRINE;
+                       DO NOT RELEASE OUTSIDE OF NSA WITHOUT OGC APPROVAL
+                                    TOP SECRET//COMIMT//NOFORN
+
+                        OFFICE OF DEPUTY GENERAL COUNSEL
+                                   (OPERATIONS)
+
+                                                                        AGC(IL)-213-08
+                                                                        August 29, 2008
+
+MEMORANDUM FOR THE DEPUTY PROGRAM MANAGER FOR
+  COUNTERTERRORISM SPECIAL PROJECTS, ANALYSIS AND PRODUCTION
+
+SUBJECT: (TS//SI//NF) Assessments of Reasonable Articulable Suspicion Pursuant to
+          Orders of the Foreign Intelligence Surveillance Court - INFORMATION
+          MEMORANDUM
+
+
+       1. (TS//SI//NF) This memorandum reissues OGC guidance to aid in the
+determinations SID personnel are called upon to make with respect to telephony and
+
+
+Specifically, the memo elaborates on the legal standard applicable to the contact-chaining
+activities in which SID offices engage pursuant to Business Records Order 08-08 (as well
+as subsequent Orders for the production of telephony records)1 as well as to the contact
+chaining activities in which SID analysts engage pursuant to the Pen Register and Trap
+and Trace Order 08-110 (as well as subsequent Pen/Trap Orders).2'3
+
+
+1
+   (TS//SI//NF) The Business Records Order is captioned "In re Application of the Federal Bureau of
+Investigation for an Order Requiring the Production of Tangible Things from I
+
+
+              I The Pen/Trap Order is captioned!
+
+
+3
+ (TS//SI//NF) OGC memorandum dated October 13,2006, same subject, is canceled. This memorandum
+updates the prior memorandum to reflect changes in the Foreign Intelligence Surveillance Court (FISC)
+
+
+                      | t h e substantive guidance concerning the application of the "reasonable articulable
+suspicion" standard with respect to the authorizations remains unchanged.
+
+                                    TOP SECRET//COMINT//NOFORN
+                                                 1
+
+
+         SUBJECT TO TIIE ATTORNEY-CLIENT PRIVILEGE AND THE ATTORNEY WORK-PRODI IfT DOCTRINE;
+                          DO NOT RELEASE OUTSIDE OF NSA WITHOUT OGC APPROVAL
+                                     TOP SECRET//COMIOT//NOFORN
+        2. (TS//SI//NF) Both of the Orders set out a standard that allows access to the
+data when NSA has identified a known telephone number or other electronic identifier
+for which, based on the factual and practical considerations of everyday life on which
+reasonable and prudent persons act, there are facts giving rise to a reasonable articulable
+suspicion that the telephone number or electronic identifier4 is associated withl
+                   [5
+                    provided, however, that a telephone number or an account or address
+ÏMT553Ï         5e used bv a U.S. person shall not be regarded as associated w i t h ^ ^ ^ ^
+
+            |solely on the basis of activities that are protected by the First Amendment to
+the Constitution. When such a determination has been made, NSA is authorized by the
+Orders to use such numbers/electronic identifiers as "seed" addresses by querying the
+accumulated data to determine other telephone numbers or electronic identifiers the seed
+has contacted.
+
+           A. Summary of the Standard
+
+        3. (TS//S1//NF) The "reasonable articulable suspicion" standard embodied in the
+Court's Orders requires that before an analyst may use a telephone number or electronic
+identifier as a "seed" address to query the database of records, he/she must be able to
+articulate some fact or set of facts that causes him/her to suspect that the number is
+
+                                                  formulation means thatanalysts are not
+free to use a telephone number or electronic identifier based merely on a hunch or guess,
+but must instead base their decisions on specific facts that would cause a reasonable
+person to form such a suspicion.
+
+        4. (TS//SI//NF) Note that the standard does not present a particularly high
+          6
+hurdle. The level of evidence demanded by the standard is considerably less than proof
+by a preponderance of the evidence, meaning t h a U i e ^ M i ^ i e e ^ o ^ h o ^ U ^ i o r e
+likely than not that a number is associated with|
+
+                  ! term electronic identifier is intended to include not only email addresses, but also
+similar routing and addressing information that effects delivery of electronic communications.
+5
+    (TS//SI//NF) The phrase "associated terrorist organization" connotes a particular list of
+                 lie Director of National Intelligence (DNI) to have allied themselves witfa|
+
+
+The specific list is included in the FISC orders.
+6
+  (U//FOUO) The reasonable articulable suspicion standard comes from the law enforcement context and
+therefore the cases addressing it focus on actions of police officers. See Terry v. Ohio, 392 U.S. 1 (1968).
+The idea underpinning the standard is that the police may stop and briefly detain someone for investigative
+purposes if the officer involved has a reasonable suspicion supported by articulable facts that criminal
+activity "may be afoot," even where the officer lacks probable cause to believe that this is so. See U.S. v.
+Sokolow, 490 U.S. 1,7 (1989). The officer must be able to articulate something more than an "inchoate
+and unparticularized suspicion or 'hunch.' " Terry at 27. Rather, the standard demands some "minimal
+level of objective justification" for making the stop in question. INS v. Delgado, 466 U.S. 210,217 (1984).
+
+                                      TOP SECRET//COMINT//NOFORN
+                                                        2
+
+
+       SUBJECT TO TIIE ATTORNEY-CLIENT PRIVILEGE AND THE ATTORNEY WORK-PRODI IfT DOCTRINE;
+                        DO NOT RELEASE OUTSIDE OF NSA WITHOUT OGC APPROVAL
+                                   TOP SECRET//COMIOT//NOFORN
+                                                                                    See
+Sokolow at 7. Indeed, the Courts have made clear that the level of suspicion required for
+a Terry stop - i.e. the level of suspicion required to constitute a reasonable articulable
+suspicion -- is "obviously less demanding than that for probable cause." Id. {citations
+omitted.)1 Further, the Sokolow Court observed that the concept of reasonable suspicion,
+like probable cause, requires an examination of the totality of the circumstances - the
+whole picture. Id., citing U.S. v. Cortez, 449 U.S. 411,417 (1981). The Sokolow Court,
+quoting one of its earlier cases, noted that "[t]he process does not deal with hard
+certainties, but with probabilities. Long before the law of probabilities was articulated as
+such, practical people formulated certain common-sense conclusions about human
+behavior; jurors as factfinders are permitted to do the same - and so are law enforcement
+officers." See Cortez at 418.
+
+           5. (TS//SI//NF) In addition, for reasons set out belo\                           MISI
+  'associated" to mean engaged in a common enterprise with|
+               3ne of the groups designated by the DNI to have allied itself wit
+^ ^ ^ ^ ^ ^ ^ ^ ^ ^ J o r with someone acting as an agent thereof. Finally, in a case in
+                                                                                                      1
+^ h S ^ n n a l y s U n t e n d s to base his suspicion of a number/electronic identifier used by
+ Party A solely on.contact with Party B, such contact must be direct contact, and it must
+
+
+         B- Association w i t h ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ J
+
+         6. (TS//SI//NF) As we alluded to above, the meaning of the word "associated" is
+ important to the analysis, since the determination that must be made is that a telephone
+ number or electronic identifier is associated wit
+                      pignated by the DNI to have allied itself|
+                        While this standard does not say explicitly that the t e l e p t o ^ ^ ^ ^
+                             Lfier at issue must be used by a member or agent o f ^ ^ ^ ^ H
+^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ J a n d while we do not insist on such a finding here, we note that
+ the dictionary definition of "associate" suggests a knowing relationship and engagement
+ in a common enterprise.9 Therefore, in making their assessments, analysts should
+ consider whether, given the totality of the circumstances, there exist articula"*
+ think that a telephone number or electronic identifier bears a relationship to|
+                         lor one of the groups designated by the DNI to have allied itself
+
+ 7
+  (U) Reasonable articulable suspicion is a low standard of proof. The common standards of proof and
+ common applications of the standards are set out inJinclosur^L
+
+
+          I would meet the stam
+ probable cause or higher showing.
+   (U//F©UO)-For example, "associate" is defined as follows: "to join as a partner, friend or companion; to
+ keep company with;" and also: "to combine or join with other parts." Merriam Webster Collegiate
+ Dictionary, Tenth Edition, at 70.
+
+
+                                    TOP SECRET//COMINT//NOFORN
+                                                 3
+
+
+       SUBJECT TO TIIE ATTORNEY-CLIENT PRIVILEGE AND THE ATTORNEY WORK-PRODI I f T DOCTRINE;
+                        DO NOT RELEASE OUTSIDE OF NSA WITHOUT OGC APPROVAL
+                                      TOP SECRET//COMIOT//NOFORN
+                                          a nature that suggests                              used by someone
+engaged in a common enterprise with one of the aforementioned.
+
+         7. (TS//SI//NF) We recognize too that there may be cases in which an analyst's
+         ?le articulable suspicion that a number is associated wit
+
+             , will be based on telephone or e-mail contacts alone. While basing a
+determination on more information than this is preferable (and indeed is required to the
+degree more information is available, since one is required to examine the totality of the
+circumstances), analysts must when premising their determinations solely on contact be
+mindful of what they actually know about the parties involved. For example, an analyst
+who has reasonable articulable suspicion with respect to a particular telephone number
+could not query the database to determine what number is three "hops" away in the
+communications chain, and then, based on such contact alone, conclude that the number
+three hops away now should be used as a seed number. Therefore, in cases in which
+communications contacts are the sole justification for concluding that a number is
+associated with|
+                                            such contact must (1) be direct contact, and
+(?) must he with a number or electronic identifier for which we have concluded it is more
+likely than not used by a member of
+
+
+          C. First Amendment Considerations
+
+       8. (TS//SI//NF) In addition, the Orders each contain a provision stating that a
+telephone number or electronic "
+               ssociated with I
+
+activities that are protected by the First Amendment to the Constitution.
+
+        9. (TS//SI//NF) We read the Orders as barring NSA from concluding -- based on
+such things as the religion of the U.S. person, or his editorials contending that the United
+States is wrong in its war on terrorism, or his membership in groups that oppose policies
+of the United States, or the fact that he/she attends anti-war demonstrations and urges his
+
+10
+    (TS//SI//NF) In order to establish a meaningful association from contact alone between the two numbers,
+A and B, where B is a number that is a l r e a d ^ u s g e c t J ^ j j ^ ^ o r y i k e l ^ u e than not true that number
+B is used by e.g., a member o r a g e n t o f ^ H H ^ H ^ ^ ^ H ^ ^ H Neither vague statements
+about the role of Party B in ^ • M H ^ ^ ^ ^ H ^ ^ ^ ^ ^ ^ H n o r a n m d i r e c t linking of the number
+in question with Party B               A was in contact with Party X, who was in contact with Party B, who
+is probably a member o f ^ ^ ^ H will suffice on their own to satisfy the standard as to Party A. Where
+the reasombl^irticulab^                                       alone, such contact must be direct with a member
+or agent                                               and it must be more likely than not that our designation
+of such member or agent is in fact accurate. This advice should help serve to prevent the potential for
+endless "bootstrapping." As we have discussed, the danger in carrying out the i n s t i ^ ^ m n the Court's
+Order is a suspicion that ceases to be reasonable because of the tenuousness of t h e ^ ^ ^ J connection.
+We believe that this analytic framework will go a long way to countering any such tendency that might
+exist. See enclosure 2.
+
+                                       TOP SECRET//COMINT//NOFORN
+                                                    4
+
+
+       SUBJECT TO TIIE ATTORNEY-CLIENT PRIVILEGE AND THE ATTORNEY WORK-PRODI IfT DOCTRINE;
+                        DO NOT RELEASE OUTSIDE OF NSA WITHOUT OGC APPROVAL
+                                    TOP SECRET//COMIOT//NOFORN
+
+
+which NSA has the appropriate level of suspicion. Our conclusion is supported by First
+Amendment law, as we discuss below.
+
+        10. (U//FOUO) The First Amendment by its terms makes clear that Congress
+can make no law respecting the establishment of religion, or abridging freedom of speech
+or of the press, or peaceable assembly, or the petitioning of the government for the
+redress of grievances.
+
+        11. (U//FOUO) In addition, the Amendment has also been construed by Courts to
+protect the freedom of association, a freedom not explicitly mentioned in its text. The
+Courts have opined that the right of association implied in the Constitution mainly
+protects associations when they are derivative of other First Amendment guarantees -
+normally speech, assembly and petition. For instance, in a case examining a university's
+decision to refuse recognition to a student organization, Students for a Democratic
+Society, the Supreme Court stated: "While freedom of association is not explicitly set out
+in the Amendment, it has long been held to be implicit in the freedoms of speech,
+assembly and petition. Healy v. James, 408 U.S. 169,181 (1972) {citations omitted)
+(emphasis added). Similarly, in one of many cases in which the issue was whether the
+government could compel an organization to turn over lists of its members, the Supreme
+Court observed that "[i]t is now beyond dispute that freedom of association for the
+purpose of advancing ideas and airing grievances is protected by [the constitution] from
+invasion by the States." Bates v. City of Little Rock, 361 U.S. 516, 522-523 (I960)
+{emphasis added)}1
+
+        12. (U//FOUO) By contrast, simple social contacts that do not rise to the level of
+organizations or associations erected for the purpose of engaging in speech do not enjoy
+the same degree of protection. For example, the Supreme Court, addressing the question
+whether the state could restrict admission to dance halls to persons between 14 and 18
+years old, rejected a challenge based on the right of association and held that the state did
+indeed have such authority. In so doing, the Court found that there does not exist a
+"generalized right of 'social association' that includes chance encounters in dance halls."
+See City of Dallas v. Stanglin, 490 U.S. 19, 25 (1989).12
+11
+    (U) The First Amendment also protects "intimate associations" among family members, permitting the
+government to infringe on such interests only to serve a compelling interest, and to do so in the manner that
+is least intrusive. See, e.g., Roberts v. United States Jaycees, 468 U.S. 609,619-620 (1984).
+12
+  (TS//SI/NF) We note also that the very object of the overall effort supported by these Orders is to
+determine whether or not particular individuals are members of or are associated with the terrorist
+organizations named in the Orders. Thus, under these Orders, simply by being a member of a named group
+one becomes subject to government scrutiny.
+
+                                   TOP SECRET//COMINT//NOFORN
+                                                5
+
+
+     SUBJECT TO TIIE ATTORNEY-CLIENT PRIVILEGE AND THE ATTORNEY WORK-PRODI IfT DOCTRINE;
+                      DO NOT RELEASE OUTSIDE OF NSA WITHOUT OGC APPROVAL
+                               TOP SECRET//COMIOT//NOFORN
+
+        13. <G) The fact that these Orders only concern communications routing
+information, or metadata, rather than the substance of communications, further
+underscores the limited relevance of the First Amendment in the context of association.
+The D.C. Circuit observed in 1978 that data-gathering activities using legitimate
+investigative techniques do not violate the First Amendment, at least where no Fourth
+Amendment privacy is infringed. See Reporters ' Committee for Freedom of the Press v.
+AT&T, 593 F.2d 1030,1064 (D.C. Cir. 1978). Since individuals do not enjoy a
+reasonable expectation of privacy under the Fourth Amendment in the communications
+metadata NSA acquires under these Orders, Smith v. Maryland, 442 U.S. 735 (1979), the
+investigative techniques NSA uses pursuant to the Orders do not run afoul of the First
+Amendment. As the Court in the Reporters ' Committee case observed, the First
+Amendment offers no procedural or substantive protection from good faith criminal
+investigation beyond that afforded by the Fourth and Fifth Amendments. Reporters '
+Committee at 1057.
+
+        14. (TS//SI//NF) The above makes clear that the Courts have fashioned
+protections for association in order to preserve the other rights guaranteed by the
+Constitution in the First Amendment. Since the right to free association has been found
+by Courts to be protected largely as an extension of the other constitutional protections in
+order to keep these rights from being frustrated, and because the derivative right to
+associate is subsumed by the more specific rights enumerated in the Amendment, we
+conclude that the terms of the Court's Orders are not intended in the context of these
+Orders to preclude entirely the conclusion of association based on communications
+contact observed in communications metadata. We therefore advise that NSA is ^ ^
+obligated by the terms of these Orders to refrain from finding an association w i t h ^ B
+
+                     ¡based solely on these activities that are explicitly atlord
+protection by the language of First Amendment. But NSA is not precluded from finding
+        jiatiory>ase(k)iKlire^
+
+so long as such contact is direct and the evidence shows it more likely than not that the
+putative member of an aforementioned group is in fact a member.
+
+        D. Summary
+
+         15. (TS//SI//NF) Analysts making a determination as to whether a telephone
+number or electronic identifier is eligible to be a "seed" must consider all the facts that
+they know or reasonably can know prior to engaging in contact chaining. Looking at the
+totality of the circumstances, the whole picture, they must determine whether a
+reasonable articulable snsnir.inn twists that the telenhone number or electronic identifier
+                  th|                        |
+                                              | is there reason to suspect that the person using"
+
+                                                                  The evidence required is
+considerably less than a showing that it is more likely than not that a number is associated
+with one of the aforementioned. Rather, there must be an articulable reason, constituting
+
+                               TOP SECRET//COMINT//NOFORN
+                                               6
+
+
+        SUBJECT TO TIIE ATTORNEY-CLIENT PRIVILEGE AND THE ATTORNEY WORK-PRODI IfT DOCTRINE;
+                         DO NOT RELEASE OUTSIDE OF NSA WIT

@@ -1,0 +1,378 @@
+             (TS//SI//NF) The transition of PSP-authorized activities to FISC orders
+                          was precipitated by preliminary results of DoJ O L C legal review of the
+                          components of the Program. In March 2004, O L C found three of the four
+                          types of collection authorized under the PSP to be legally supportable.
+                          However, it determined that, given the method of collection, bulk Internet
+                          metadata was prohibited by the terms of FISA and Title III.10
+                          Consequently, the White House Counsel rather than the Attorney General
+                          signed the 11 March 2004 Authorization.
+
+
+                                 (TS//SI//NF) NSA Implements     Controversial
+                                         11 March 2004 Authorization
+
+
+9
+  (TS//STLW//SI//OR/NF)Judge Scullin did not attend this briefing, but was later briefed on 31 January 2006.
+Judge Bates, a new judge, was briefed on 21 March 2006.
+1
+  °(TS//STLW//SI//OR/NF) OLC ultimately issued three opinions: 15 March 2004, 6 May 2004, and 16 July
+2004.
+
+                           TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                                     37
+
+
+                 TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+
+                     (TS//SI//NF) Until March 2004, NSA considered its
+                     collection of bulk Internet metadata under the PSP to be
+                     legal and appropriate. Specifically, NSA leadership,
+                     including OGC lawyers and the IG, interpreted the terms of
+                     the Authorization to allow NSA to obtain bulk Internet
+                     metadata for analysis because NSA did not actually
+                     "acquire" communications until specific communications
+                     were selected. In other words, because the Authorization
+                     permitted NSA to conduct metadata analysis on selectors
+                     that met certain criteria, it implicitly authorized NSA to
+                     obtain the bulk data that was needed to conduct the
+                     metadata analysis.
+
+                     (TS//SI//NF) On 11 March 2004, General Hayden had to
+                     decide whether NSA would execute the Authorization
+                     without the Attorney General's signature (IV-A/32-11).
+                     General Hayden described a conversation in which David
+                     Addington asked, "Willyou do it (IV-A/32-11)?" At that time,
+                     General Hayden also said that he asked Daniel Levin,
+                     Counsel to the Attorney General, in March 2004 if he
+                     needed to stop anything he was doing. Mr. Levin said that
+                     he did not need to stop anything (IV-A/32-7 and IV-A/32a-
+                     7&8). After conferring with NSA operational and legal
+                     personnel, General Hayden stated that he decided to
+                     continue the PSP because 1) the members of Congress he
+                     briefed the previous day, 10 March, were supportive of
+                     continuing the Program, 2) he knew the value of the
+                     Program, and 3) NSA lawyers had determined the Program
+                     was legal.
+
+
+         (TS//SI//NF) Eight days later on 19 March 2004, the President rescinded the
+         authority to collect bulk Internet metadata and gave N S A one week to stop
+         collection and block access to previously collected bulk Internet metadata. N S A
+         did so on 26 March 2004. To close the resulting collection gap, DoJ and NSA
+         immediately began efforts to recreate this authority in what became the PR/TT
+         order. By January 2007, the remaining three authorities had also been replicated in
+         FISC orders: the Business Records (BR) Order, the Foreign Content Order, and the
+
+
+                 TOP SECRET//STL          W//COMINT/ORCON/NOFORN
+
+
+                                         38
+
+
+                 TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                 WORKING DRAFT
+
+         Domestic Content Order. On 1 February 2007, the final Authorization was allowed
+         to expire and was not renewed.
+
+
+(TS//SI//NF) Transition of Internet Metadata Collection to Pen Register/Trap
+and Trace Order Authority
+
+                (TS//SI//NF) According to NSA personnel, the decision to transition
+                Internet metadata collection to a FISC order was driven by DoJ. At a
+                meeting on 26 March 2007, DoJ directed N S A representatives from OGC
+                and SID to find a legal basis, using a FISC order, to recreate NSA's PSP
+                authority to collect bulk Internet metadata.
+
+                (TS//SI//NF) After extensive coordination, DoJ and N S A devised the
+                PR/TT theory to which the Chief Judge of the FISC seemed amenable.
+                DoJ and N S A worked closely over the following months, exchanging
+                drafts of the application, preparing declarations, and responding to
+                questions from court advisers. NSA representatives explained the
+                capabilities that were needed to recreate the Authority, and DoJ personnel
+                devised a workable legal basis to meet those needs. In April 2004, N S A
+                briefed Judge Kollar-Kotelly and a law clerk because Judge Kollar-Kotelly
+                was researching the impact of using PSP-derived information in FISA
+                applications. In May 2004, NSA personnel provided a technical briefing
+                on N S A collection of bulk Internet metadata to Judge Kollar-Kotelly. In
+                addition, General Hayden said he met with Judge Kollar-Kotelly on two
+                successive Saturdays during the summer of 2004 to discuss the on-going
+                efforts.
+
+
+                (TS//SI//NF) The FISC signed the first PR/TT order on 14 July 2004.
+                Although N S A lost access to the bulk metadata from 26 March 2004 until
+                the order was signed, the order essentially gave NSA the same authority to
+                collect bulk Internet metadata that it had under the PSP, except that it
+                specified the datalinks from which N S A could collect, and it limited the
+                number of people that could access the data. The FISC continues to renew
+                the PR/TT approximately every 90 days.
+
+
+(TS//SI//NF) Transition of Telephony Metadata Collection to the Business
+Records Order
+
+                (TS//SI//NF) According to N S A General Counsel Vito Potenza, the
+                decision to transition telephony metadata to the Business Records Order
+                was driven by a private sector company. After the New York Times article
+                was published in December 2005, Mr. Potenza stated that one of the PSP
+                providers expressed concern about providing telephony metadata to N S A
+                under Presidential Authority without being compelled. Although OLC's
+
+
+                 TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                        39
+
+
+                          TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                         M a y 2004 opinion states that N S A collection of telephony metadata as
+                         business records under the Authorization w a s legally supportable, the
+                         provider preferred to be compelled to do so by a court order."
+
+                         (TS//SI//NF) A s with the P R / T T Order, DoJ and N S A collaboratively
+                         designed the application, prepared declarations, and responded to questions
+                         from court advisers. Their previous experience in drafting the PRTT Order
+                         m a d e this process more efficient.
+
+                         (TS//SI//NF) The FISC signed the first Business Records Order on 24 May
+                         2006. The order essentially gave N S A the same authority to collect bulk
+                         telephony metadata from business records that it had under the PSP. And,
+                         unlike the PRTT, there was no break in collection at transition. The order
+                         did, however, limit the number of people that could access the data and
+                         required more stringent oversight by and reporting to DOJ. The FISC
+                         continues to renew the Business Records Order every 90 days or so. (See
+                         Appendix H.)
+
+
+    (TS//SI//NF) Transition of Internet and Telephony Content Collection to the
+    Foreign and Domestic Content Orders
+
+                         (TS//SI//NF) According to N S A O G C , the transition of PSP content
+                         collection to FISC orders w a s driven by DoJ. DoJ had contemplated a
+                         transition in July 2004 when the F I S C ' s signing of the PR/TT order
+                         indicated its willingness to authorize PSP activities under court order.
+                         Given this precedent, DoJ concluded the FISC might also accept content
+                         collection. However, little progress was made until June 2005 when the
+                         DoJ O I P R with N S A O G C and SID representatives began researching the
+                         feasibility of collecting PSP content under court order. In essence, D O J
+                         and N S A needed to find a legal theoiy that would allow N S A to add and
+                         drop thousands of foreign targets for content collection. Because the law
+                         w a s more restrictive for content than metadata, N S A had serious
+                         reservations about whether it would be possible to find a workable solution
+                         using a FISC order at that time, especially given the large number of
+                         selectors to be tasked and the complexity f r o m legal and operational
+                         perspectives. For example:
+
+
+"(TS//STLW//SI//OR/NF) In addition to the telephony metdata that NSA was receiving from private sector
+companies as business records, it was also obtaining "live" telephony metadata from its own SIGINT
+collection sources. It continued until mid-2005. (***We will include a reference to the corresponding
+notification here.***)
+                          TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                                   40
+
+
+TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                  WORKING DRAFT
+
+    0   (TS//SI//NF) N S A risked losing flexibility in the means of
+        collection, given that facilities and collection accesses were
+        complex and in constant flux.
+
+    0   (TS//SI//NF) In executing the P R / T T and Business Records Orders,
+        the F I S C ' s and DoJ's consistently increasing demands for
+        information took N S A analysts away from target-related duties.
+
+    @   (TS//SI//NF) The process imposed by the FISA statute w a s not able
+        to handle the large volume of N S A requests for FISC authorization
+        needed after
+        11 September 2001.
+
+    0   (TS//SI//NF) Because O L C ' s May 2004 opinion found that the
+        existing Authorization for content collection was lawful, there was
+        no pressing need to find an alternative legal vehicle.
+
+(TS//SI//NF) In a letter dated 21 Februaiy 2006, the N S A G C expressed the
+aforementioned concerns, among others, to the Acting Assistant Attorney
+General suggesting that:
+
+        " . . . . now might be the right time to seek substantial revisions to
+        the FISA. The purpose of the legislation was to protect the
+        privacy of U.S. persons who could be subjected to surveillance,
+        either intentionally or incidentally. Twenty-seven years later, the
+        United States Government finds itself obtaining FISA orders so
+        that it can carry out surveillance on foreign intelligence targets
+        who are outside the United States and, more often than not,
+        communicating only with others outside the United States. This
+        serves no U.S. person's privacy interests, was never anticipated by
+        the statute's drafters, and diverts valuable resources from the fight
+        against terrorism. The FISA needs to be simplified and
+        streamlined."
+
+(TS//SI//NF) Ultimately, DoJ decided to pursue a FISC order for content
+collection wherein the traditional FISA definition of a "facility" as a
+specific telephone number or email address w a s changed to encompass the
+gateway or cable head that foreign targets use for communications.
+Minimization and probable cause standards would then be applied. A s
+with the P R T T and Business Records orders, N S A collaborated with DoJ to
+prepare the application and declarations and provided the operational
+requirements needed to continue effective surveillance.
+
+
+(TS//SI//NF) A f t e r 18 months of concerted effort and coordination, the
+FISC ultimately accepted the theory for foreign selectors but rejected it for
+
+
+TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                           41
+
+
+                TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                domestic selectors. Consequently, on 10 Januaiy 2007, the FISC signed
+                two separate orders: the Foreign Content Order and the Domestic Content
+                Order.
+
+                (TS//SI//NF) The Foreign Content Order negatively affected SIGINT
+                exploitation. Most notably, the number of foreign selectors on collection
+                dropped by 73 percent, from 11,000 selectors under PSP to 3,000 under the
+                order. In addition, the administrative workload for NSA analysts to put
+                critical foreign selectors on collection was so burdensome that the order
+                became operationally unsustainable. The order was eventually superseded
+                by Congress' FISA modernization. It was temporarily replaced by the
+                Protect America Act in August 2007 and then permanently replaced by the
+                FISA Amendments Act in July 2008.
+
+                (TS//SI//NF) The Domestic Content Order did not create a similar loss in
+                collection because so few domestic numbers were tasked at that time. It
+                did, however, slow operations because of the documentation required, and
+                it took considerably longer to task under the order than under the PSP.
+                Over time, the scope of the Domestic Content Order gradually decreased to
+                a single selector tasked for collection in January 2009. In January 2009,
+                the FBI, at NSA's request, assumed responsibility for the Domestic Content
+                Order and became the declarant before the FISC.
+
+
+                TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                        42
+
+
+                  TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                  WORKING DRAFT
+
+
+     (U) SIX: NSA OVERSIGHT OF PSP S I G I N T A C T I V I T I E S
+
+     (U//FOUO) NSA Office of General Counsel and SID, Oversight and
+     Compliance provided oversight of NSA PSP activities from October 2001
+     until January 2007. NSA OIG initiated PSP oversight in 2002.
+
+
+(U) Office of General Counsel
+
+                 (U//FOUO) The OGC was the first NSA organization with oversight
+                 responsibilities to learn of the PSP, and it continued to provide significant
+                 oversight over the life of the Program. The GC was briefed on 4 October
+                 2001, the day the Authorization was signed. On 6 October, he gave the
+                 Director and Deputy Director talking points for briefing N S A personnel on
+                 the new authority. The talking points included the fact that General
+                 Hayden had instructed the GC and the lead attorney for operations to
+                 conduct routine review and oversight of PSP activities.
+
+                 (U//FOUO) The N S A Assistant General Counsel for Operations provided
+                 most of the Program oversight before the OIG learned of the PSP in 2002.
+                 He and his successors reviewed proposed target packages and rejected
+                 those not compliant with the Authorization, answered questions, gave
+                 briefings, reviewed program implementation, and coordinated program-
+                 related issues with DoJ.
+
+
+(U) SIGINT Directorate
+
+                 (U//FOUO) The SIGINT Directorate Office of Oversight and Compliance
+                 (O&C) represents the Director NSA/CSS and the Signals Intelligence
+                 Director in overseeing compliance with authorities that govern the
+                 collection, production, and dissemination of intelligence by the National
+                 Security Agency. The Chief of O & C was briefed on the PSP on 10
+                 October 2001. Initially, O&C's ability to provide effective oversight was
+                 limited by insufficient staffing and a lack of methodologies to provide
+                 meaningful oversight of PSP collection. It, therefore, focused on
+                 identifying problem areas while documenting program activity. It also
+                 helped establish database partitions and assisted with data flow compliance
+                 issues to prevent uncleared personnel from seeing Presidentially-authorized
+                 collection. Later, it reviewed justification statements for tasked selectors.
+                 Also, it directed PSP-cleared SIGINT operations personnel to follow
+
+
+                 TOP SECRET//S TL W//COMINT/OR               CON/NOFORN
+
+
+                                          43
+
+
+                TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                established procedures for the dissemination of U.S. person information
+                and obtained approvals to permit dissemination of U.S. person information
+
+
+(U) Office of Inspector General
+
+                (U//FOUO) NSA OIG conducted oversight of PSP activities from August
+                2002 until the Program ended in January 2007. It issued 12 formal reports
+                and 14 Presidential Notifications on PSP activities at NSA.
+
+                     @ Investigations were conducted in response to specific incidents or
+                       violations to determine the cause, effect, and remedy.
+                     0 Reviews were conducted to determine the adequacy of management
+                       controls to ensure compliance with the Authorization and related
+                       authorities; to assess the efficiency and effectiveness in mitigating
+                       high-risk activities associated with the Program; and to identify
+                       impediments to satisfying the requirements of the Authorization and
+                       related authorities.
+                     [¥] Presidential Notifications were drafted for the Director's signature
+                         to notify the President's Counsel about violations of the
+                         Authorization. (See below for additional details.)
+                     @ Monthly Due Diligence Meetings were held by program officials
+                       to exercise "due diligence" in addressing program issues and
+                       developments. The OIG attended these meetings to stay aware of
+                       program activities.
+
+                (U//FOUO) OIG also provided oversi

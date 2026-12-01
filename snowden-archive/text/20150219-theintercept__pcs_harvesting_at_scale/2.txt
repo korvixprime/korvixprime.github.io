@@ -1,0 +1,346 @@
+P 1
+networks now use more secure methods to transfer Kis, or targeting for those networks might
+be ineffective.
+
+In summary, the automated technique is unlikely to bring in very large batches of Ki data of
+the size produced with Ki generation schemes or received from partner repositories. However
+it can bring in a steady stream of data over a period of time. These smaller volumes can fill
+gaps where no other data is available, and also provide essential seed points from which Ki
+generation can be applied.
+
+
+                                                             16 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+          information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                          TOP SECRET STRAP 1
+
+
+                                          TOP SECRET STRAP 1
+
+
+4 Conclusions
+This work has demonstrated that an automated method of Ki recoveiy, once in place, can
+deliver significant results with little manual effort compared to current harvesting methods. In
+addition to Ki harvesting a number of further applications have been demonstrated: the
+monitoring of mobile network activity, where views have been provided over a 3-month
+period; discovery of new target identifiers associated with detected traffic; and methods of
+measuring the effectiveness of current techniques.
+
+A picture of types of organisations associated with Ki traffic has been constructed providing a
+new view of mobile network operations to TDSD.
+
+It has also been shown that although the automated method is able to return a representative
+set of items from bulk data, it often fails to detect all items that would be found manually.
+More work is required at the initial bulk query stage and also with detection techniques to
+ensure accurate and full coverage of Ki data.
+
+Whilst problems have been identified such as limits on coverage due to access restrictions,
+this work makes a strong case that such harvesting efforts will continue to deliver results in
+TDSD and areas such as the CP SD team.
+
+It is the author's view that increased levels of corporate support for such bulk data processing
+activities would allow TDSD, as well as many other business areas, to benefit from more
+applications of these techniques.
+
+
+4.1 Future Work
+A number of items of follow-up work have been identified:
+
+    •     Improving initial query effectiveness
+           It has been shown that the initial base 'proximity' query is not effective enough to
+           return all results currently found using manual harvesting. Work should be carried
+           out to identify more effective queries to process data on. An alternative option is to
+           run the technique repeatedly against a number of result sets.
+    •     Improved detection techniques
+           Detection techniques are unable to identify Ki and IMSI data where the fields of
+           interest appear on separate lines (see section 3.4.2). An improved technique would
+           ensure these results are also detected and included.
+    •     Improved summary information
+           Summary information currendy consists of a list of email addresses, UDAQ item
+           identifiers and network codes associated with simple scores. Analysts would like to
+           be able to find the UDAQ item associated with a particular IMSI or email address
+           more easily. An improved scoring system would also help analysts more accurately
+
+
+                                                             17 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+          information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email                       |
+
+
+                                          TOP SECRET STRAP 1
+
+
+                                         TOP SECRET STRAP 1
+          prioritise items found. Additionally, the accuracy of results could be improved by
+          detecting only IMSIs with valid country and network codes.
+   •     Bulk access limitations
+          The maximum classification that can be returned from LLANDARCYPARK is TOP
+          SECRET STRAP2 UK Eyes Only. This limits access to some data likely to contain
+          IMSI and Ki values, such as password-recovered items. An improved system would
+          allow bulk access to the full range of data.
+   •     Adapting technique to be used for other key types
+          This technique currently identifies only IMSI and Ki values. In time it should be
+          extended to also support efforts against OTA keys, UMTS and more.
+   •     Data mining opportunities
+          Opportunities exist to mine bulk data produced during this process, potentially
+          detecting further items of interest and developing knowledge of targets involved.
+          Proposed ideas include detecting requests for batches of data by identifying
+          messages containing maximum and minimum SIM values.
+   •     Corporate support for bulk C2C processing
+          Access to ICTR's bulk access capability is restricted to a small number of users,
+          however a number of business units have expressed an interest. This work should
+          continue to be used to develop requirements for a corporate solution allowing more
+          business units to benefit from these types of techniques.
+
+
+                                                            18 of 24
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+         information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                         TOP SECRET STRAP 1
+
+
+                                         TOP SECRET STRAP 1
+
+
+References
+   1. TDSD Technical Note 11: What Makes a Good PCS Key Harvester?
+                                             TDSD, 12th January 2010, available on request from TDSD
+   2. DRAFT METHODOLOGY for investigating SIM card supplier relationships with
+      Target Mobile phone operators
+                                         TDSD, 2010, available from UM
+
+   3. ICTR Bulk IIB Download Capability
+
+   4. Cryptologic Common Data Model FAQ
+
+   5. TDSD Non EPR Statistics
+
+   6. PCS Harvesting Scripts are stored under ClearCase and can be accessed and
+      run from the following location:
+
+
+                                                            19 of 24
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+         information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                         TOP SECRET STRAP 1
+
+
+                                                                                                         TOP SECRET STRAP 1
+
+
+Appendix
+1                    Example IMSI/Ki proximity query used by LLANDARCY PARK
+
+<?xml v e r s i o n = " 1 . 0 " encoding="UTF-8"?>
+<cib:query xmlns:cib="urn:gchq:cib" countOnly="false"                                       exportQuery="true"               maxResultsCount="10000">
+  <cib:query-text>
+                   SELECT I t e m _ I D      FROM C I B . C I B WHERE
+                          (
+                                      Date_Of_Intercept              S l t ; = { d Sapos;  END_DATE           S a p o s ; } AND
+                                      Date_Of_Intercept              & g t ; = { d &apos;  START_DATE            & a p o s ; } AND
+                                      Content = Sapos;(              i m s i AND K i WITHIN 6 0 ) & a p o s ;
+                             ) AND
+                            I t e m _ T y p e IN ( S a p o s ; I I B _ I n t e r c e p t & a p o s ; , S a p o s ; S t r o n g _ N e t S a p o s ; , S a p o s ¿ ^ ^ • ^ • _ C 2 C S a p o s ; , S a p o s ; ^ ^ ^ ^ ^ ^ ^ ^ ^ H S a p o s ; )
+  </cib:query-text>
+  <cib:queryMetadata>
+      <cib:property name="interceptType">All                                       intercept</cib:property>
+      <cib:property                 name="username">someusr</cib:property>
+      < c i b : p r o p e r t y n a m e = " c l a s s i f i c a t i o n " > T O P SECRET S T R A P l < / c i b ¡ p r o p e r t y >
+      <cib:property                 name="mirandaNumber">^^H</cib:property>
+      <cib:property                 name="jicPurpose">NS</cib:property>
+      < c i b : p r o p e r t y n a m e = " h r a J u s t i f i c a t i o n " > M o b i l e Theme CRYPT RESEARCH INTO SIM CARD SUPPLY GSM OPERATORS OPI-MENA AND O P I - A P < / c i b : p r o p e r t y >
+  < / c i b :queryMetadata>
+</cib:query>
+
+
+2                   Example stats.txt produced by script
+
+IMSI     results:
+
+Emails :
+9 items
+2                                         .adityabirla.com
+4                                             . com
+4        ^ ^ ^ ^ ^ • g i d e a . a d i t y a b i r l a .com
+4        ^ ^ ^ • g g r a m e e n p h o n e . com
+4        ^^^•ggrameenphone.com
+6                                        i s h .com
+10       ^ ^ ^ • g b l u e f i s h . com
+
+
+                                                                                                                               20 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to G C H Q                                               (non-sec)
+                                                                                                      or email
+
+
+                                                                                                         TOP SECRET STRAP 1
+
+
+                                                                                         TOP SECRET STRAP 1
+
+
+C o u n t r y Codes:
+16 i t e m s
+4             421020
+8             340041
+8             612060
+9             404040
+10            410011
+12            220018
+16            412012
+18            404120
+26            648032
+40            452048
+40            510890
+42            470010
+56            220020
+99            404041
+108           220012
+809           412200
+
+IMSIs:
+473 i t e m s
+
+
+                                                                                                            21 of 24
+
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to G C H Q on |   I (non-sec)
+                                                                                                     or email I
+
+
+                                                                                         TOP SECRET STRAP 1
+
+
+                                                                                                                           TOP SECRET STRAP 1
+
+3                         Example PCS Ki output file
+*****       NF^J    FILE       *****
+*****       SOURCE         *****
+
+* * * * *   h e a d e r    * * * * *
+Ac t i o n ; O r d e r I d ; S e r v i c e l d ; O b j e c t l d ; P r i o r i t y ; I M S I ; M S I S D N ; O p c o d e ( S h o r t ) ; I C C I D ; K i ; P I N ; P I N 2 ;   PUK;PUK2;reserved(Boolean)
+
+*****       CONTENT          *****
+
+
+                                                                                                                                                      22 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK information legislation. Refer disclosure requests to G C H Q on |     I (non-sec)
+                                                                                                      or email I
+
+
+                                                                                                                           TOP SECRET STRAP 1
+
+
+                                            TOP SECRET STRAP 1
+4                 IMSI results broken down by network code
+Network code   Location           Period 1     Period 2    Period 3    Period 4    Period 5                     Period 6
+000000         INVALID                                    1          4                                                           1
+008821         INVALID                                   6           6
+012409         INVALID                                               2           2
+111111         INVALID                                                           4
+123454         INVALID                                    1                     38                                               1
+201002         INVALID                                   4
+210231         INVALID                       1            1                                                                   I
+220012         MOBTEL, SERBIA                                                                                              108
+222013         ITLCBL, ITALY                             2           2
+220018         ITLCBL, ITALY                                                                                                12
+220020         PROMNT, MONTENEGRO                                                                                           56
+274113         NOVA, ICELAND                             2          62          40
+340041         . MARTINIQUE; FRENCH GUIANA; DOMINICA; GUADELOUPE AND SAINT MARTIN                                            8
+345126         INVALID                                                          22
+345612         INVALID                                                           6
+357646         INVALID                      31             1                       1                                       z j
+357891         INVALID                     115
+358453         , SAINT LUCIA                27             1                       1                                          I
+404040         IDEACL, INDIA                                                                                                 9
+404041          IDEACL, INDIA                                                                                               99
+404120          IDEAMB. INDIA                                                                                               18
+404602         VDFNDG, INDIA                                                    30                                           J
+410011         PMCL, PAKISTAN                                                                                               10
+412012         AWCC, AFGHANISTAN               5364           1834         11403          5927             12               Ml
+412200         TDCA, AFGHANISTAN                986           6973           376                                           809
+421010         SABAFN, YEMEN                     18                           64            14                                   !
+421020         MTN, YEMEN                                       72           108           542            140                4
+432350         IRNCEL, IRAN                     1188                          40
+432352         IRNCEL, IRAN        ~ "            60
+435670         INVALID                                                                        2
+436046         BABLN, TAJIKSTAN                   121           57                                                               1
+438320         INVALID, TURKMENISTAN                                                          2
+444440         INVALID                                                                        8                                  1
+444441         INVALID                                                                      128
+452048         VIETEL, VIETNAM                                                                                              40
+457010         LTC, LAOS                                                       12            12
+469072         INVALID                                                                        4                                  !
+470010         GRMPHN. BANGLADESH                                                                                           42
+510890         HUTCH, INDONESIA                                                                                             40
+612060         , COTE DIVOIRE                                                                20                              8
+628040         USAN, GABON                                                      4
+637019         TELES, SOMALIA                                                                          84874
+637602         NL1NK, SOMALIA                                    2
+648032         TELCEL, ZIMBABWE                                                     !                                       26
+649011         MOBTEL, NAMIBIA                                   6                                              i
+984519         INVALID                                                                       68
+992918         INVALID                                           2
+
+
+                                                               23 of 24
+    This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+             information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                                             TOP SECRET STRAP 1
+
+
+                                         TOP SECRET STRAP 1
+5               Domains connected to IMSI/Ki traffic
+                                                     Most fruitful d o m a i n s
+
+
+              700
+
+              600
+    (/>
+    3
+    o         500
+    £     ö
+    fc    <
+    3 §       400
+    2     c
+    o
+              300
+    CJ
+    XI
+    E
+              200
+    Z
+
+              100
+
+                                          Hn n n              n    n    I-I r-.            —                             ,
+
+                                                                   E    g>
+                                                                   ° o
+                              to   a'                         o              o                          to
+                              E    «                                                   ~     ü
+                                                                                                 10
+                                                                                                      -S3    •û
+                                                              to             to                               to   E
+                                                                                   r   E   .5»               £     to
+                                                                                                                   JZ
+                                                                                                                   to
+                                                                                                                   ir-
+                                                                                                                   to
+
+
+                                                            24 of 24
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+         information legislation. Refer disclosure requests to GCHQ on                     (non-sec) or email |
+
+
+                         

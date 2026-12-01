@@ -1,0 +1,302 @@
+             SECRET//SI//NOFORN
+
+
+           NATIONAL SECURITY AGENCY
+           CENTRAL SECURITY SERVICE
+
+
+           (U) CLASSIFICATION GillDE FOR
+THE NSA/CSS TARGET EXPLOITATION (TAREX) PROGRAM
+                      2-52
+
+
+                     Effective Date: 6 February 2012
+
+                     Revised Date(s): 7 February 2012, 25 April 2012
+
+
+                     CLASSIFIED BY: //sf/
+
+
+                     REASON FOR CLASSIFICATION: 1.4 (c)
+                     DECLASSIFY ON: 25 years*
+
+
+                     ENDORSED BY: //sf/
+
+
+             SECRET//SI//NOFORN
+
+
+                                   SECRET//SII/NOFORN
+                                           (U) Change Register
+
+
+                                                                                                       -
+C ha nge-No.                                  Chan.Jtc                                   Oatc ~lade      Oy
+                                                                                          mmfddfn·    (i.nitial:~)
+
+     I         (S//REL TO USA, AUS, CAN, GBR, NZL) A3., Remarks:                          02107112
+               Changed !Tom '1 'hc fac-t that TAREX conducts covnr H UM INT
+               collection .. : · to The fact that TAREX conducts d ar:.deJtbu
+
+
+                                                                                                      --
+               HUMJNT collection.. ... Only CIA c-.an conduct ··covert." Per POC in
+               S3S093.
+     2         (U) 0.6.: lr.clucied an ..a·· on tho end of ''Chin" so that it reads as    02107112
+               "China"
+     3         (U) Changed tho value in the Decluss column in items R 3. and 8 .4.        0412S/ 12
+               from N/ A to 25 y~o-ars ".
+
+
+                                   SECRET//SII/NOFORN
+
+
+                                           SECRET//SI//NOFORN
+
+  CLASSIFICATION GUIDE TITLE/NUMBER: (U) NSA/CSS Target Exploitation
+  (TAREX) Program, 2-52
+
+  PUBLICATION DATE: (U) 2 February 2012
+
+  OFFICE OF ORIGIN: (U//FOUO) S35093, Tar get Exploitation Program
+
+  POC : (U//FOUO)        •••••1               S35093, Target Exploitation Program,· · · ·
+
+  ORIGINAL CLASSIFI CATION AUTHORITY: (U//FOUO) Teresa H. Shea, Signals
+  Intelligence Director
+
+  (S//NF) The NSA/CSS Target Exploitation (TAREX) Program conducts worldwide clandestine
+  Signals Intelligence (SIGINT) close-access operations and overt and clandestine Human
+  Intelligence (HUMINT) operations in direct support of the United States Cryptologic System
+  (USCS). TAREX Program activities are executed under dual NSA/CSS SIGINT authority and
+  U.S. Army HUMINT authority. NSA/CSS establishes, funds, and directs TAREX activities, and
+  these activities are only conducted in response to validated NSA/CSS requirements. The
+  HUMINT community is responsible for executing TAREX operations.
+
+  (U//FOUO) This classification guide only addresses the SIGINT portion of the TAREX
+  Program. Refer to the U.S. Army HUMINT Classification Guide, dated 8 February 2008, for
+  guidance on TAREX HUMINT activities. Contact this guide's POC for a copy of the U.S. Army
+  HUMINT Classification Guide.
+
+                                              Classificatioo/
+       Description of Information                               Reason   Declass          Remarks
+                                                Mlll'kinRS
+A. (U) Pro2ram Information - General
+A.l. (U) The association ofNSNCSS      UNCLASSIFIED              N/A      N/A      (U) Details may require
+with the term Target Exploitation, its                                             protection or
+abbreviation TAREX, and/or the U.S.                                                classification, and may
+Army Intelligence and Security Command                                             be compartmented.
+(INS COM)                                                                          Contact guide POC for
+                                                                                   further guidance.
+A.2. (U) The fact that TAREX is an          UNCLASSIFIED         N/A      N/A      (U) Details may require
+NSNCSS program that provides direct                                                protection or
+support to the United States Cryptologic                                           classification, and may
+System (USCS)                                                                      be compartmented.
+                                                                                   Contact guide POC for
+                                                                                   further guidance.
+A.3 . (U//FOUO) The fact that TAREX         UNCLASSIFIED//       N/A      N/A      (S/IREL TO USA, AUS,
+conducts intelligence operations to provide FOR OFFICIAL USE                       CAN, GBR, NZL)
+unique collection of telecommunication-     ONLY                                   Details may require
+and cryptologic-related information and                                            classification and may be
+material in direct support of NSNCSS                                               compartmented. For
+and/or the uses                                                                    example, in accordance
+                                                                                   with the U.S. Army
+                                                                                   HUMINT Classification
+                                                                                   Guide, the fact that
+                                                                                   TAREX conducts overt
+
+
+                                           SECRET//SI//NOFORN
+
+
+                                              SECRET//SII/NOFORN
+
+
+                                                                                                   on
+                                                                                                  i:i
+
+
+A.6. ( U) l lle  that T ARE X o btains                      NIA    N/ A
+Conso lidated Crypto logic Program (CC P)
+funding from NSA/CSS
+
+
+A.7. (U) The        that T ARE X traces its                 NIA    N/ A
+historical roots to the WWU Target
+lntclligcnoe Committee (T JG'0.\1)
+
+
+                            used in a
+specific TAREX Ptoi,.'Tllm operation
+                                                                                       on
+                                                                                             t:orcign
+                                                                                         ....;u be
+                                                                                              TAREX
+                                                                              a case-by-case basis.
+
+                                                                          I(LJm 'OLJOJ Information
+                                                                          I c<>nc•cmino. u specific
+                                                                          IT• • cv operation may
+
+
+                                              SECRET//SII/NOFORN
+
+
+                                                 SECRET//SII/NOFORN
+
+        Doocripliaa    or w ...........              Cludlkalioal
+                                                      Marlduo
+                                                                    -...
+                                                                              -                       II<IDIII"b
+                                                                                          foreign entities iO'whcn
+                                                                                          certain HUM INT
+                                                                                          methodologies are used.
+                                                                                          Contact guide POC for
+                                                                                          funher euidancc.
+8 .2. (U//FOUO) The targets, locllio ns,     SECRET//NOFORN         1.4 (c)   25 yew;•    (U) Dctail:i may require
+and!or timing/sc.hodulc of planntrl, future) at a minimum                                 higher d assifica tion
+o r nneni " e T A RF X PTO&f!lm o r cr.minn.<:                                            :m rl/n r
+                                                  Sec Remarks                             oompartmcntation.
+
+                                                                                          (U//H)UO) Dt.'lails may
+                                                                                          be dO\\'lll,'Tll.dcd on
+                                                                                          completion of an
+                                                                                          operation unless such
+                                                                                          details warrant additional
+                                                                                          or continued protection
+                                                                                          for up to 25 years...
+
+                                                                                          (U) Contact guide POC
+                                                                                          for funhcr guidance.
+8 .3. (SI/REL TO USA, AUS, CAN, G BR, SECRET//REL TO                1.4 (c)   25 yew;•    (SI/REL TO USA, AUS,
+NZL) The facl that TAREX conducts     USA, AUS, CAN,                                      CAN, GI:JR, NZL)
+clandestine S!GJNT collection         GBR, NZL                                            Om its of TAREX
+                                                                                          collecricm should be
+                                                                                          clussif'icd in acoordu.noe
+                                                                                          with applicable SIGJNT
+                                                                                          clussificution guidance.
+                                                                                          Some details on the
+                                                                                          execraion of clandestine
+                                                                                          SIGJNT collection fall
+                                                                                          under the purview of
+                                                                                          INSCOM. Consult the
+                                                                                          guide P()C and refer to
+                                                                                          the U.S. Anny HUMINT
+                                                                                          Classification Guide ior
+                                                                                          guidance.
+
+                                                                                          (SI/REL TO USA, AUS,
+                                                                                          CAN, GI:JR, NZL) The
+                                                                                          TAREX prol,.'l11m does
+                                                                                          not conduct oven
+                                                                                          SIGINT collection.
+8 .4. (SI/ REL TO USA, AUS, CAN,                  SECRET//NOFORN    1.4 (c)   25 ycu s•
+GBR, NZL) Identifi cation oiNSNCSS
+i.ndi..,id uab itwolvcd in T A RGX
+clandestine SIGJNT operations
+
+
+8 .5. (S//SJ//NOFORJI.') The fuel :hat            SECRET//SU/       1.4 (c)   25 yew;•    (U) Details may require
+TAREX performs physical subwrsion, to             NOFORN                                  higher d assifica tion
+include:                                                                                  and/or
+      • Close aooess-cnabling,                                                            oompartmcntation.
+          exploitation, or operatk ns;                                                    Contact guide P()C for
+                                                                                          funhet e:uidance.
+
+
+                                                 SECRET//SII/NOFORN
+
+
+                                               SECRET//SII/NOFORN
+
+
+     •
+     •
+         Doscripliaa or 1Dflll'lll8lion
+          Offnct-<:v..abling, exploitation, or
+          operations;
+          Supply chain-enabling,
+                                                   Cludlkalioal
+                                                     Marldup
+                                                                  -...
+                                                                            -                     II<IDIII"b
+
+
+          exploitation, or intervention
+          operations; and/or
+     •    Hardware i mpl ant-cnabtin~
+D. ({;) Locations
+D. l . (U//FOUO) Ti'. c fac-t of'a TAREX      UNCLASSIFIED//       NIA        N/ A      (U) A greater degree o f
+P'roi,.'l11m presence in a broad geographical fOR OFfiCIAL USE                          g<:Ol,.'l11phic specificity
+an.-a (e.g. Europe or Ytiddlc East)           ONLY                                      may require
+                                                                                        classif'icution and may be
+                                                                                        compartmented. Contacl
+                                                                                        gui de P()C f'o r further
+                                                                                        c.uiduncx:-.
+0 .2. (UJ/FOUO) Ti'.c fac-t of'a TAREX           UNCLASSIFIED      NIA        N/ A      (U) Details, e-.g., unit
+Ptoi,.'l11m presence at NSNCSS                                                          name, SJGINT Activity
+Washington                                                                               Designator (SJGAD),
+                                                                                        etc-., are clu:;sif'ied and
+                                                                                        may require
+                                                                                        oompartmcntation.
+                                                                                        Contact guide P()C for
+                                                                                         funhcr •uidancc.
+0 .3. (U//FOUO) Ti'. c fac-t of'a forv.'Urd·
+                                       UNCLASSIFIED//              NIA        N/ A      (U) Details., e.g., unit
+based TAREX Program presence           fOR O FFICIAL USE                                name, SJGAO, etc., are
+collocated with the NSNCSS Cryptotogic ONLY                                             clussif'icd und may
+Centers in Hawaii, TexllS, and Georgia                                                  require
+                                                                                        oompartmcntation.
+                                                                                        Contact guide P()C for
+                                                                                        funher •uidancc.
+0.4. (C// REL TO USA, AUS, CAN, GB R, CONFIDENTIAU/               1.4 (c)   25 years•   (U) Details., e.g., unit
+NZL) The facl of a forv•ard·bascd TAR£ X REL TO USA, AUS,                               name, SJGAO, etc., may
+presence collocated in Germany with              CAN, GBR, NZL                          require higher
+NSA/CSS Europe (NCEUR)                                                                  clussif'ication andlor
+                                                                                        oompartmcntation.
+                                                                                        Contact guide P()C for
+                                                                                        funher •uidancc.
+0 .5. (C// REL TO USA, AUS, CAN, GB R, CONFIDENTIAU/              1.4 (c)   25 years•   (U) Details., e.g., unit
+NZL) The facl of a forv•ard·bascd TAR£ X REL TO USA, AUS,                               name, SJGAO, etc., may
+presence in South Korea                          CAN, GBR, NZL                          require higher
+                                                                                        clussif'ication andlor
+                                                                                        oompartmcntation.
+                                                                                        Contact guide P()C for
+                                                                                        funher •uidancc.
+D.6. (S!/N ..) The kct of'a forv•ard·base d      SECRETI/NOFORN   1.4 (c)   25 years•   (U) Details., e.g., unit
+TAREX presence in Beijing, China                                                        name, SJGAO, etc., may
+                                                                                        require higher
+                                                                                        clussif'ication andlor
+                                                                                        oompartmcntation.
+                                                                                        Contact guide P()C for
+                                                                                        funher •uidancc.
+
+
+                                               SECRET//SII/NOFORN
+
+
+                                         SECRET//SII/NOFORN
+
+       Doscripliaa or 1Dflll'lll8lion
+tl.7. (S/1Nf1 The rac.t that TARJ!X
+personnel are ussigned to specified or
+!mspecifted U.S. embassies
+                                                 Cludlkalioal
+                                                  Marlduo
+                                              SJ!CRETIINOFORN
+                                                                   -...
+                                                                   1.4 (c)   -
+                                                                             25 years•
+                                                                                                  II<IDIII"b
+                                                                                         (U) Octails may require
+                                                                                         hig her d ass ification
+                                                                                         and/or
+                                                                                         compartmcntation.
+                                                                                         Contact guide P()C for
+                                                                                         funher guidance.
+
+                                                                                         (SI/NF) TAREX
+                                                                                         personnel who are
+                                                                                    

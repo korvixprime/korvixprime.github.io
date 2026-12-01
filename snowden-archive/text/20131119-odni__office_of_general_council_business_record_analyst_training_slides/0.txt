@@ -1,0 +1,266 @@
+                                        UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+  The overall classification of this presentation is
+
+            ~rr\m
+             I OP          CREI//COMINI//NOIORN
+
+
+UNCLASSIFIED//FOR OFFICIAL USE   ONLY
+
+
+                                        ^               i t i i i   i   ^   ^   ^   r   t   l   l
+
+                                      I UP OCCRCI //CUMIN I //NUrURN
+
+
+                  Welcome to OVSC1204
+                Business Records (BR) FISA
+   In this presentation you will receive information
+   from the Office of General Council (OGC) that
+   concerns the metadata obtained pursuant to
+   the Foreign Intelligence Surveillance Act
+   (FISA) Business Records (BR).
+
+   At the conclusion of this course there will be a
+   test for BR database access.
+
+     o r Anrr//AAiiiiiHT//nAr A n n
+I UP SECRET //CUMIN I //NUFURN
+
+
+                                             Unclassified
+
+
+               Legal Precautions
+   Examples cited are for training purposes only
+
+   The specific details of each operational
+   situation will need to be assessed to ensure
+   correct legal guidance can be provided
+
+   Contact Oversight and Compliance (SV) or
+   the Office of General Council (OGC) for
+   assistance
+Unclassified
+
+
+                                       Unclassified
+
+
+               The Office of General
+                      Counsel
+
+
+Unclassified
+
+
+         Roles and Responsibilities of a BR
+                     Analyst
+
+      A BR-cleared analyst must be able to:
+           >    Describe the framework for BR production and analysis
+
+           >   Recognize which Foreign Powers are the only authorized targets of this
+               data
+
+           >    Define the RAS standard
+
+           >   State the limitations for querying BR data
+
+           >   Apply correct minimization procedures
+
+           >    Name points of contact for questions
+
+
+UNCLASSIFIED//FOR OFFiCiAL USE   ONLY
+
+
+            BRF Metadata
+
+>Pursuant to Court authorization, NSA
+is provided telephony metadata
+>NSA is provided the data from         US
+service providers?
+>Use of data is for protection of the
+Homeland
+>NSA is authorized to conduct contact
+chaining and                   on the data
+
+
+                                      T/-\n r>r^m—r//^AlllllMTl/MACADM
+                                      IOT OECREI//COIVIINIIINOI ORN
+
+
+                 Verification Requirement
+
+         > Verify that the data is of the type
+           authorized by the order, specifically,
+           call detail records (telephony metadata)
+
+         > Under NO circumstances may the
+           substantive content of communications
+           be received under this order
+
+
+I OP SECREI //COMIN I //NOIORN
+
+
+                                                        Unclassified
+
+
+                 Specific Court-Ordered
+               Procedures and Restrictions
+
+
+               The remainder of the slides in this
+               presentation pertain to specific court
+               ordered procedures and restrictions
+               for this authority
+
+
+Unclassified
+
+
+                                                   Tr»n o C O D C T / I ^ n n i i k i T i / m n r n n M
+                                                   I Or SECREI//COIVIINI//NOFORN
+
+
+                 Standard for Accessing Data
+        Any query of the data archive can occur
+        only after a particular known telephone
+        identifier has been associated with either:
+
+
+                                             AND
+                            > The query is based on a Reasonable
+                              Articulable Suspicion (RAS)
+
+I o r SECREI//COIVIIN I / / N O I O R N
+
+
+                                   I U P StCRET/'/'COMi NT//NOFORN
+
+
+   Standard for Accessing Data
+Seed queries must be:
+> Specifically known telephone identifiers that
+  meet the targeting standard articulated by the
+  FISA Court (FISC)
+
+        >Examples of Identifiers
+
+
+           >'Telephone numbers
+           >|
+           >As well as other unique identifiers
+
+
+                                                                                     tapi («rAnrT(/AAimmiT((HAPABH
+                                                                                     I o r S E C R E I //COIVIIN I / / N O r O R N
+
+
+                                           Standard for Accessing Data
+
+                There must be facts giving rise to a
+                reasonable, articulable suspicion (RAS) that
+                the original telephone identifier is associated
+                with I
+
+
+r   /   \   n   o   I—   r ^   r - T   i   m i l k   i   m   i ^-v P -   P ^ »   •
+
+    I O r SECRET //COMIN I //NOrORN
+
+
+           RAS: Formula
+Analysts are NOT free to use a telephone
+selector based on a hunch or guess.
+
+RAS requires a decision based on
+specific facts that would cause a
+reasonable person to form such an
+opinion.
+
+The standard requires some minimal level
+of objective justification.
+
+
+First Amendment Considerations
+
+A telephone selector believed to be used
+by a US person shall not be regarded as
+associated with             solely on the
+basis of activities protected by the First
+Amendment.
+
+
+                                       T/^r> e c r , o c T i / r , n n j i M T / / M n c n D M
+                                       I Wr SECREI<<COMINI<INOI O R N
+
+
+             Other Access Requirements
+         An automatic audit log must be generated
+         for each occasion when the information is
+         accessed.
+         The Log must contain:
+              >    User Login
+              >    User IP address
+              >    Date and time
+              >    Retrieval request
+
+
+•«n pc^ncT//^nr«iMT//MncnDM
+ O r SECREI<<COMINI<<NOI O R N
+
+
+                                           T   /   N   n   I -   r ^   ^   T   /   R •   I i   I T l / k   I y-V I - r v   l-k K   I
+
+                                               I O P S E C R E I //COIVIIN I / / N O F O R N
+
+
+                     Manner of Accessing Data
+
+       NSA is permitted to perform two types of
+       queries:
+              1. Contact chaining
+              2.
+
+
+TOD CCrDCT//rnMIKIT//MncnDM
+•   S E C R E I (I ^^^IWIII ^ I / / N XN
+
+
+                                                   Trie oprcrT//rrui||IMT/ïMncriDM
+                                                   IUP dLCRLI//COmiNll/Nwi ORN
+
+
+                                   Minimization Rules
+    USSID 18 minimization procedures must be
+    applied to the activity
+
+    Prior to disseminating any US person
+    identifying information, the Chief of Information
+    Sharing Services must determine that it is
+    related to counterterrorism and that it is
+    necessary to understand or assess the data
+
+t a d er/,ncTiioAmiiiT//iir\rrtrni
+ • UP S E C R E I //CUmiN I / / N U r U R N
+
+
+Questions?         Office of General
+                   Counsel
+                   (Operations/Intel Law)
+
+
+                   DL GCOPS
+
+
+NSOC has an attorney on call 24/7!
+
+
+End of BR FISA Video
+
+

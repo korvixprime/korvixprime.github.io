@@ -1,0 +1,375 @@
+ing measurements (such as
+those provided by the AN/ULQ-16) to individual PRC ships and submarines.
+Exploitation could allow the PRC to implement changes to shipborne radars that could
+temporarily deny the U.S. identification of naval vessels through ELINT.
+
+       (S) Exploitation of the EOB could provide the PRC with insights into the
+accuracy and extent of U.S. knowledge about PRC radars and early warning networks.
+Analysis could reveal the fact of U.S. shortcomings in the ability to produce high quality
+information on PRC early warning networks and U.S. uncertainty in identifying certain
+types of radars. However, the PRC would not be able to determine the full extent of U.S.
+knowledge concerning PRC radar installations since the compromised EOB was limited
+in depth.
+
+       (S) The technologies resident in compromised ELINT systems would not advance
+present PRC technical capabilities. PRC radar and ELINT technologies are advanced to
+the point that they are capable of employing all techniques used on the EP-3E. The
+primary impact of the compromise of these systems would be in the operational lessons
+the PRC learns about U.S. ELINT techniques and procedures. These lessons, if properly
+applied, could help the PRC counter U.S. collection efforts as well as improve its tactical
+ELINT collection.
+
+        (S) Analysis of the recovered AN/ALQ-108 reveals that it was thoroughly
+examined by PRC engineers. While the AN/ALQ-108 is technically incapable of
+exploiting PRC IFF signals, PRC analysis could reveal that such a capability is easily
+within U.S. reach (other U.S. assets are able to exploit PRC IFF signals, and similar
+efforts are ongoing). The most likely effects would be increased IFF signals security and
+an acceleration of PRC procurement of more advanced IFF equipment.
+
+4.3.5          (U) Recommendations
+
+        (U//FOUO) The first two recommendations in Section 4.2.6 regarding limiting
+classified and sensitive materials and identifying computer hard drives for destruction,
+among others, apply to ELINT equipment and documentation.
+
+
+4.4     (U) SIGINT Configuration and Materials Management
+
+      (C) As this report details, numerous factors contributed to the compromise of
+SIGINT data. The damage from this incident would have been significantly lessened if
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     20
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+there existed a unifying cryptologic strategy for preventing information from falling into
+an adversary's possession. Such a strategy exists in Information Assurance (IA), where it
+is assumed that COMSEC equipments will be compromised. The triad of controlled
+equipment, encrypted communications, and robust key management significantly
+mitigates the damage incurred through the loss or compromise of any single COMSEC
+element (see section 5.2). Conversely, SIGINT is founded on a "no compromise"
+principle. SIGINT is to be protected at all times and, if it is deemed to be in jeopardy of
+compromise or loss, destroyed. This approach lacks flexibility and reflects an era when
+SIGINT capabilities resided on hardware and in hardcopy versus today's world where
+increasingly these capabilities reside in software.
+
+         (C) If SIGINT data cannot be protected or destroyed, then the amount of material
+at risk should be minimized by the use of effective controls. This did not occur. SIGINT
+equipments and materials were provided to the EP-3E mission in a haphazard manner
+Although SIGINT materials are among the most sensitive in the Intelligence Community,
+there was a lack of control and oversight of both hardcopy and softcopy items. Software
+was disseminated that contained unnecessary files, including programming source code.
+Additionally, there was a lack of guidance regarding SIGINT equipments, software
+versions, and documentation allowed onboard the platform. Adequate inventories of
+SIGINT materials were not maintained and the crew was allowed to carry excessive and
+unnecessary SIGINT materials onboard.
+
+        (C) The immediate development and implementation of a governing strategy for
+deployable SIGINT equipment and materials is paramount. As the U.S. Cryptologic
+System moves toward placing more and increasingly sensitive SIGINT capabilities in the
+field, new safeguard capabilities are required not only for SRO platforms, but for all
+SIGINT collection activities potentially at risk.
+
+4.4.1          (U) Recommendations
+
+           (U//FOUO) Work with industry and the Intelligence Community to develop
+            and implement safeguard capabilities for SIGINT equipment and materials
+            used by SRO platforms and other SIGINT collection activities at risk.
+           (U//FOUO) Develop and implement configuration controls to govern the use
+            of NSA-deployed software versions and maintain cognizance of field
+            modifications; include procedures to annually overwrite all software with the
+            most currently available software.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     21
+
+
+TOP SECRET//COMINT//NOFORN//X1
+
+
+TOP SECRET//COMINT//NOFORN//X1
+              22
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+5.0     (U) IA Review and Assessment
+5.1     (U) Key Findings
+
+           (S) Overall damage resulting from the compromise of cryptographic
+            equipments and materials is assessed to be low.
+           (S) The greatest potential for PRC COMSEC gains is in the area of analyzing
+            and potentially emulating U.S. COMSEC tradecraft.
+
+5.2     (U) Cryptographic Tutorial
+
+        (S) U.S. cryptologic equipment contains complex mathematical encryption
+algorithms or cryptographic logic. Most U.S. cryptographic systems are designed for
+multiple operating environments, including tactical, and it is assumed from the day the
+equipment is issued that it eventually will fall into enemy hands.
+
+         (S) Cryptographic devices are designed so that the cryptographically significant
+portion of the encryption process can be changed frequently, normally once per day. The
+variability takes the form of a stream of random numbers called key. The key basically
+tells the built-in encryption system how to vary itself with each character transmitted.
+The NSA design philosophy prevents our adversaries from reading U.S. communications
+without the key, even if they have obtained the logic and message traffic, provided the
+cryptographic system is employed properly.
+
+5.3     (U) Cryptographic Materials and Equipments
+
+5.3.1          (U) Findings
+
+           (S) Though most (estimated 95%) of the sensitive COMSEC materials (keys
+            and codebooks) onboard were jettisoned, the limited amount of keying
+            materials that remained onboard were compromised.
+           (C) COMSEC equipments and material carried onboard the mission aircraft
+            exceeded mission needs.
+           (C) An accurate inventory of COMSEC material and devices on the mission
+            aircraft was difficult to obtain in a timely manner.
+           (S) The crew zeroized all cryptographic devices left onboard.
+           (S) The crew did not destroy the cryptographic equipments left onboard.
+           (S) All communications keying materials, except for the Global Positioning
+            System (GPS) worldwide key, were superseded within 15 hours of the
+            EP-3E's landing in the PRC. The GPS worldwide key was superseded by
+            12 April 2001.
+           (S) All the cryptographic equipments left onboard have been previously
+            compromised, though not directly to the PRC.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     23
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+           (S) Some Pacific theater communications from late March to early April could
+            be vulnerable to PRC decryption efforts if the PRC is able to exploit or
+            reconstruct the keying material left onboard the EP-3E.
+
+5.3.2          (U) Damage Assessment
+
+        (S) The EP-3E carried the complete complement of COMSEC equipments and
+keying materials necessary to conduct its SRO mission, including several KY-58 secure
+voice and KG-84 secure data devices (Figure 5), KYK-13 and KOI-18 electronic fill
+devices, a KL-43 off-line encryption device, and a Global Positioning System (GPS) unit.
+The EP-3E also carried keying and other cryptographic materials for its various secure
+devices (see Appendix B for a complete list of equipments and cryptographic material
+onboard). Top Secret keying material in canisters, entire codebooks, and call sign lists
+were onboard. In all, the EP-3E carried COMSEC materials in excess of what was
+needed for the mission. Nearly a month's worth of keying material and codebook pages
+were carried that were not scheduled to become effective until well after the scheduled
+landing. COMSEC devices onboard included unused electronic fill devices and several
+installed spare encryption devices.
+
+
+                                          Figure 5
+                            (C) Typical KG-84 and KY-58 Devices
+
+       (S) The use of an electronic key loading device such as the CYZ-10 Data Transfer
+Device (DTD) can eliminate the risk of hardcopy keying material compromise. These
+devices can hold multiple keys, load multiple devices, and are easily zeroized. DTDs
+were in the EP-3E inventory but were not carried on the mission aircraft. Had the crew
+loaded the key into the DTD and left the key tape at the staging base, destruction of the
+key would have been easily and quickly accomplished.
+
+       (S//NF) Overall damage from compromised EP-3E cryptographic materials is
+assessed to be low due in part to the action of the crew and the supersession of keying
+material at risk. All of the compromised keying materials were superseded within
+15 hours except for the GPS worldwide key that was superseded by 12 April. The
+cryptographic equipments onboard were either jettisoned or zeroized.
+
+5.3.3          (U) Cryptographic Materials
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     24
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+        (S//NF) After the flight station regained control of the EP-3E, the crew began
+emergency destruction of cryptographic materials (e.g., fill devices, keys, and
+codebooks). The crew jettisoned three of the four fill devices (i.e., the KYK-13s and
+KOI-18s), key tape canisters, and codebooks in a COMSEC Material System (CMS) box
+(see Figure 6). Materials not jettisoned included 16 specific cryptographic keys and
+
+
+                                         Figure 6
+                                   (U) Typical CMS Box
+
+codebooks, a KOI-18, and a KL-43. Before departing the aircraft, the crew hand tore the
+paper materials and spread them throughout the aircraft. However, since the paper
+materials were not destroyed with approved equipment such as a crosscut shredder, the
+PRC would probably be able to reconstruct the key tape. U.S. experts have demonstrated
+the ability to reconstruct tape from pieces torn as the crew described. Examination of the
+recovered EP-3E revealed that some torn keying material was retained by the PRC.
+
+        (S) Compromised keying material was limited to Pacific network controlling
+authorities and the GPS worldwide key. NSA ensured that all non-GPS key was
+superseded in less than 15 hours. The GPS worldwide key, controlled by U.S.
+SPACECOM, was superseded by 12 April 2001. During this 11-day period, the GPS
+system was potentially vulnerable to PRC exploitation. The GPS key is used to
+authenticate GPS data for the user and the PRC could have potentially used the
+compromised key to spoof or mislead system users. However, no anomalies were noted
+during the timeframe. GPS key supersession required 11 days because of the key’s
+global nature (250,000 end users and some foreign partner use) and the challenges
+associated with this first-ever global supersession. U.S. SPACECOM’s lessons learned
+from European operations in the past two years were instrumental in supporting the
+massive supersession of the GPS worldwide key. The primary lesson learned by
+SPACECOM was to have follow-on editions of GPS key pre-positioned to support
+supersession.
+
+5.3.4          (U) Cryptographic Equipments
+
+       (TS) Sixteen cryptographic devices remained onboard the EP-3E. All of these
+devices, i.e., KG-84s and KY-58s, were zeroized but not physically destroyed. During
+zeroization, all traces of the 128-bit key are removed from storage of any register or
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    25
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+memory. This process, which involves the multiple overwriting of memory registers with
+1’s and 0’s, is 100 percent effective in rendering the data unrecoverable.
+
+       (S) There were no maintenance manuals or other supporting documentation
+onboard the EP-3E that could aid the PRC in exploitation efforts. These are controlled
+items and were not required for this SRO mission.
+
+         (S) All of the cryptographic devices that remained onboard the EP-3E have been
+previously compromised, though not directly to the PRC. However, there is strong
+evidence that the PRC has aggressively sought to obtain these equipments. Also of note
+is that some of these devices, for example components of KG-84 devices, have been
+available on popular Internet auction sites.
+
+        (S//SI) Compromised cryptographic materials might enable PRC SIGINT units to
+decrypt limited U.S. Pacific area encrypted transmissions for 31 March and 1 April.
+Since the PRC possessed the crypto-device from the EP-3E, they would have been able to
+decrypt communications if they had:
+         Recorded and retained the communications for future exploitation, and
+         Located and reconstructed the keying material that was hand torn and left
+            onboard the aircraft.
+
+        (S//SI) If the PRC succeeded in this regard, they would have been able to read
+those encrypted Pacific area communications passed on 31 March and 1 April using the
+same key compromised from the EP-3E. To determine the extent of potential damage,
+NSA contacted the Pacific (network) Controlling Authorities to ascertain what
+communications were transmitted during these two days. Pacific Controlling Authority
+responses indicated that because this was a weekend, there was minimal data transmitted.
+Communications susceptible to decryption over this period were limited to low-level,
+perishable tactical reports such as KLIEGLIGHTs and TACREPs. The assessment is that
+this data would be of little benefit to the PRC.
+
+5.3.5          (U) Recommendations
+
+           (U//FOUO) Limit COMSEC materials and cryptologic devices onboard
+            deployed platforms to those required to accomplish the platform's mission in a
+            specific timeframe and in a given area of responsibility.
+           (U//FOUO) Use electronic key loading devices and leave hardcopy key tape
+            and canisters at the staging base.
+           (U//FOUO) Maintain a comprehensive and readily available inventory of all
+            field-deployed COMSEC materials and cryptologic devices.
+           (U/FOUO) Maintain destruction records and supersession messages at the
+            staging base.
+           (U//FOUO) Continue to refine procedures for timely supersession of GPS
+            worldwide key.
+           (U//FOUO) Make crosscut shredders available for emergency destruction of
+            keying material.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     26
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+5.4    (U) Potential for PRC Intelligence Gain from IA Compromises
+
+       (TS) The greatest potential for PRC intelligence gain from the loss of U.S.
+cryptographic information is in the area of implementation security. The U.S.
+incorporates high quality randomization and strong fail-safe designs into its keying
+material and cryptographic devices. These security measures protect encrypted U.S.
+communications from decryption attacks. If PRC technicians successfully exploit the
+compromised EP-3E cryptographic material and devices, they would gain information as
+to how the U.S. incorporates these security designs. This insight could provide the PRC
+with an impetus to incorporate similar designs in its indigenous cryptographic materials
+and devices, making U.S. decryption efforts more difficult.
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    27
+
+
+TOP SECRET//COMINT//NOFORN//X1
+
+
+TOP SECRET//COMINT//NOFORN//X1
+              28
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+6.0     (U) PRC Potential Actions and the Cryptologic Response
+6.1     (U) Key Finding
+
+           (C) The overall potential foreign relations impact from compromise of
+            materials onboard the EP-3E is assessed to be low.
+
+       (S) This section reviews potential PRC actions and the U.S. Cryptologic System
+response, including the SIGINT collection strategy in the wake of the incident and
+cryptologic foreign partner impact. It also reviews counterintelligence issues, the
+potential for recovery of jettisoned equipment, and PRC interaction with the crew.
+
+6.2     (U) SIGINT Collection Strategy
+
+        (S//SI) NSA does not anticipate major PRC communications procedure changes
+as a result of U.S. SIGINT data compromised on the EP-3E aircraft grounded on Hainan
+Island 1 April 2001. One potential result of the compromise might be a PRC decision to
+accelerate implementation of planned communications upgrades (such as a transition to
+fiber and increased use of encryption) or changes to communications Signals Operation
+Instructions (SOI).
+
+6.2.1          (U) PRC Military Communications
+
+        (S//SI) The PRC military does not generally implement nationwide SOI changes
+at once; each service implements SOI changes according to its own plans, and tends not
+to adhere to a regular schedule. The last nationwide SOI change occurred over a two-
+year period in the early 1980s and it took NSA several months to re-establish continuity
+on the target. To date, recovery of that call sign allocation system is still incomplete,
+however, this does not affect target continuity or reporting. The most recent smaller scale
+SOI change occurred between December 2000 and February 2001, and NSA has almost
+completely recovered the changes. If the PRC implements new PLA-wide call sign
+systems, it could take from several months to a few years to recover the SOI for general
+PRC military operations completely, especially for PRC ground forces.
+
+        (S//SI) The PRC regularly uses Denial and Deception (D&D) techniques. As a
+result of the compromise of tactical SIGINT information, the PRC could be prompted to
+take action to deny U.S. collection of PLA communications. One means of detecting
+PRC D&D efforts would be to employ covert collection assets during SRO missions.
+These platforms could then monitor PLA communications for departures from the norm
+while SRO missions are flying in the area.
+
+        (S) Any PRC denial or deception effort would likely affect more than just the U.S.
+Cryptologic System. U.S. foreign cryptologic partners using similar SIGINT sources and
+methods would be impacted if the PRC implements communications changes as a result
+of the compromise.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     29
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+        (S) NSA does not expect the PRC to make major changes in its military radars
+and usage, because of the prohibitive expense of refitting all of its aircraft, naval
+combatants, and coastal defense units. However, it would no

@@ -1,0 +1,266 @@
+10900/23
+                                                                                               8 May 2007
+6.4 Business Entities
+
+
+                                  Ta skin g manager
+                      Raise warrant schedule()
+                      Check intercept delivery()
+                      Manage add task request()                                                 Collection manager
+                      Manage delete task request()
+                                                                                        Implement colle cti on ta sk()
+                      Update routing instruction()
+                                                                                        Dele te colle ction ta sk()
+                      Add tasking request()
+                      Delete tasking request()
+                      Inform configuration migrated()
+                      Update LIID tasking()
+
+
+         Stream rou te                                       Collection Task                          Proce ssing task
+     Add route()              1                         Add task()                              Add task()
+                                                                                            1
+     Delete route()                                     Delete task()                           Delete task()
+
+
+Business entities represent ways in which the business stores and exchanges
+information in order to do its work. The diagram above introduces three Business
+Entities.
+ Stream route                                    A stream route describes an instruction to deliver
+                                                 intercept to a particular intercept processing function.
+ Collection task                                 A collection task describes an intercept collection task
+                                                 at a high level. It describes the target's details, the
+                                                 resources to use, and the configuration to use.
+ Processing task                                 The Processing task describes an instruction to a
+                                                 Collection system to process intercept.
+
+
+The Stream route is used to route a PRESTON intercept source from its point of
+reception at GCHQ to its processing location. No processing occurs on the intercept
+stream until it is routed to its correct location. E.g. a task on the TERRAIN system, or
+to an analyst performing offline analysis.
+The Processing task is a low-level processing instruction for a Collection system to
+process a source of intercept. The Collection task is a high-level instruction, and is
+used to communicate operational tasking information from the Tasking manager to
+the Collection manager e.g. a task on HANGER LANE.
+
+
+                                                             19 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                  SECRET STRAP 1
+
+
+                                                      SECRET STRAP 1
+PRESTON Business Processes                                                          Sigmod/00003CPO/4502/SIG010900/23
+                                                                                                           8 May 2007
+
+
+               Tasking manager                                     Intelli gence an alyst
+     Raise wa rrant sch edule ()                           Identify target()
+     Check intercept delivery()                            Identify i ntercepti on case()
+     Manag e add task req uest()                           Collate supporting evidence()
+     Manag e delete task request()                         Produce warrant()
+     Update routi ng instru ction()                        Asse ss intel ligence va lue()
+     Add tasking requ est()                                Derive intelli gence()
+     Delete tasking req uest()                             Issue rep ort()
+     Inform configuration m igrated()
+     Update LIID tasking()
+
+                                                                                                           Interception authority
+                                                                                                      Review w arrant()
+
+
+                                                                                            Warrant
+                                                                                       Create()
+                                                                                       Approve()
+                                   Warrant schedule      0..*
+                              Create ()
+
+
+The Warrant schedule and Warrant entities are shown in the above diagram.
+ Warrant                                              A warrant names the target and states the purpose(s)
+                                                      for which the warrant has been issued. It is usually
+                                                      issued by a Secretary of State. In exceptional
+                                                      circumstances it may be issued by a senior official,
+                                                      providing this has been expressly authorised by a
+                                                      Secretary of State.
+ Warrant schedule                                     A warrant schedule lists the selection factors which can
+                                                      be used in the interception. A warrant can have a
+                                                      number of schedules.
+
+
+                                                                     20 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                      SECRET STRAP 1
+
+
+                                             SECRET STRAP 1
+PRESTON Business Processes                                                    Sigmod/00003CPO/4502/SIG010900/23
+                                                                                                     8 May 2007
+6.5 Organisational responsibilities
+
+
+                      NTAC
+                                                                                                   GCHQ
+
+
+              Interception capability
+
+
+                                                               SD analyst                        Stream routing                    Coll ectio n system
+
+
+                                        System administrator                Collection manager                    Ta ski ng manage r
+
+
+Most of the roles discussed here are specific to GCHQ’s business. NTAC’s service is
+the provision of the interception capability. Currently, the roles are fulfilled thus:
+ Interception capability                   This is a service which CSPs are mandated to provide
+                                           under RIPA. NTAC manages the delivery of these
+                                           services for all UK agencies.
+ System administrator                      This role is fulfilled by TSS-ISS for PRESTON.
+ SD analyst                                OPD-GTE are mainly responsible for survey of
+                                           PRESTON data, but this role is also shared with SD
+                                           staff at Bude or Scarborough to share the load.
+ Collection manager                        This role is fulfilled by GSOC who provide 24hr
+                                           monitoring of the collection systems.
+ Stream routing                            The NHIS router product provides this function.
+ Collection system                         The TERRAIN product performs processing for
+                                           PRESTON.
+ Tasking manager                           PRESTON OPS (CADWELL PARK) manage
+                                           PRESTON tasking.
+
+
+                                                               21 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                             SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                        Sigmod/00003CPO/4502/SIG010900/23
+                                                                                         8 May 2007
+7      DERIVED USE CASES
+
+7.1 Collection system
+The following section briefly describes the Use Cases which apply to the Collection
+system.
+
+
+                                        Begin stream processing
+
+
+        Collection
+        manager
+
+                                        End stream processing
+
+
+                                             Process intercept
+      Stream routing                                                              Intellig ence analyst
+
+
+The following Use Cases are derived:
+ Begin stream                             This use case describes how the Collection manager
+ processing                               initiates processing of an intercept stream.
+ End stream processing                    This use case describes how the Collection manager
+                                          terminates processing of an intercept stream.
+ Process intercept                        This use case describes how the stream routing
+                                          function delivers intercept to the Collection system for
+                                          processing, and delivery to the Intelligence analyst.
+
+
+The following actors have been defined previously:
+ Collection manager                       The Collection manager is responsible for ensuring the
+                                          continued delivery of processed intercept items from
+                                          raw intercept.
+ Stream routing                           The Stream routing is responsible for delivery of
+                                          intercept to the appropriate party for processing.
+ Intelligence analyst                     The intelligence analyst is responsible for delivering
+                                          intelligence from intercepted target communications.
+
+
+                                                         22 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                        Sigmod/00003CPO/4502/SIG010900/23
+                                                                                         8 May 2007
+7.2 Stream routing
+The following section briefly describes the Use Cases which apply to the Stream
+routing.
+
+
+                                                       Add stream route
+
+
+              Taski ng mana ger
+                                                      Delete stream route
+
+
+                                                       Modify stream route
+
+
+                                                         Route intercept
+              Interception                                                                      Coll ection system
+                capabi lity
+
+
+The following Use Cases are derived:
+ Add stream route                         This use case describes how a Tasking manager adds
+                                          a new stream route instruction to the Stream routing's
+                                          routing table.
+ Delete stream route                      This use case describes how a Tasking manager
+                                          deletes an existing stream route instruction from the
+                                          Stream routing's routing table.
+ Modify stream route                      This use case describes how a Tasking manager
+                                          modifies an existing stream route instruction in the
+                                          Stream routing's routing table.
+ Route intercept                          This use case describes how the Stream routing routes
+                                          intercept received from the Interception capability to the
+                                          appropriate Collection system in accordance with the
+                                          routing instructions.
+
+
+The following actors have been defined previously:
+ Tasking manager                          The Tasking manager is responsible for ensuring the
+                                          continuing delivery of intercept derived from warrants
+                                          from the Target to the Intelligence analyst.
+
+
+                                                       23 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+
+                                           SECRET STRAP 1
+PRESTON Business Processes                                       Sigmod/00003CPO/4502/SIG010900/23
+                                                                                        8 May 2007
+ Interception capability                  The interception capability provides the means to
+                                          intercept a target's communications. Interception is
+                                          normally possible when empowered by an approved
+                                          warrant.
+ Collection system                        The collection system is responsible for processing a
+                                          target's raw intercept and delivering the processed
+                                          intercept items to an Intelligence Analyst, thus enabling
+                                          them to produce intelligence.
+
+
+                                                       24 of 24
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+
+

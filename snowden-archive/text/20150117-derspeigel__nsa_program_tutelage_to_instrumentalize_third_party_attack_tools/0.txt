@@ -1,0 +1,442 @@
+      T O P SECRET//COMINT//REL T O USA,
+                     FVEY
+
+
+TUTELAGE
+      T O P SECRET//COMINT//REL T O USA, 1
+
+
+                          T O P SECRET//COMINT//REL T O USA,
+                                         FVEY
+                        Before TUTELAGE...
+
+            AFTERL
+            INTRUSION'
+                     Manual Analysis of Reporting Logs             Reporting Process
+
+
+     Intrusion by
+      Adversary     Intrusion Event                                         Victim Notification
+                        Logged                                                 (Response?)
+
+
+                                                                                  /
+                                                               r
+BEFORE
+INTRUSION MON                TUE                  WED               THU                FRI
+                                                                                                  2
+                          T O P SECRET//COMINT//REL T O USA,
+
+
+                                     T O P SECRET//COMINT//REL T O USA,
+                                                    FVEY
+                                   BttfftoheTI C EEJMSEE.
+
+                      AFTERL
+                      INTRUSION'
+
+  Adversary Malwafe Design P M h h i s s I Analysis of Reporting Logs         Reporting Process
+
+
+              Infusion by
+               . /ersary      Intrusior /ent                                           Victim Notification
+                                  Logged                                                  (Response?)
+
+
+TIMEi
+
+                                                 Adversary Malware
+                                                                                             —
+                                                                                             /
+                                                                          r
+
+
+ BEFORE
+                                                                  l       y
+
+
+ INTRUSION
+                                                                                                             3
+                                     T O P SECRET//COMINT//REL T O USA,
+
+
+                              T O P SECRET//COMINT//REL T O USA,
+                                             FVEY
+                             With TUTELAGE..
+
+
+Adversary Malware Design Process
+
+                                                                                      SIGINT-Enabled
+                                                                                      Countermeasure
+                                                                                     Mitigates Adversary
+                                                                                           Intrusion
+
+                                               PLAN                DEPLOY           ATTACK
+                                      •   y           ^   •   >-            v   •
+
+
+  Discovery of
+    Adversary                                 Adversary Malware
+Tools & Tradecraft                              Decision Loop
+
+         T-H           Tailored Countermeasure                            Discovery of
+                       Developed & Deployed                        Adversary Intentions
+
+
+                           Countermeasure Development                           BEFORE
+                                                                            INTRUSION
+                                                                                                           4
+                              T O P SECRET//COMINT//REL T O USA,
+
+
+     T O P SECRET//COMINT//REL T O USA,
+                    FVE/
+Application of Capabilities
+
+
+                                                       SECRET//COMINT//REL TO USA,
+
+
+                                       TUTELAGE Mission Flow
+
+         Discovery &
+     Characterization of
+  Cyber Adversary Tradecraft
+   CYBERQUEST                                 5      Foreign            Adversary
+
+                                                      Launches      PQI&&V                        >                                              U.S. Foreign
+      XKEYSCORE                                                     Adversr.y
+           GNOMEVISION       fi
+                                  Deto&tt&Mitimtee                                            >   •
+                                                                                                                                                   Sensors
+               POPQUIZ                                                                                               %\GMStGINT
+
+                                                                  Foreign Adversary                                 Coll<©iWtftf/oA7
+                                                                   Launches Attack
+
+
+                                                               Alert!
+
+
+                                                                                        7 r t f i ? \ m v e           SIGINT
+
+
+                                                                              U.S.
+                                                                        f * . Boundary
+                                                                        I     Sensors
+                      Bimmviiritiiii
+                  ft «Ä5W.V- ,
+                                                                                                                                  aavkjß&mtmmeasures          to
+                    n i s m m
+DoD
+Boundary                                                                                                                                        mm?
+Sensors                  -                     5
+                                                                             ^ • ^ N e w Signatures,
+                                                                                                      m         r
+                                                                             I G W Q B i "                ^ -       m & N e w     Signatures
+                                                                                                                                     3             and
+                                                                             ymmmUng witfLPartners
+                                                                                    -                      iCountermeasures              with      Partners
+
+
+                                                     SECRET//COMINT//RELlOTlSArFVEY
+
+
+                                       UNCLASSIFIED//FOUO
+
+
+                               Operational Landscape
+
+
+      Foreign Intel
+           Service
+
+
+   Threat
+Observability
+
+
+                      Email Phishing
+
+                                          Threat Sophistication
+                                       UNCLASSIFIED//FOUO
+
+
+                                  SECRET//COMINT//REL T O USA,
+                                             FVEY
+                      TUTELAGE Capabilities
+
+   Alert/Tip                                                          Redirect
+Passive Sensor                                                         "What's My
+Generates Alert                                                       Destination?
+
+
+                            Storage                                 Redirect to                       Infected Host's
+                                                                    Safe Server                         Information
+
+
+  Intercept                                                               Block
+ Malicious
+  Activity
+
+
+                                                                                  Blocks Entry/Exit
+   "Activity                                                                          Activity
+  Successful"
+
+
+ Substitute                                                            Latency
+
+
+                                                                                    Speed
+ 'Attack"         'Sleep"                                                          Adjusted
+
+
+                                SECRET//COMINT//REL T O USA, FVEY                    SKIP TO APPLICATION •              8
+
+
+                          SECRET//COMINT//REL T O USA,
+                                     FVEY
+                 TUTELAGE Capabilities
+
+                               Alert/Tip
+                        Passive Sensor
+                        Generates Alert
+
+
+       ^jpli'                       f   S   (
+
+
+                             Data
+  Sensor:                 Request
+  Generates Alerts
+  Collects Data for Analysis                    C              storage   Decision Logic:
+  Runs Applications
+                                                                         Requests Data
+                                                    Decision             Establishes Correlations
+                                                     Logic               Sends Out Tasks
+                               SIGINT                                    Sends Alerts to SIGINT Tasking
+                               Tasking
+
+(S//REL TO USA, FVEY)
+Alert/Tip indicates the presence of malicious activity
+and communicates this information with the rest of
+the TUTELAGE enterprise and/or the SIGINT
+(passive/active) enterprise. Rule and Decision Logic
+determine whether data is stored.
+
+                        SECRET//COMINT//REL T O USA, FVEY                   SKIP TO APPLICATION •         9
+
+
+                                  SECRET//COMINT//REL T O USA,
+                                             FVEY
+
+«MENU                   TUTELAGE Capabilities
+
+                                       Intercept
+
+
+                                      "Successful"
+                                                                 In-Line Packet Processor:
+                                                                    Re-routes traffic dynamically
+                                                                    Modify inbound & outbound packets
+                                                                    Insert and/or delete packets
+
+
+        (S//REL TO USA, FVEY)
+        Intercept is the means by which the TUTELAGE in-line
+        packet processor can transparently intervene in
+        adversarial activities, permitting the activity to appear
+        to complete without disclosing that it did not
+        reach/affect the intended target.
+
+                                SECRET//COMINT//REL T O USA, FVEY                 SKIP TO APPLICATION •   1°
+
+
+                              SECRET//COMINT//REL TO USA,
+                                         FVEY
+4                     TUTELAGE Capabilities
+
+
+                                  00111010011
+                                  10101110101
+          Unable to               01101010010
+           Decrypt                11010011011
+
+
+    (S//REL TO USA, FVEY)
+    Substitute is the TUTELAGE in-line packet
+    processor's ability to perform bidirectional content
+    detection and replacement.
+
+
+                            SECRET//COMINT//REL TO USA, FVEY   SKIP TO APPLICATION •
+
+
+                     TOP         SECRET//COMINT//REL T O USA,
+                                            FVE/
+                     TUTELAGE Capabilities
+
+                                          Redirect
+
+           p g g i y                      -   s o m m e t
+                                                                             What's My
+                                                                pjgj^T    £ Destination?
+           'l¡Sj|#                            Herejqstead
+
+
+      ¿á
+           J^R ^
+              / I
+                                                                %
+                    Redirect to
+                    Safe Server
+                     R
+                         B Ä Ö i o n IP                            Infected Host's
+                                                                     Information
+
+
+                                                  Decision
+                                                    LogiC
+                                  Tip SIGINT
+                                   if Foreign
+
+(S//REL TO USA, FVEY)
+Redirect is the TUTELAGE in-line packet processor's
+ability to change the course or direction of an
+adversarial (or adversarial induced) activity.
+
+
+                                                                           SKIP TO APPLICATION •   12
+
+
+                                  SECRET//COMINT//REL T O USA,
+                                             FVEY
+
+«MENU                   TUTELAGE Capabilities
+
+                                           Block
+        ta
+                                                          :
+                                              r-
+                                      Blocks Entry/Exit
+                                          Activity
+
+
+        (S//REL TO USA, FVEY)
+        Block is the means by which the TUTELAGE in-line
+        packet processor can deny entry/exit of network
+        activity at the Internet Access Points (lAPs) based
+        initially on source and/or destination Internet Protocol
+        (IP) addresses and ports.
+
+                                SECRET//COMINT//REL T O USA, FVEY   SKIP TO APPLICATION •   1°
+
+
+                                  SECRET//COMINT//REL T O USA,
+                                             FVEY
+
+«MENU                   TUTELAGE Capabilities
+
+                                        Latency
+
+
+                                             Speed
+                                            Adjusted
+
+
+        (S//REL TO USA, FVEY)
+        Latency is the means by which the TUTELAGE in-line
+        packet processor can stealthily vary the in/outbound speed
+        of an adversary's activities traversing the lAPs to provide a
+        diminished quality of service. This creates more time for
+        other TUTELAGE capabilities to be executed.
+
+                                SECRET//COMINT//REL T O USA, FVEY   SKIP TO APPLICATION • 1°
+
+
+                                                       T O P SECRET//COMINT//REL T O USA,
+                                                                      FVEY
+                                                 How Many, How Often
+TUTELAGE currently o p e r a t e s against 28 major t h r e a t c a t e g o r i e s , using a total of 794 operational
+effects e n c o m p a s s e d in s e v e n capabilities (alerting/tipping, blocking, interception, sidelining,
+substitution, redirection and latency).
+      Cyber Activity                       Ops    AlertJTip   I   Block    ^Qj   Intercept        Q      Latency          Redirect         r   Substitute     y     1
+
+                                                                                 SMTP                    HTTP             HTTP       DNS                TCP
+
+      Adversarial Recon                    3                                                             3
+      Bishop Knight                        10                                                                                        10
+      Black Energy Bot                     24                                                                                                  24
+      Blind M a r k s m e n                77                                                                                        77
+                                                                                                                                                                    1
+     Byzantine
+                                           96                     1              12                                                       83
+     Foothold
+      Byzantine Viking                     36      1                             4                                                   31
+      Carbon Peptide                       6                                                                                         6
+      Confiokor                            3                                                                                                   3
+      C r o s s - D o m a i n Violations   77     77                                                                      77
+
+      Dancing Panda                        2                                                                                         2
+      Discovery                            123                                   4                                                   116       1         2
+      Eleonore Exploit Kit (TEC)           5                                                                                         5
+      Email                                8                                     8
+      GnorneFisher                         4                                                                                         4
+      GnorneVision                         1                                                                                         1
+      MakersMark                           8                                                                                         8
+      Maverick Church                      12                                    4                                                   8
+      Native Dancer                        26                                    S                                                   18
+      Non Attributed Malware               13                                                                                        13
+      Other                                3                                                                                         3
+      Phoenix Exploit Kit                  1                                                                                         1
+      Technology                           7                                                                                         6         1
+      WeaselVVaggle/SubtleSnow             58      1                                                                                 57
+      Widowkey                             26      1                                                                                 25
+      Zeus                                 17      1                                                                                 16
+
+      TOTAL                                794    81              2              61                      3                77         552            95
+
+
+                                                                          TUTELAGE      posture       against   major   threats   as of 11 February          2011
+
+
+                                                                                                                                                                        L5
+                                                       T O P SECRET//COMINT//REL T O USA,
+
+
+         UNCLASSIFIED//FOUO
+
+
+FUTURE CAPABILITIES
+
+
+                              1 6
+         UNCLASSIFIED//FOUO
+
+
+                             SECRET//COMINT//REL T O USA,
+
+
+                  Upgrades & What They Mean
+
+
+Upgrade to 10G Sensor provides additional capabilities and
+enables future upgrades:
+•Immediate Benefits:
+    - Increased speed and capacity
+   -   TS//SI signatures
+   -   Full Snort (Current sensors use packet-based Snort. 10G sensors
+       use session-based Snort.)
+   -   Multi-event Snort
+
+
+•Future Upgrades:
+   -   POPQUIZ: Real-time behavioral analytics
+   -   GNOMEVISION: De-obfuscation of malicious packages
+   -   Cryptanalytic Capabilities
+   -   Netflow: Traffic analysis with GHOSTMACHINE
+
+
+                        

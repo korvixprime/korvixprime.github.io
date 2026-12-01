@@ -1,0 +1,396 @@
+
+
+TOP SECRET//COMINT//NOFORN//X1
+
+
+TOP SECRET//COMINT//NOFORN//X1
+              ii
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+                                      (U) Preface
+
+        (U//FOUO) On 1 April 2001, a People’s Republic of China (PRC) F-8-II fighter
+collided with a U.S. Navy EP-3E electronic surveillance aircraft operating over the South
+China Sea. The EP-3E aircraft survived the collision and subsequently recovered in the
+PRC at Lingshui Airfield on Hainan Island. The crew was detained by the PRC for 11
+days before being repatriated to the United States. This report is a review and assessment
+of the EP-3E incident, as directed by the Chief of Naval Operations (CNO) and the
+Director, National Security Agency/Chief, Central Security Service (DIRNSA).
+
+        (U//FOUO) The information used to prepare this report was derived from two
+rounds of debriefing the 24 EP-3E crew members, a review of documentation relevant to
+the conduct of airborne SIGINT surveillance operations, interviews with numerous
+individuals and organizations associated with the event, data collected from reenacted
+destruction testing, and analysis of the recovered aircraft. This report details the
+materials and equipments presumed compromised to the PRC and estimates the damage
+from the compromise. It describes the crew's reactions from the time of the collision
+until the crew and aircraft came under control of the PRC at Lingshui Airfield. It reviews
+emergency processes and procedures, potential PRC actions, foreign relations impact,
+counterintelligence issues, and cryptologic crisis response. Finally, the report
+recommends actions to minimize and manage the risk of like events in the future.
+
+        (U//FOUO) This is a final report, delivered to the CNO and DIRNSA. All
+previous reports of cryptologic loss and impact from this event are superseded. The
+Commander, Naval Security Group, is responsible for coordinating analysis and reporting
+of any subsequent findings developed from examination of the recovered EP-3E.
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    iii
+
+
+TOP SECRET//COMINT//NOFORN//X1
+
+
+TOP SECRET//COMINT//NOFORN//X1
+              iv
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+                              (U) Executive Summary
+
+        (S) The collision of a PRC F-8-II with a U.S. EP-3E over the South China Sea on
+1 April 2001 triggered a series of events, the outcomes of which ranged from very good
+to very poor. Through superb airmanship and teamwork, 24 crew members and an $80
+million aircraft were saved. COMSEC keying material and ELINT data were largely
+jettisoned. The crew acquitted themselves well while detained. Conversely, sensitive
+COMINT equipment, large volumes of technical data, and SIGINT policy directives were
+compromised.
+
+        (S) This assessment addresses two interrelated tasks. The first was to review and
+assess the damage to cryptologic sources and methods from the compromise of COMSEC
+and SIGINT material and the response of the U.S. Cryptologic System (USCS) to the
+crisis. The second was to review and assess emergency destruction, classified material
+handling, communications, and emergency procedures.
+
+        (S) The USCS response to the crisis was generally good. The report makes some
+recommendations regarding policy and dissemination that should further improve
+customer support. NSA’s separate internal look at its crisis procedures promises to result
+in additional improvements.
+
+        (S) Damage to U.S. COMSEC products and methods, i.e., cryptographic devices,
+keying material, and encryption methodology, was low, primarily due to design
+philosophy. Cryptographic devices are designed in anticipation of being lost or
+compromised. The significant portion of the encryption process –the key– is normally
+changed daily. Without the key, adversaries cannot decrypt or read U.S.
+communications, even if they have obtained the cryptographic device and have the target
+communications. Procedures for superseding key are routine and efficient. In this
+incident, within 15 hours of the EP-3E’s landing in the PRC, all keying materials, except
+for the Global Positioning System (GPS) worldwide key, were superseded. The crew
+jettisoned most of the onboard keying material.
+
+        (S) There is no such holistic approach for SIGINT material. The assumption has
+been that sensitive SIGINT material will be protected or destroyed before it is lost or
+compromised. However, events again proved this premise wrong. Emergency
+destruction techniques have not kept pace with technology and are not always suited for
+an era where capabilities reside in software, not hardware. When, for a variety of
+reasons, emergency destruction was not carried out effectively, compromise of SIGINT
+capabilities to the PRC resulted. Damage to the whole of U.S. and allied SIGINT
+capability against the PRC is assessed to be low (i.e., little or no damage, recoverable in
+the normal course of operations). Damage in the realm of tactical SIGINT is assessed to
+be medium (i.e., significant damage, recoverable with concerted effort). These are worst-
+case assessments. Importantly, no national sources or methods were compromised.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     v
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+         (S) The EP-3E incident revealed SIGINT emergency destruction procedures to be
+outdated and inadequate. Moreover, individual and crew training were deficient.
+Emergency destruction training –when practiced– lacked realism and context. There
+were no readily available means or standard procedures for timely destruction of
+computers, electronic media, and hardcopy material. Procedures for control of classified
+information were generally adequate but not followed completely. Configuration of
+SIGINT systems and software lacked policy standards and management guidelines.
+Finally, destruction activities were complicated by communication problems. The crew’s
+ability to communicate was impacted by noise, system configuration, and the
+kaleidoscope of actions attendant to preparations for bailing out, then ditching, and
+finally, landing at Lingshui. Notwithstanding the chaotic circumstances on the aircraft
+following the collision, we conclude that the crew had sufficient time to jettison all
+sensitive materials. We believe that better policy, training, communications, and
+capabilities would have improved the outcome of the emergency destruction efforts.
+
+        (S) Prompt corrective action is needed in many areas. Foremost is a need to
+address a systemic complacency regarding the safeguarding of sensitive information.
+This incident clearly demonstrates the power of the unitary approach taken for COMSEC
+material, one founded on the assumption that material will be lost or compromised and
+that safeguarding information, not destroying material, is the ultimate goal. This
+philosophy led to creation of a regime designed to prevent exploitation of U.S.
+communications despite loss or compromise. A similar approach to SIGINT systems and
+information is needed commencing with the same goal of safeguarding information by
+preventing exploitation. From that basis, it is possible to shape specific means (e.g.,
+physical destruction, encryption, overwriting data) with governing standards,
+configuration management, and training to reduce or even eliminate damage from loss or
+compromise of SIGINT information.
+
+        (S) In the course of our inquiries, many have suggested the need for a universal
+solution to SIGINT destruction. Because of the range of current capabilities in use, we
+have not found one. New safeguard capabilities are needed. Promising areas of
+development include the use of encryption techniques to render information on a laptop
+useless if compromised. As plans call for more and increasingly sensitive SIGINT
+capabilities to be fielded, new safeguard capabilities are required not only for SRO
+platforms, but for all SIGINT collection activities at risk.
+
+         (U//FOUO) This report makes recommendations for improvements and suggests
+an action agency for each. Some are already completed or ongoing. All need to be
+tracked to completion, examined for applicability across all activities, not just SRO, and
+institutionalized. Failure to address these issues decisively will not just continue the
+likelihood of future losses, it will guarantee it.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     vi
+
+
+                     TOP SECRET//COMINT//NOFORN//X1
+
+
+                                 (U) Key Findings
+
+       (U//FOUO) The EP-3 Cryptologic Assessment Team reached the following
+conclusions:
+
+         (S) Potential damage to tactical U.S. SIGINT capabilities against the PRC
+          from the compromise of tactical sources and methods is assessed to be
+          medium.
+         (S) Potential damage to overall U.S. SIGINT capabilities against the PRC as a
+          result of materials compromised is assessed to be low.
+         (S//SI) The greatest potential for PRC intelligence gains is in the area of
+          analyzing and potentially emulating U.S. COMINT signals analysis
+          equipment and methodology, especially the LUNCHBOX PROFORMA
+          processor and MARTES analysis tools.
+         (U//FOUO) The incident revealed a systemic complacency regarding policy,
+          planning, and training support to EP-3E SRO missions.
+         (S) Overall damage resulting from the compromise of cryptographic
+          equipments and materials is assessed to be low.
+         (S) The greatest potential for PRC COMSEC gains is in the area of analyzing
+          and potentially emulating U.S. COMSEC tradecraft.
+         (S//SI) The fact of the U.S. ability to acquire and locate signals associated
+          with PRC submarines was compromised.
+         (S//SI) National-level U.S. SIGINT (e.g., Special Collection Service,
+          Overhead, Clandestine SIGINT) sources and methods were not compromised.
+         (S//SI) As of July 2001, the U.S. Cryptologic System has not detected any
+          changes to PRC or other countries' communications resulting from the EP-3E
+          compromise.
+         (S//SI) Compromised signals processing capabilities will not allow the PRC to
+          make any advances in exploiting U.S. encryption systems, nor will it allow the
+          PRC to discover any flaws in the protection of its own communications.
+         (U//FOUO) There was no configuration management process in place for
+          control and inventory of deployed SIGINT materials and equipments.
+         (C) The overall potential foreign relations impact from compromise of
+          materials onboard the EP-3E is assessed to be low.
+         (C) The EP-3E incident was multifaceted (e.g., military operational,
+          diplomatic, intelligence compromise) but data flow beyond the normal
+          military audience was initially limited.
+         (C) Restrictions on dissemination of "raw" SIGINT led to frustration and
+          misunderstanding among some customers.
+         (U//FOUO) No specific guidance existed regarding Mission Commander or
+          aircrew actions should an SRO aircraft be forced or, through emergency, be
+          required to land in the PRC.
+         (C) A substantial amount of non-mission-essential classified information was
+          carried onboard the aircraft.
+
+                     TOP SECRET//COMINT//NOFORN//X1
+                                   vii
+
+
+               TOP SECRET//COMINT//NOFORN//X1
+
+
+   (C) Inventory procedures did not require sufficient detail to identify reliably
+    the content of classified equipments, computers, or hardcopy materials.
+   (C) Crew training for emergency destruction was minimal and did not meet
+    squadron requirements; this deficiency was the primary cause of the
+    compromise of classified material.
+   (C) There was sufficient time to jettison all sensitive materials from the
+    aircraft.
+
+
+               TOP SECRET//COMINT//NOFORN//X1
+                             viii
+
+
+                     TOP SECRET//COMINT//NOFORN//X1
+
+
+                             (U) Table of Contents
+(U) Preface                                                                 iii
+
+(U) Executive Summary                                                       v
+
+(U) Key Findings                                                            vii
+
+1.0   (U) Introduction                                                      1
+
+2.0   (U) Methodology                                                       3
+
+3.0   (U) Collision Incident Summary                                        5
+
+4.0   (U) SIGINT Review and Assessment                                      9
+
+      4.1     (U) Key Findings
+      4.2     (U) COMINT Equipment and Documentation
+      4.3     (U) ELINT Equipment and Documentation
+      4.4     (U) SIGINT Configuration and Materials Management
+
+5.0   (U) IA Review and Assessment                                          23
+
+      5.1     (U) Key Findings
+      5.2     (U) Cryptographic Tutorial
+      5.3     (U) Cryptographic Materials and Equipments
+      5.4     (C) Potential for PRC Intelligence Gain from IA Compromises
+
+6.0   (U) PRC Potential Actions and the Cryptologic Response                29
+
+      6.1     (U) Key Finding
+      6.2     (U) SIGINT Collection Strategy
+      6.3     (U) Cryptologic Foreign Partner Impact
+      6.4     (U) PRC Sharing and Previous Access to Compromised Data
+      6.5     (U) Counterintelligence Issues
+      6.6     (C) Potential for Recovery of Jettisoned Equipment
+
+7.0   (U) U.S. Cryptologic System Crisis Response                           37
+
+      7.1     (U) Key Findings
+      7.2     (U) SIGINT Support
+      7.3     (U) IA Crisis Response
+      7.4     (U) Crisis Management
+      7.5     (U) Communications and Interagency Coordination
+      7.6     (U) SIGINT Policy Issues
+      7.7     (U) Customer Views
+
+                     TOP SECRET//COMINT//NOFORN//X1
+                                   ix
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+      7.8      (U) Crew Debriefing Procedures
+      7.9      (U) Damage Assessment Procedures
+      7.10     (U) Recommendations
+
+8.0   (U) Emergency Processes and Procedures                                43
+
+      8.1      (U) Key Findings
+      8.2      (U) Policy
+      8.3      (U) Radio Communications
+      8.4      (U) Internal Communications
+      8.5      (U) Classified and Sensitive Material Handling
+      8.6      (U) Emergency Destruction Policy, Procedures, and Training
+      8.7      (U) Crew Reaction
+      8.8      (U) Other Tactical SIGINT Platforms
+
+9.0   (U) Systemic Issues                                                   59
+
+      9.1      (U) Key Finding
+      9.2      (U) Discussion
+      9.3      (U) Recommendation
+
+(U) Glossary                                                                61
+
+(U) Appendices
+
+Appendix A     (U) Summary of Recommendations                               66
+
+Appendix B     (U//FOUO) List of Cryptologic Equipment and Information
+               Compromised                                                  72
+
+Appendix C     (U//FOUO) Cryptologic Foreign Partner Impact                 87
+
+Appendix D     (U) Destruction Test Procedures                              91
+
+Appendix E     (U) EP-3E Radio Equipment and Networks                       94
+
+Appendix F     (U) Schematic of EP-3E with Position Identifications         96
+
+Appendix G     (U) Other Tactical SIGINT Platforms                          97
+
+Appendix H     (U) Crisis Response Interviews                               101
+
+Appendix I     (U//FOUO) EP-3 Cryptologic Assessment Team Members           103
+
+Appendix J     (U//FOUO) EP-3 Incident Assessment and Review Terms
+               of Reference                                                 104
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    x
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+1.0    (U) Introduction
+        (C) The EP-3E incident resulted in compromise of classified and sensitive Signals
+Intelligence (SIGINT) and Communications Security (COMSEC) equipment and
+information. It also illuminated deficiencies in policy, emergency procedures, and
+classified material control.
+
+        (C) For damage assessment purposes, we have assumed the worst case, i.e., the
+PRC will fully exploit the compromised equipments and materials and apply what it
+learns to maximum advantage. It may be several years before we can judge how the PRC
+actually applies intelligence gained from the compromised information, and any such
+assessment will be conducted against the backdrop of ongoing upgrades to PRC
+capabilities. In some instances, we are highly confident of the nature and extent of data
+compromised; in other cases, such as those involving electronic media or the contents of
+personal notes and working aids, we are less confident. Factors affecting our confidence
+include the effectiveness of attempted destruction of the equipment, PRC ability to
+recover data from damaged media, the accuracy of crew member recall regarding
+classified information in their control, and configuration management practices.
+
+       (C) This assessment focuses on potential gains to the PRC from compromised
+equipments and materials. Damage could increase if the PRC shares compromised
+information with other nations.
+
+        (C) To characterize damage to SIGINT sources and methods and COMSEC
+products and methods, we use low, medium, and high ratings. Each term refers to the
+ability of the U.S. Cryptologic System to recover from the compromise:
+        Low:           Little or no damage, recoverable with a normal level of effort.
+        Medium:        Significant damage, recoverable with concerted effort.
+        High:          Grave damage, assessed to be unrecoverable.
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    1
+
+
+TOP SECRET//COMINT//NOFORN//X1
+
+
+TOP SECRET//COMINT//NOFORN//X1
+              2
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+2.0    (U) Methodology
+        (C) The Chief of Naval Operations (CNO) and the Director, National Security
+Agency (DIRNSA) established the EP-3 Cryptologic Assessment Team on 27 April
+2001. The team's purpose was to assess the cryptologic damage from the EP-3E's landing
+on Hainan Island and to make recommendations to improve processes and procedures for
+future Sensitive Reconnaissance Operations (SRO) missions. Representatives from the
+Department of the Navy, National Security Agency, Department of the Air Force, and
+Department of the Army served as members of the team. The team focused on all
+materials and equipments onboard the EP-3E when it departed its staging base in Japan,
+actions and decision-making during the mission and until repatriation, and the condition
+of recovered cryptologic materials and equipments. To accomplish the assessment, the
+team reviewed all materials from the crew's Hawaii debriefs, re-interviewed the entire
+crew in Maryland, met with Intelligence Community personnel, examined an EP-3E at
+Patuxent Naval Air Station, visited units engaged in SRO missions, reenacted destruction
+testing, and analyzed the recovered aircraft.
+
+        (U//FOUO) To promote openness, Navy mishap procedures were followed. Thus,
+a confidentiality memorandum, authorized by the Secretary of the Navy, was offered to
+and accepted by each individual. This agreement stated that any information provided by
+the crew would be used only for the purposes of this damage assessment and would not
+be made available for any other purpose. The purpose for offering a promise of
+confidentiality was to overcome any reluctance of an individual to reveal complete and
+candid information surround

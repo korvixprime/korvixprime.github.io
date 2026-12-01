@@ -1,0 +1,315 @@
+  TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+LEVITATION and
+
+
+                  TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+         What is LEVITATION?
+A behaviour-based target discovery project
+
+
+Multi-disciplinary team
+
+
+Prototyping and delivering advances in:
+•   Behavioural tradecraft
+•   Hypothesis tradecraft
+•   Tradecraft automation
+
+
+                     TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+           Current Hypotheses
+ Active                                             In Development
+FFU                                           GPS waypoints
+                                              Devices close to places
+                                             Telephony gaps
+
+
+Sequential numbers                           Targets of foreign SIGINT
+Obvious selector names                       agencies
+Web search terms                              Missed calls
+
+
+                    TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+                FFU Hypothesis
+Extremists use Free File                                          CJUllqI; dt>^LuU
+  Upload (FFU) sites                                              ¿u.3JuJI JILAJI
+  differently than the general
+  public.
+  Al-Qaida uses FFU sites to
+    distribute Jihadist propaganda
+  Extremists use FFU sites to
+    distribute training materials
+
+
+                 TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+           What do we need?
+A list of suspect documents
+A list of FFU URLs referring to those documents
+A list of IPs downloading those URLs
+
+
+New documents are found by CWOC (CSEC Web
+ Operations Centre) retrieval from URLs, so
+ that's the easy part.
+
+
+                      TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+                      New URLs
+CSEC's web forums team                         Previous Correlations
+2nd Party reports & alerts                       analysis
+Machine Learning                                        Using tech techniques to
+                                                          figure out what else that
+   Learning the textual
+                                                          user was up to at the
+     context for the URLs in
+                                                          same time
+     web forums
+                                                        e.g. Google analytics
+HTTP Referrers                                            cookies
+   Follow URL referrers back
+     to the originating site
+
+
+U Get STALKER Hostnar                                                        nit
+
+
+                                                                    Select values 2
+
+
+    Filter out h&avy h iters                    Selectk/alues   IP Geo and Network Info
+
+
+                                                                           nstants
+
+
+I
+I FFU Requests Master List     Remove spaces
+
+
+       Mail New URLs            Get Variables
+
+
+                                                                   Output new URLs
+
+
+           FFU Events Collection
+ATOMIC BANJO (Special Source) is collecting HTTP
+  metadata for 102 known FFU sites.
+
+
+We see about 10-15 million FFU events per day
+All the FFU Events are available thru OLYMPIA
+
+
+                        TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+ Looking for a few good documents
+We only care about the 2,200 URLs
+  that point to documents of
+  interest.
+   e.g. How to make a gas bomb                           jjjii JU4
+     www.sendspace.com/filejl
+
+Every day we sort through the 10-
+  15M events for the interesting
+  ones.
+We're finding about 350 interesting
+  download events per month.                             <4*11 CLAjjW a
+
+
+                        TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+                  Documents vary
+Chloroform in a Lowes bucket                     Bajadin Explosives Manual
+
+
+And lots of pictures of cars on fire
+
+
+                                               TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+                     Filtering out Glee Episodes
+                              A xR Ik            I!
+                                           r
+                     Create HTTFLRLINE SQL   Dummy 1      Query H T ~P_RLINE          /TCInit              Geo                Sortb/time
+
+                                      /
+Master List Extremist Documents URLs
+                                         Zrsf&e                    a
+                                                                                                                       U T C ^ a t i
+
+
+                                                                       x
+
+                          Get URI. Length                   Convert String IPs     Master FFU Hits     Add constants        Stream lookup
+
+
+                   Create HTTP_LQCATIQN SQL Dummy 2 Query HTTP_LOCATION                                4
+                                                                               Processed FFU records
+                                                                                                                                  n
+                                                                                                                         New FFU records
+
+
+                                                                                                                       TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+                                                                                                 Resulting events
+Organize *           ^    Open                                                                                                                                                     a   ^
+ •V Favorites                                                                                                                                               Type
+                                                                                                                                                                                       W
+    M      Desktop                                •   H 01-20-2012 FFU Hit Selecto                                                    06'03/201210:27...
+    4 Downloads                                          01-20-2012 FFU Hit Selecto            I ira<3                                06/03/2012 832 AM     File folder
+    V . Recent Places                                    01-20-2012 FFU Hit Selecto            »audi Arabia                           07/02/20121235 . .    File (older
+                                                         01-21-2012 FFU Hit Selecto            hfemen                                 19/03/201211:47...    File folder
+K        Desktop                                                                                                                                            File folder
+                                                         01-21-2012 FFU Hit Selectd            pccupied Palestinian Territory         08/03/201210-36...
+         'u~i Libraries                                                                                                                                     File folder
+                                                         01-21-2012 FFU Hit Selecto             »audi Arabia                          10,02/20121:41 PM
+              Documents                                                                                                                                     File folder
+                                                         01-22-2012 FFU Hit Selecto             • Occupied Palestinian Territory      07/02/2012 12:15...
+                                                         01-23-2012 FFU Hrt Selecto                                                   09/02/2012 10:41...   File folder
+
+                                                         01-25-2012 FFU Hit Selecto                                                   06/03/2012 12:20...   File folder
+         81 Videos
+         J - Music                                       01-27-2012 FFU Hit Selecto                                                   06/03/20121238...     File folder
+     ¿im HPictures
+              U H                                                                                    Occupied Palestinian Territory                         B e folder
+                                                         01-28-2012 FFU Hit Selecto                                                   09/02/2012 10:54...
+           Computer
+                                                         01-31-2012 FFU Hit Selecto              fria                                 05/03/201210:26 ...   File folder
+
+                                                                                                 Ls                                                         File folder
+                                                         02-01-2012 FFU Hit Selecto                                                   05/03/201210:36...
+         ¡»4 DVD Drive (DO
+                                                                                                                                                            File folder
+                                                         02-02-2012 FFU Hit Selecto                                                   07,<02/20121237...
+         S^ . ^^^H\\corp\users\csec_users)
+              Windows (CO                  (H-)
+                                                                                                                                                            File folder
+              shares (Y.corp) (R:)                       02-06-2012 FFU Hit Selecto                                                   08/03/2012 935 AM
+                                                                                                                                                            File folder
+                Reserved                              i> 02-13-2012 FFU Hit Selecto                                                   23/03/201210^)2 ...
+                                                                                                                                                            File folder
+          ffl, Share.l                                   02-13-2012 FFU Hit Selecto                                                   08/03/2012 952 AM
+                                                                                                                                                            File folder
+                                                         02-14-2012 FFU Hit Selecto                                                   05/03/2012 10-57...
+          B - Share_2
+                                                                                                                                                            File folder
+          $     5hare_3                                  02-15-2012 FFU Hit Selecto                                                   22/03/201212:25 ...
+                                                                                                                                                            File folder
+          Q5. Share_4                                    02-17-2012 FFU Hit Selecto                                                   09/03/2012 857 AM
+                                                                                                                                                            File folder
+          fig. Share_5                                   02-18-2012 FFU Hit Selecto                                                   05/03/20121:16 PM
+                                                                                                                                                            File folder
+          ffl Share_6                                    02-20-2012 FFU Hit Selecto                                                   09/03/2012 855 AM
+                                                                                                                                                            File folder
+          GS- Tempshare                                  02-22-2012FFU Hit Selector                                                   09/03/2012 8-54 AM
+                                                                                                                                                            File folder
+              apps (\\corp\groups\sigirrt) (SO           02-24-2012 FFU Hit Selecto                                                   09./03./2012 950AM
+                                                                                                                                                            File folder
+    %      Network                                       02-28-2012 FFU Hit Selecto                                                   09/03/2012 2:26 PM
+                                                                                                                                                            File folder
+           Control Panel                                 02-28-2012 FFU Hit Selecto                                                   20/03/2012 933 AM
+                                                                                                                                                            File folder
+           Recycle Bin
+                                                         02-28-2012 FFU Hit Selecto                                                   20/03/2012 9-53 AM
+                                                                                                                                                            File folder
+    | 3 j CERRJD DM Extension
+                                                         03-01-2012 FFU Hit Selecto                                                   22/03/201212:45 ...
+                                                                                                                                                            File folder
+           SQl Developer
+                                                         03-03-2012 FFU Hit Selecto                                                   22/03/2012 I d S PM
+                                                                                                                                                            File folder
+    1,     XMind
+                                                         03-03-2012 FFU Hit Selecto                                                   27,-03/20121059...    File folder
+    ^      sqldevetoper-33.06.82
+
+
+                                                      m
+                                                         03-04-2012 FFU Hit Selecto                                                   22/03,20121:29 PM     File folder
+                                                         03-07-2012 FFU Hit Selecto                                                   27/03/20121258...     File folder
+
+
+                                                      M
+                                                      m
+                                                         03-07-2012 FFU Hit Selecto                                                   28/03/201211:07...    File folder
+
+
+                                                      m
+                                                         03-10-2012 FFU Hit Selecto                                                   28/03/201213:13 ~     File folder
+                                                         03-16-2012 FFU Hit Selecto                                                   28/03/20121« PM       File folder
+                                                         03-20-2012 FFU Hit Selecto                                                   29/03/20121138...     Microsoft Excel W...
+                                                      ®3 FFU From Mathieu                                                             09/03/2012 3:02 PM
+                 01-20-2012 FFU Hit Selector)                   Díte modified: 06/03/2012 10-J7 AM       Offline status: Online
+                 FA* fnlrW                                  Offline •vnilahiliiv Nrrt J.->U*h!«
+
+
+             TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+Start analysis with event info
+FFU hit from selector m H H I I I H o n
+7/03/2012 7:46:51 geolocated to Kenya,
+accessing The Explosives Course through
+FFU site sendspace.com with HTTP user
+agent Mozilla/5.0 (Ubuntu; X l l ; Linux
+x86_64; rv:9.0.1) Gecko/20100101 Firefox/
+9.0.1
+
+
+                                                                         TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+               Correlating other selectors with the IP
+                                             FFU hit from s e l e c t o r H H H o n
+                                             7/03/2012 7:46:51 geolocated to Kenya,
+                                             accessing The Explosives Course through
+                                             FFU site sendspace.com with HTTP user
+                                             agent Mozilla/5.0 (Ubuntu; X l l ; Linux
+                                             x86_64; rv:9.0.1) Gecko/20100101 Firefox/
+                                             9.0.1
+
+
+  :
+      I Can we correlate any other selectors with this IP address?   Mutant Broth query on IP          for 5 hours on either side of 7/03/2012 7:46:51
+B *
+          W — M — M — W B I I I   HIilW »III I
+
+
+                                                                                                            682 events including 77 with an exact match of the user agent above yielding
+                                                                                                            3 Farehonk ID • • • H a       Goonle Prefid C o o k i e ^ ^ ^ ^ ^ ^ H a n
+                                                                                                            M.Adnxs Uuid2 C o o k i e M                    an M_Quantserve Mc Cookie
+                                                                                                                                          and a Google Prend    C o o k i e H H H H H
+
+
+                                                                                                                                                   Kl
+                                                                                                                                                  Ü FFU Hit Selector     •    J d a r c h 7,2012. Mutant Broth query..xlsx 8 ]
+
+
+                                                                                  TOP SECRET//SI//REL CAN, AUS, GBR, NZL, USA
+
+
+                               Correlating Facebook cookie
+                                              FFU hit from s e l e c t o r | | | | H o n
+                                              7/03/2012 7:46:51 geoiocated to Kenya,
+                                              accessing The Explosives Course through
+                                              FFU site sendspace.com with HTTP user                                                                            Open Source research indicates
+                                              agent Mozilla/5.0 (Ubuntu; X l l ; Linux                                                                         that the user of Facebook ID
+                                                                                                                                                                           •       based in Dubai,
+                                              x86_64; rv:9.0.1) Gecko/20100101 Firefox/
+                                                                                                              

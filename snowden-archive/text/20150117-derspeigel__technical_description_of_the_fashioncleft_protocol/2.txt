@@ -1,0 +1,317 @@
+ining crypto keys and other information (e.g. Implantld's, Targetld's).
+All Session Announcements must have two 128-byte RSA-encrypted header blocks. The
+Infrastructure and Implant Header blocks are encrypted using the RSA-128 algorithm. Metadata
+blocks and (optionally) Data Packets are encrypted using the RC6-16 algorithm in Output
+Feedback Mode (OFB). See the Key Management diagram below.
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                      DRV FM: NSA/CSSM 123-2
+                                                                                                               Dated: 24 Feb 98
+                                                                                                                  DECLON: X I
+  r.eL,ir,,... ,-,-,- „       .           „             ..            Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                       Page   11 Of 2 6       Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                                            Classification: Top Secret // COMINT // X I
+
+
+                                                                  TOP SECRET//COMINT//2 0291123
+
+
+                                                        "Low Side"                                             ROOTKNOT               "High Side"
+
+
+                                                            ACP                                                      CATCHER
+                                CNE                                             SURPASSPIN                ETCHER                     SURPASSPIN
+
+
+           r                                                                                                         r
+                        TECHNIQUE                                                     OUTER                                               INNER
+                                                                  r
+                                                        1             Deployed Keys                                       Deployed Keys
+                                                                                                                                                                  1
+               Deployed Keys
+
+                   Infrastructure Key (RSA Pub)                            Infrastructure Key (RSA Pvt)
+
+                    Implant Key (RSA Pub)                                     Implant Key (RSA Pvt)
+
+                       Exfil Key Modifier (RC6)
+                                                                                                                                 Exfil KeyModifer (RCS)
+
+
+                  I                   Exfil Key (RC6)
+                                                                                                                             I                  Exfil Key (RC6)
+
+
+                 Session Key(RC6)                                         ^    Session Key (RC6)                             Session Key(RC6)
+
+
+                        Í
+                  Random Generator
+                                             Session
+                                            Generated
+                                              Keys
+                                                                                                 Session
+                                                                                                Generated
+                                                                                                  Keys
+                                                                                                                                                     Session
+                                                                                                                                                    Generated
+                                                                                                                                                      Keys
+
+
+                                                                  Figure 2.2-1: (U) Key Management
+
+               (TS//SI) Each CNE technique will contain the following deployed keys:
+
+                            •         Infrastructure Header Key (RSA public)
+                            •         Implant Header Key (RSA public)
+                            •         Shared Key (RC6); [called Exfil Key Modifier (RC6) in diagram above]
+ As shown above, the Infrastructure and Implant private keys are retained/protected within
+ FLAXENPRECEPT (and are never deployed to the Implant!).
+
+         (TS//SI) The first RSA public key (the Infrastructure Key) is a global key that is common to
+ many CNE techniques/targets and provides access to FLAXENPRECEPT; it is used to encrypt
+ the Infrastructure Header. The Infrastructure private key is used to decrypt the Infrastructure
+ Header, and a SHA-1 Hash of bytes 20-127 is computed and compared against bytes 0-19 to
+ validate successful decryption.
+
+         (TS//SI) The second RSA public key (the Implant Key) is a unique key for the CNE
+ technique to use on a specific target and will be used to support command and exfiltration
+ functions; it is used to encrypt the Implant Header. The Implant private key is used to decrypt the
+ Implant Header, and a SHA-1 Hash of bytes 20-127 is computed and compared against bytes 0-
+ 19 to validate successful decryption. The Implant Header contains CNE technique-specific
+ information (i.e., Implant Operation), a Session Key (16-bytes) and Message Indicator (Ml); for
+ each session, a new Session Key (RC6) and Ml are generated randomly by the implant.
+
+
+        CLASSIFICATION: TOP SECRET // COMINT // X I                                                                                  DRV FM: NSA/CSSM 123-2
+                                                                                                                                                                  Dated: 2 4 F e b 98
+                                                                                                                                                                      DECLON:     XI
+
+r.eL,ir,,...
+        ,-,-,- „ . „ ..                                                                                               Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                                                         Page        12 Of 2 6              Las[ p m t e ( j & 3 S S ( m 02:15:00        p M
+
+
+                                  Classification: Top Secret // COMINT // X I
+
+
+        (TS//SI) The Exfil Header is encrypted/decrypted using the Session Key (RC6) and Ml
+from the Implant Header. Success is verified by comparing decrypted Exfil Header bytes 12-15
+with decrypted Implant Header bytes 48-51.
+
+        (TS//SI) A Composite Exfil Key (RC6) is computed by combining the Session Key (RC6)
+with the Shared Key (RC6). First, populate a 32-byte array with the 16-byte Shared Key followed
+by the 16-byte Session Key. Next, perform a SHA1 hash of this byte array. The first 16 bytes of
+the resultant SHA1 hash is the Composite Exfil Key (RC6).
+
+        (TS//SI) The Metadata Block contains SHELLGREY tags and is encrypted/decrypted
+using the Composite Exfil Key (RC6) and Ml+l, where (+1) represents adding one, represented
+as a big-endian 4-byte word, to the last four bytes of the Ml from the Implant Header (bytes 88-91
+). The CRC-16 of the decrypted Metadata Block is computed and compared against decrypted
+Exfil header bytes 2-3 to validate successful decryption.
+
+     (TS//SI) The Data Packets are optionally RC6 encrypted or munged as specified by
+SHELLGREY tags as described in section 2.3.2.
+
+    2.3.     (U//FOUO) Data Packets
+        2.3.1    (U//FOUO) Data Packet Description
+             (S//SI) Data packets are IP packets, which may or may not be a copy of an intercepted IP
+             packet. These packets have a valid IP header, to allow the packet to be routed to the LP
+             address. Other bytes within this packet may be altered to allow the packet to pass the
+             target's egress filters, and/or satisfy a specific packet selection criterion. The SHELLGREY
+             tags contained within the Metadata Block specify reconstruction and decryption commands
+             that are processed in the order in which they occur, to transform the received Data Packet
+             into the desired data format for further processing. The reconstruction result is therefore
+             highly dependent on the specific reconstruction tags used and the order in which they
+             occur. For example, as shown below, the received Data Packet always contains an IP
+             header, but the SHELLGREY tag PACKET_IP4_REMOVE can be used to remove the
+             IP4 header. Subsequent SHELLGREY commands could then operate on either the
+             remaining "Packet buffer" layer, or on the Transport layer (if it exists).
+                         Table 2.3.1-1 (U) Packet Layers
+           Packet data
+           IP header (mandatory)     IP data (optional)
+                                     Transport header (optional         Transport data (optional)
+                                     )
+        2.3.2    (U//FOUO) Data Packet Encryption
+             (C//SI) Packets will be encrypted, munged, or unencrypted. The encryption mode and the
+             portion of the packet that is encrypted/munged are indicated in the Metadata Block using
+             SHELLGREY tags. There are three possible encryption values for exfil type - Packet:
+             None, Munge and RC6/Composite. None should be used only when less processing
+             power is available than required to Munge the data. Munge should be used only when less
+             processing power is available than required to perform full RC6/Composite mode
+             encryption.
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                         DRV FM: NSA/CSSM 123-2
+                                                                                                                  Dated: 24 Feb 98
+                                                                                                                     DECLON: X I
+c.CLJ1„.in ,_„    „         .        „       ~          7         r-c      Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                        Page       13 Of 2 6     Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                   Classification: Top Secret // COMINT // X I
+
+
+        2.3.2.1 (U//FOUO) Encryption: NONE
+
+            (C//SI) Encryption type "NONE" is implied if none of the encryption related SHELLGREY
+            tags described below are present within the Metadata Block.
+        2.3.2.2 (U//FOUO) Encryption: Munge
+
+            (C//SI) Munge is defined as a l or 4 byte pattern XOR-ed with the data. When a 1 byte
+            pattern is used the data is also XOR-ed with the positional index modulo 255. The munge
+            pattern and the portion of the Packet Layer that is munged are passed during the Session
+            Announcement in the meta-data block as one of the tags listed below. This pattern must be
+            consistent throughout the session, and should not be changed in mid session. The
+            SHELLGREY tags are:
+                        Table 2.3.2.2-1 (S/SI) Munge SHELLGREY tags
+
+        Name                              Tag     Values                  Packet Layer
+
+        EXFIL_MUNGE_BYTE                  3C      1-byte unsigned         No operation
+        (deprecated: do not use)                  munge-byte
+
+        EXFIL_MUNGE_WORD                   80,    2-byte unsigned
+                                           14     munge-bytes[2]
+        (deprecated: do not use)
+
+        For all tags below, apply DEMUNGE to:
+              specified layer, starting at offset, for length bytes
+              (length = OxFF = end of packet)
+
+        PACKET                            86,     3-byte unsigned         Packet data
+        _DEMUNGE8                         08      munge-byte,
+                                                  offset-byte,
+        PACKET                            86,     length-byte             IP data
+        _DEMUNGE8JP4                      09
+                                                  out[i+offset] =
+        PACKET                            86,     in[i+offset] xor        Transport data
+        _DEMUNGE8_IP4_TRANSPORT           11      munge-byte xor
+                                                  (i mod 255)
+
+        PACKET                            86,     6-byte unsigned         Packet data
+        _DEMUNGE32                        OA      munge-bytes[4],
+                                                  offset-byte,
+        PACKET                            86,                             IP data
+        _DEMUNGE32_IP4                    OB      length-byte
+
+        PACKET                            86,     out[i+offset] =         Transport data
+        _DEMUNGE32_IP4_TRANSPORT          12      in[i+offset] xor
+                                                  munge-bytes[i mod 4]
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                        DRV FM: NSA/CSSM 123-2
+                                                                                                                 Dated: 24 Feb 98
+                                                                                                                    DECLON: X I
+  r.eL,ir,,... ,-,-,- „        .             „              ..         Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                          Page    14 Of 2 6     Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                     Classification: Top Secret // COMINT // X I
+
+
+         2.3.2.3 (U//FOUO) Encryption: RC6/Composite
+
+              (C//SI) RC6/Composite is defined as RC6 encryption using Output Feedback Mode (OFB)
+             mode, using the Composite Exfil Key (RC6), with a different Ml for each data packet. For
+             each data packet an independent packet Ml is computed from the base Ml sent in the
+             Implant Header, modified by one or more bytes from the data packet IP header. This
+             allows each data packet to be decrypted separately, regardless of previous packet losses.
+             The Ml modifier is specified as mimOffset and mimLength (in bytes) into the IP header.
+
+
+             (C//SI) The Ml modifier defaults are (mimOffset=4, miml_ength=4), which specify bytes 4-7
+             from the IP header::
+                      •    IP Identification Field ( 2 bytes)
+                      •    IP Flags, (3 bits)
+                      •    IP Frag ment Offset (13 bits).
+             (C//SI) To compute the individual packet Ml, the Ml modifier bytes from the IP header are
+             XOR-ed with the base Ml from the Implant Header as follows:
+                      •    packetMI[0..15] = implantHeader.MI[0..15] = implantHeader[76..91]
+                      •    packetMI[i] A = IPheader[i+mimOffset];       {¡=0..miml_ength-l}
+
+
+             (C//SI) The portion of the Packet Layer that is encrypted is passed during the Session
+             Announcement in the meta-data block as one of the tags listed below. The SHELLGREY
+             tags are:
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                           DRV FM: NSA/CSSM 123-2
+                                                                                                                    Dated: 24 Feb 98
+                                                                                                                       DECLON: X I
+ r . e L ,ir,,...,-,-,-„ . „             ..                 Last                  Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                            Page   15 Of 2 6       Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                          Classification: Top Secret II COMINT II X I
+
+
+                                Table 2.3.2.3-1 (S/Sl) RC6/Composite SHELLGREY tags
+
+
+                Name                               Tag       Value                         Packet Layer
+
+
+                                                   eo O
+                                                   to" Li-
+                PACKET_DECRYPT_RC6                           16-byte key,                  No Operation
+                (deprecated: never                           16-byte Ml
+                implemented)
+
+                PACKET_RC6_MI                      86,       16-byte Ml
+                (deprecated: never                 10
+                implemented)
+
+                PACKET_RC6_MI_MODI Fl ER           86,       2-byte unsigned               IP header
+                                                   16
+                                                             mimOffset-byte,
+                                                             1 < mimLength-byte < 16
+
+                For all tags below, apply RC6/Composite Decrypt to:
+                     specified layer, starting at offset, for length bytes
+                     (,length = OxFF = end of packet)
+
+                PACKET_DECRYPT_RC6                 86,       2-byte unsigned               Packet data
+                                                   13
+                                                             offset-byte,
+                PACKET_DECRYPT_RC6_I P4            86,       length-byte                   IP data
+                                                   14
+
+                PACKET_                            86,                                     Transport data
+                DECRYPT_RC6_IP4_TRANSPORT          15
+
+
+         2.4.      (U//FOUO) Transmission
+                    (U//FOUO) Session Announcements can be transmitted in several ways. These are:
+
+                       •   Raw IP packet (TCP/UDP/ICMP), sent to predetermined LP and port.
+
+                       •   TCP connection
+
+                       •   Steganographlc Tunnel
+
+                   (U//FOUO) Using a raw IP packet, a single IP packet would be constructed where the SA would be
+                   contained within the IP transport protocol's payload. The IP and transport protocol (TCP/UDP/ICMP)
+                   would be constructed to route the packet to a predetermined destination IP address, IP protocol, and
+                   for TCP/UDP the port number. This method provides no reliable transport. Note: Currently, only
+                   UDP SA packets have been implemented.
+
+
+        CLASSIFICATION: TOP SECRET // COMINT // X I                                           DRV FM: NSA/CSSM 123-2
+                                                                                                                Dated: 24 Feb 98
+                                                                                                                   DECLON: X I
+r.eL,ir,,... „ . „ ..                                                ic   „f oc     Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                                    Page 16 Of 26         Last Printed 6/15/2009 02:15:00 PM
+
+
+                                        Classification: Top Secret // COMINT // X I
+
+
+                (U//FOUO) Using a TCP connection, the SA would be sent as stream data to a predetermined
+                destination IP address and TCP port number. This method offers not only reliable network transport,
+                by allows acknowledgement feedback from the LP, making this method reliable.
+
+                (U//FOUO) Using a steganographic tunnel the SA would hide within a higher-level network protocol.
+                This method offers both improved OPSEC from detection, but also offers reliable transport by
+                allowi

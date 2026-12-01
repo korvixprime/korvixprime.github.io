@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lovely Horse · Snowden Archive · Korvix Prime</title>
+  <meta name="description" content="Full-text search of the Snowden documents published by news outlets from 2013 to 2018, with dates, outlets and classification markings.">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="Lovely Horse · Snowden Archive · Korvix Prime">
+  <meta property="og:description" content="Full-text search of the Snowden documents published by news outlets, 2013 to 2018.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../snowden-archive/archive.css">
+</head>
+<body class="page-graph page-archive">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html" aria-label="Korvix Prime home">
+        <img src="../../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../../index.html#cover">What we cover</a>
+        <a href="../../index.html#latest">Latest</a>
+        <a href="../../index.html#about">About</a>
+        <a href="../../usaid-files-graph.html">USAID Files</a>
+        <a href="../../snowden-archive.html">Snowden Archive</a>
+        <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="d-title">
+      <div class="wrap">
+        <p class="muted"><a href="../../snowden-archive.html">← Back to search</a></p>
+        <div class="page-hero">
+          <span class="section-label">Snowden Archive · The Intercept · 2015-02-04</span>
+          <h1 id="d-title">Lovely Horse</h1>
+        </div>
+        <p><a class="btn btn-ghost arc-pdf" href="../pdfs/2015/20150204-theintercept__lovely_horse.pdf" rel="noopener">Open the original PDF</a></p>
+        <dl class="arc-meta"><dt>Published</dt><dd>2015-02-04 by The Intercept</dd><dt>Pages</dt><dd>2</dd><dt>File size</dt><dd>67 KB</dd><dt>Text source</dt><dd>Embedded PDF text</dd><dt>Highest marking found</dt><dd>TOP SECRET</dd><dt>Markings found</dt><dd>TOP SECRET STRAP1 COMINT</dd><dt>Declassify on</dt><dd>None found</dd><dt>Dates mentioned</dt><dd>6 February 2012</dd><dt>File name</dt><dd>20150204-theintercept__lovely_horse.pdf</dd></dl>
+        <p class="arc-nav"><a data-prev href="20150128-theintercept__cse_presentation_on_the_levitation_project.html">← Previous document</a> <a data-next href="20150204-theintercept__nato_civilian_intelligence_council_cyber_panel.html">Next document →</a></p>
+        <details class="arc-text" open><summary>Extracted text</summary><pre id="t">TOP SECRET STRAP1 COMINT
+The maximum classification allowed on GCWiki is TOP SECRET STRAP1 COMINT. Click to report inappropriate content.
+                                                                                                                                                     For GCWiki help contact: webteam [REDACTED] Support page
+
+
+LOVELY HORSE
+From GCWiki
+Jump to: navigation, search
+                          LOVELY HORSE.JPG
+                                                                                                                                                                                          LOVELY HORSE2.JPG
+
+
+LOVELY HORSE is a TCP Task Order 144 initiative as part of CDO (formerly NDIST) and the Cyber Theme towards developing Open Source capability. So far, we have worked towards making structured datasets available on the high side for analysts to use - this data is available within HAPPY TRIGGER. We are now looking
+towards making use of more unstructured information (blogs, forums, Twitter). LOVELY HORSE seeks to experiment with provision of an indexed repository of unstructured information that can be used to push content of interest to individual analysts via a variety of mechanisms.
+
+The initial LOVELY HORSE prototype can be accessed from here. See below for more details.
+
+
+         See also — BIRD SEED
+
+
+Contents
+       1 Problem statement
+       2 Initial prototype
+              2.1 Current sources
+       3 Future development concept
+              3.1 Team
+              3.2 Sources
+              3.3 Processing
+                     3.3.1 Content
+                     3.3.2 Metadata
+                     3.3.3 Index
+                            3.3.3.1 How to generate a pot of tags?
+              3.4 Feedback mechanism
+              3.5 Visualisation and Access
+       4 Your Thoughts
+
+
+[edit] Problem statement
+Analysts are potentially missing out on valuable open source information relating to cyber defence because of an inability to easily keep up to date with specific blogs and Twitter sources. Accessing these resources involves using specific JEDI terminals, or reading up at home. We need to make this information available to analysts on the
+high side at their normal terminals.
+
+However, there is a balance to be found - analysts don&#x27;t have the time to spend hours and hours reading through loads of blogs. In addition, we don&#x27;t want this repository to be yet another tool that analysts have to access - this information needs to be incorporated into existing workflows.
+
+We need to find a way to index this information so that analysts only get a relevant subset of this information pushed to them.
+
+
+[edit] Initial prototype
+We are working with JTRIG to make use of the existing BIRDSTRIKE architecture for capturing tweets from Twitter. We are also working with CISA around techniques they are developing to capture blog content. Both of these obviously take time, and are slower burn objectives.
+
+In the meantime, we are running an initial prototype, where Twitter and (and subject to legal/security approval) blog content is manually scraped and uploaded to GCDesk. This content is accessible by way of personalised RSS feeds. Individual users can choose their preferences, in terms of which Twitter accounts and blogs they want to
+follow, and a personalised RSS feed is generated automatically for them to which they can subscribe.
+
+This can be used by anyone, and can be accessed from here. Your personal RSS is linked from the LOVELY HORSE website.
+
+As stated previously, this is a manual update at the moment, and will initially be maintained on a best endeavours basis (hopefully roughly daily). Once the BIRDSTRIKE architecture comes on line, this will be updated in real time.
+
+For any requests for new Twitter feeds you wish to be able to subscribe to, please get in touch.
+
+[edit] Current sources
+
+Currently, we&#x27;re bringing in the following list of Twitter accounts. To request new ones, please submit your requests, with a brief justification, via the suggestion box on LOVELY HORSE
+
+      0xcharlie
+      alexsotirov
+      anonops
+      anonymousirc
+      anon_central
+      anon_operations
+      bradarkin
+      CeRTFi
+      danchodanchev
+      daveaitel
+      dinodaizovi
+      diocyde
+      egyp7
+      GoVCeRT_NL
+      halvarflake
+      hdmoore
+      hernano
+      JaNeTCSiRT
+      kevinmitnick
+      lennyzeltser
+      lulzsec
+      mdowd
+      mikko
+      msftsecresponse
+      operationleaks
+      owasp
+      pusscat
+      Shadowserver
+      snowfl0w
+      taosecurity
+      taviso
+      teamcymru
+      thegrugq
+      TheHackersNews
+      tinman2k
+      VuPeN
+      WTFuzz
+
+
+[edit] Future development concept
+The rest of this page is constituted from ideas that we currently have about LOVELY HORSE.
+
+[edit] Team
+
+It will be delivered by TCP&#x27;s TO144 team.
+
+[edit] Sources
+
+Initially we need to identify a series of sources. We currently have a list of around 60 blog and Twitter sources that have been identified by CDO analysts and cyber defence experts from Detica, and most of these have been approved for collection by MP-LEG.
+
+Information will arrive in unstructured &#x27;information articles&#x27;. In the context of a blog, an article would be a post; on Twitter, an article would be a tweet.
+
+Blog sources:
+
+These sources have currently been approved by MP-LEG (see approvals spreadsheet in DISCOVER)
+
+      http://www.secureworks.com/research/blog/
+      http://www.secureworks.com/media/blog/
+      xs-sniper.com/blog
+      bugix-security.blogspot.com/feeds/posts/default
+      carnal0wnage.attackresearch.com/rss.xml
+      intrepidusgroup/insight/feed
+      www.offensivecomputing.net/?q=node/feed
+      rdist.root.org/feed/
+      www.darknet.org.uk
+      imthezuk.blogspot.com
+      dogber1.blogspot.com/
+      www.ragestorm.net/blogs/
+      blog.mandiant.com
+      www.openrce.org
+      feeds.trendmicro.com/Anti-MalwareBlog
+      blogs.technet.com/b/msrc/rss.aspx
+      blogs.adobe.com/psirt/feed
+
+
+These sources are currently not approved by MP-LEG
+
+      www.f-secure.com/weblog/weblog.rtf
+      www.f-secure.com/exclude/vdesc-xml/latest_50.rss
+      feeds.feedburner.com/GoogleOnlineSecurityBlog
+      securityvulns.com
+      feeds.feedburner.com/infosecResources
+      targetedemailattacks.tublr.com
+
+
+Twitter sources:
+
+The advice from MP-LEG on this issue is that &quot;provided the accounts you are selecting for acquisition meet the criteria as agreed in the approvals spreadsheet, i.e. those of “academics specialising in the identification and investigation of vulnerabilities and malware”, there is no need to seek authorisation for each individual Twitter account.&quot;
+Our selection of Twitter sources is currently as listed above, but will undoubtedly increase over time.
+
+Further potential sources of interest are found at Computer_security_news_and_views
+
+[edit] Processing
+
+Initially, these articles get processed into three components:
+
+[edit] Content
+
+The content will be the full textual content of the article. This will be stored as some sort of CLOB in a database.
+
+[edit] Metadata
+
+We would strip metadata from the article such as
+
+         Author/Source
+         Datetime of submission
+
+and used this to update a Source Directory - information about the individual sources. For example:
+
+         Author
+         Number of articles in LOVELY HORSE
+         Average usefulness rating - see feedback mechanism
+         Tags of subject matter linked with this source? - see indexing
+
+[edit] Index
+
+This is the important bit. The aim is to index the unstructured information so that it can be linked back to
+
+         An analyst&#x27;s particular interest
+         As enrichment to an existing investigation
+
+The proposed idea is to make use of tagging (defining &#x27;indexing&#x27; as &#x27;identifying keywords&#x27;). Each article would be tagged with information that had been extracted from it. These tags could be IP addresses, domains, or any text string from within the content of the article. Effectively these tags are the output of entity extraction, and this list of
+tags would then be associated with that article.
+
+Similarly, lists of tags are associated with individual analysts, to define their specific interest set.
+
+[edit] How to generate a pot of tags?
+
+
+We would need a pot of tags that becomes our entity set which we&#x27;re extracting from new articles coming in. How to generate this pot of tags?
+
+         Simple idea would be to regex for IP addresses and domains to start off with.
+         Could index every capitalised word in a blog title.
+         Could get analysts to provide a list of keywords they are specifically interested in.
+         Could we extract keywords from existing analyst toolsets - for instance, do analysts tag investigations within Palantir?
+         Analysts should be encouraged to tag articles they read
+
+There is potential to link this entity extraction initiative in with corporate entity extraction tools that may provide more sophisticated matching.
+
+         Could try and analytically identify tags. Whole articles could be tokenized and a word count generated. If a particular term appeared, say, 4 or 5 times in the current week, but not last week, then maybe that&#x27;s a new trend? In which case we should add this term to the pot of tags.
+
+[edit] Feedback mechanism
+
+Important to allow analysts easy ability to appraise usefulness of information. Analysts should be able to &#x27;like&#x27; content from whichever interface they&#x27;re accessing the content. If an analyst likes a particular article, tags from that article are automatically added to their personal tag list.
+
+Articles can have a usefulness rating assigned to them - generate some metric on the lines of (number of &#x27;likes&#x27;/number of views). Articles that have a usefulness rating over a specific threshold could be pushed to all analysts. An average of the usefulness ratings across all articles from one source can be used to appraise different sources -
+almost becomes a crude &#x27;confidence factor&#x27; in the information - should I trust/act upon this information?
+
+[edit] Visualisation and Access
+Need to be different ways analysts access and view this content.
+
+         Palantir - as enrichment to existing investigations. Similarly to the current enrichment helper, any articles that had tags which are entities within the investigation are flagged up. The content should then be viewable in a human readable format within Palantir.
+         Alerts - analysts should be alerted when a new article is tagged with a tag from their interest set. How should this alerting happen? Email? RSS feed?
+         General search, there should be LOVELY HORSE front end that can be used for analysts to search across the whole repository. Would want to investigate tools that can provide Google-like searching (need to investigate MERA PEAK, NSA&#x27;s LEXHOUND).
+         May need to be a timeframe element in the enrichment, content that is 2 years old may not be relevant.
+
+                                                                                                                                                                                                                                                                                                                              POC: [REDACTED]&lt; (mail             )
+
+
+[edit] Your Thoughts
+If you&#x27;ve got any thoughts on this initiative, please get in touch either directly to [REDACTED], or feel free to edit this section and add them below:
+
+
+Retrieved from &quot;[REDACTED]&quot;
+
+Views
+
+
+         Page
+         Discussion
+         Edit
+         History
+         Delete
+         Move
+         Watch
+         Additional Statistics
+
+Personal tools
+
+Navigation
+
+
+         Main Page
+         Help Pages
+         Wikipedia Mirror
+         Ask Me About...
+         Random page
+         Recent changes
+         Report a Problem
+         Contacts
+         GCWeb
+
+Search
+
+
+                                 Go     Search
+
+Toolbox
+
+
+         What links here
+         Related changes
+         Upload file
+         Special pages
+         Printable version
+         Permanent link
+
+
+         This page was last modified on 6 February 2012, at 09:40.
+         This page has been accessed 538 times.
+         All material is UK [http://www.gchq/organisation/ck/opensource/policy_strategy/copyright/ Crown Copyright] © 2008 or is held under licence from third parties. This information is exempt under the Freedom of Information Act 2000 (FOIA) and may be exempt under other UK information legislation. Refer any FOIA queries to
+         GCHQ on 01242 221491 x30306 or infoleg@gchq.gsi.gov.uk
+         Privacy policy
+         About GCWiki
+         Disclaimers
+
+TOP SECRET STRAP1 COMINT
+The maximum classification allowed on GCWiki is TOP SECRET STRAP1 COMINT. Click to report inappropriate content.</pre></details>
+        <p class="graph-note">Text, markings and dates were extracted automatically and may contain errors. The PDF is the authoritative copy.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../../index.html">
+            <img src="../../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../../index.html#cover">What we cover</a>
+          <a href="../../index.html#latest">Latest</a>
+          <a href="../../index.html#about">About</a>
+          <a href="../../usaid-files-graph.html">USAID Files</a>
+          <a href="../../snowden-archive.html">Snowden Archive</a>
+          <a href="../../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+          <!-- PENDING counsel/terms confirmation: include this Grok credit only if counsel confirms SpaceXSI/Grok terms apply to these portraits. Exact tool, prompt, and commercial-use terms are currently UNCONFIRMED. -->
+          <!-- <p class="footer-meta">Team portraits created with Grok. These images are AI-generated and are not photographs of real people.</p> -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../snowden-archive/doc.js" defer></script>
+  <script src="../../js/follow-card.js?v=2" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

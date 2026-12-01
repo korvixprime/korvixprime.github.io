@@ -1,0 +1,250 @@
+station to bear when and where necessary. It builds on
+                                                                       set of expert analysts from IC elements, other
+     today’s deployable organizational models and rests on
+                                                                       U.S. Government departments, academia, and
+     several principles: development of small tactical teams
+                                                                       non-governmental organizations. They would
+     capable of rapid deployment and long, autonomous
+                                                                       have trusted and secure means to communicate
+     operation in a variety of environments; a small logisti-          with these partners that would enable real-time
+     cal and communications footprint that is largely carry-           exchange while protecting the most sensitive
+     in/carry-out; and a robust, self-sufficient communica-            operational details.
+
+
+10                                                SECRET//REL TO USA, FVEY
+
+
+                                                     SECRET//REL TO USA, FVEY
+
+
+Illustrative Example
+(U) Responsive Presence
+
+
+                                              2.   (S//REL) The United States quickly
+                                                   deploys multidisciplinary teams to the
+                                                   region, making heavy use of non-official
+                                                   cover. These teams carry in highly
+                                                   secure data exfiltration gear, erect a
+                                                   signals intelligence capability, and build
+                                                   a human collection network.
+
+
+1.   (S//REL) The Caucasus region be-                                                                  3.   (S//REL) Deployed teams access IC
+     comes a flashpoint after the discovery                                                                 and non-U.S. Government experts who
+     of vast new energy reserves under the                                                                  augment their cultural and linguistic
+     Caspian Sea. As China, Russia, Iran,                                                                   expertise and provide real-time analysis
+     the European Union, and the United                                                                     to improve field operations and shape
+     States jostle for political influence,                                                                 policy.
+     ethnic hostilities draw them toward
+     armed conflict.
+
+
+                                                                                         Quadrennial Intelligence Community Review Final Report 2009
+
+                                                     SECRET//REL TO USA, FVEY                                                                          11
+
+
+                                                    SECRET//REL TO USA, FVEY
+
+
+                            (U) Strategic Hedge:
+                            Technology Acquisition by All Means
+
+
+     (C//REL) QICR identified two scenarios in 2025 in which        (U) Sample Key Capabilities
+     the United States’ technological and innovative edge
+     slips—despite our countervailing efforts—and shifts              • (S//REL) S&T Analysis. The IC would monitor sci-
+     to denied areas. Under one scenario, a bloc of states               entific and trade journals, patent filings, and other
+     actively seeking to undermine U.S. geostrategic leader-             “gray material” datastreams, enabled by technolo-
+     ship could deny access to key emerging technologies.                gies associated with Sentient Enterprise, to discover
+     Another possibility is that the technological capacity              latent patterns that precede technological innova-
+     of foreign multinational corporations could outstrip                tion. Thus, the IC would be better able to manage
+                                                                         the problem of “tens of analysts” sifting through
+     that of U.S. corporations. The IC would be challenged
+                                                                         “thousands of pages.”
+     to understand technological innovation outside its
+     traditional competencies (e.g., weapons systems) and             • (S//REL) “Thousands of Conversations.” The
+     in domains where it traditionally has focused less effort           IC would need the ability to access proprietary
+     (e.g., commercial research and development (R&D)).                  sources of information in permissive environ-
+     Because technological advancement tends to be ex-                   ments such as foreign universities, industry trade
+                                                                         shows, and government conferences. This could
+     ponential rather than linear, either development could
+                                                                         include cooperating U.S. students, professors, and
+     put the United States at a growing—and potentially
+                                                                         researchers reporting bits of non-public informa-
+     permanent—disadvantage in crucial areas such as
+                                                                         tion that by themselves are not sensitive, but
+     energy, nanotechnology, medicine, and information
+                                                                         in aggregate could help the IC make inferences
+     technology.                                                         about breakthrough technological innovations.
+                                                                         The key challenge would be working closely with
+     (C//REL) To offset risk in these particular futures, the IC         the academic and scientific communities (which
+     would need to deploy a set of entrepreneurial tactics               would include non-U.S. persons), gaining trust,
+     to maintain a technological advantage. This concept                 and monitoring potential “threats” while continu-
+     rests on a multi-pronged, systematic effort to gather               ing to advance U.S. scientific progress.
+     open source and proprietary information through                  • (S//REL) Direct Penetration. In denied or more
+     overt means, clandestine penetration (through physi-                restrictive environments such as state-supported
+     cal and cyber means), and counterintelligence.                      R&D centers, the IC would continue to apply hu-
+                                                                         man intelligence (HUMINT) tradecraft and employ
+                                                                         HUMINT-enabled close access collection. This
+                                                                         would include recruitment of sources and assets,
+                                                                         and provision of appropriate technical means to
+                                                                         acquire and exfiltrate sensitive information.
+
+
+12                                                  SECRET//REL TO USA, FVEY
+
+
+                                                               SECRET//REL TO USA, FVEY
+
+
+ • (S//REL) Cyber Operations. The IC would sustain                                    • (C//REL) S&T Counterintelligence. Counterintel-
+    close-access collection, frequently by second and                                    ligence in both the public and private sectors
+    third parties, to non-public and/or covert centers                                   would not rely solely upon defensive measures,
+    of innovation by implanting applications (i.e., bots)                                but would also undertake proactive measures to
+    that run automated tasks and sensors in software                                     detect, identify, and degrade or neutralize foreign
+    and hardware used by foreign researchers and                                         efforts to illegally acquire U.S. technology in areas
+    manufacturers, and by conducting computer-                                           where we retain a leadership position. Counter-
+    network exploitation of foreign R&D intranets. In                                    intelligence would actively seek out and engage
+    select instances, this could also involve develop-                                   foreign entities involved in illicit intelligence col-
+    ment of long-term sources.                                                           lection operations using offensive methods and
+                                                                                         become as effective in the cyber sphere as in the
+                                                                                         physical sphere.
+
+
+Illustrative Example
+(U) Technology Acquisition by All Means
+
+
+                                              2.    (S//REL) Sustained reporting from open and
+                                                    clandestine sources enables a team of experts
+                                                                                                           3.
+                                                                                                                (S//REL) The IC makes separate clandestine
+                                                    from the IC, academia, and industry to assess               approaches to India and Russia to break up the
+                                                    the likelihood—moderate—and impact—high—of                  partnership. It conducts cyber operations against
+                                                    a breakthrough by India and Russia. Counterin-              research facilities in the two countries, as well as the
+                                                    telligence reporting suggests the two countries             intellectual “supply chain” supporting these facilities.
+                                                    are not very interested in U.S. superconductivity           Finally, it assesses whether and how its findings
+                                                    efforts, which may indicate they believe they               would be useful to U.S. industry.
+                                                    have a secure lead.
+
+
+      (S//REL) India and Russia are pursuing high-
+1.    temperature superconductivity, which would
+      yield a significant economic advantage to the
+      first adopter. But four separate streams of
+      intelligence, when put together, yield a new
+      insight—the two countries are working together.
+
+
+                                                                                                 Quadrennial Intelligence Community Review Final Report 2009
+
+                                                               SECRET//REL TO USA, FVEY                                                                                    13
+
+
+                                                    SECRET//REL TO USA, FVEY
+
+
+                            (U) Strategic Hedge:
+                            Human Terrain in the Virtual World
+
+
+     (C//REL) In 2025, non-state identity and affinity groups       (U) Sample Key Capabilities
+     operating seamlessly across physical and virtual worlds
+     could be the key players in global politics. Some of             • (S//REL) The Virtual IC. The IC would require
+     these groups could pose a grave challenge to U.S. po-               collection approaches and counterintelligence
+     litical legitimacy and physical security. In virtual worlds,        capabilities such as online techniques for human
+     individuals could tailor multiple personas for different            collection. Developing and protecting online cover
+     settings, and both individuals and groups could have                personas and authenticating the identity of online
+     many overlapping or non-obvious relationships. There-               sources and data would continue to be critical
+                                                                         elements of HUMINT and counterintelligence
+     fore, understanding the different roles an individual or
+                                                                         tradecraft.
+     group might play in multiple contexts would represent
+     the central challenge around which the IC would be               • (S//REL) Bridging Domains. An automated cross-
+     oriented.                                                           cueing of collection platforms, including distrib-
+                                                                         uted sensors, would maintain a seamless approach
+     (S//REL) In this circumstance, the IC would increasingly            to monitoring and understanding individuals and
+                                                                         groups as they move between and operate across
+     need to employ a virtual presence to complement
+                                                                         the physical and virtual worlds.
+     its physical presence. That presence would include
+     maintaining a forward position inside unconventional             • (S//REL) Identity Assurance. As it builds a web of
+     partner and target entities by routinely embedding                  complex and shifting partnerships, the IC would
+     officers not only in foreign intelligence services, as it           need fail-safe means to authenticate its partners’
+     does today, but also in cooperative non-state groups.               identities, conduct counterintelligence, and con-
+                                                                         trol access to its most sensitive intelligence, which
+     The IC would also routinely employ private citizens
+                                                                         will be more challenging in 2025 than today due
+     as proxies for sensitive analytic and collection tasks.
+                                                                         to the proliferation of key technologies.
+     Academics, business people, and others would form an
+     IC-led standing dialogue, participating in collaborative         • (S//REL) Counterintelligence. The IC would de-
+     analytic teams when and as their expertise warranted.               velop increasingly effective methods for detecting,
+                                                                         deterring, and exploiting hidden foreign manipu-
+                                                                         lation of IC activities, and recognizing the trusted
+                                                                         insiders who are threats. Offensively, the counter-
+                                                                         intelligence target of choice would shift to persons
+
+
+14                                                 SECRET//REL TO USA, FVEY
+
+
+                                                          SECRET//REL TO USA, FVEY
+
+
+       who have access to identity or affinity groups                            • (C//REL) Trusted, Deployable, Diverse Work-
+       assessed as a threat to U.S. national security. These                        force. Organizationally, the IC would need to more
+       targets would be more likely to be located in com-                           aggressively recruit and maintain a more diverse
+       mercial or private establishments and might have                             workforce capable of penetrating and analyzing
+       no discernible affiliation with a nation-state actor.                        affinity-based groups. In many cases, this would
+                                                                                    require hiring from such groups—and dealing
+                                                                                    creatively with the counterintelligence challenges
+                                                                                    presented by the multiple loyalties that such
+                                                                                    recruits would be likely to have.
+
+
+Illustrative Example
+(U) Human Terrain in the Virtual World
+
+  1.
+        (S//REL) Rapid but unevenly shared
+        advances in human enhancement have                                                         3.   (S//REL) IC and law enforcement agencies
+        spawned transnational interest groups                                                           conduct human intelligence in both physical
+        focused on medical ethics. Some question                                                        and virtual environments. Automated software
+        limiting human enhancement to the wealthy                                                       tools help concatenate commercial, sensor,
+        few; others reject it altogether. These                                                         and open-source data to verify targets using
+        communities use virtual environments to                                                         multiple online personas. Academic experts
+        form and proselytize, although some form                                                        help IC analysts better understand how online
+        physical communes to live “unenhanced”                                                          interest groups self-organize, grow, and splin-
+        lifestyles.                                                                                     ter into extremist elements.
+
+
+                                                    2.   (S//REL) Although most groups focus
+                                                         on peaceful political change, U.S. law
+                                                         enforcement and the IC become aware
+                                                         of an extremist subcurrent, which they
+                                                         are concerned could lead to “medical
+                                                         terrorism.”
+
+
+                                                                                            Quadrennial Intelligence Community Review Final Report 2009
+
+                                                          SECRET//REL TO USA, FVEY                                                                        15
+
+
+                                                  SECRET//REL TO USA, FVEY
+
+
+                            (U) Strategic Hedge:
+                            Money Mastery
+
+
+     (C//REL) If corporations, megacities, and foreign            (U) Sample Key Capabilities
+     governments were to limit access to data critical to
+     the provision of global public goods such as macro-            • (S//REL) “White/Grey/Black” Literature Exploita-
+     economic stability, U.S. policymakers could come to               tion. Overtly, the IC would monitor open markets
+     rely on the IC to assist in efforts to collect and analyze        in stocks, commodities, and currencies. To acquire
+     this closely held financial and economic information              non-public but unprotected data such as propri-
+     and create an “economic operating picture” similar to             etary business information, it wou

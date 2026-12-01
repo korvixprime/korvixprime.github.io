@@ -1,0 +1,115 @@
+TOP SECRET STRAP1 COMINT
+The maximum classification allowed on GCWiki is TOP SECRET STRAP1 COMINT. Click to report inappropriate content.
+                                                                                                                                                       For GCWiki help contact: webteam [REDACTED] Support page
+
+
+Open Source for Cyber Defence/Progress
+From GCWiki
+< Open Source for Cyber Defence
+Jump to: navigation, search
+
+Many structured datasets are now available in the HAPPY TRIGGER database. Unstructured datasets are being worked on and will go to LOVELY HORSE. Other integration with TWO FACE and ZooL is in place, and more will come to XKEYSCORE.
+
+
+Contents
+        1 Data currently gathered
+        2 Future ones to work on
+              2.1 Vulnerability Intelligence
+              2.2 Bulk Infrastructure Data
+              2.3 Miscellaneous
+
+
+[edit] Data currently gathered
+                                                                                                                                                                                                                               OPP-LEG          In HAPPY            In LOVELY           In      In TWO
+          Data source                                                                                               Nature of the data                                                                                                                                                                                      Update frequency
+                                                                                                                                                                                                                                Status          TRIGGER?              HORSE?          ZooL?     FACE?
+ alexa.com                       Top domains list; has previously been used to find popular social networking sites in foreign countries to help with analyst investigations.                                               Approved                                                                         Automatic updates on daily basis
+
+ user-agents.org                 User agent strings, useful for finding spoofed or malicious entries                                                                                                                        Approved                                                                         Manual update
+                                                                                                                                                                                                                            Approved (for
+ www.nsrl.nist.gov               Access to hashes of known COTS files                                                                                                                                                                                                                                        Manual update every three months
+                                                                                                                                                                                                                            free scrape)
+ www.maxmind.com (ASN                                                                                                                                                                                                       Approved (for
+                                 Used to help map out IP ranges of networks being monitored.                                                                                                                                                                                                                 Manual update on best endeavours basis
+ list)                                                                                                                                                                                                                      free scrape)
+ ZeusTracker.abuse.ch            Zeus specific malware tracking including IPs, binaries and domains to be used by the e-crime team.                                                                                         Approved                                                                         Automatic updates on hourly basis
+
+ SpyEyeTracker.abuse.ch          SpyEye specific malware tracking including IPs, binaries and domains to be used by the e-crime team.                                                                                       Approved                                                                         Automatic updates on hourly basis
+ amada.abuse.ch                  Useful for declassifying information about known malicious IPs and domains.                                                                                                                Approved                                                                         Automatic updates on hourly basis
+
+ http://torstatus.blutmagie.de/ TOR consensus document, useful for identifying whether a target was using TOR and the status of the individual nodes.                                                                       Approved                                                                         Automatic updates on hourly basis
+                                                                                                                                                                                                                            Approved (for
+ EmergingThreats.net             Snort rules used for network monitoring purposes                                                                                                                                                                                                                            Manual updates on best endeavours basis
+                                                                                                                                                                                                                            Free data)
+                                                                                                                                                                                                                                                                                                             Currently unavailable, need to find covert access
+ PremiumDrops.com                Daily newly registered domains to alert analysts to suspicious domains worth investigating for malicious activity                                                                          Approved
+                                                                                                                                                                                                                                                                                                             method for paid content
+ verisign.com                    Monthly updates of newly registered domains to alert analysts to suspicious domains worth investigating for malicious activity                                                             Approved
+ MalwareDomainList.com           General malware tracking resource                                                                                                                                                          Approved                                                                         Currently one-off sample
+
+                                 Real-time alerting to new security issues reported by known security professionals, or planned activity by hacking groups e.g. Anonymous. For more information about the                                                                                                    Prototype currently running. For more
+ twitter.com                                                                                                                                                                                                                Approved
+                                 sources currently being brought into the building see source list on the LOVELY HORSE wiki                                                                                                                                                                                  information see LOVELY HORSE
+ ContagioMiniDump.com            Most recommended blog by CDO analysts. Highly regarded for malware analysis relevant to APT investigations. Can be useful to declassify information for reporting purposes                 Approved
+
+                                                                                                                                                                                                                            Approved (for
+ metasploit.com                  Access to new zero-day exploits for the malware team to analyse
+                                                                                                                                                                                                                            free data)
+ exploit-db.com                  Access to an archive of exploits and vulnerable software. Exploits from submittals and mailing lists collected into one database.                                                          Approved
+ ics.sans.edu (Internet Storm
+                              Already used by GovCertUK on a daily basis for timely and relevant security news and incident reporting.                                                                                      Approved                                                                         Currently updated on best endeavours basis
+ Center)
+                                                                                                                                                                                                                            Approved
+
+                                                                                                                                                                                                                            Further
+ POSITIVE PONY                   IP address to company and sector mapping. See the POSITIVE PONY wiki page for more details.                                                                                                                      (dev)                                                      Currently a static data set
+                                                                                                                                                                                                                            approvals
+                                                                                                                                                                                                                            pending
+
+ NETPLATE                        Multiple data types - details will be included on this page when releasable
+
+(POSITIVE PONY screenshots.)
+
+[edit] Future ones to work on
+ Knowledge                                                                                                                                                                                                                                                                            Update
+                                                                                                                                             Available from                                                                                                                                   Filtering Volumetrics                        Comments
+  required                                                                                                                                                                                                                                                                          frequency
+                                                                                                                                                                                                                                                                                                                        NSA's FOXTRAIL is in this space,
+                From the Passive Sigint system, or buy from RIRs (Regional Internet Registeries)? Or can we find another way of getting all updates copied to us? What about NSA's FOXTRAIL? Or our own GeoFusion? And there's now REFRIED CHICKEN                                                          don't know:
+whois                                                                                                                                                                                                                                                                             every few      don't                  and needs more checks to see
+                from [REDACTED] ("It's a database of passively intercepted domain WHOIS records, searchable by any word in the record. Since Feb 2011. There are legal and policy constraints which mean you cannot search domains, or terms within records,                                                ask the
+records                                                                                                                                                                                                                                                                           days           know                   whether it isn't suitable. And
+                that may be sensitive on grounds of location or nationality without appropriate authorisation. If you would like an account please let me know. Access to the data relies on having a Global Surge Account.")                                                                               NAC?
+                                                                                                                                                                                                                                                                                                                        GeoFusion (poc: [REDACTED]).
+                                                                                                                                                                                                                                                                                  ready for
+recent                                                                                                                                                                                                                                                                                                                    NSA's FOXTRAIL is in this space,
+              maybe an analytic run against the main DNS records to find the new domains -- or is there a more definitive source?                                                                                                                                                 morning and               very small
+domain                                                                                                                                                                                                                                                                                        none?                       and needs more checks to see
+              Companies like Cyveillance are able to obtain feeds of new domain registrations (for 'brand monitoring', so I imagine we'd be able to get hold of something similar... [REDACTED]@gchq 09:51, 7 September 2011 (BST)                                                afternoon                 (MB)
+registrations                                                                                                                                                                                                                                                                                                             whether it isn't suitable
+                                                                                                                                                                                                                                                                                  'shifts'?
+        Site                                                                                                                    Type of data                                                                                                                                                           Legal status
+                   An increasing number of tip-offs are coming from the Pastebin website, as this is where many hackers anonymously advertise and promote their exploits, by publishing stolen information. An automated, regular search (say,              NOT APPROVED: This nature of this site means that it would be very difficult to demonstrate
+ Pastebin          weekly) across Pastebin for certain keywords such as .gov.uk or GSI or HMG etc. would be very valuable to ensure that GovCertUK is always notified if any information that they need to be concerned about appears in                    the proportionality of scraping the whole site to identify the small proportion of information that
+                   open source. "30-11-2011 GovCertUK briefed about an attack on a UN server. This tip came from open source and specifically from Pastebin where the stolen emails and passwords had been posted online."                                  would be of value to CDO and therefore approval cannot be given for scraping of the site.
+ OVAL List         for NDR to feed into HIDDEN SPOTLIGHT vulnerability database                                                                                                                                                                             APPROVED
+                   [REDACTED]: This lists domains which are publically available for anyone to add a sub-domain to. CDO analysts have suggested that this should be another resource they check alongside whois and robtex when
+ Afraid.org
+                   investigating a domain.
+ Joe Stewart’s
+ blog for Dell
+ Secure        [REDACTED]: this regularly includes SNORT rules and other information that can be signatured.                                                                                                                                                APPROVED
+ Works
+
+ scadasec
+                   [REDACTED] request                                                                                                                                                                                                                       APPROVED
+ mailing list
+
+
+[edit] Vulnerability Intelligence
+
+                                                                                 Update
+           Knowledge required                       Available from                                     Filtering               Volumetrics                                                                                                     Comments
+                                                                               frequency
+                                                                                           by twitter names of known
+                                                                                                     

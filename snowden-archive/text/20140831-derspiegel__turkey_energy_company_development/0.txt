@@ -1,0 +1,32 @@
+TOPSECRETSTRAPlCONUNT
+
+
+MHS/GCHQ Projects - (TS//SI) Turkey Energy Company Development
+
+
+• Requirement - The Energy Security Team \"'ithin GCHQ's OPI-TSI require any indication of
+where the traffic fo r the follm"'ing companies is going and ideas for improving access and
+collection. They are especially interested in MENR and the balance of power they have established.
+
+• Key organisations: Ministry of Energy and Natural Resources (MENR), Deputy Directorate for
+Energy, Water and the Environment (MFA), BOTAS (Thrkjsb Energy Company), TPAO (Thddsb
+Petroleum Corporation), Calik Enerji.
+
+
+• GCHQ Customer- OPI-TSI
+• MRS POC
+• Start Date - 29 Oct 08
+• Estimated End Date - 2 Mar 09
+• Project Status - Assigned
+
+Assigned analysts:
+
+• Project Notes
+• 29 Oct 08 - Analysts assigned
+• 29 Oct 08- Analysts to target company buildings, identify satellite comms and other technologies
+being used . Links from comms to be sutveyed by NMDC and results in Roadbed analysed.
+• 07 Jan 09 - Following attempts to acquire imagery from MHS sources for MENR, BOTAS and
+TPAO buildings in Ankara, requested IDP I submit a task through JARIC for building rooftop
+imagety.
+
+

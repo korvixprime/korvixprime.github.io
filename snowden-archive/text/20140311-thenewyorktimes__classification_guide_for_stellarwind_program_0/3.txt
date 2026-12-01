@@ -1,0 +1,203 @@
+              TOP SECRETIISII/ORCONINOFORN
+
+
+        Description of Information                 Classification         Reason        Declassification              Remarks
+                                                     IMarkings                               Date
+38. (TSIISI/INF) Information revealing the      TOP SECRETIISI/!           1.4(c)          25 Years*       (SIINF) Specific individual
+fact that a specific terrorism-related group    ORCONINOFORN                                               STELLARWIND Terrorism
+had been targeted using the                                                                                targets will be classified TOP
+STELLAR WIND authorities - no details                                                                      SECRETIISTL W/SII/OCINF.
+about the special authorization.                                                                           However, large entities such as
+                                                                                                           a terrorist group do not require
+                                                                                                           compartmentation. The STL W
+                                                                                                           Program Manager Office
+                                                                                                           (PMO) documents, such as
+                                                                                                           PMO memos, revealing groups
+                                                                                                           targeted and effective dates
+                                                                                                           remain STL W-compartmented.
+
+
+39. (TSIISI/INF) Digital Network                TOP SECRETIISTLWI          1.4(c)          25 Years*       (TSIISI/INF) The pre-I7 July
+Intelligence (DNI) metadata acquired under      SIIIORCONINOFORN                                           2004 metadata repository is
+Presidential authorization (pre-I 7 July 2004                                                              embargoed and remains in the
+metadata)                                                                                                  STL W compartment. Access
+                                                                                                           to it requires coordination with
+                                                                                                           NSA OGC as it may implicate
+                                                                                                           certain FISA court orders.
+
+                                                                                                           (U//FOUO) This data is not on-
+                                                                                                           line and is sequestered.
+
+                                                                                                           (U) See Annex A for additional
+                                                                                                           details.
+
+
+                                                        TOP SECRETIISI//ORCONINOFORN                                                    17
+
+
+                                                       TOP SECRETIISI//ORCONINOFORN
+
+
+        Description of Information               Classification         Reason        Declassification              Remarks
+                                                   IMarki                                  Date
+40. (TSIISI/INF) Dialed Number                TOP SECRET//SII/           1.4(c)          25 Years*       (U//FOUO) Information
+Recognition metadata acquired under           NOFORN                                                     currently marked as STL W
+Presidential authorization (pre 24 May 2006                                                              (such as reports, database
+metadata archive)                                                                                        records, etc.) remains
+                                                                                                         compartmented until
+                                                                                                         appropriate action is taken
+                                                                                                         under Executive Order 12958,
+                                                                                                         as amended. Program specifics
+                                                                                                         concerning output and analytic
+                                                                                                         results may be downgraded to
+                                                                                                         TOP SECRET//SII/ORCONI
+                                                                                                         NOFORN, but information
+                                                                                                         may not be removed from the
+                                                                                                         STL W compartment without
+                                                                                                         approval from an appropriate
+                                                                                                         Original Classification
+                                                                                                         Authority and in coordination
+                                                                                                         with the appropriate SIGINT
+                                                                                                         authority (STL W Program
+                                                                                                         Manager (PM) or DlPM, S 12
+                                                                                                         Information Sharing Services,
+                                                                                                         and NSA OGe). The NSA
+                                                                                                         OGC can be used as an initial
+                                                                                                         POC/contact point.
+
+                                                                                                         (TS//SI/INF) Access to the pre-
+                                                                                                         May 2006 metadata archive is
+                                                                                                         at the TSI/SII/OCINF level.
+                                                                                                         However, the data must be
+                                                                                                         traceable by authorization (e.g.,
+                                                                                                         Presidential Directive).
+
+                                                                                                         (U) See Annex A for additional
+                                                                                                         details.
+
+
+                                                      TOP SECRETIISI//ORCONINOFORN                                                    18
+
+
+                                                        TOP SECRETIISIIIORCONINOFORN
+
+
+        Description of Information                Classification         Reason        Declassification             Remarks
+                                                    IMarkings                               Date
+41. (TSIISI/INF) Content Analysis using        TOP SECRET//STLW/          1.4(c)          25 Years*       (U//FOUO) Target Office will
+STELLARWIND derived information to             SI//ORCONINOFORN                                           add ORCON and NOFORN
+develop lead information or to report on the                                                              caveats to all intelligence
+activities of specific terrorism-related                                                                  products derived from
+entities.                                                                                                 STELLARWIND-authorized
+                                                                                                          accesses.
+
+                                                                                                          (U//FOUO) Information
+                                                                                                          currently marked as STL W
+                                                                                                          (such as reports, database
+                                                                                                          records, etc.) remains
+                                                                                                          compartmented until
+                                                                                                          appropriate action is taken
+                                                                                                          under Executive Order 12958,
+                                                                                                          as amended. Program specifics
+                                                                                                          concerning output and analytic
+                                                                                                          results may be downgraded to
+                                                                                                          TOP SECRET/ISIIIORCON/
+                                                                                                          NOFORN, but information
+                                                                                                          may not be removed from the
+                                                                                                          STL W compartment without
+                                                                                                          approval from an appropriate
+                                                                                                          Original Classification
+                                                                                                          Authority and in coordination
+                                                                                                          with the appropriate SIGINT
+                                                                                                          authority (STL W Program
+                                                                                                          Manager (PM) or DIPM, S 12
+                                                                                                          Information Sharing Services,
+                                                                                                          and NSA OGe). The NSA
+                                                                                                          OGC can be used as an initial
+                                                                                                          POC/contact point.
+
+                                                                                                          (TS//SI/INF) Access to data
+                                                                                                          identified by STELLARWIND
+                                                                                                          SIGINT Address (hereafter
+                                                                                                          SIGAD US3170) will be
+                                                      TOP SECRETIISII/ORCONINOFORN                                                  19
+
+
+                                                     TOP SECRETIISI//ORCONINOFORN
+
+
+       Description of Information             Classification          Reason        Declassification              Remarks
+                                                IMarkin                                  Date
+                                                                                                       allowed on a case-by-case
+                                                                                                       basis by the STL W Program
+                                                                                                       Manager. Reporting derived
+                                                                                                       from this collection must be
+                                                                                                       clearly identified as to source.
+
+
+42. (TSIISI/INF) The SIGINT address       TOP SECRETIISIII             1.4(c)          25 Years*
+(SIGAD) US3170 when associated with the   NOFORN
+STELLAR WIND program and content
+collection.
+
+
+                                                  TOP SECRETIISI//ORCONINOFORN                                                      20
+
+
+                                                     TOP SECRETIISI//ORCONINOFORN
+
+
+        Description of Information             Classification         Reason        Declassification              Remarks
+                                                 IMarkings                               Date
+43. (TS//SIIINF) Unevaluated, unminimized   TOP SECRET//STLW/          1.4(c)          25 Years*       (U//FOUO) Information
+content intercept alone, identified with    SII/ORCONINOFORN                                           currently marked as STL W
+SIGAD US3170, without knowledge of                                                                     (such as reports, database
+access techniques.                                                                                     records, etc.) remains
+                                                                                                       compartmented until
+                                                                                                       appropriate action is taken
+                                                                                                       under Executive Order 12958,
+                                                                                                       as amended. Program specifics
+                                                                                                       concerning output and analytic
+                                                                                                       results may be downgraded to
+                                                                                                       TOP SECRET//SI//ORCON/
+                                                                                                       NOFORN, but information
+                                                                                                       may not be removed from the
+                                                                                                       STL W compartment without
+                                                                                                       approval from an appropriate
+                                                                                                       Original Classification
+                                                                                                       Authority and in coordination
+                                                                                                       with the appropriate SIGINT
+                                                                                                       authority (STL W Program
+                                                                                                       Manager (PM) or DIPM, S 12
+                                                                                                       Information Sharing Services,
+                                                                                                       and NSA OGe). The NSA
+                                                                                                       OGC can be used as an initial
+                                                                                                       POC/contact point.
+
+                                                                                                       (TS//SIIINF) Access to data
+                                                                                                       identified by SIGAD US3170
+                                                                                                       will be allowed on a case-by-
+                                                                                                       case basis by the STL W
+                                                                                                       Program Manager. Reporting
+                                                                                                       derived from this collection
+                                                                                                       must be clearly identified as to
+                                                                                                       source.
+
+
+                                                   TOP SECRETIISI//ORCONINOFORN                                                     21
+
+
+                                                        TOP SECRETIISI//ORCONINOFORN
+
+
+        Description of Information                Classification         Reason        Declassification              Remarks
+                                                    IMarkings                               Date
+44. (TS/ISIIINF) Processed traffic labeled     TOP SECRETIISTLW/          1.4(c)          25 Years*       (U) See Remark for 43.
+with SIGAD US3170 (such as verbatim            SII/ORCONINOFORN
+transcripts, transcription notes or other
+related information) that does not disclose
+specific methods or techniques as associated
+with STELLARWIND authorizations.
+45. (TSIISIIINF) Program traffic, acquired     TOP SECRETIISII/           1.4(c)          25 Years*       (UIIFOUO) Access to program
+from accesses but never disseminated and not   NOFORN                                                     material such as this should be
+associated with SIGAD 3170, such as                                                                       coordinated with NSA 

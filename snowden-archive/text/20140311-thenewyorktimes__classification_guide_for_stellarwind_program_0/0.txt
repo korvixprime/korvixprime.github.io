@@ -1,0 +1,231 @@
+          TOP SECRETIISIIIORCONINOFORN
+
+
+      NATIONAL SECURITY AGENCY
+      CENTRAL SECURITY SERVICE
+
+
+(UIIFOUO) STELLARWIND Classification Guide
+                (2-400)
+
+
+                                              21 January 2009
+
+
+                                              Ke' B. Alexander,
+                                              L'eutenant General, USA
+                                              Director, NSA
+
+
+                             Reason(s) for Classification:
+                                              E.O. 12598, 1.4(c)
+
+                             Declassifyon: 25 Years*
+
+
+                             Endorsed by:
+                                            COn!\ lANL
+                                              J6seJh Brand
+                                                                   cl
+                                              Associate Director, CIPR
+
+
+          TOP SECRET//SIIIORCONINOFORN
+
+
+                                                    TOP SECRETIISI//ORCONINOFORN
+
+                                          (U//FOUO) STELLARWIND Classification Guide
+(U) National Security Agency/Central Security Service (NSA/CSS): Classification Guide Number: 2-400
+
+(U/IFOUO) Project/Activity Name: STELLARWIND (STLW)
+
+(U) Office of Origin: NSAlCSS Signals Intelligence Directorate (SID)
+
+(u/IFOUO) POC: William J. Amass, CT Special Projects
+
+(U) Phone: 963-0087/963-0491(s)
+
+(U/IFOUO) Classified By: Keith B. Alexander, Lieutenant General, United States Army, Director, National Security Agency.
+
+(U) Declassify On: 25 Years*
+
+(U/IFOUO) Note: This guide provides classification guidance for information requiring marking and handling under the STELLARWIND special
+compartment.
+
+
+(TS//SI/INF) In January 2008, the Director of National Intelligence authorized certain information associated with STELLARWIND, as well as
+related information authorized under Foreign Intelligence Surveillance Court (FISC) orders (such as the Large Content Foreign Intelligence
+Surveillance Act (FISA) orders, Business Records (BR) FISA orders and the Pen Register Trap and Trace (PRITT) FISA orders), to be removed from
+the STELLAR WIND compartment. This guide addresses information associated with STELLARWIND and associated classification instructions,
+while classification guidance associated with FISA information can be found, in one location, in an NSAlCSS FISAlProtect America Act
+(PAA)IFISA Amendments Act (FAA) classification guide authored by NSA SID Oversight and Compliance (SV). Consequently, this document will
+reference an NSAlCSS FISAlPAAlFAA classification guidance where information formerly associated with STELLARWIND is now authorized by
+the FISC. Also, this document references classification guidelines for FISAIPAAlF AA information and within Exceptionally Controlled Information
+(ECI) compartments within NSA where necessary. Users should reference both guides to determine proper classification. Additional Annexes are
+provided as additional information to assist the users of this guide.
+(TS//SI/INF) The markings "TSP" and "Compartmented" were at times used in briefing materials and documentation associated with the
+STELLAR WIND program. "TSP" and "Compartmented" were used primarily by the National Security Agency (NSA) Legislative Affairs Office
+(LAO), NSA Office of General Counsel (OGC), and the Executive Branch in briefings and declarations intended for external audiences, such as
+Congress and the courts. The term "TSP" was initially used in relation to only that portion of the Program that was publicly disclosed by the
+
+                                                    TOP SECRET//SI//ORCONINOFORN
+
+
+                                                         TOP SECRETIISIJ/ORCONINOFORN
+
+ President in December 2005. These markings should be considered the same as the STELLARWIND marking, but should not be directly
+ associated with the program. The identifier "STARBURST" was also used in the earliest days of the program and should also be considered the
+ same as "STELLARWIND."
+
+
+        Description of Information                 Classification             Reason                Declassification              Remarks
+                                                     IMarkings                                           Date
+
+
+1. (U) The fact that NSA had Presidential       UNCLASSIFIED                   N/A                        N/A          (U) "I authorized the National
+authority to intercept the international                                                                               Security Agency, consistent
+communications of people with known links                                                                              with U.S. law and the
+to al Qaida and related terrorist                                                                                      Constitution, to intercept the
+organizations.                                                                                                         international communications
+                                                                                                                       of people with known links to
+                                                                                                                       Al Qaida and related terrorist
+                                                                                                                       organizations."
+
+                                                                                                                       (U) Presidential public
+                                                                                                                       statement on 17 December
+                                                                                                                       2005 from the Roosevelt Room
+                                                                                                                       in the White House.
+2. (U) The fact that activities conducted       UNCLASSIFIED                   N/A                       N/A           (U) "And the activities
+under Presidential authorization have helped                                                                           conducted under this
+detect and prevent possible terrorist attacks                                                                          authorization have helped
+in the United States and abroad.                                                                                       detect and prevent possible
+                                                                                                                       terrorist attacks in the United
+                                                                                                                       States and abroad."
+
+                                                                                                                       (U) Presidential public
+                                                                                                                       statement on 17 December
+                                                                                                                       2005 from the Roosevelt Room
+                                                                                                                       in the White House.
+
+
+                                                       TOP SECRETIISIJ/ORCONINOFORN                                                                2
+
+
+                                                           TOP SECRETIISIIIORCONINOFORN
+
+
+        Description of Information                  Classification          Reason        Declassification              Remarks
+                                                      IMarkings                                Date
+3. (U) The fact that activities authorized       UNCLASSIFIED                N/A               N/A           (U) "The activities I authorized
+under Presidential authority were reviewed                                                                   are reviewed approximately
+approximately every 45 days.                                                                                 every 45 days."
+
+                                                                                                             (U) Presidential public
+                                                                                                             statement on 17 December
+                                                                                                             2005 from the Roosevelt Room
+                                                                                                             in the White House.
+4. (U) The fact that the Program authorized      UNCLASSIFIED                N/A               N/A           (U) "I have reauthorized this
+by the President was reauthorized more than                                                                  program more than 30 times
+30 times.                                                                                                    since the September the II th
+                                                                                                             attacks ... "
+
+                                                                                                             (U) Presidential public
+                                                                                                             statement on 17 December
+                                                                                                             2005 from the Roosevelt Room
+                                                                                                             in the White House.
+5. (U) The fact that Leaders in Congress         UNCLASSIFIED                N/A               N/A           (U) "Leaders in Congress have
+were briefed more than a dozen times on the                                                                  been briefed more than a dozen
+Presidential authorizations and the activities                                                               times on this authorization and
+conducted under them.                                                                                        the activities conducted under
+                                                                                                             it."
+
+                                                                                                             (U) Presidential public
+                                                                                                             statement on 17 December
+                                                                                                             2005 from the Roosevelt Room
+                                                                                                             in the White House.
+
+
+                                                         TOP SECRETIISIIIORCONINOFORN                                                     3
+
+
+                                                         TOP SECRETIISII/ORCONINOFORN
+
+
+        Description of Information                 Classification         Reason        Declassification              Remarks
+                                                     IMarkings                               Date
+6. (U) The names of members of Congress         UNCLASSIFIED               N/A               N/A           (U) Only Congressional
+who received Terrorist Surveillance Program                                                                members' names (with dates of
+(TSP) briefings and dates of those briefings.                                                              respective briefings) were
+                                                                                                           released.
+
+                                                                                                           (U) Unclassified list of
+                                                                                                           Congressional names and
+                                                                                                           briefing dates released by
+                                                                                                           ODNI in May 06. Contact
+                                                                                                           NSA OGC or LAO for the list.
+7. (U) The fact that the Presidential           UNCLASSIFIED               N/A                N/A          (U) "The President has
+authorization permitted NSA to intercept                                                                   authorized a program to engage
+contents of communications where one party                                                                 in electronic surveillance of a
+to the communication was outside the United                                                                particular kind, and this would
+States.                                                                                                    be the intercepts of contents of
+                                                                                                           communications where one of
+                                                                                                           the - one party to the
+                                                                                                           communication is outside the
+                                                                                                           United States."
+
+                                                                                                           (U) Attorney General Alberto
+                                                                                                           Gonzales public statement at
+                                                                                                           the News Conference on 19
+                                                                                                           December 2005 regarding NSA
+                                                                                                           surveillance with White House
+                                                                                                           Press Secretary McClellan.
+
+8. (U) The term "STELLARWIND" with              UNCLASSIFIED               N/A               N/A           (U//FOUO) The term
+no further context.                                                                                        "STELLARWIND" or the
+                                                                                                           abbreviation "STL WOO when
+                                                                                                           standing alone is
+                                                                                                           UNCLASSIFIED.
+
+
+                                                       TOP SECRETIISII/ORCONINOFORN                                                     4
+
+
+                                                           TOP SECRETIISIIIORCONINOFORN
+
+
+        Description of Information                   Classification           Reason              Declassification              Remarks
+                                                       IMarkings                                       Date
+9. (U) Official Executive Branch statements       UNCLASSIFIED                  N/A                    N/A           (U) "As this description
+specifically associating TSP, the collection of                                                                      demonstrates, the terrorist
+phone communications, and NSA                                                                                        surveillance program described
+involvement with no amplifying details.                                                                              by the President is very
+                                                                                                                     narrow. Because it is focused
+                                                                                                                     on international calls of
+                                                                                                                     individuals linked to al Qaeda
+                                                                                                                     ... "
+
+                                                                                                                     (U) Public statement by
+                                                                                                                     Attorney General Gonzales at
+                                                                                                                     Ask the White House forum 25
+                                                                                                                     January 2006.
+
+
+                                                                                                                     (U) "The particular aspect of
+                                                                                                                     these activities that the
+                                                                                                                     President publicly described
+                                                                                                                     was limited to the targeting for
+                                                                                                                     interception without a court
+                                                                                                                     order of international
+                                                                                                                     communications of al Qaeda
+                                                                                                                     and affiliated terrorist
+                                                                                                                     organizations coming into or
+                                                                                                                     going out of the United States."
+
+                                                                                                                     (U) Unclassified letter from the
+                                                                                                                     Director of National
+                                                                                                                     Intelligence J.M. McConnell to
+                                                                                                                     Senator Arlen Specter on 31
+                                                                                                                     July 2007.
+10. (SIINF) The fact that STELLARWIND,            SECRETIINOFORN      Executive Order 12958, as      25 Years*
+with no further context, is an anti-terrorism             

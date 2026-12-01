@@ -1,0 +1,185 @@
+                                  "
+                                                                                                                                                    ...t
+TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                                                                                                         25
+
+
+• (U) The Validate button runs all queries through
+  a basic syntax check.
+• (U) Pop-up window activated to show IS Valid
+  or Has Errors
+• (U) Best way to validate a query is to use the
+  Validate command on the query form's Options
+  menu.
+
+
+      TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   26
+
+
+                                                                                                   i,,r,
+
+
+                      :::::J   2e$1'.
+                                  1"'*'" 1i 1 n •p •lu     ,,.J~
+                                                               •
+
+                                                                                    .....
+  StJIUI Ef\!IM
+   St~Tfl>II
+ 8tHMwt       l~
+                   tl!#tALI _Ol.1$1:M "'
+                   ,~11
+                   OH
+                      sear,ci,        •
+                                                                  •
+                                                                                            ....
+                                                                                            •••
+
+  l+gCIRti~TO'
+   ,-,lltltOUM'
+
+      F
+
+
+ ... ......
+          s
+                                                         0Vfl'l'\'*laocrt   s-..,
+                                                     ns.t,.p11111,rw) CoSMS•
+
+
+ ,o.v,
+
+
+                                              ...
+TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                                               27
+
+
+• (U) Easiest way to save your search and queries
+  at the same time is to click the Save button on
+  the toolbar. There are other ways but this is the
+  most efficient.
+
+
+      TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   28
+
+
+Submit Search
+• (U) This function can not be accomplished untillour
+  queries have been va lidated and optiona lly save .
+• (U//FOUO) The submitted search then goes through
+  four phases
+             -   Queued
+             -   Sub1nitted
+             -   Rtu1ning
+             -   Getting results to co1nplete
+Checking the Hits
+• (U) Once the search is complete the Hit Count and items
+  cofumn next to the query folders wi ll be popu lated with
+  the results .
+• (U) If you don't see results then refresh the Folder
+  1nanager
+
+
+       TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   29
+
+
+• (U) Currently there are 700 fields that you as an
+  analyst/linguist can select from to assist you in
+  search of your target. Keep in mind that you can
+  take and setup as many MDV layouts as you
+  desire to suit the needs of the target that you are
+  doing your research /analysis on.
+
+
+      TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   30
+
+
+• (U) The Metadata Viewer or as it is commonly called the
+  (M DV) is where the results set their metadata.
+• (U) Results are stored in an ORACLE database and are
+  linked to a contai11erfolder in the UIS Folder Manager.
+• (U) To load the resu lts from metadata for a Query,
+  simp ly select the query folder and double click. Note :
+  You may load mult iple results into the MDV simply by
+  CTRL-selecting n1ultiple query folders before applying
+  the load function.
+• (U) Keep in n1ind that when loadiI1g documents it can
+  take as short as a few second or longer depending on the
+  actual number of resu lts and the search engine that was
+  being used.
+
+
+       TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   31
+
+
+•   (U) By using the MDV sorting can be as si1nple as the ordering of a coltunn
+    of data in ascending or descending order, or as con1plex as sorting a partial
+    or full set of results using 1nultiple fields.
+•   (U) Sorting can be usefu l for such tasks as analyzing events in
+    chrono logical order and or finding anomalies in target communication
+    profi les.
+
+
+    - - ... ...
+      20070227:13:37    :0 0 :000
+
+
+      20070 227: 1~ :13 :00:000
+      20010227: 1, : l S: OO:OOO
+      200702 27 : 23:58 :0 0 :000
+      20070228 :0S :5 3:00:000
+      200702 28:22:53 :0 0 :000
+      ~nn~n,,~ ., , . ~~ ·nn,nnn
+
+
+           TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123         32
+
+
+• (U) PINWALE Tip of the Week (E-mail)
+• (U) Tip of the Week also announces dates
+  and times for upcoming:
+   >PINWALE Query Walk-in Service
+   >PINWALE Users Group Meeting
+   >PINWALE Training Sessions
+• (U) NCS Training dates and times also
+  found in the tip of the week
+• (U) You need to request to be on this
+  mailing list. (DL NEXHELP)
+
+     TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   33
+
+
+• (S//SI) Problems with interpreting or
+  identifying your traffic?
+  >You can see your target's e-mail , but don't
+    recognize the traffic
+  >(C // SI) Send your questions to DL
+    CTSAMPLES with only the PINWALE
+    ID
+
+
+     TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   34
+
+
+• (U//FOUO UIS Hel ?
+   ).>Contact
+   ).>E-mail:DL UIS HELP
+• (U//FOUO PINWALEHelp?
+   ).> Contact
+
+   ~ E-mail: DL NEXHELP
+
+
+   TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   35
+
+
+TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   36
+
+
+• (U) Create PINWALE_DISSEM query
+• (U) Load Query Results
+• (U) Customize MDV
+
+
+    TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   37
+
+

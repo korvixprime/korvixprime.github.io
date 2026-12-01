@@ -1,0 +1,186 @@
+                   Canadá
+                                                                                               17
+
+
+                                                                                                                                          TOP SECRET II COMINT
+        Communications Security                                Centre de la sécurité
+1 * 1   Establishment Canada                                   des télécommunications Canada
+
+
+                                                                                                     CLASSIFICATION: TOP SECRET // COMINT // REL TO FVEY
+                                                                                                               G l o b a l A c c e s s R o a d m a ? s u p p o r t i n g SRSG a n d W I S D E N S c e n a r i o s
+
+                                                                                                                                                                                            Calendar Year: 2 0 1 0             |                       C a l e n d a r Year 2 0 1 1                      i
+                                                                                                                                                                                        July       5«p (Q3)   Oct - Dsc (Qd)       Jan - Mir (Ql)   Apr - Jun (Q2)    July - Sap (Q3)   Oct - D»c (Q4)
+             Topic                 Desired! O u t c o m e s                        #                                            Activity
+                           - Shared Situa:lonal                                   •m. B u l k d a l l y s h a r i n g o f C y b e r E v e n t M e t a d a t a w i t h 5 -
+                           Awareness                                              m.2 R e c e i v e M e t a d a t a f r o m p a r t n e r a g e n c i e s                           |
+                           - Assess v a l u e o f m e t a d a t a                 m.3 R e p o r t o n v a l u e of m e t a d a t a s h a r i n g
+                           sharing                                                m.4 I n s t r u m e n t NRT s n a r i n g o f CSEC C y b e r E v e n t M e t a d a t a
+           Metadata          D e v e l o p Use Cases f o r
+                                                                                  m.5 R e p o r t o n NRT s h a r i n g ( v a l u e / l e s s o n s l e a r n e d / r e q t ' s )
+           Sharing          sharing
+                                                                                  M.e E n r i c h NRT f e e d w i t h G e o l o c a t i c n / A S M
+                           - Develop Requirments for
+                                                                                  m.7 A d d I m p a c t i n f o r m a t i o n t o e v e n t m e t a d a t a
+                           NRT L i p p i n g
+                                                                                  m.8 E x t e n d D e a d s e a L i v e f e e d f r o m CSEC t o GCHQ
+                                                                                  M.9 R e c e i v e F a s t F l u x m e t a d a t a ( t i p } b/w G H C Q / C S E C ( s e e T . 6 / T . 7 )
+                                                                                       L
+                              - Replace c u r r e n t S i g n a t u r e                    R e p l a c e e x i s t i n g s i g n a t u r e m a n a g e m e n t w i t h Ha t e r H i t c h      |
+                              Management system                                        - I m p l e m e n t I m p a c t s w i t h D G I f o r S i g n a t u r e s [ r e - e n t e r in H H )
+                              - I m p a c t s to s u p p o r t Action-                 » D e c o m m i s s i o n c u r r e n t L a r g e t l i n g p r o c e s s arid r e p l a c e w i t h H H
+          S i g n a t u r e s on / C u e i n g and e n h a n c e                       >• R e p o r t o n HIH ( v a l u e / lessosn l e a r n e d / r e q u i r m e n t s / e t c )
+                and           Metadata feed
+                                                                                       ' O p e n SIGINIT HH r e p o s i t o r y t o I T S f o r S i g n a t u r e S h a r i n g
+              Target          - Provide c o n t e x t to m e t a d a t a
+                                                                                       » O p e n S I G I M T HIH r e p o s i t o r y t o 5 - e y e s t o r e t r i e v e s i g n a t u r e s
+          Knowledge - E x p e r i m e n t w i t h TKB to
+                                                                                       ' T r i a l n S p a c e s w i t h CTEC f T A C / NAC / D G I
+                              gather requirments
+                           - Create baseline of Cyber
+                           knowledge
+                                                                                       !
+                                                                                           R e p o r t o n v a l u e of n S p a c e s t o s u p p o r t T a r g e t K n o w l e d g e
+                                                                                       ' S e t - u p Collaborative Web Environment
+                                                                                                                                                                                                                                       •
+                           - Create a shared                                               Establish Cyber Play-Pen                                                                            I GTE / CND
+                           e n v i r o n m e n t to e x p e r i m e n t                    U p g r a d e EONBLUE for use in C y b e r P l a y - P e n                                              |gte/gnd
+                           with content sharing                                            A s s i s t in p o r t i n g EONBLUE c a p a b i l i t y t o PPF                                                      GTE/GND
+                           - Develop requirments /                                         P r o m o t e EONBLUE / PPF c o n t e n : t o s h a r e d X K S                                                             I GTE / GND
+            Sharing
+                           lessons learned on s h a r i n g
+             Cyber                                                                         E v a l u a t e r e t r i e v i n g GHCO c o n t e n t b a s e d o n e v e n t s f r o m X K S
+                           content
+            Content                                                                        T r i a l f e e d i n g FONRI IJF e v e n t s a t C S F C t o a l o c a l X K S
+                           - Illustrate equitable
+                           p r o c e s s i n g in C y b e r c a p a b i l i t y
+                                                                                           E v a l u a t e o p e n i n g CSEC C y b e r - X K S t o GCHQ                                                                                                I GTE / GND
+                                                                                           E x p o s e CSEC C y b e r - X K S i n t e r f a c e t o 5 - e y e s
+                           - Trial XKS for c o n t e n t sharing
+                           built on existing metadata                                      Report on c o n t e n t sharing e x p e r i m e n t s
+
+                     - L e v e r a g e EONBLUE's n a t i v e                      T . i S e n d EONBLUE c u e ' s a c r o s s C a n a d i a n S S O S i t e s
+                     messaging to extend national                                          S e n d EONBLUE c u e ' s b e t w e e n C a n a d i a n Passive P r o g r a m s
+                     capability (within S I G I N T /                             t.3 I n s t r u m e n t C y b e r S e s s i o n C o l l e c t i o n D o m e s t i c a l l y
+                     with ITS)                                                    t.4 S e n d t i p s o n GoC a c t i v i t y t o I T S e c u r i t y
+                     - Based on existing bilateral
+                                                                                  t.5 S e n d EONBLUE c u e ' s f r o m C a n a d i a n S S O t o I T S S e n s o r s
+                     partnerships trial tipping /
+                                                                                  t.6 I n t r o d u c e a n d d e v e l o p C y b e r S e s s i o n C o l l e c t i o n E x p e r i m e n t
+                     c u e i n g to e n h a n c e c o n t e n t
+         Tipping and sharing / metadata sharing                                   t.7 T i p FASTFLUX e v e n t s f r o m CSEC t o G C H Q
+            Cueing                                                                t.8 E x t e n d E O N B L J E FastFlux c u e ' s t o G C H Q F a s i F l u x S o f t w a r e
+                     - C u e i n t e r n a t i o n a l EONBLUE
+                     and similar components with                                  t.9 R e c e i v e c u e ' s f r o m G C H Q ' s FastFlux S o f t w a r e a t EONBLUE
+                     FASTFLUX as t r i a l                                        T . i c M a k e FASTFLUX t i p s a v a i l a b l e t o o t h e r 5 - e y e s a g e n c i e s
+                     - T i p i n NRT S I G I N T e v e n t s                       i . n T i j p in NRT EONBLUE m e s s a g e s t o 5 - e y e s b a s e d o n I P - G e u
+                     related to partner countries                                 t . i : S e n d EONBLUE c u e ' s f r o m CSEC EONBLUE t o D S D EONBLUE
+                                                                                  t . i : B a s e d o n e q u i t a b l e p r o c e s s i n g (C.3) s e n d c u e ' s t p GCHQ
+
+
+                                                                                                                                                                                                                                                                                              Canada
+                                                                                  t.i* Prepare r e p o r t o n T i p p i n g / C u e i n g ( r e q u i r m e n t s / v a l u e / e t c )
+
+
+  Safeguarding Canada's security through information                                                                                  superiority
+  Préserver la sécurité du Canada par la supériorité de                                                                               l'information
+
+                                                                                                                                                                                                                                                                                                             18
+
+
+                                                                 TOP SECRET II COMINT
+       Communications Security   Centre de la sécurité
+       Establishment Canada      des télécommunications Canada
+
+
+                                        CNT1 - Analysis
+
+     Triage leads from KOG and GA4
+       - Links to existing intrusion sets?
+      Pursue interesting leads
+       - Passive SIGINT collection
+       - Technical analysis
+      Produce reporting
+     Attribute
+
+
+Safeguarding Canada's security through information superiority                                 n o r l o
+Préserver la sécurité du Canada par la supériorité de l'information                     Vvdl    I d L l d
+                                                                                                      19
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                      Analytic Approach
+
+  1. Begin with lead
+  2. Apply to SIGINT                                                                                    Adversary
+  3. Apply to CCNE                                                                                           /    \
+
+                                                                                                        //        \
+  4. Track, research and                                                                         / //
+     report                                                                 infrastructure   \                        Capability
+  5. Generate persona lead
+  6. Coordinate with                                                                                         Victim
+
+     traditional CI
+
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canada par la supériorité de l'information                                                  Canada      20
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+Cyber-Specifics of the Analytic Approach                                                    w
+
+  Network Traffic Analysis
+         - We have access to Special Source, Warranted and 2nd Party
+           collection in raw, unprocessed form
+         - Work very closely with protocol and crypt analysts
+
+
+  Malware Analysis and Reverse Engineering
+         - Samples are received through passive collection and human
+           sources
+
+
+  Forensic Analysis
+         - Assist traditional CI investigations and others
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canada par la supériorité de l'information                     Canadá21
+
+
+                                                                   TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                           CSEC Contacts
+
+           CCI (CNTl)                                         CCNE (KOG)                  GND (GA4)
+
+
+                            cse                                                 cse          |@cse
+
+
+                                                                                              @cse
+
+
+                             cse                                               @cse
+
+
+  Safeguarding Canada's security through information
+  Préserver la sécurité du Canada par la supériorité de
+                                                               superiority
+                                                               l'information                    Canadá
+
+

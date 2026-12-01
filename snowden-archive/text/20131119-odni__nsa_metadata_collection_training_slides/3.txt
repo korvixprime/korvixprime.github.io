@@ -1,0 +1,273 @@
+ctivities as the sole justification
+                                                                      for RAS involving a US person (as
+                                                                      defined in USSID SP0018).
+
+                                                                  Dorivod From: NSA/CSSM 1-52
+                                                                               n^i—I. ofin-7ninn
+                                                                                         -• ' ~>
+
+
+                              ZrrrrrW               l^tr'^'^^m
+                              ' .'•-,-:' '"ir r';    '    -   '
+
+
+          (U//FOUO) The First Amendment of
+          the US Constitution prohibits Congress
+          from making any laws that would
+          infringe on the free exercise of:
+
+
+              • Religion
+              • Speech
+              • The press
+              • Peaceable assembly
+              • To petition the government for
+                redress of grievances
+
+          (TS//SI//NF) Remember the RAS
+          Memo clarifies the FISC's prohibition
+          of a RAS determination based solely
+          on activities that are protected by the
+          First Amendment. This applies when
+          targeting a US person as defined in
+          USSID SP0018 or a person
+          reasonably believed to be located
+          inside the United States.
+
+
+TS&S&
+        J ^
+
+
+                                                                                      'ÊÉÊÈÊËÈ,
+
+
+                                                           (TS//S[//NI~) You should now be able
+                                                           to:
+                                                              • List five basic protections for US
+                                                                persons provided by the First
+                                                                Amendment of the US
+                                                                Constitution.
+You should now be able to:                                   • Describe the prohibition against
+                                                               using First Amendment protected
+                                                               activities as the sole source of
+                                                               justification for an identifier.
+•List five basic protections for US persons
+provided by the First Amendment of the US
+Constitution
+
+•Describe the prohibition against using First
+Amendment protected activities as the sole
+source of justification for a selector involving a
+US person.
+
+
+                                                     J V
+
+
+          Lesson 4 Slide 1 "Lesson Objectives"
+
+
+In this lesson we will examine a Business Records
+(BR) FISA Court (FISC) Order.
+
+At fie conclusion of this lesson you will be able to;
+
+• Identify BR FISC Orders as MSA's authorization to
+collect telephony metadata from specified1 US
+telecommunication companies in order to protect
+against international terrorism
+
+
+Lesson 4: The BR Order
+
+
+                 (TS//SI//NF) In this lesson we will
+                 examine a Business Records (BR)
+                 FISA Court (FISC) Order. At the
+                 conclusion of this lesson you will be
+                 able to:
+
+
+                 •Identify BR FISC Orders as NSA's
+                 authorization to collect telephony
+                 metadata from specified US
+                 telecommunication companies in order
+                 to protect against international
+                 terrorism
+
+
+                  Derived Trom: NSA/CDGM 1 -52
+                               Doted: SCSTGIGS
+                        Declassify On: 20341001
+
+
+                                                 Lesson 4: The BR Order
+                                                             (TS//SI//NF) BR Orders allow NSA to obtain telephony
+                                                             metadata from US telecommunication companies,
+                                                             compelled to do so under a court order. This FISA
+                                                             Order requires specified telecommunication providers
+                                                             to share business records in the form of telephony
+                                                             metadata with the US government.
+
+
+                                                             (TS//SI//NI~) The BR FISA authority is for collection of
+                                                             tangible things gathered to protect the United States
+                                                             against international terrorism. BR Orders are
+                                                             renewed approximately every 60-90 days. We will refer
+                6 0 - 90 days
+                                                             to the valid order as the FISA BR Order.
+
+                                                             (TS//SI//NF) Since this authority is concerned only with
+                                                             metadata and no content of those communications,
+                                                             NSA has a lower burden of proof for targeting an
+                                                             identifier when compared to other FISA authorities.
+"What are BR Orders?"
+                                                             (TS//SI//NF) All that is required is that a selector meet
+                                                             the Reasonable Articulable Suspicion (RAS) standard
+The authority is forcolecfa of tangible things               that a selector is associated with a terrorist group
+gathered by the FBI to protect the US .against               listed in the BR FISA Order. All of the listed terrorist
+                                                              3roups are associated with \
+international terrorism.
+
+• The RAS standard requires an ability to
+                                                             (TS//SI//NF) All identifiers are approved by an HMC (or
+ articulate an association with T                            official named in the Order) prior to querying the
+                                  terrorist                  authorized repositories.
+ groups listed within the order.
+                                                             (TS//SI//NF) NSA can use identifiers, after they have
+                                                             been approved for RAS, to query the BR metadata for
+                                                             counterterrorism threats to the homeland. The BR
+                                                             Court Order only authorizes contact chaining and
+                                                                              queries within the metadata.
+
+
+                                                                                                          W"
+                                                                                                            (TO//OI//Nr) The BR Order clarifies
+                                                                                                            "tangible things" to mean an electronic
+                                                                                                            copy of telephony metadata (call
+                                                                                                            records). This includes:
+                                                                                                               • Comprehensive communications
+                                                                                                                 routing information including:
+               "an electronic copy of telephony metadata (call records)                                            • Originating and terminating
+                                                                                                                      telephone number
+> Comprehensive communications routing information including:                                                      • International Mobile
+   a
+     Origmation and terminating telephone number                                                                     Subscriber Identity (IMSI)
+   « IniMiationai Mobile subscriber identify (MSI) number                                                            number
+   * Intemafionai Mobile s t a t e Equipment idenfly {IMEIJ number                                                 • International Mobile station
+                                                                                                                     Equipment Identity (IMEI)
+                                                                                                                     number
+» Telephone calling raid numbers
+                                                                                                              • The trunk identifier
+• Time and duration of call
+                                                                                                              • Telephone calling card numbers
+The telephony metadata does not include t i e substantive content of any communication or t i e narre.,       • Time and duration of call
+address, or financial infoimafa of a subscriber or customer wifiln tiese.
+                                                                                                            (TS//SI//NO The BR FISA Order
+                                                                                                            specifically states that the telephony
+                                                                                                            metadata does not include the
+                                                                                                            substantive content of any
+                                                                                                            communication or the name, address,
+                                                                                                            or financial information of a subscriber
+                                                                                                            or customer within these. The FISA
+                                                                                                            Order deliberately restricts access to
+                                                                                                            only communications metadata.
+
+
+                                                          (TS//SI//NF) The metadata obtained from
+                                                          the BR FISA authority is used to establish
+                                                          connections with terrorist organizations by
+                                                          using contact chaining and
+                                                                     queries. These queries look at
+     RAS {Reasonable Articulable Suspicion)               the contacts of known terrorists to help
+                                                          NSA establish new connections and
+                                                          affiliations with terrorist groups listed in the
+      Justifies the search                                court order (i.e. the Foreign Powers).
+
+
+                                                          (TS//S1//NF) Before searching the BR
+     > a statement of feci 'thai supports a reasonabl e   metadata repository, NSA must establish
+      suspicion that the identifi er is affiliated wiii   RAS on each selector in order to conduct a
+                                                          search within the metadata. RAS is a
+      one of the terrorist groups listed in the BR        statement of fact that supports a
+      FISA Order.                                         reasonable suspicion that the identifier is
+                                                          affiliated with one of the terrorist groups
+                                                          listed in the BR FISA Order. Only
+                                                          Homeland Mission Coordinators and
+                                                          others named in the BR FISA Order can
+                                                          make a RAS determination.
+
+
+                                                          (TS//SI//Nr) Remember, the RAS cannot
+                                                          be solely based on activities which are
+                                                          protected by the First Amendment of the
+                                                          US Constitution.
+                                                          (TS//SI//NF) To see samples of RAS
+                                                          statements please open the, 'RAS
+                                                          statements' Job Aid located in the legal
+                                                          readings for this course
+
+
+v.
+
+
+                                                              (T0//0I//NO You should now be able
+                                                              to:
+(TS//SI//NF) You should now be able to:
+                                                                • Identify BR FISC orders as NSA's     I
+                                                                  authorization to collect telephony
+• Identify BR FISC orders as NSA's authorization to collect       metadata from specified US
+                                                                  telecommunication companies in
+  telephony metadata from specified US telecommunication          order to protect against
+                                                                  international terrorism
+  companies in order to protect against international
+  terrorism
+
+
+                                                                            (TS//SI//NF) In this lesson we will
+                                                                            continue to examine the Business
+                                                                            Records (BR) FISA Court (FISC)
+In this lesson we will continue to examine the Business Records (BR)        Order. At the conclusion of this lesson
+                                                                            you will be able to:
+FISA Court (FISC) Order. At the conclusion of this lesson you will be
+able to:                                                                      • Distinguish between analysts
+                                                                                authorized to query BR FISA
+                                                                                metadata and individuals
+     • Distinguish between analysts authorized to query BR FISA                 authorized to receive results of
+     metadata and individuals authorized to receive results of those            those queries
+     queries
+                                                                              • Identify further limitations on
+                                                                                accessing, sharing, disseminating,
+     • Identify further limitations on accessing, sharing, disseminating,       and retaining BR FISA metadata
+     and retaining BR FISA metadata
+
+
+                                                                             Dorivod From: NSA/CSSM 1 52
+
+
+                                                                                                                                            (TS//SI//NO The Director of NSA
+                                                                                                                                            (DIRNSA) strictly controls access to
+                                                                                                                                          ™ and use of raw BR metadata.
+
+
+                                                                                                                                                 (TS//SI//NO Query access to BR raw
+                                                                                                                                                 metadata is limited to individuals
+                                                                                                                                                 trained and designated as BR FISA
+                                                                                                                                                 Query Analysts. This is the only group
+                                                                                                                                                 permitted to query raw BR FISA
+                                                                                                                                                 metadata for contact chaining and
+ The BR FISA Query Analyst                   ' T h e BR A n a l y s t "
+                                                                                                                                                               (purposes. The BR
+                                             Tìib Directorof NSA (DiRNSA) stricöy controls accesstoand use of raw BR meta da la.                 FISA Order limits the number of
+The Director of NSA (DIRNSA)                                                                                                                     individuals who can be named in this
+                                                                                                                                                 category as well as how many can be
+strictly controls access to and use of                                                                                                           designated as Homeland Mission
+                                                                                                                                                 Coordinators. There are several other
+raw BR metadata.                                                                                                                                 categories of people who are
+                                                                                                                                                 authorized to access the raw metadata
+                                                                                                                                                 such as technical individuals and Data
+                                                                                                                                                 Integrity BR FISA Analysts; those who
+                                              "The BR Analyst"
+                                                                                                                                                 access the repository for the purpose
+                                             Query access lo BR taw metadata is limited to individuals [rained and des

@@ -1,0 +1,406 @@
+                         —                    This Briefing is Classified TOP SECRET//COMINT//NOFORN//20320108
+
+
+                                                                                                                                                                                                                                                                                                                                        spates O*
+
+
+             :Of        «W!               noiCioi                    »::t                                              yjfrv
+                                                                                    «-:t «rst «rot••«:•:»• »:ot »::t WiW  WJt                      »:ot »::t »:or »-:t «rst vwvot ir$t                                           W
+                                                                                                                                                                                                                                 I R 'ttt                  roi          WWW WW                                'ttf' ryjfrv
+                                                                                                                                                                                                                                                                                                                     '-3   Wt' «r^t Wfti «Tot «ttt 'rOl' V iW<Mtdl 'rot'
+         r          r                                v                                                                      v                                  r                    N       N                       N                        N              N                 N
+                                                                                                                                                                                                                                                                                  131C *l&1( N 1 3 K   C ' i f t t f % 1 A? 0
+O^CldK       ldlC       IftlC ' l A ' C                    *i M f ^ Ift'C ' O ' l      '»AW ' I M /   '        * 131C           Id'C ' O ' f   *     Mft'C '       ld'C   ' i M f       '       lft'C *   ' i M f       13'C '     ' i M f       iftii '        13'C *O ' C                                                     131CI
+                                                                                                                                                                                                                                                                                                                                                       I N « \«f •
+
+
+                                                                                                                                                                                    ICREACH
+
+
+                                                    This Briefing is Classified TOP SECRET//COMINT//NOFORN//20320108
+                                                         DERIVED FROM: NSA/CSS Manual 1-52, Dated: 20070108, Declassify On: 20320108
+
+
+^ArcsoJ,
+                   Sharing of Information
+
+           1. (U) Recommendations of 9/11 and WMD
+
+                     Commissions
+
+
+           2. (U) Congressional Interest - IRTPA
+
+
+           3. (U) DNI - A part of 100-Day Plan
+
+
+           4. (U) DoD Information Sharing Strategy
+                                             UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                Information Sharing Policy
+^nsoj,
+
+
+         •   (U//FOUO) DCID 8/1, June 2004 - "All IC agencies will
+             provide intelligence information at the earliest point at
+             which customers can understand and effectively use it to
+             support their mission objectives../'
+
+
+         •   (U//FOUO) NSA Policy 1 -9, May 2005 - implements DCID
+             8/1 and Transformation 2.0: "SIGINT information originated
+             by NSA/CSS shall be shared ... with U.S. Government
+             customers and partners ... and with Foreign Partners... to
+             the maximum extent possible, consistent with applicable
+             statutes, executive orders and regulations, and consistent
+                                    7
+             with the "need-to-know principle and with applicable
+             authorities governing the protection of intelligence
+             sources and methods."
+
+
+                                                        UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                       SIGINT Dissemination/Sharing
+^AnsoJ,
+                                  Matrix
+                                                        Minimized                   Assessed                 Shareable
+                                                                                      for Fl
+
+            SIGINT Products &                                 Yes                        Yes                       Yes
+            Services
+
+  S
+  CO
+     SIGINT                                                   Yes                     No, but                      Yes
+ Û          Communications                                                         provided for
+            Metadata*                                                              Fl purposes
+ (D
+
+
+            Raw SIGINT                                         No                         No                        No
+
+
+          *(C//REL) Communications metadata refers to structured "data about data": it includes all information associated
+          with, but not including content, and includes any data used by a network, service, or application to facilitate routing
+          or handling of a communication or to render content in the intended format; it includes, but is not limited to; dialing,
+          routing, addressing, or signaling information and data in support of various network management activities (e.g.
+          billing, authentication or tracking of communicants).
+
+                                                                                                  CONFIDENTIAL// RELTO USA, FVEY// 20320108
+
+
+                  I»
+    1010Û10W0101* CIO
+                    :O
+                     I»
+                      IO
+                       :O
+                        IC
+                         I OC
+                            I»
+                             IO
+                              :C
+                               I«
+                                I IOI»:ÖIOI»:OICI-    IOI»:ÖIOI»:OICI-   IOI»:OI©I»:OICI-             C
+                                                                                                      I»
+                                                                                                       IO
+                                                                                                        :O
+                                                                                                         I»
+                                                                                                          IO
+                                                                                                           :C
+                                                                                                            I»
+                                                                                                             IO
+                                                                                                              :C
+                                                                                                               IV                  ICI»:oci»
+                                                                                                                                           i :OI;OIOI»:OICI»:OIC
+
+
+                  Sharing Matrix - ICREACH
+
+
+                                                     Minimized                              Assessed            Shareable
+                                                                                              for Fl
+
+COMINT                                                     Yes                                 No, but               Yes
+Communications                                                                              provided for
+
+
+                                              1C R E AC H
+Metadata                                                                                    Fl purposes
+
+
+                                                                                                           UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+CONFIDENTI AL//REL
+
+
+                           Information Sharing
+   (C//REL) Ensure efficient, effective sharing of ever expanding volumes of
+      IC communications metadata. The IC requires access to a much
+      greater volume of data, for a larger number of analysts.
+
+
+       1. Make more data accessible
+       2. Wider set of IC Analysts
+       3. For more comprehensive in-depth
+          analysis of Communications
+          Metadata for
+                • Situational Awareness
+                • Collection Management
+                • Target Development
+
+
+                                                       CONRDENTIAL//REL TO USA, FVEY//20320108
+
+
+1. (U//FOUO) Make IC communications metadata accessible to the
+          greater IC.
+     a. Data will be updated and accessible instantly by IC Intelligence
+        analysts.
+     b. Data will be provided for foreign intelligence and counter-
+        intelligence purposes.
+     c. Data sources and methods can be protected.
+     d. Data will be minimized* according to each agency's standards
+         (e.g. NSA's data will be minimized to NSA minimization
+         standards, CIA's data to CIA minimization standards, etc.).
+* Minimize:
+(U//FOUO) specific procedures to minimize the acquisition and retention, and prohibit the dissemination, of non-
+     publicly available information concerning unconsenting U.S. persons consistent with the need of the U.S. to
+     obtain, produce and disseminate foreign intelligence information.
+
+                                                                                          UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+ RET//NOFORN//2032Ô108
+
+
+^ITSOj,
+                                             Proposal
+          2. (S) Handles the ever increasing volumes of communications
+                  metadata (est. 2-5 billion records/day)
+
+          3. (S) Incorporates all communication types - telephony and all forms
+                   of digital, e.g. e-mail
+
+          4. (U) Allows for the expansion of communications metadata fields
+                   and sources
+
+          5. (U) Accommodates multimedia (voice/data/video) convergence
+          6. (U) Allows for greater access by U.S. DoD military elements
+
+          7. (U) Requires only JWICS account plus PKI
+
+          8. (S//NF) Does not necessarily replace CrissCross/Proton
+
+          9. (C) Allows for incorporation of foreign partner data*
+                  M s negotiated
+
+                                                                     SECRET//COMINT//NOFORN//20320108
+
+
+^ArtsOj,    Use of ICREACH
+
+
+           (S//REL) ICREACH is a one-stop
+             shopping tool for consolidated
+             communications metadata analytic
+             needs. Through ICREACH, analysts
+             can access most tools and all
+             appropriate data sets related to both
+             telephony and DNI data with a single
+             login.
+
+
+                                   SECRET// RELTO USA, FVEY//20320108
+
+
+SECRET//COMINT//REL TO USA, FVEY//20320108 W W i W W* W W W* W* W W W* W W* W* W i W W W* W W* W* W W W W* W* W W i W W W W* W* W W ® ®          ™
+          •  •    : ' •:      ••>ioicoion:oioiooioi»:oioi»:oioi • •: '' : "v           : "v            :  "v "v "       :  "v '     " v • •: :
+
+                     NSA Proposal Implementation:
+                                             Use of ICREACH
+
+
+          (S//REL) ICREACH is an evolving NSA toolkit (middleware)
+               focused on analyzing the target in a converged telephony-DNI
+               environment. The federated query searches across all data sets
+               for information relating to a target identifier.
+
+            (S//SI//REL) For example, through ICREACH an analyst could
+               find all metadata comms related to a target: phone number,
+               Global Mobile Satellite and cellular events and selectors,
+               email address, etc. and any associated locational information.
+
+
+                                                                                              SECRET//COMINT//REL TO USA, FVEY// 20320108
+
+
+              I»
+1010010W0101' OIO
+                :©
+                 I HO
+                    :©
+                     IC
+                      I OO
+                         I»
+                          IO
+                           :C
+                            I<
+                             I I©I:OI©I»:oici-   I©I»:oo
+                                                       i :OI©H:OI©I- i©i»:oi©n:oici-   IOI»:OI©I»:OICI-   i©i»:oio:oi©n:oi©i:oi©r   C
+                                                                                                                                    I»
+                                                                                                                                     IO
+                                                                                                                                      :O
+                                                                                                                                       I»
+                                                                                                                                        IO
+                                                                                                                                         :C
+                                                                                                                                          I»
+                                                                                                                                           IO
+                                                                                                                                            :C
+                                                                                                                                             IV                 IOI»:oci»
+                                                                                                                                                                        i :OI;OIOI»:OICI»:OIC
+
+
+       ICREACH Implementation
+
+
+                                                        1. (U) Certify Users
+
+                                                        2. (U) Train Users
+
+                                                        3. (U) Grant Access to
+                                                           Users
+
+
+                                                                                                                                        UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+^ArtsOj,
+                    ICREACH Certification
+
+           1. (U//FOUO) Who can be certified? Any individual who:
+              a. requires access in support of Agency X mission (as
+                  validated by Agency X POC)
+              b.is a part of the U.S. IC
+              c. holds TS/SCI
+              d.has PKI
+              e.is an IC-intelligence analyst (of any sort)
+
+           2. (U//FOUO) PKI-enabled accounts will be accessible
+                via JWICS.
+
+
+                                                         UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                      FVEY,
+
+
+S ' A r i sç*
+                              ICREACH Training
+        (U//FOUO) NSA will train a cadre of individuals from each agency
+             who will then go back and train their own users.
+
+    (S//SI//REL) Training consists of:
+
+       a. Intro to communications metadata to familiarize users with PSTN*,
+            cell phones, email, IMSIs**, etc.
+
+       b. Course to familiarize users with ICREACH tool.
+
+       c. Intelligence Oversight training, including minimization.
+
+       d. Limitations on use of communications metadata
+             for operational purposes.
+
+
+* PSTN = Public Switched Telephone Network
+** IMSI = International Mobile Subscriber Identity
+                                                             SECRET//COMINT//REL TO USA, FVEY// 20320108
+
+
+^AnsoJ,
+                       ICREACH
+
+          1. (U//FOUO) Agency X POCs to approve accounts for
+                individuals.
+
+
+          2. (U) Accounts expire after three (3) months of
+                inactivity.
+
+
+          3. (U) Users re-apply and are re-certified annually.
+
+
+                                                   UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+B n o ^
+
+
+  ^AnsoJ,
+                       Intelligence Oversight
+      1.    (U//FOUO) Approval authorities and auditors at each agency will
+              conduct the requisite oversight training and then conduct
+              independent oversight.
+
+     2.     (U//FOUO) Auditing of agency personnel will be conducted by each
+              agency. ICREACH audit records will be pushed by NSAto each
+              agency in order to perform that task.
+
+     3.     (U//FOUO) Access will be terminated immediately upon identification
+              of any violation and will be reinstated only upon re-certification by
+              the agency approval authority.
+
+     4.     (U//FOUO) NSA will perform random auditing of IC-wide users to
+              ensure compliance across the IC and notify Agency X of any non-
+              compliance.
+
+                                                                UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+SECRET//NOFORN//20320108
+i' <*•# • lAlA - «AÏ»"     I'lA        i* I^   t« I»   <*•#           I'   i* i    i * i A i * If                   I*I   <*•#         i* iA i* IA   <*•« • S
+                                                                                                                                                            .
+
+
+                     (S//NF) Call Events in PROTON
+  SA
+   j nsç*
+
+
+            Total Call Events in NSA PROTON                         est. 149 Billion
+            Of those:
+                 Total Call Events Non-NSA                                        est. 101 Billion
+                 Total Call Events Non-NSA,                                       est. 92,000
+                    Non-NOFORN, Non-HCS
+                                                          1%
+
+
+                                                                                       • Non-NSA Events NOT Shareable
+                                                                                         with 5 Eyes (NOFORN / HCS)
+
+
+                                                                                       H Non-NSA Events Shareable with
+                                                                                         5 Eyes (Non-NOFORN / Non-HCS)
+
+
+                                                              99%
+
+
+            * For date range 2000-2006, as of early July 2006; some
+            data has been aged off system                                                           SECRET//COMINT//NOFORN//20320108
+
+
+              ' •»
+                 ' - ' -(   * 'I • • »
+                                     '   - '"I ••* • ' »
+                                                       ' • '»
+                                                            ' - ' * ' •»
+                                   

@@ -1,0 +1,311 @@
+                       Classification: TOP SECRET//COMINT//X1 // COMINT // X I
+
+
+                            FASHIONCLEFT
+
+                   Interface Control Document
+                            Updated: 15 June 2009
+                  Document Number: TAO.DNT_SE07_005_V1.1
+                                     28 March 2005
+
+
+                                                             Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc
+                                                            Last Printed 6/15/2009 02:15:00 PM
+
+                                                                           DRV FM: NSA/CSSM 123-2
+                                                                                 DATED: 24 FEB 98
+                                                                                      DECL ON: X I
+
+
+                            Classification: Top Secret // COMINT // X I
+
+
+                            Table of Contents
+1. fU) Introduction                                                                          1
+2. (U//FQUQ) FASHIONCLEFT Protocol Details                                                   6
+3. (U//FOUO) Packet Selection Algorithms                                                    20
+Appendix A Glossary                                                                          1
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                        DRV FM: NSA/CSSM 123-2
+                                                                                          Dated: 24 Feb 98
+                                                                                             DECLON: X I
+                                                             Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                 Page 2 Of 26
+                                                            Last Printed 6/15/2009 02:15:00 PM
+
+
+                       Classification: TOP SECRET//COMINT//X1 // COMINT // X I
+
+
+                        (U//FOUO) FASHIONCLEFT ICD
+1. (U) Introduction
+
+1.1    (U) Document Description
+            (S//SI) This document defines the FASHIONCLEFT Computer Network Exploitation (CNE)
+            collection protocol that enables raw data packets from the external Internet to interface to
+            the Common Data Receptor (CDR) of Data Network Technology's (DNT's) Common
+            System Architecture (CSA). This interface will be deployed to support Tailored Access
+            Operations (TAO) On-Net operations, specifically implants that are required to exfiltrate
+            collected network packets, but due to implant processing and bandwidth constraints are
+            required to utilize a low overhead egress protocol.
+            (S//SI) This document defines the interface requirement that the Common Data Receptor
+            and implant must support to enable successful reception of raw data packets sent by the
+            implant. It includes conceptual data flow diagrams and network diagrams to define the
+            system. It also contains detailed data format examples, data field definitions, and a
+            description of the protocol.
+1.2    (U//FOUO) Reference Documents
+
+        1. FLAXEN PRECEPT External (source-to-CDR) Interface Control Document (Front End
+           EICD), NSA/DNT Doc # TAO.DNT_SE07_001_V1.0, 16 June 2003.
+
+        2. FLAXENPRECEPT External Data Flow (CDR-to-NSA Corporate) Interface Control
+           Document (Back End EICD), NSA/DNT Doc # TAO.DNT_SE07_002_V0.01
+
+        3. SHELLGREY binary metadata tag standard:|
+
+1.3    (U) Background
+            (S//SI) The Common Data Receptor (CDR) is a DNT-designed system to perform the data
+            reception portion of what is commonly termed a 'Listening Post.' The CDR supports a
+            common interface that DNT developers use for data formatting and reception. In addition,
+            the Common Data Receptor concept emphasizes the use of a Data Receptor, Operations
+            Manager, and Network Manager vice a Listening Post.
+            (S//SI//X1) The introduction of the FASHIONCLEFT protocol is necessary because without
+            the FASHIONCLEFT protocol, the implant-to-CDR communication previously did not
+            handle raw IP data packets. In addition, an implant previously had no way to deal with the
+            challenge of processing streaming data while minimizing the computing overhead
+            associated with encapsulating and encrypting the data. This new protocol provides the
+            developer a mechanism to specify the level of encryption implemented in the implant as a
+            precursor to data transmission.
+            (S//SI//X1) The FASHIONCLEFT protocol supports the passing of metadata securely and
+            with authentication.
+            (S//SI//X1) The metadata is used to support the reconstruction of IP packets and when
+            applicable to convey information about the session.
+
+         ___ „                                              rOC         Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                        Page   1 Of 2 6       ^           m & 2 Q Q Q 0 2 : 1 5 W p M
+
+
+                                            Classification: Top Secret // COMINT // X I
+
+
+                      (S//SI//X1) The CDR Architecture includes the Outer SURPASSPIN, Inner SURPASSPIN
+                      and SEAGULLFARO subsystems. In addition, a one-way transfer device — ROOTKNOT
+                      (composed of Pitcher, Catcher, and their one-way link) — supplants the air gap previously
+                      employed (that required manual transfer by diskette). In order to support this configuration,
+                      DNT has been working closely with the Remote Operations Center (ROC) to design and
+                      build FIGBUILD (an external mission network) and OPTICPINCH (an internal mission
+                      network).
+                      (S//SI) Figure 1.3-1 below shows the Common Data Receptor Architecture as described in
+                      the referenced FLAXENPRECEPT EICDs.
+                      (S//SI) The interfaces supported by the CDR must also support the CDR's separation of
+                      classified and unclassified processing. Classified information, such as egress data and
+                      metadata must be protected while on the unclassified network side before passing through
+                      the one-way link. This interface also supports the CDR protection of classified information.
+
+                              Figure 1 . 3 - 1 C o m m o n Data R e c e p t o r A r c h i t e c t u r e
+
+                                              C o m m o n Data Receptor
+
+                                                           OPTICPINCH
+
+
+                                                                                                                                              /
+                                                                                                                                                  s
+                                                                                                 Collection
+
+
+                                                                                                                                             PINWALE
+
+
+                                                                                                      Collection & Logs
+
+
+                                                                                                                                O f f i c e of T a r g e t P u r s u i t
+                                                                                                                                        [Fcrensics Lab)
+
+
+                                                                                                                   Manual
+                                                                                                               Processing and
+
+
+                                                                                                                                   SWVEEP^ORUVARD
+     H O G T E OH
+[Streaming Packets)
+
+
+1.4         (U//FOUO) Interface Description
+                      (S//SI) This interface provides TAO developers a low overheard solution to exfiltrate
+                      streaming data, typically associated with implants that collect raw packets from the target
+                      environment, while providing the appropriate metadata and authentication. The basic
+                      design principle behind this low overhead approach is to redirect a copy or clone of the
+                      original packet to another host, or listening post (in this case the CDR). In-order to redirect
+                      a packet, features of the copy of the packet must be altered — particularly the source and
+                      destination addresses, and possibly the port numbers.
+
+
+      CLASSIFICATION: TOP SECRET // COMINT // X I                                                    DRV FM: NSA/CSSM 123-2
+                                                                                                                        Dated: 24 Feb 98
+                                                                                                                           DECLON: X I
+                                                                                          Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                                      Page 2 Of 26              Last Printed 6/15/2009 02:15:00 PM
+
+
+                                  Classification: Top Secret // COMINT // X I
+
+
+            (S//SI) This interface is designed to support the reception of "cloned" packets and their
+            associated metadata originating from implants, while supporting authentication of the
+            egress data and correlation of received packets to the appropriate metadata. To provide
+            greater flexibility for the implant, several configurable levels of encryption are supported.
+            (S//SI) The following assumptions are made:
+                    This interface supports egress of data and does not support a command and
+                    control channel.
+                •   This interface is used by implants which for valid reasons are unable to implement
+                    egress methods that require greater resources from the target, such as
+                    encapsulation.
+                    Egress data must be associated with encrypted, authenticated metadata.
+                    This interface may not be suitable for all boundary defenses that could be
+                    encountered within a target environment. Extensibility has been designed to allow
+                    additional packet selection algorithms to be added, such that future changes to skirt
+                    other defenses can be readily included.
+            (S//SI) This interface implements four functions:
+                    Transmission of session announcements,
+                    Transmission of metadata,
+                    Transmission of data packets,
+                    Reconstruction of data packets using the metadata, and
+                    Reconstruction of sessions using metadata to track and collate data packets
+                    belonging to a particular session.
+            (S//SI) During session establishment, an implant authenticates itself to the CDR and
+            requests the CDR to begin reception of data packets that belong to this session. As part of
+            establishing the session, metadata about the session is passed, along with metadata that
+            the CDR requires to assign data packets to the session and collate data packets within the
+            session. The session establishment function uses the FOGYNULL protocol family to
+            authenticate and securely pass metadata, packet collation information and data packet
+            encryption status.
+            (S//SI) There are several methods that an implant could use to collate data packets to the
+            appropriate session, but only one method can be used in any session. The implant picks
+            the appropriate Exfil Type — either "Packet" or "Session," and either exfiltrates one
+            modified copy of a source packet per source packet, or assembles the source data
+            payloads from several source packets into one packet to be exfiltrated. The
+            FASHIONCLEFT interface design allows these methods to be extensible, so additional
+            methods can later be developed and included to meet operational constraints imposed by
+            boundary defenses.
+            (S//SI) The data packets are generally a copy of a packet that was collected, and had its
+            destination address changed to send it to the CDR. Additional fields might have been
+            altered to support one of the methods of assigning data packets to a session and collating
+            data within a session. If selected during the session establishment, the payload section of
+            the packet may be encrypted, using the mode specified by the FASHIONCLEFT protocol
+            encryption mode selection in the FOGYNULL implant header.
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                        DRV FM: NSA/CSSM 123-2
+                                                                                                                 Dated: 24 Feb 98
+                                                                                                                    DECLON: X I
+c.CLJ1„.in ,_„    „         .        „       ~        7       r-c         Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                         Page 3 Of 2 6          Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                  Classification: Top Secret // COMINT // X I
+
+
+            (S//SI) Figure 1.4-1 below shows how the FASHIONCLEFT protocol modifies the conceptual
+            diagram of the Common Data Receptor Architecture as described in the referenced
+            FLAXENPRECEPT EICDs. FASHIONCLEFT changes to the protocols previously defined for this
+            architecture are shown in Italics in Figure 1.4-1 and in subsequent tables listing FASHIONCLEFT
+            changes.
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                     DRV FM: NSA/CSSM 123-2
+                                                                                                       Dated: 24 Feb 98
+                                                                                                          DECLON: XI
+ r . EL ,ir,,...,-,-,-„            .                       „      ..      Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                         Page   4 Of 2 6        Las[ p m t e ( j   &3SS(m   02:15:00   p M
+
+
+                                             Classification: Top Secret // COMINT // X I
+
+
+                Figure 1.4-1 Common Data Receptor with FASHIONCLEFT
+                           FASHIONCLEFT Changes to Standards
+                HIGH-LEVEL
+                                 and CDR Components
+                                                                                                         A
+                                                                                                  tfl                  'S!
+                                                                                                  c
+                                                                                               n 3J                    a
+                               FOGVNULL                                                        <-  U                   ro
+                                                                                               Ff J>
+                                                                                                  in
+                                    FUNNELAPS: B c f i l t r a t i o n   Data                  jj if.U                SS-
+                                                                                                                         "O
+                                         SHELLGREY: Meta            Data
+
+
+                EXAMPLE:
+                             II                    I
+                                                        FA SHI ON CLEFT addsfieldsto
+                          INF-H PR                     ID m etadata for sirs am ing packets
+                      Target-ID = X           •                                       *
+                h
+                -Ì:   I m p l a n t-1D = y
+
+                                                        FASHIONCLEFT adds OA; od e to
+                is        IMP- HD R                    ID m etadata for stream ing packets,
+                "<5    O p = 0x09
+                a                                        and ne w encryption option IDs
+                 (S
+
+                                                        FASHIONCLEFT does MOT append
+                <5               EXFIL-HDR
+                                                         sfrea/w ing datatothese packets
+                 di             MD- Len = L1
+                CO              Data-Len = 0
+                                                                           FASHIONCLEFT adds     it! any newtags
+                                                  Meta-data                                    the souroeraw
+                                                                            fio fulty characterize
+                                                  Exfil- Id = E1                           data
+                                              Exfil_Typ e = P
+
+
+                            Repeat at least 3 times per                    session
+
+                           FASHIONCLEFT only uses if
+                          b-ansm ission is ifia TCP sines m ACK
+                      1                             *      O p t o na I
+
+
+                                   IP- HP R
+
+                di            Sub-protocoi
+                                header
+                                                            FASHIONCLEFT payload
+                S                 Pavload                  packetof raw site am ing data
+                                    DATA
+                Tb
+                Q             Encrypted p e r
+                                 MP-HDR
+                S
+                £
+
+
+          CLASSIFICATION: TOP SECRET // COMINT // X I                                                         DRV FM: NSA/CSSM 123-2
+                                                                                                                                        Dated: 24 Feb 98
+                                                                                                                                           DECLON: X I
+
+r.eL,ir,,...
+          ,-,-,- „                                .                             „      ..     Last Saved 4/17/2013 09:08:00 PM
+  FASHIONCLEFT_Protocol.doc                                              Page    5 Of 2 6       Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                 Classification: Top Secret // COMINT // X I
+
+
+2. (U//FOUO) FASHIONCLEFT Protocol Details
+
+            (S//SI) Metadata is used to announce the initiation of a session, to describe the
+            session, and to provide original packet reconstruction information.
+            (S//SI) From the point of view of an implant, a streaming data transmission session is
+            accomplished in two steps, first sending the session announcement metadata,
+            followed by the continuous sending of the streaming data packets.
+    

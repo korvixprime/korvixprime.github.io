@@ -1,0 +1,411 @@
+ermine legality of the
+                  Program independently from DoJ (see Appendix D). However, the IG said
+                  that he found the secrecy surrounding the legal rationale to be "odd."
+                  Specifically, he said that it was "strange that N S A was told to execute a
+                  secret program that everyone knew presented legal questions, without
+                  being told the underpinning legal theoiy." The IG, GC, and Deputy GC all
+                  stated that they had yet to see the full text of the original OLC opinion.
+
+
+   (U//FOUO) Access to the May 2004 Opinion
+
+                  (U//FOUO) In 2003 and 2004, the DoJ Associate Deputy Attorney General
+                  and the O L C Assistant Attorney General visited N S A to receive briefings
+                  on the PSP. On 04 May 2004, NSA, at the request of the OLC Assistant
+                  Attorney General, provided comments on the OLC's draft opinion on the
+                  Legality of the PSP. The OLC Assistant Attorney General submitted his
+                  opinion on 06 May 2004.
+
+
+(U//FOUO) A c c e s s to t h e Presidential Authorization
+
+                  (TS//SI//NF) As directed by the White House, access to the original
+                  Presidential authorization and subsequent renewals was tightly controlled.
+
+                  (C) The Vice President's Counsel drafted the Authorizations and personally
+                  delivered them to NSA. On a few occasions, N S A picked up the
+                  Authorization at the White House.
+
+                  (C) The first Authorization and subsequent renewals were kept in a safe in
+                  the Director's office. Initially, access was limited to General Hayden and a
+                  few others, including three OGC attorneys, Program Managers, and certain
+                  operational personnel. Those with access were not allowed to disseminate
+                  the Authorizations.
+
+                  (TS//SI//NF) Importantly, most N S A operations personnel, including the
+                  Chief of the CT Product Line, who approved tasking for content collection,
+                  were not allowed to see the actual authorization. Rather, OGC answered
+                  targeting, information sharing, and implementation legal questions on an
+                  "on call" basis for operators. When the Authorization changed, OGC
+
+                  TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                           22
+
+
+                  TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                 WORKING DRAFT
+
+                 summarized those changes in emails distributed to key program executives
+                 or communicated changes in due diligence meetings.
+
+                 (TS//SI//OC/NF) Such limited access to the Authorization was documented
+                 in an IG investigation as a primary cause of two early violations of the
+                 Authorization. At the IG's recommendation, in March 2003, General
+                 Hayden began issuing Delegation of Authority letters that explained the
+                 Authorization as it applied to executing the Program. A new Delegation of
+                 Authority was promulgated with each renewal of the Authorization. The
+                 Delegation of Authority letters were sent to the Program Manager and the
+                 two managers of the SID CT Product Line and not further disseminated.
+                 (See Section Six.)
+
+
+(U) A c c e s s to Program Information
+
+                 (TS//SI//STLW//NF) Between 4 October 2001 and 17 January 2007, NSA
+                 cleared over 3,000 people for the PSP. The majority worked at NSA.
+                 Others were from the CIA, the FBI, the Department of Justice, Congress,
+                 the FISC, the ODNI, the White House, and the DoD.
+
+                 (TS//SI//STLW//NF) PSP Clearance Totals
+
+
+                            Agency               Number of Cleared
+                                                    Personnel
+
+
+                              NSA                        1,936
+
+
+                               CIA                        460
+
+
+                               FBI                        467
+
+
+                              DOJ                         64
+
+
+                            Congress                      60
+
+
+                  TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                         23
+
+
+                 TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+
+                              FISC                         14
+
+
+                             ODNI                          13
+
+
+                          White House                      14
+
+
+                       DOD (excluding NSA)                  5
+
+
+                              Total                       3,033
+
+
+                (TS//SI//STLW//NF) Within the first 30 days of the Program, over 190
+                people were cleared into the Program. This number included Senators
+                Robert Graham and Richard Shelby, Congresswoman Nancy Pelosi,
+                President George W. Bush, Vice President Richard Cheney, Counsel to the
+                Vice President David Addington, and Presidential Assistant I. Lewis
+                "Scooter" Libby. By 31 January 2002, FISC Judge Royce Lamberth was
+                cleared. By June 2002, over 500 people had been cleared, including two
+                additional members of Congress, Senator Daniel Inouye and former
+                Senator Theodore Stevens, as well as FISC Judge Colleen Kollar-Kotelly.
+                See Appendix G for a list, by date, of the number of people briefed into the
+                Program.
+
+
+  (U) Non-Operational Personnel
+
+                (TS//SI-ECI//NF) Knowledge of the PSP was strictly limited at the express
+                direction of the White House. General Hayden, over time, delegated his
+                PSP clearance approval authority for NSA, FBI, and CIA operational
+                personnel working the mission to the N S A PSP Program Manager. For
+                members of Congress, FISC, outside counsel for providers, and the NSA
+                IG, General Hayden had to obtain approval from the White House.
+
+                (U//FOUO) From the start, General Hayden and N S A leadership pushed to
+                keep members of the legislative and judicial branches of government
+                informed. General Hayden said he told the Vice President that he had no
+
+                 TOP SECRET//STL         W//COMINT/ORCON/NOFORN
+
+
+                                         24
+
+
+                 TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                 WORKING DRAFT
+
+                concerns about the lawfulness of the Authorization but worried about the
+                politics. After some hesitancy, the White House gave General Hayden
+                permission to brief certain members of Congress. In addition, the Chief
+                Judge of the FISC was first cleared in January 2002 (see Section     ).
+
+                (TS//SI//NF) Interactions with Members of Congress. Between 25
+                October 2001 and 17 January 2007, General Hayden, sometimes supported
+                by operational target experts from the CT Product Line and SSO office,
+                conducted over 49 briefings to members of Congress or their staff. (See
+                Appedix     for a complete list of briefings.)
+
+                (TS//SI//NF) General Hayden first briefed the following members of
+                Congress on 25 October 2001:
+
+                    [¥] Chair - House Permanent Select Committee on Intelligence
+
+                    ®   Ranking Minority Member of the House Permanent Select
+                        Committee on Intelligence
+
+                    [¥) Chair - Senate Select Committee on Intelligence
+
+                    0   Vice Chair - Senate Select Committee on Intelligence
+
+                (TS//SI//NF) In addition, N S A received and responded to a variety of
+                Program-related inquiries from members of Congress, including Senators
+                Inouye, Stevens, Pelosi, and Rockefeller.
+
+                (U//FOUO ) General Hayden always believed that the PSP was legal. He
+                said that during the many PSP-related briefings he gave to members of
+                Congress, no one ever said that NSA should stop what it was doing. He
+                emphasized that he did not just "flip through slides" during the briefings.
+                They lasted as long as attendees desired.
+
+                (TS//SI//NF) Interactions with the FISC. On 31 Januaiy 2002, Chief
+                Judge Royce Lamberth was briefed on the PSP and on 17 May 2002, his
+                successor, Colleen Kollar-Kotelly, was briefed. A law clerk was also
+                briefed in April 2004. (See Section Five.)
+
+
+(U//FOUO) The Clearance Process
+
+                (TS//SI-ECI//NF) N S A managed the NSA clearance process. Clearance
+                requests were submitted to the PSP Program Office for Program Manager
+                approval or disapproval. Access was granted only to those who needed it
+
+
+                 TOP SECRET//S TL W//COMINT/OR              CON/NOFORN
+
+
+                                         25
+
+
+                TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                to perform assigned job duties. The Program Manager questioned access
+                requests with unclear justifications. Approved requests were forwarded to
+                the Program security officer, who performed a security check. If the
+                security check yielded nothing to impede access, individuals were
+                instructed to go to the security office to read the "Security Pre-Brief
+                Agreement" and sign a "Sensitive Compartmented Information
+                Nondisclosure Agreement" form. NSA's General Counsel also had the
+                authority to read in Attorneys from other agencies.
+
+                (TS//SI//NF) On 20 May 2005, the Program Manager changed the PSP
+                clearance request and re-certification process. The Project Security Officer
+                assigned to Special Source Operations in the SIGINT Directorate assumed
+                responsibility for the PSP clearance process. (Special Source Operations
+                managed all PSP-related collection for NSA.) Additionally, the Program
+                Manager initiated monthly PSP clearance briefings.
+
+                (TS//SI//NF) From 4 October 2001 until 23 May 2005, a two-level PSP
+                clearance structure was used. One level was limited to the "fact o f '
+                Program existence. A second level included access to PSP targeting data
+                through a "must know" principle. Access lists were maintained in the SSO
+                Security Director's office on an internal SSO compartmented LAN.
+
+                (TS//SI-ECI//NF) Regular zero-based reviews were conducted by the SSO
+                Security Director's office quarterly to validate that cleared individuals had
+                a continuing need for access to PSP information. The clearance did not
+                automatically transfer with individuals who moved to new assignments.
+                The clearance had to be re-justified for the new position, or the individual
+                would be debriefed from the Program.
+
+
+                TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                         26
+
+
+                 TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                  WORKING DRAFT
+
+
+      (U) FOUR: NSA PRIVATE SECTOR RELATIONSHIPS
+
+     (TS//SI//NF) To conduct foreign intelligence-gathering activities
+     under the PSP, NSA required the assistance of private companies,
+     which provided access to international communications chokepoints
+     in United States. Immediately after 11 September 2001, some private
+     companies contacted NSA to offer support. Subsequent to PSP
+     authorization, NSA sent request letters to companies stating that
+     their assistance was authorized by the President with legal
+     concurrence of the Attorney General.
+
+
+(U) Need for Private Sector Cooperation
+
+                 (TS//SI//NF) The United States carries out foreign intelligence activities
+                 through a variety of means. One of the most effective means is to partner
+                 with commercial entities to obtain access to information that would not
+                 otherwise be available.
+
+
+   (U//FOUO) Telephony
+
+                 (TS//SI//NF) Most international telephone calls are routed through a small
+                 number of switches or "chokepoints" in the international telephone
+                 switching system en route to their final destination. The United States is a
+                 major crossroads for international switched telephone traffic. For example,
+                 in 2003, circuit switches worldwide carried approximately 180 billion
+                 minutes of telephone communications. Twenty percent of this amount,
+                 over 37 billion minutes, either originated or terminated in the United
+                 States, and another thirteen percent, over 23 billion minutes, transited the
+                 United States (neither originating nor terminating here). [NSA is
+                 authorized under Executive Order 12333 to acquire transiting telephone
+                 calls.]
+
+
+                 (TS//SI//NF) N S A determined that under the Authorization it could gain
+                 access to approximately 81 % of the international calls into and out of the
+                 United States through three corporate partners: COMPANY A had access to
+                 39%, COMPANY B 28%, and COMPANY C 14%. N S A did not seek
+                 assistance from local exchange carriers, because that would have given
+                 N S A access primarily to domestic calls.
+
+
+                 TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                         27
+
+
+                           TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+    (U//FOUO) Internet Communications
+
+                           (TS//SI//NF) A1 Qaeda and associated terrorist organizations have made
+                           extensive use of the Internet. It is their preferred method of
+                           communication. Terrorists use Internet communications, particularly web-
+                           based services, because they are ubiquitous, anonymous, and usually free
+                           of charge. They can access Web-based email accounts and similar services
+                           from any origination point around the world.
+
+                           (TS//SI//NF) The United States is a major Internet communications hub.
+                           The industry standard for characterization of the volume of Internet
+                           communications is bandwidth, which measures the amount of digital data
+                           transmitted in one second - bits per second or bps. For example, data
+                           available from 2002 shows that at that time, worldwide international
+                           bandwidth w a s slightly more than 290 Gbps 7 . O f that total, less than 2.5
+                           Gbps w a s between two regions that did not include the United States.
+
+
+                           (TS//SI//NF) The United States is also h o m e to computer servers providing
+                           Internet communications services often used by terrorists. The majority of
+                           known terrorist email addresses that N S A has tracked are hosted on U.S.-
+                           based providers or foreign-managed providers hosted on servers in the
+                           United States.
+
+
+(U//FOUO) Evolution of NSA Partnerships w i t h Private S e c t o r
+
+    (U) History of NSA Partnerships with Private Sector
+
+                           (TS//SI//NF) A s far back as World War II, N S A has had classified
+                           relationships with carefully vetted U.S. companies that assist with essential
+                           foreign intelligence-gathering activities. N S A maintains relationships with
+                           over 100 U.S. companies. Without their cooperation, N S A would not be
+                           able respond to intelligence requirements on a variety of topics important
+                           to the United States.
+
+
+                           (TS//SI//NF) Two of the most productive SIGINT collection partnerships
+                           that N S A has with the private sector are with C O M P A N Y A and
+                           C O M P A N Y B. These two relationships enable N S A to access large
+                           volumes of foreign-to-foreign communications transiting the United States
+
+
+7
+ (U) Gpbs is an abbreviation for Gigabits per second, which can also be described as one billion bits per second
+or 1,000,000,000 bps.
+                           TOP SECRET//STL            W//COMINT/ORCON/NOFORN
+
+
+                                                      28
+
+
+                 TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                  WORKING DRAFT
+
+                 through fiber-optic cables, gateway switches, and data networks. They also
+                 provide foreign intelligence authorized under the FISA.
+
+                 (TS//SI//NF) According to General Alexander, General Hayden's
+                 replacement as Director of NSA/CSS, if the relationships with these
+                 companies were ever terminated, the U.S. SIGINT system would be
+                 irrevocably damaged, because NSA would have sacrificed America's home
+                 field advantage as the primaiy hub for worldwide telecommunications.
+
+
+  (U) Partnerships after 11 September 2001
+
+                 (TS//SI//NF) According to the former Deputy Chief of SSO, between 11
+                 September 2001 and the 4 October 2001 Authorization, COMPANY A and
+                 COMPANY B contacted NSA and asked "what can we do to help?"
+                 COMPANY B personnel approached N S A SSO personnel through an
+                 existing program. They said they noticed odd patterns in domestic calling
+                 records surrounding the events of 11 September and offered call records
+                 and analysis. With no appropriate authority under which to accept the call
+                 records, N S A suggested the company contact the FBI.
+
+
+(U//FOUO) Partnerships Supporting t h e PSP
+
+                 (TS//SI//NF) Once the Authorization was signed on 4 October 2001, N S A
+                 began a process of identifying and visiting commercial entities requesting
+                 their support. While requesting help from corporate entities to support the
+                 PSP, N S A personnel made it clear that the PSP was a cooperative program
+                 and participation was voluntary. N S A knew that the PSP was an
+                 extraordinary program and understood if companies viewed it as too much
+                 of a liability.
+
+
+  (TS//SI//NF) NSA Approaches to Private Sector Companies
+
+                 (TS//SI//NF) 2001: On Columbus Day, 8 October 2001, N S A Special
+                 Source Operations (SSO) personnel responsible for the access relationships
+                 with corporate partners COMPANY A, COMPANY B, and COMPANY C
+                 were called in to work and informed that the President had authorized the
+                 PSP on 4 October 2001. The SSO personnel wer

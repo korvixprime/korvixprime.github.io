@@ -1,0 +1,204 @@
+  2 1     90      90    133
+
+
+ UNIX-PERL-SCRIPT                                                           0   0   0   1           i   4     43
+
+
+ UNIX-SH-SCRIPT                                                             0   0   0   177     490     490   513
+
+
+ UNIX_PASSWCRD_FILE                                                         0   0   0   1 1     2 2     38    260    — '
+
+
+ UNKNOWN                                                                    0   0   0   0       0       0     1
+
+
+ UNKNOWN-ENORMOUS                                                           0   0   0   35      4 1     44    56
+
+
+                                                                                                                     V
+ UNKNOWN-HUGE                                                               û   o   1   58      72      90    157
+
+
+                                                              TOP SECRET//COMNT//REL TO USA, FVEY
+
+
+           TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+(TS//SI//REL) Example: Victim Stealing
+                            O
+
+
+            Targeted
+           HTTP POSTÎ   /             HTTP G E T <urE;>
+                      POST Response
+                    MRUN_THI8 <Uri>C.nd)          Transfer.exefile
+
+
+               Unix OP station
+
+           TOP SECRET//COMNT//REL TO USA, FVEY
+
+
+                                                                                                                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                                                                                (U//FOUO) Repurposing
+                                                                                                                                                                                                   O                                                                                               E H S I
+Pile     Edit        Analysis        Graph      Navigation   Search    Select   Tools    Window     Help
+
+ E                   •                                         a      S             I? m i ..-! CO !                        • m a1*<=*o & s a #                                                  Edit    Analysis   Navigation       Search    Select      Tools     Help
+
+                                                                                                                                                                                                   ^ -          -1    »   »      m    m           «        •
+ [•'1-1111=,^ i ^ - -                 Q   ^il           X          Listing: SDSND32.DLL - SDSND32.DLL
+                                                                                                                                                                 IF1 ±                      i f . Function Graph: FUN_100O12cO - (5D5ND32.DLL)                                                               &   I ••• -   t   - v   -   a   x
+ •                -'Lt'iii' 1 , ^ l.'LL
+              0          .text
+                         ,rdata                                                                                         *                                                                                                     1000 lZcO - FUN_100012i:0                          Ci       '    n
+              LL                                                                                                                                                    EUMCTIQH
+              d
+              [yj        ,reloc                                                                                         jndefined   __ s t d c a l l   Flltr_100012c0(]                                                                          Fvsa              XSF
+                                                                                                     undefined              -3Ec           l o c a l _3Ec                                                                                                           3I
+                                                                                                     xmde£ined4             -400           l o c a l _400                                                                            l a o i i f c s KOV           TBP,|_USTR3i.DLL: 6e «Ka-
+                                                                                                                                                                                                                                     lOOOlCcf PUSH
+                                                                                                                        FUH_100012ca
+                                                             %                    100012c0             81 ec       00        SUB              ESP      0x400                                                                         100 0i:(15 XOB                 AX.EhX
+                                                                                                       0 4 0 0 00                                                                                                                                                                             te 1
+                                                                                  100012cS             53                    PUSH             EBX                                                                                    ioooi:<ii) HOV                 m i d P t i [ESP +
+
+                                                                                  1 0 0 0 1 2 c-7      55                    PUSH             EBP
+                                                                                                                                                                                                                                     l O i C l - I s HOV™ P         CX^SB
+                                                                                  100012C8             56                    PUSH             ESI                                                                                    lOOOilea HOV                   tI,I'. 1 .T_X000aSlS
+                                                                                  100012C9             81) 2 d     04        MOV              EBP      [ _ U S E R 3 2 . D L L : : GetEie                                            lOOOlief STOSD.R
+ Program Tree 1
+                                                                                                       8 1 00      10
+                                                                                  100012c£             57                    PUSH             EDI
+     B 5ymbal Tree                               O-il   x
+                                                                                  100012d0             b9 t t      00        HOV              ECX Oxff
+•      OG|oba|
+         1
+       S (H              Irnports                                                 100012d5             3 3 cO                X0R              EAX EAX
+                                                                                  1000 l i d ?                                                                                                                                100012F1 - LAB_100012fl                            Pj T          •      ¿a
+       IS Q              Exports                                                                       8d 7 c      2 4 14     LEA             EDI      [ E S P -l- l o c a l   3£c]
+       & " Q 2 i Functions                                                        100012db             c7 4 4      24        HOV              duord p t r         [ESP +       local_
+                                                                                                                                                                                                                                                                   [_KEEBEL3:.D1L: : 3 « p i
+       ffl-              Labels                                                                        1 0 0 0 00
+                                                                                                                                                                                                                                     10001"f9 CALL                 nnr_ioooiido
+       51 Q 9 Classes                                                                                  00 0 0
+                     1 Namespaces                                                 100012e3             f3   St               ST0SD REP         E5:EDI
+                                                                                  100012e5             b 9 9 6 00            HOV              E C X 0x96
+
+
+                                                                                  100012ea             bf 18       a8        HOV              EDI DAT_1000a81B
+                                                                                                       00   10                                                                                                                                                     s 1
+                                                                                                                             STQSD.PEP E S i E P I                                                                            1000                                               E    '              Q ^
+
+                                                                                                                        LAB_100C12fl
+                                                                                                                                                                                                                                            904 H0U                ESI, [DAT 100 0S3SB + EE"]
+                                                                                  100012C1             6a 08                 PUSH             0x8
+oiJData Type Manager                                                              100012f3             ff   15     00        CALL              [_KEEBEL32.DIL::Sleep]
+                                                                                                       80 00 10
+                     ¥                                                                                 e8 6.2 f e                             Fw_100011d0
+^ ^ Data Types                                                                                                                                                                                                                              317 JZ                 1AB 10001380
+                                                                                                       ff    ff
+              Builtln Types                                                                            JV3 _ d b
+®-^>SDSND32.[>LL
+E h ( f t - wlndows_V59
+
+
+                                                                                                                                                                                                                              1000 1380 - LAB_1000 1B80                          s, • S            • ,
+
+
+                                                                                                                                   TOP SECRET//COMNT//REL TO USA, FVEY
+
+
+(U) Current Efforts
+                 d
+
+
+   UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                                                                           TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                                                                                (U) VicDB
+©
+
+Q
+    TAOSuite - Mozilla Firefox
+
+        TAOSuite
+                                                                                                                             o
+                                                                                                   DYNAMIC PAGE - HIGHESTPOSSIBLE CLASSIFICATION IS:
+                                                                                                   1                                                     J
+    TAO Application                                       Suite                                                                                                                                               là, &    0   Ö
+
+
+                                                                                                                                                        Deplh: [Monthly     M               Reset   Submit
+
+
+                                                                                                                                                                                      I t
+
+                                                                                                                                                                                        it-                  m
+                   OS'IO       06/10      07/10      04/10       0.2/10    03./10    10/09      11/09     01/10     09/09    12/09
+
+    0       mciee.org      0           saiiidlnwjollnelll.iiet     [?[ |     transpers.ia.com      0        total
+
+
+                                                        - [st h e a r d                      Last Heard                      Callback Count                                      IpName                      country
+
+         SILVER BOLT                          2010-04-03 06:40:34Z                  2010-04-03 07:25:36 Z               4                                                 mcee.org                  KW
+
+         SILVER BOLT                          2 0 1 0 - 0 + 0 2 02:34:17 Z          2010-04-0212:54:53 Z                40                                                rmcee.org                 KW
+
+         SILVER BOLT                         12010-04-01 14:03:41 Z                 2010-04-01 14:03 41 I               1                                                 mcee.org                  KW
+
+         SILVER BOLT                          2010-04-13 15:55:53 Z                 2010-04-13 15:55 2 S Z              1                                                 mcee.org                  KW
+
+         SILVER BOLT                          2010-04-15 04:45:08Z                  2010-04-16 14:41 1 4 Z              42                                                mcee.org                  KW
+
+         SILVER BOLT                         12010-04-13 0B:23:5£Z                  EQ10-Q+13 09:Ë7'49 Z                E                                                 mcee.org                  KW
+
+         SILVER BOLT                          2010-04-24 06:28:43 2                 2010-04-24 07:30 01 Z               B                                                 mcee.org                  KW
+
+         SILVER BOLT                          2 0 1 0 M 2 3 04:3428Z                2 0 1 0 - 0 4 2 3 12:47 4 4 Z       17                                                mcee.org                  KW
+
+         SILVER BOLT                          2010-04-13 04:57:28 Z                 2 0 1 0 - 0 + 1 3 06:07 24 Z        12                                                mcee.org                  KW
+         SILVER BOLT                          2010-04-07 02:19:58Z                  2010-0+08 12:12 4 9 Z               51                                                mcee.org                  KW
+         SILVER BOLT                          2010-04-23 07:01:34Z                  2 0 1 0 - 0 + 2 8 07:14:15 Z        4                                                 mcee.org                  KW
+         SILVER BOLT                         12010-04-1S 10:51:38 Z                 2010-0+1811:00 4 9 Z                3                                                 mcee.org                  KW
+
+                                                                                                   DYNAMIC PAGE - HIGHEST POSSIBLE CLASSIFICATION IS:
+
+
+                                                                           TOP SECRET//COMNT//REL TO USA, FVEY
+
+
+                                                                                                                          TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                                                                                         (S//SI) Survey Data
+                                                                                                                                                                                      O
+SYSTEMZIHETUCRK               SERVICE                                        SYSTEE2           METTJORK         SERVICE
+SÏSTEH2ÎEITILTIW                                                             SYSTEH2           BUILTIN
+                                                                                                                                                                                       Connection-specific DNS Suffix : MyDslDomain
+                                                                                                                                                                                       Desciiption            . . : Broadcom NetXtreme Gigabit Ethernet
+                                                    ITserAccmmt
+                                                                                                                                                                                       Physical Address             : 00-0E-7F-62-5C-49
+AemuntType            Caption                                                Doiwain           FullNaitie
+512                   SYSTEH2\Administrator                                  SYSTEH2                                                                                                   Dhcp Enabled                 : Yes
+512                   5 YS T E H 2 \ A S P N E T                             SYSTEH2           A3P.NET         Machine           Account
+512                   5 YSTEH2\Guest                                         SYSTEH2                                                                                                   ¿ 1 , 1 M A ' V U l l l l ^ l U t i 1 1v l l   J—d.J.ClU'J.VlR-   •
+
+512                   SYSTEH2\ H e i p A a s i a t a i i t                   SYSTEH2           Remote        Desktop         Help      Ass l e t a n t       Account
+512                   S Y S T E H 2 \ STJPPORT         388915aO              SYSTEH2           CN=Hici:asof t            C o t r p o r a t i o n , L = Redmond, S= U a s h i n g t c
+                                                                                                                                                                                       IP Address
+                                                                                                                                                                                       Subnet Mask
+                                                   - T i m e Za t i e
+                                                                                                                                                                                       Default Gateway
+Bias      Caption                             Sett          ingTD
+2 10      (GMT+03:30]                                                                                                                                                                  DHCP Server
+                                                                                                                                                                                       DNS Servers
+    

@@ -1,0 +1,92 @@
+art and stop files. Every
+       selector needs BOTH THE START AND STOP FILES AND THE sel_hash file.
+                                                                                                   29
+ TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                      D R A F T
+
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+       7. Under /fg3.0 there is a logfile.txt. It is a REALLY BIG FILE. Less it to see what
+          selectors have hit and what actions were taken.
+       8. Under /usr/local/fabulousfable/results are all of the result files. You can view these to
+          see EXACTLY what happened with a certain selector. You have to match up times
+          from when rules were hit in the logfile.txt and the FfResult files (may be a minute or
+          two off from the time the selector was hit). In these files you can also see the
+          SECONDDATE commands and whether they failed or not.
+
+MODREWRITES
+
+   This is how Modrewrites actually work.
+   1. When using modrewrites to change tags incoming to the server, you can either rewrite the
+      WHOLE tag or only a certain portion of it. However, you can match on more than what
+      you are replacing.
+
+   2. EXAMPLES:
+                      <item name="/svn/branches/" />
+                      <action rating="1000" flags="merge" name="/cgi/modules/" />
+   /svn/branches/ is matched then replaced by /cgi/modules/
+
+   <item name="/mysteriously/cheap.html" />
+                    <action rating="999" name="/public_html/app/component/1/database/
+   display254705_f2asj.html" />
+
+/mysteriously/cheap.html is matched on then replaced by
+/public_html/app/component/1/database/display254705_f2asj.html
+When you want to match AND replace EXACLTY you can only go to the “/” right before the
+deployment type, OR the whole tag. SECONDDATE TAGS CANNOT HAVE THE WHOLE
+TAG MATCHED AND REPLACED ON. This is due to the “ace” timestamp tag. It changes
+constantly when used so you will NEVER BE ABLE TO MATCH ON IT. However you might
+have the need to match on a certain TLN or HMAC without modrewritting every tag out there
+with a certain middle section of a tag. This is how you would do that. EX.
+
+<item name="/app/helpers/callers/1/ctrl/display3bf1b1e75e8da91b86a3e767b192cf0118ea8fb6"/
+>
+               <action rating="999" flags="merge" name="/app/helpers/callers/dyt/ctrl/"/>
+This MATCHES on /app/helpers/callers/1/ctrl/
+display3bf1b1e75e8da91b86a3e767b192cf0118ea8fb6
+But it only REPLACES /app/helpers/callers/1/ctrl/ with
+/app/helpers/callers/dyt/ctrl/
+                                                                                                      30
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+GUID Creation.
+
+         1. In a command promt switch to foxacid2 (for me it is P drive, so I'll use that as an
+example)
+cd to P:\fa-server-backs\binaries\
+2. Then run "faguidgen.exe 200 >> lotsofguids-----------
+USE_THIS_FILE_FOR_NEW_Filters.txt
+3. This will append 200 new guids to the lotsofguids file
+4. If for some reason this creates a new file with 200 GUIDs in it, just copy those GUIDs into the
+lots of GUIDs file and delete the extra file that was created.
+
+
+CASTLECREEK Whitelist
+
+         1. The “CC” whitelist is on FS501, where DEMENTIAWHEELs call back to. By
+             default, the prefilter is a go, and the postfilter gives out a DMW cleaner. There is a
+             payload on the server to not only give a DMW cleaner, but also put down a Validator.
+             The filters take up a majority of the postfilter, only covers a max of a Class C IP
+             range, and each network will have a filter with a maxthreshold of 10 (so we don’t go
+             crazy with Validators in a network). The filters look like this.
+<filter label="IP Deploy Val- DH8" filterId="FA-c52126fb-f005-4ebd-9f70-fe3b3d1b2248"
+enabled="true">
+         <filterMatch dataType="socketip" matchType="ip">
+                 <item name="203.99.164.199" />
+                 <action rating="1070" maxThreshold="10" name="FerretCannon-Win32-1.0.0.1-
+         VALDMW" />
+         </filterMatch>
+</filter>
+
+
+                                                                                                      31
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+                       D R A F T
+
+

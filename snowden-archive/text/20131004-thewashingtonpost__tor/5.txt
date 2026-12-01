@@ -1,0 +1,395 @@
+     TOP SECRET//COMINT//20291123
+
+node in a circuit coming from the client, but this circuit is shut down as soon as the intro
+point passes along the hidden service request. In addition, it knows the RSA public key
+(modulus) for the hidden service. This is more information than it needs, because when
+it receives a request to access the hidden service, all that is passed along is a SHA-1 hash
+of the public key, so all the introduction point really needs is that hash. By giving the
+introduction point the entire public key, Tor is leaking more information than it needs
+to. Of course, the only thing that the public key really gets us is the ability to connect
+to the hidden service, but that is not insignificant. Consider the (small) probability that
+a hidden service that we do not know about will select a friendly machine as one of its
+introduction points, and the usefulness is clear.
+       (S//SI) A machine knows that it is an introduction point as soon as it receives an
+ESTABLISH INTRO cell, which contains the public key info.
+       (TS//SI) The hidden service can select its introduction points in its configuration
+file through a field called HiddenServiceNodes. By changing that field, we can influence
+the hidden service to choose our box as its introduction point, but if we are on their box
+already, there are far more useful things we can do, like obtaining the hidden service’s
+private key. If HiddenServiceNodes is empty, then introduction points are picked using
+router choose random node.
+
+D.4.2    (U) Rendezvous points
+(TS//SI) Rendezvous points are the most knowledgeable nodes in a hidden service circuit.
+When accessing a hidden service, a client must first set up a circuit to a rendezvous point
+(RP). The RP is the third node in this circuit, so it knows all the information a third node
+knows; see above. In addition to this basic third node information, the rendezvous point is
+also given a “rendezvous cookie”, a random 20-byte number which the RP will use later.
+After this circuit is set up, the client requests access to the hidden service through the
+introduction point (the RP sees none of this), and if the hidden service decides to allow
+contact, it will set up a circuit to the RP. The RP is the third node in this circuit as well.
+The hidden service sends a cell down this circuit that contains the rendezvous cookie, g y
+for a Diffie-Hellman handshake between the hidden service and the client, and KH . Right
+now, the RP only looks at the rendezvous cookie, but it would require only a trivial change
+to have it store the other values.
+       (TS//SI) At the RP, after it decrypts its layer of encryption, the cell is only under
+one layer of encryption, based on the shared secret between the hidden service and the
+client. We can also see g y . This is a far cry from knowing the shared secret, but this is as
+close to being able to see traffic between the client and hidden service as we can get right
+now. It is certainly the weakest point of the entire hidden service system.
+       (S//SI) A node knows that it is a rendezvous point as soon as it receives a RE-
+LAY ESTABLISH RENDEZVOUS cell, which contains the rendezvous cookie, and it
+knows that the hidden service and client are connected across it as soon as it receives a RE-
+LAY RENDEZVOUS1 cell from the hidden service and sends a RELAY RENDEZVOUS2
+cell to the client.
+
+
+                                             34
+
+             TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+       (S//SI) Clients can be induced to choose a particular machine as a rendezvous point
+by changing the field RendNodes in their configuration file. If this field is empty, the
+RP will be chosen using router choose random node. Hidden services will connect to
+whatever rendezvous point the client tells them to, even if that node is normally on their
+list of excluded nodes, assuming that it decides to communicate with the client.
+
+
+E     (U//FOUO) MJOLNIR API
+(U//FOUO) MJOLNIR attempts to make accessing Tor functionality simple. Below is an
+API describing the most useful functions of MJOLNIR, arranged by topic.
+
+E.1    (U) Initialization
+    • (U) int tor init (void)
+
+        – Description: This is the main entry point for the Tor client. It must be
+          called before any Tor services are used.
+        – Arguments: None.
+        – Return Value: Return 0 on success; return a negative value on failure.
+        – Notes: This must be called before any other Tor functions are used. It can
+          be called multiple times without issue.
+
+    • (TS//SI) int init keys (const smartlist t *subject, const smartlist t *issuer)
+
+        – Description: In addition to important crypto initialization, init keys gen-
+          erates X.509 certificates (through internal functions), which the program will
+          use to communicate with the Tor cloud.
+        – Arguments: The subject and issuer smartlists. See the documentation in
+          the section on smartlists and certificates.
+        – Return Value: Return 0 on success and negative values on failure.
+        – Notes: This function must be called in order for the Tor client to have specific
+          certificates. If no commonName field-value pair is passed in, it will generate
+          a random commonName (10-20 characters long). See the documentation for
+          subject and issuer smartlists.
+
+    • (TS//SI) routerstatus t *set chosen dirserver (const char *nickname, int
+      fascistfirewall)
+
+        – Description: Call this with the nickname of any directory server, and then
+          whenever MJOLNIR needs to fetch something, it will use that directory.
+        – Arguments:
+
+
+                                           35
+
+             TOP SECRET//COMINT//20291123
+
+
+         TOP SECRET//COMINT//20291123
+
+        1. nickname: the nickname of the chosen directory server. If it is NULL or not
+           the nickname for any valid server, the dirserver will be chosen randomly.
+        2. fascistfirewall : set to 1 if MJOLNIR is behind a firewall that will not let
+           certain ports out. See Tor’s man page for more documentation.
+    – Return Value: The routerstatus t structure describing the chosen directory
+      server. The return value should be checked to see if it is NULL , indicating an
+      error.
+    – Notes: The nickname should be either a trusted directory server (hard-coded
+      into the library) or a directory mirror. In order to download from a mirror,
+      MJOLNIR must first know which servers are mirrors, so it will have to make
+      at least one request from an authoritative directory.
+
+• (TS//SI) int update router descriptors (void)
+
+    – Description: Get the router descriptor data from a directory server.
+    – Arguments: None.
+    – Return Value: 0 on success; negative on failure.
+    – Notes: This function must be called every time the program needs to update
+      its listing of routers. This must be done at least once before setting up any
+      circuits. It may be done an arbitrarily large number of times throughout the
+      life of the program, but each fetch will generate a sizable amount of traffic to
+      one directory server.
+      Warning : this function will always talk to one of the 5 directory servers hard-
+      coded into config.c:529 (add default trusted dirservers). This behavior
+      should be able to be changed if the chosen directory server is a directory mirror.
+      See documentation for set chosen dirserver.
+      Warning : This function is blocking. It will halt program execution until it
+      either times out or receives a response. See the timeout documentation.
+
+• (TS//SI) char *get routerdesc string (void)
+
+    – Description: Return the exact string that the server returns when MJOLNIR
+      asks for the directory.
+    – Arguments: None.
+    – Return Value: A new copy of a string containing all router descriptors as
+      received from the directory.
+    – Notes:
+
+• (U) routerlist t
+  The definition of routerlist t is in or.h on lines 930-941. The most important field
+  is the smartlist routers which is a smartlist of routerinfo t structures. The one part
+
+
+                                        36
+
+         TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+      of these that will be used most often is probably the nickname field. Let us assume
+      there is a routerlist named rlist. There are rlist->routers->num used routers
+      available, and to access their nicknames, use rlist->routers->list[i]->nickname.
+      Also see the documentation of SMARTLIST FOREACH.
+  • (TS//SI) routerinfo t
+      The function router get routerlist returns a smartlist of routerinfo t structures
+      (see above for more details). The most important fields of routerinfo t are nick-
+      name and the extend info. Using this library, the programmer should never have to
+      deal directly with the internals of extend info t, and will probably never see it at
+      all, but if the programmer want to add to the library, he will need to look over how
+      it is used. The best place for a quick example is any of the attack functions detailed
+      in controlmod.c.
+  • (U) routerlist t *router get routerlist(void)
+        – Description: Return the current list of all known routers.
+        – Arguments: None.
+        – Return Value: The list of all known routers. This list will not be populated
+          until update router descriptors has run.
+        – Notes: See the routerlist t documentation.
+  • (TS//SI) void tor cleanup(void)
+        – Description: Cleans up before shutting Tor down.
+        – Arguments: None.
+        – Return Value: None.
+        – Notes: This must not be called unless no more Tor connections or services
+          are needed. Calling tor init after calling this function does not work yet. It
+          seems that the problem with this is actually in shutting down and resetting the
+          OpenSSL library.
+
+E.2     (S//SI) Circuit building
+  • (U) circuit t
+      The only field from this structure that the programmer needs to worry about is
+      global identifier. This identifier is how the program keeps track of circuits it has
+      built, so if a program wants to have multiple circuits up at once, the programmer
+      must keep track of their respective global identifiers or maintain a list of pointers to
+      the actual structures.
+  • (TS//SI)            circuit t *new arbitrary circuit by nickname (char *
+    begin router nickname)
+
+
+                                             37
+
+             TOP SECRET//COMINT//20291123
+
+
+        TOP SECRET//COMINT//20291123
+
+    – Description: Begin a new circuit that can be added to at any time so long
+      as the following two conditions are met:
+       1. The client is not one of the nodes in the circuit.
+       2. The same node is not used twice in a row. (It can, however, be used twice
+          in the same circuit.)
+      Note that the first of these is not checked in code, but in its current state, a
+      client using this library will never be a server, so this will not be an issue.
+    – Arguments:      begin router nickname: The nickname of the first hop in the
+      new circuit.
+    – Return Value: A pointer to the new circuit.
+    – Notes: This function must be called before attempting to append a new hop
+      onto a circuit.
+      Warning : This call is blocking. It will halt program execution until a circuit
+      has been successfully established.
+
+• (TS//SI) int append router by nickname to circuit by id (char *nickname,
+  int circ id)
+
+    – Description: This function appends the router with the given nickname to
+      the given circuit. It looks up the circuit by its global identifier.
+    – Arguments:
+       1. nickname: The nickname of the next hop in the circuit.
+       2. circ id : The global identifier of the circuit.
+    – Return Value: 0 on success; negative values on failure.
+    – Notes:           Must get the circuit id from a circuit returned by
+      new arbitrary circuit by nickname. If MJOLNIR tries to connect to an
+      invalid router (e.g. if the router is down), the circuit will close.
+      Warning : This call is blocking. It will halt program execution until a circuit
+      has been successfully extended.
+
+• (TS//SI) int append router by nickname to circuit (char *nickname, circuit t
+  *circ)
+
+    – Description: Append router with the given nickname to the given circuit.
+    – Arguments:
+       1. nickname: The nickname of the next hop in the circuit.
+       2. circ: The circuit to which MJOLNIR should append a router.
+    – Return Value: 0 on success; negative values on failure.
+
+
+                                       38
+
+        TOP SECRET//COMINT//20291123
+
+
+          TOP SECRET//COMINT//20291123
+
+      – Notes: Must get the circuit from new arbitrary circuit by nickname.
+        Warning : This call is blocking. It will halt program execution until a circuit
+        has been successfully extended.
+
+  • (TS//SI) routerinfo t *get random router (routerinfo t *exclude)
+
+      – Description: This function gets a random router from the global router list
+        so long as the chosen router is not the excluded one.
+      – Arguments: exclude: Gives the programmer the option to exclude a certain
+        router. It is most useful to exclude the most recently appended router in the
+        circuit, as the circuit dies if it tries to go to the same router twice in a row.
+      – Return Value: Returns the routerinfo t for the chosen router. This is
+        probably only useful for extending the current attacks, in which case it would
+        be useful to study those attacks carefully.
+      – Notes:
+
+  • (TS//SI) int nickname is known (const char *nickname)
+
+      – Description: This function checks to see that the nickname is a valid one.
+      – Arguments:       nickname: a string with the nickname of some router.
+      – Return Value: Returns 1 if the router is valid; returns 0 otherwise. The
+        router is valid if the program has routerstatus t information about the router
+        with that nickname.
+      – Notes: The program may know about an invalid router. For example, the
+        router may have been taken down since the router descriptor was fetched. How-
+        ever, when MJOLNIR tries to connect a circuit, it will fail.
+
+  • (TS//SI) void close circuit(circuit t **circ)
+
+      – Description: Given an open circuit, close it, remove it from global circuitlist,
+        and de-allocate its memory. circ is NULL on return.
+      – Arguments: circ: The circuit to be closed.
+      – Return Value: None. However, circ is NULL so it can no longer be used.
+      – Notes:
+
+E.3   (U//FOUO) Sending and receiving data
+  • (TS//SI) int send payload down circ(char *payload, size t payload len char
+    *ip addr, int port, circuit t *circ, int force)
+
+      – Description: This function sends a custom packet down the requested circuit
+        to the specified address at the specified port.
+
+
+                                          39
+
+          TOP SECRET//COMINT//20291123
+
+
+        TOP SECRET//COMINT//20291123
+
+    – Arguments:
+       1. payload : the custom payload, e.g. an HTTP GET request.
+       2. payload len: length of the payload.
+       3. ip addr : the IP address of the ultimate destination in IPv4 form: 192.168.1.1
+          (as a string).
+       4. port: the destination port.
+       5. circ: the circuit across which to send this packet.
+       6. force: if true, the function will always try to send a payload. If false, it will
+          check that the address is reachable with the current exit, and if it is not, it
+          will not send a payload.
+    – Return Value: Return 0 on success; negative values on failure. If it refuses
+      to send a packet because it was not forced, it returns failure.
+    – Notes: It is up to the calling program to check that both the payload and
+      IP address:port are valid before calling this function. The payload read handler
+      must be set before this call is made.
+      Warning : This call will block program execution until it times out or receives
+      a response.
+• (TS//SI) payload read handler (function pointer):
+  void * (*payload read handler) (const char *, int)
+    – Description: Function pointer to a user-defined function that gets called
+      when the client receives a payload in response to its request.
+    – Arguments:
+       1. const char *: the payload that the client receives in response to its re-
+          quest (what the calling program actually wants to read).
+       2. int: length of the payload.
+    – Return Value: Must return a void *, so the return value can be anything
+      the programmer wants.
+    – Notes: These functions should be defined by the user. To set this variable, call
+      set payload read handler (handler). Example functions (print payload
+      and do nothing) are given in torm.c.
+      (TS//SI) Timeouts. MJOLNIR times out if it does not receive a response in a
+      certain amount of time. On the test LAN, we have it set to .1 s, which is more
+      than enough time. However, due to the slow nature of the Tor cloud, it may be
+      necessary to change the value of the initial timeout estimate. Our timeout fol-
+      lows the TCP-style timeout rules, so once it has started receiving cells, it should
+      adjust the timeout on its own. The constants that may need adjusting are in
+      timeout.c. In particular, look at INITIAL EST SEC and INITIAL EST USEC for
+      the number of seconds and microseconds, respectively, before it times out. See
+      the discussion in the section on sending and receiving data.
+
+
+                                        40
+
+        TOP SECRET//COMINT//20291123
+
+
+        TOP SECRET//COMINT//20291123
+
+• (TS//SI) int router should reach addr (int addr, int port, routerinfo t
+  *router)
+
+    – Description: The function checks the router’s exit policy and returns non-
+      zero if the address is reachable and zero if the address is not reachable.
+    – Arguments:
+       1. addr : the address to reach, as an integer.
+       2. port: the port to use at addr.
+       3. router : the router to check.
+    – Return Value: If addr:port is reachable, returns 1. If not, returns 0.
+    – Notes:
+
+• (TS//SI) int router should reach addr string (char *ip addr, int port,
+  routerinfo t *router)
+
+    – Description: This function checks the router’s exit policy and returns non-
+      zero if the address is reachable and zero if the address is not reachable.
+    – Arguments:
+       1. ip addr : the address to reach, as a string in xxx.xxx.xxx.xxx form.
+       2. port: the port to use at ip addr.
+       3. router : the router to check.
+    – Return Value: If the ip addr:port is reachable, it returns 1. If not, it returns
+      0.
+    – Notes: This function just converts the string address to an integer and calls
+      router should reach addr.
+
+• (TS//SI) int circuit should reach addr (int addr, int port, circuit t *circ)
+
+    – Description: MJOLNIR checks the exit policy of the circuit’s exit hop and
+      returns non-zero if the address is reachable or zero if the address is unreachable.
+    – Arguments:
+       1. addr : the address to reach, as an integer.
+       2. port: the port to use at addr.
+       3. circ: the circuit want to check.
+    – Return Value: If the addr:port is reachable, returns 1. If not, returns 0.
+    – Notes:      This function just grabs the last hop in the circuit calls
+      router should reach addr.
+
+• (TS//SI) int circuit should reach addr string (char *ip addr, int port,
+  circuit t *circ)
+
+
+                                        41
+
+        TOP SECRET//COMINT//20291123
+
+
+             TOP SECRET//COMINT//20291123
+
+        – Description: MJOLNIR checks the exit policy of the circuit’s exit hop and
+          returns non-zero if the address is reachable or zero if the address is unreachable.
+        – Arguments:
+  

@@ -1,0 +1,241 @@
+                           TOP SECRET//COMINT//NOFORN//20320108
+                                   TOP SECRET//COMINT//NOFORN
+
+
+                         Dataflow Diagrams
+                                              April 2012
+
+
+                                                                      Derived From: NSA/CSSM 1-52
+Note: Please refer to previous diagrams for decommissioned systems.                 Dated: 20070108
+                                                                            Declassify On: 20361101
+                             TOP SECRET//COMINT//NOFORN//20320108
+                                    TOP SECRET//COMINT//NOFORN
+
+
+                                                                        TOP SECRET//COMINT//NOFORN
+
+                                                      FAA Voice/Fax/Modem DNR&VoIP                                                                     SIGAD: US-984X2
+
+                                                                                                                                                       PDDG: 29
+                                                                            Other Cable Access                               TITANPOINT
+                                                                                        Points           Foreign                                       CASE Root: SSO CASNs, XM*
+Access-Partner
+
+
+                                            SAGUARO                                                      Gateway
+                                            VoIP                                MESA                     Switches
+                                                                                Cable                                       RIMROCK                    To BL Routing Designator: FLV, FLU, FLF,
+Processing
+
+
+                                            Access                                                                          Access                     FLD
+                                                                                Access
+                                                                                                           ATPs                                        To Customer Routing Designator:
+                                                                                                                                  Call                 BAV(Voice),LST (Fax), VFG (Modem), BAE
+                                            TURNSTILE                                                                          Processor               (Failed Modem or Fax to Josy)
+
+                                                                                                                                                       Data Classification: TS//SI//NF//
+                                                                                                                                                       RGT-A or RGT-C
+                       PINECONE SCIF
+                                                                                                                     Hit Selection                     Data Type: DNR (USSID 126, CSDF)
+     Site Processing
+
+
+                                                                    RTPP               Call                          Database
+                                                    FSE                             Processor
+                                                                                                                                                       Authority: FAA
+                                                                                           DNR Information                                             Source System Digraph: RR, UA
+                                                                                           Media Manager
+                                                             Site Sending
+                                                                                           Distribution Box
+                                                             MAILORDER
+                                                                                                                            Mission                                        Partner Controlled
+                                                                                                                            Management
+                                                                                                 Tasking                    server                                         NSA Controlled
+
+
+                       Store &
+                                                                                                                           Corporate NSAW
+Processing - NSAW
+
+
+                       Forward              FAIRVIEW
+                       Distribution                                                                                                                              NUCLEON
+                                            MAILORDER
+                       (Storage)                                                                                    CONVEYANCE
+                                                                                         CORPORATE                                                                                  PINWALE
+                                                                                         MAILORDER
+Corporate
+
+
+                                       BLARNEY                                                                                                 SCISSORS
+                                                          BLARNEY                                                                              (Data Scanning,
+                                       STONEGATE/
+                                                          MAILORDER                                                                            Formatting, &
+                                       TINSEL                                                                          FISHWAY                 Distribution                SIGAD: US-984X2
+                                                                                                                                               System)
+
+                                                                                    NOTE: Modem traffic is processed after SCISSORS at Corporate COURIERSKILL. Dictionary is DRIFTWOOD
+
+
+                                                                        TOP SECRET//COMINT//NOFORN
+
+
+                                                                             TOP SECRET//COMINT//NOFORN
+
+                                                                                     FAA SMS
+
+                                                                                                                                    SIGAD: US-984X2
+Access-Partner
+
+
+                                                                                                                                    PDDG: 29
+                                                                    MESA
+Processing
+
+
+                                                                    Cable                                                           CASE Root: Multiple SSO CASNs
+                                                                    Access
+                                                                                                                                    Routing Designator: KLG
+
+                                                                                                                                    Category: 4208
+
+                                                                                                                                    Data Classification:
+                                                                                                                                    TS//SI//NF//RGT-A
+                       PINECONE SCIF                                                                                                TS//SI//NF//RGT-C
+                                                                                                   Correlated GTRs GeoLocation
+     Site Processing
+
+
+                                                                   IBOX                 GSM Hub                      Server         Data Type: ASDF
+                                                                               SMS
+                             Site Sending                                                                                           Authority: FAA
+                             MAILORDER                                               Numplan updates
+                                                                                                                   Numplan
+                                                          Prod NGTPD
+                                                                                     FSE                   MM
+                                                                                                                   updates                        Partner Controlled
+                                              ASDF       (Create ASDF)        GTRs          Roamer List
+                                                                                                                                                  NSA Controlled
+                                                                                                               Roamer List
+
+
+                                            FAIRVIEW LAN(Site C)                                          Corporate NSAW
+Processing - NSAW
+
+
+                                                                                                                                 MARINA
+                                                  FAIRVIEW                            CORPORATE
+                                                  MAILORDER                           MAILORDER
+                                                                                                    29KLGUA*
+Corporate
+
+
+                                                                                                                FALLOUT
+
+                                                                                                                                          PINWALE
+
+
+                                                                             TOP SECRET//COMINT//NOFORN
+
+
+                                                                    TOP SECRET//COMINT//NOFORN
+                                                                                                                                        *** Currently Inactive***
+                                                          FBI FISA Voice/Fax/Modem DNR&VoIP                                                 SIGAD: US-984J2
+
+                                                                        Other Cable Access                           TITANPOINT             PDDG: AX
+                                                                                    Points          Foreign
+                                                                                                                                            CASE Root: SSO CASNs, XM*
+Access-Partner
+
+
+                                            SAGUARO                                                 Gateway
+                                            VoIP                            MESA                    Switches
+                                                                            Cable                                    RIMROCK
+                                                                                                                                            To BL Routing Designator: LLV, LLU, LLF,
+Processing
+
+
+                                            Access                                                                   Access
+                                                                            Access                                                          LLD
+                                                                                                       ATPs
+                                                                                                                                            To Customer Routing Designator:
+                                                                                                                   Call
+                                             TURNSTILE                                                             Processor                BAW(Voice),LST (Fax), VQS(Modem), BAE
+                                                                                                                                            (Failed Modem or Fax to Josy)
+
+                                                                                                                                            Data Classification: TS//SI//NF//
+                       PINECONE SCIF                                                                                                        RAG-F
+                                                                                                               Hit Selection
+     Site Processing
+
+
+                                                              RTPP            Call                             Database                     Data Type: DNR (USSID 126, CSDF)
+                                                FSE                           Processor
+                                                                                                                                            Authority: FBI FISA
+                                                                                       DNR Information
+                                                                                       Media Manager                                        Source System Digraph: RR, UA
+                                                         Site Sending
+                                                                                       Distribution Box
+                                                         MAILORDER
+                                                                                                                     Mission                                 Partner Controlled
+                                                                                                                     Management
+                                                                                             Tasking                 server                                  NSA Controlled
+
+                                       Store & Forward
+                                                                                                                    Corporate NSAW
+                                                         FAIRVIEW
+Processing - NSAW
+
+
+                                       Distribution
+                                                         MAILORDER                                                                                     NUCLEON
+                                       (Storage)
+                                                                                                               CONVEYANCE
+                                                                                     CORPORATE                                                                            PINWALE
+                                                                                     MAILORDER
+Corporate
+
+
+                                                                                                                                     SCISSORS
+                                                                                                                                     (Data Scanning,
+                                                                                                                                     Formatting, &
+                       FISA                                                                                     FISHWAY
+                                                          BLARNEY                                                                    Distribution
+                       LOPERS                                                                                                                                    SIGAD: US-984E
+                                                                                                                                     System)
+                       (LOPERS 8)           STONEGATE/    MAILORDER
+                                            TINSEL
+
+
+                                                                    TOP SECRET//COMINT//NOFORN
+
+
+                                                                              TOP SECRET//COMINT//NOFORN
+
+                                                            NSA FISA Voice/Fax/Modem DNR&VoIP
+                                                                                                                                                      SIGAD: US-984E
+                                                                                                                       TITANPOINT                     PDDG: AX
+                                                                                          Foreign
+Access-Partner
+
+
+                                               SAGUARO                                    Gateway                                                     CASE Root: SSO CASNs, XM*
+                                               VoIP                                       Switches      RIMROCK                                       (change to BLARNEY CASN
+                                                                                                                                  Call
+Processing
+
+
+                                               Access                                                   Access                                        because of TDM conversion
+                                                                                                                               Processor
+                                                                                                                                                      until LOPERS upgrade for file-based
+                                                                                          ATPs                                                        TND lookup)
+
+                                                 TURNSTILE                                                                                            To Customer Routing Designator:
+                                                                                                                               PUPR                   BAW,BAY(Voice),LST (Fax),
+                                                                                                                                                      VQF (Modem),
+                                                                                                                                                      BAE (Failed Modem or Fax to Josy)
+                         PINECONE SCIF
+                                                                                                                                                      Data Classification:
+                                                                       

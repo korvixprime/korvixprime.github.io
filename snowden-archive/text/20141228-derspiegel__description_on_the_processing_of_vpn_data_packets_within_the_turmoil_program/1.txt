@@ -1,0 +1,327 @@
+           TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                         TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+3.1.3 (S) THE STACK
+                                                                            11                                                                        3
+        0                                                                   5 6                                                                       1
+
+                         |        |                    Type                     |                  Total length                   (bytes)
+        Verslonj           Headerj               of     service
+                         | length|                    (TOS)                    |
+         - + - + - + -   + - + -   + - + - + - + - + - + - + -   + - + -   + - + - + - + -   + - + - + -   + - + -   + - + - + - + -   +   - + - + - + -
+
+                             Identification                                    |3 b i t |            Fragment              offset
+                                                                               I flag|
+                                                                               |0 D M |                                                                      IP
+                                                                               I     F F|
+                   Time                    |          Next                     |                   Header            checksum
+            t o l i v e (TTL)              |        protocol
+
+                                                     source IP address
+         - + - + - + - + -+- + - + - + - + - + - + - + - + -+- + -+- + -+- + - + - + - + -+- + -+- + -+- + - + - + - + -
+                                               d e s t i n a t i o n IP address
+         . + . + . + . + - + . + . + .+ - + . + . + .+ . + - + . + . + - + . + . + . + . + - + .+ . + .+ - + .+ . + .+ . + . + .
+                                                     o p t i o n s ( i f any)
+         - + - + - + - + -+- + - + - + - + - + - + - + - + -+- + -+- + -+- + - + - + - + -+- + -+- + -+- + - + - + - + -
+                               Source Port                                     |                 Destination                 Port
+                                                                                                                                                             UDP
+                               Message l e n g t h                             |                       Checksum                                               v
+
+                                                                     Initiator
+                                                                       Cookie
+
+                                                                     Responder                                                                                I
+                                                                       Cookie                                                                                 I
+         - + - + - + -   + - + -   + - + - + - + - + - + - + -   + - + -   + - + - + - + -   + - + - + -   + - + -   + - + - + - + -   +   - + - + - + -   ISAKMP
+             Next P a y l o a d | M j v e r                 | MnVer            | Exchange Type                       |           Flags                        I
+                                                                                                                                                              I
+                                                                   Message I D                                                                                I
+                                                                                                                                                              I
+                                                                                                                                                              v
+                                                                           Length
+
+
+3.2 (U) IP/UDP/NULLS/ISAKMP
+
+3.2.1    (S) DETECTION
+
+The AEG loads the FSPF with the following keyword and mask pair for this protocol:
+
+k e y w o r d : 45 FF FF FF FF FF FF FF FF 1 1 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00
+00 00 00 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00 10 00 00 FF FF FF FF 00 00
+      mask: FF 00 00 00 00 00 00 00 00 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF
+FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 60 FF D8 F8 00 00 00 00 FF FF
+
+
+This Indicates that the packets that satisfy the following parameters will be selected by this keyword for
+processing in the IKE_AEG:
+
+
+                                                PAGE 10 OF 18
+                         TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+               TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+           •   IPv4 packet
+           •   IP Header Length = 5
+           •   IP Next Protocol = UDP (0x11)
+           •   4 bytes of NULLS between the UDP and ISAKMP layers
+           •   ISAKMP Version = 0x10
+               ISAKMP Next Payload, Exchange Type, and Flags fields all have ranges of valid values
+               ISAKMP Length (header + payload) < 64k
+
+
+We have a similar keyword/mask pair for ISAKMP Version 9.9.
+
+
+3.2.2 (S) SESSIONIZING
+
+The UDP/nulls/ISAKMP packets would be sessionized by the following set of parameters:
+
+
+           •   IP Next Protocol = UDP (0x11)
+           •    IP Source Address
+           •    IP Destination Address
+           •   UDP Source Port
+           •   UDP Destination Port
+
+
+                                      PAGE 11 OF 18
+               TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+3.2.3 (U) THE STACK
+                                                                    11                                                         3
+        0                                                           5 6                                                        1
+
+                       1                          Type                1                Total length             (bytes)               A
+
+        V e r s i o n | Header              of     service            1
+                       | length                  (TOS)                1
+                                        - + - + - +   -+-   +      + -+- + -+- + -+ - + - + - + - +   -+                 -+
+
+                        Identif         cation                        |3 b i t 1        Fragment           offset
+                                                                      1 flag 1
+                                                                       0 D M1                                                        IP
+                                                                      1 F F|
+
+                   Time                         Next                  1                Header      checksum
+            t o l i v e (TTL}                 protocol                1
+                                        - + - + - + -+ - +-+                        + - + - + -+- +   -+ - + -+- +     -+ -+
+
+                                                      source        IP a d d r e s s
+                                        - + - + - +   -+-   +      + -+- + -+- + -+ - + - + - + - +   -+                 -+
+
+                                                 d e s t i n a t i o n IP    address
+                                        - + - + - +   -+-   +      + -+- + -+- + -+ - + - + - + - +   -+                 -+
+
+                                                      options         (if    any)                                                     V
+                                        - + - + - + -+ - +                          + . + . + - + . + .+ - + - + - + - + - +
+                            Sourc        Port                         1             Destination Port                                  A
+
+        - + - + - + - + - + - + - + -   - + - + - +   -+-   +      + -+- + -+- + -+ - + - + - + - +   -+                 -+          UDP
+                        Message l e n g t h                           1                  Checksum                                     V
+
+                                                                   NULLS
+
+                                                                 Initiator                                                            A
+                                                                   Cookie                                                             I
+                                                                 Responder                                                            I
+                                                                   Cookie                                                             I
+        - + - + - + - + - + - + - + -   - + - + - + -+ - +                                                 - + -+- +   -+ -+       ISAKMP
+             Next     Payload            Mjver         1 MnVer         | Exchange Type |                       Flags                  I
+                                        - + - + - + -+ - +                                                 - + -+- +   -+ -+
+                                                                                                                                      I
+                                                                Message I D                                                           I
+                                                                                                                                      I
+                                                                   Length                                                             V
+
+
+3.3 (U) IP/TCP/ISAKMP
+
+3.3.1 (S) DETECTION
+
+The AEG loads the FSPF with the following keyword and mask pair for this protocol:
+
+k e y w o r d : 45 FF FF FF FF FF FF FF FF 06 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00 10 00 00
+FF FF FF 00 00
+      mask: FF 00 00 00 00 00 00 00 00 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 60 FF D8 F8
+00 00 00 FF FF
+
+
+                                           PAGE 12 OF 18
+                    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+This indicates that the packets that satisfy the following parameters will be selected by this keyword for
+processing in the IKE_AEG:
+
+
+            •    IPv4 packet
+            •    IP Header Length = 5
+            •    IP Next Protocol = TCP (0x06)
+            •    ISAKMP Version = 0x10
+                 ISAKMP Next Payload, Exchange Type, and Flags fields all have ranges of valid values
+            •    ISAKMP Length (header + payload) < 64k
+
+
+We have a similar keyword/mask pair for ISAKMP Version 9.9.
+
+
+3.3.2 (S) SESSIONIZING
+
+The TCP/ISAKMP packets would be sessionized by the following set of parameters:
+
+
+            •    IP Next Protocol = TCP (0x06)
+            •    IP Source Address
+                 IP Destination Address
+            •    TCP Source Port
+            •    TCP Destination Port
+
+
+                                      PAGE 13 OF 18
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+3.3.3 (S) THE STACK
+                                                                        11                                                           3
+        0                                                               5 6                                                          1
+
+                      1        1                     Type                 |               Total length                (bytes)               A
+
+        V e r s i o n | Header 1               of     service
+                      1 length|                     (TOS)                 1
+        - + - + - +    +   + - + - + - + - + - + - + - + -     + -+- + - + - + - + - + .+ - + - +   -+ - + - + - + - + -   + -+ -+
+
+                             Identification                               |3 b i t 1        Fragment           offset
+                                                                          1 flag|
+                                                                          |0 D M 1                                                         IP
+                                                                          1 F Fl
+
+                   Time                            Next                   1               Header checksum
+            to   l i v e (TTL)         I         protocol
+        - + - + - +    +   +- +   - + - + - + .+ . + -+-+ -+- + -+- + -+- + - + - + - +             -+ - + - + - + -+-     + -+ -+
+
+                                                         s o u r c e IP a d d r e s s
+        - + - + - +    +                                       + -+- + -+- + -+- + -+ - + - +       -+ - + - + - + - + -   + -+ -+
+
+                                                    d e s t i n a t i o n IP    address
+        - + - + - +    +   +- +   - + - + - + . + . + - + - + - + - + - + . + . + - + - + . + . + -+ - + - + - + - + - + - + - +
+
+                                                       o p t i o n s ( i f any)                                                             V
+        - + - + - +    +   + - + - + - + -                     + -+- + -+- + -+- + -+ - + - +       -+ - + - + - + - + -   + -+ -+
+
+                            Source Port                                         Destination Port                                            A
+
+        - + - + - +    +   +- +   - + - + - + .+ . + -+-                                + . + . + -+ - + - + - + - + - + - + - +            I
+                                                         Sequence Number                                                                    I
+                       +          - + - + - + . + . + - + - + . + - + - + . + . + - + . + . + . + -+ - + - + - + - + - + - + - +
+        - + - + - +        +- +
+                                                                                                                                            I
+                                                 Acknowledgement Number                                                                     I
+        - + - + - +    +   + - + - + - + - + - + - + - + -     + -+- + - + - + - + - + .+ - + - +   -+ - + - + - + - + -   + -+ -+         TCP
+         Data          1 Reserved                |U A P R S F l                              Window                                         I
+        Offset         1                         |R|C|S|S|Y|I|                                                                              I
+                       1                         |G|K|H|t|N|N|
+                                                                                                                                            I
+                              Checksum                                    1             Urgent         Pointer                              I
+                       +          - + - + - + . + . + - + - + - + - + - + . + . + - + - + . + . + -+ - + - + - + - + -
+        - + - + - +        +- +                                                                                            + -+ -+          I
+                      options         ( i f any)                          1             Padding                                             V
+        - + - + - +    +                     + - + - + - + -   + -+- + -+- + -+- + -+ - + - +       -+ - + - + - + - + -   + -+ -+
+
+                                                                  Initiator                                                                 A
+
+                                                                    Cookie                                                                  I
+                                                                                                                                            I
+                                                                  Responder
+                                                                    Cookie                                                                  I
+        - + - + - +    +   +- +   - + - + - + . + . + - + - + - + - + - + - + - + - + - + . + . + -+ - + - + - + - + -     + -+ -+       ISAKMP
+             Next P a y l o a d | M j v e r 1 MnVer                       | Exchange Type 1                           Flags                 I
+        - + - + - +    +                     + - + - + - + -   + -+- + - + - + - + - + .+ - + - +   -+ - + - + - + - + -   + -+ -+
+                                                                  Message ID
+                                                                                                                                            I
+                                                                      Length                                                                V
+
+
+3.4 (U) IP/TCP/NULLS/ISAKMP
+
+3.4.1 (S) DETECTION
+
+The AEG loads the FSPF with the following keyword and mask pair for this protocol:
+
+
+                                             PAGE 14 OF 18
+                      TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                 TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+k e y w o r d : 45 FF FF FF FF FF FF FF FF 06 FF FF   FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF 00 00 00 00          FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00
+10 00 00 FF FF FF FF 00 00
+      mask: FF 00 00 00 00 00 00 00 00 FF 00 00       00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 FF FF FF FF          00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 60
+FF D8 F8 00 00 00 00 FF FF
+
+
+This indicates that the packets that satisfy the following parameters will be selected by this keyword for
+processing in the IKE_AEG:
+
+
+             *   IPv4 packet
+             *   IP Header Length = 5
+             *   IP Next Protocol = TCP (0x06)
+             *   4 bytes of NULLS between the TCP and I SAKMP layers
+             *   I SAKMP Version = 0x10
+             *   I SAKMP Next Payload, Exchange Type, and Flags fields all have ranges of valid values
+             *   I SAKMP Length (header + payload) < 64k
+
+
+We have a similar keyword/mask pair for ISAKMP Version 9.9.
+
+
+3.4.2 (S) SESSIONIZING
+
+The TCP/nulls/ISAKMP packets would be sessionized by the following set of parameters:
+
+
+             *   IP Next Protocol = TCP (0x06)
+             *   IP Source Address
+             *   IP Destination Address
+             *   TCP Source Port
+             *   TCP Destination Port
+
+
+                                        PAGE 15 OF 18
+                 TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+3.4.3 (S) THE STACK
+
+
+                                                                                                                                                 A
+                                              Type                  |                Total length               (bytes)               |
+     Versionj       Headerj             of    service               \                                                                 \          \
+                  | length|                  (TOS)  

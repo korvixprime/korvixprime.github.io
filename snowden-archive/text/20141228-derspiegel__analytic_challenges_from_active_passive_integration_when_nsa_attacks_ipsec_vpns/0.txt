@@ -1,0 +1,317 @@
+This Briefing is Classified TOP SECRET//COMINT//REL USA, FVEY
+
+
+       Analytic Challenges from
+       Active-Passive Integration
+                                               S324
+
+
+This Briefing is Classified TOP SECRET//COMINT//REL USA,FVEY
+   DERIVED FROM: NSA/CSS Manual 1-52, Dated: 20070108, Declassify On: 20320108
+
+                                                              Derived From: NSA/CSSM 1-52
+                                                                          Dated: 20070108
+                                                                   Declassify On: 20320108
+
+
+                   fREL L
+                            &if61®iation Technology
+                   _            Directorate. (ITD)
+                   Define shaping,»
+• Working definition: Active implant copies traffic and
+  directs a copy past a passive collector
+   - Issues arise when collector is also processing passive traffic
+     simultaneously
+• Current: Implants on network infrastructure devices,
+  not user endpoints
+• Two types:
+   - Physical/link layer:
+       • an implant copies and shapes an entire link ( E l , STM1) without
+         selection; passive midpoint does selection
+   - Network layer:
+       •    an implant performs targeted copying based on IP or
+           application parameters and exfils only the targeted traffic;
+           passive collector may or may not do further selection.
+
+
+                                                         TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                fREL L
+                         &if61®iation Technology
+
+
+• Link layer: BRAVENICKEL project (optical Muxes)
+   - Copied link is not disguised, just routed on an unused layer
+     2 path that a passive collector can monitor
+   - Selection happens in the passive collector
+• Network layer: APEX for HAMMERMILL (routers)
+   - Router is tasked to select and exfil targeted traffic (perhaps
+     all of a particular protocol)
+   - Exfil is disguised ("munged", encrypted) to avoid detection
+   - Passive collector looks for IP source/destination address in
+     order to detect the traffic
+   - If further selection/processing is to be done in collector, the
+     exfil must be "unwrapped" (unmunged, decrypted)
+   - Exfil can be directed to passive or to TAO by changing the
+     destination address
+
+
+                                                   TOP SECRET//COMINT//REL   USA, FVEY
+
+
+             WNT//REL   (fifffflSiation Technology
+                          • Directorate (ITD) .
+
+
+• TAO implants have collection parameters that are put
+  on exfil received thru TAO backend
+    - case notation, SIGAD, PDDG, classification/legal authority
+• The passive collector has another set of these:
+    - Site has a SIGAD, collector has a PDDG, the link it sees the
+      traffic on has a case notation, and the access has a
+      classification floor/legal authority
+• Current backend repositories and presenters weren't
+  designed to expect TWO of these!!!
+•   Which gets put on the data??? And where?
+• And (drum roil) ... how do we solve this problem
+  CONSISTENTLY across the enterprise?
+
+
+                                                     TOP SECRET//COMINT//REL   USA, FVEY
+
+
+ TOPS
+        - 'flf;-
+                   MINT/REL   ation Techn
+
+
+• IPSEC VPN:
+   - First packets between the devices establish the parameters
+     and encryption keys (IKE)
+   - Following this setup, "content" packets are encrypted and
+     transmitted packet by packet (ESP)
+   - CES wants the IKE exchange and maybe the ESP (content)
+• TURMOIL passive capability:
+   - Passive capability to detect IKE and ESP
+   - Metadata record produced for every IKE exchange
+   - IKE for targeted VPN forwarded directly to CES database
+   - For targeted VPN, real-time decryption is performed IF CES
+     can provide a key in time
+   - Decrypted IP traffic is processed by TURMOIL apps for
+     normal selection (VoIP, webmail, etc, etc)
+
+
+                                               TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                  MINT//REL     L f r f f ô ^ a t i o n Technology
+                     TVRBVLESggWë^Pg
+
+                               TURMOIL intercepts link
+
+                                                                    Key exchange
+                                                                    Encrypted Data
+
+
+                                   Turmoil
+               IKE Full take
+                 Metadata        Metadatal     I
+                                               ÌSP Decryp;-
+                                                                                        Send IKE - Ask
+App metadata                     [Extractor!   I         1-4                               for Keys
+& content to
+other                               TURMOIL apps
+repositories
+                  App metad ita
+
+
+                                                         IMI              4         —
+
+
+                    Selected Decrypted                                                          CA Resources
+                          Cchtent                       NSA Neu.
+                                                                ^   y         'lu
+
+                                                               i.i 11 I
+                                              Full take IKE
+     ^PRÉSSWR^                           metadata to TOYG RIPPE
+         E
+        WAVE                                                        TOYGRIPPE
+
+
+                                                                                         TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                  MINT//REL     L f r f f ô ^ a t i o n Technology
+                     TVRBVLESggWë^Pg
+
+                               TURMOIL intercepts link
+
+                                                                  Key exchange
+                                                                  Encrypted Data
+
+
+                                   Turmoil
+               IKE Full take
+                 Metadata        Metadatal     I Decryp;-
+                                               ÌSP                                    Send IKE - Ask
+App metadata                     [Extractor!   I       1-4                               for Keys
+& content to
+other                               TURMOIL apps
+repositories
+                  App metad ita
+
+
+                                                       IMI              4         —
+
+
+                    Selected Decrypted                                                        CA Resources
+                          Cchtent                     NSA Neu.
+                                                              ^   y         'lu
+
+                                                             i.i 11 I
+                                              Full take IKE
+     ^PRÉSSWR^                           metadata to TOYG RIPPE
+         E
+        WAVE                                                      TOYGRIPPE
+
+
+                                                                                       TOP SECRET//COMINT//REL   USA, FVEY
+
+
+     TOP         MINT/REL (fiffsiBi ation Technology
+                      T U R B U L l f e f s R ^ A ^ I ^ Explrf
+
+
+               HAMMERSTEIN
+                                                     Key exchange
+                     ^ ^ ^ 1
+                                                     Encrypted Data
+
+
+To other
+repositories
+
+
+                                                                 TOP SECRET//COMINT//REL   USA, FVEY
+
+
+              'REL 'fitifflffiiation Techn
+                   _ Directorate
+                  Sounds         ^ ^
+                                             M
+
+
+• Now app streams (VoIP, webmail, etc) extracted from
+  the tunnel carry two case notations
+• Which gets put into metadata records?
+• Both can be carried to PWV - but what happens after
+  that?
+• Not to mention...
+   - Metadata records about VPN being stored in TOYGRIPPE
+   - CES database storing IKE exchange
+
+
+                                                 TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                                   MINT/REL (fifffflSiation Technology
+   ittnrtHMiiM   n t m t M i j f
+
+
+• Current fields:
+   - caseNotation - searchable field
+   - sourcelD - "The SIGAD of the site that provided the data"
+• APEX proposed extension: add
+   - Agent CaseNotation
+   - Agent ID (UUID)
+   - Passive CaseNotation
+• Which caseNotation goes into searchable field?
+   - Passive records won't have the APEX block
+   - TAO-collected records (returned via TAO, not passive) won't
+     have the APEX block
+
+
+                                                                         TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                   MINT/REL          ation Technology
+
+
+               HAMMERCHANT
+
+                                                  VoIP Signaling
+                                                  VoIP Content
+
+
+Targeted VoIP Content
+                                                                   TAO Wrapped
+                                                                      Exfil of
+   Exfilled content
+                                 APEX Packet
+                                      Bundler
+                                                                 ^ targeted VoIP
+   w. TAO metadata
+    And TURMOIL                          IMI            FASCIA
+                                          /niA
+       metadata                         NSA Net         record
+
+
+      ^ftE-S-SWr
+        E               METROTUBE
+       WAVE              APEX VoIP
+                          Analytic
+                                                           TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                               Technology
+                    . Directorate (ITD)
+             Shaping is hap[
+• Operational (or coming soon) shaping:
+   - HAMMERSTONE - TCP traffic to FORNSAT, soon SSO
+      • No TURMOIL involvement
+   - BRAVENICKEL - one operational flow - past SSO site
+   - APEX - VPN metadata by end of June
+• Independent decisions being made about how to stuff
+  the double metadata into legacy databases
+
+
+                                            TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                  (fifffflSiation Technology
+                _      -Directorate (ITDJ .
+            WNT//REL
+
+
+• How do you want to identify the source of your data?
+   - Does CaseNotation still make sense in this new world?
+• You need to drive processes, systems, & databases
+  toward a CONSISTENT answer
+• Transformed systems and tools (METAWAVE,
+  Marina, etc.) need to be designed to do more than
+  accommodate
+   - do "the right thing" (whatever you the analysts think that is)
+   - Let me guess - you want everything, don't you?
+
+
+                                                  TOP SECRET//COMINT//REL   USA, FVEY
+
+
+                                        Information Technology
+                                            Directorate (ITD)
+
+
+       ' V W I ^ W
+
+                                  J ^   Information Technology     /j
+                                           Directorate (ITD)     J ii 1
+                                                                          §             140(01
+
+/ f f l Ä w - n u f / M rffcAvw
+                                                                              Wm           AV
+
+                                                                                   ——
+
+

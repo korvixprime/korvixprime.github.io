@@ -1,0 +1,333 @@
+                 TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Summary of DNR and DNI Co-Travel Analytics
+
+
+                                 S2I5
+
+                             1 October 2012
+
+
+      Contact information:
+
+
+                 TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                      Table of Contents
+
+
+Table of Contents                                                                        2
+Introduction                                                                             3
+
+Issues and Questions                                                                     3
+Analytics                                                                                5
+CHALKFUN                                                                                 5
+DSD Co-Travel Analytic                                                                   6
+
+Geospatial Analysis Tradecraft Center (GATC) Opportunity Volume Analytic                 7
+                    TMI Co-Traveler Analytic                                             8
+^^^    Co-Traveler Analytics                                                             9
+PACT NGA-NSA GATC Analytic                                                               9
+R6 SORTINGLEAD Co-Traveler Analytic                                                     10
+RT-RG Sidekicks                                                                         12
+
+Scalable Analytics Tradecraft Center (SATC) Geospatial Lifelines Co-Travel QFD          13
+SSG Common IMSIs Analytic                                                               13
+Target Analysis Center (TAC)/Café/ Travel and Mobility Analysis Center (TMAC) DNI Co-Travel
+Analytic                                                                                 14
+TAC/Café/TMAC DNR Co-Traveler Analytic                                                  15
+DNR Co-Traveler Manual Analysis                                                         16
+Summary                                                                                 17
+
+Acknowledgments                                                                         18
+Summary Table of Co-Travel Analytics                                                    19
+
+
+                               TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                          2
+
+
+                                 TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Introduction
+
+(S//REL TO USA, FVEY) This short-term study overviews and documents key elements of the co-traveler
+analytics both under development and operational at NSA. Each section includes a brief description of
+the analytic, its status, source data, and caveats.
+
+(S//REL TO USA, FVEY) While each analytic was designed to operate on a particular type of data or a
+particular data format, many can likely be scaled to operate on other data sources. For instance,
+analytics designed for DNR GCID or VLR data might also apply to DNI Geolocation data.
+
+(S//REL TO USA, FVEY) The process of documenting these analytics raised a series of important issues
+that not only distinguish the analytics from each other, but more importantly, shape the landscape
+that we must consider in moving forward to meet the analytic needs at NSA. Some of these issues are
+discussed in the next section.
+
+
+Issues and Questions
+
+Should a co-travel analytic consider where a GCID or VLR is physically located?
+        o    Many GSM analytics use GCID information to identify co-travelers. If two selectors are seen
+            at the same GCID around the same time, they are considered co-travel candidates. The
+            analytic does not need to know where the GCID is physically located. However, if the
+            individuals are using different network providers (e.g., T-Mobile and Verizon), they may be
+            physically standing next to each other as their mobiles register with different cell towers.
+            Co-travel analytics that do not consider the physical geo-locations of the towers will not
+            discover individuals that are co-traveling on different networks.
+        o   Analytics that make use of point data (e.g., Thuraya) necessarily need to consider
+            geolocational data in order to determine distance from one point to another.
+
+Should incidental co-travelers be considered?
+        o   There is a difference between incidental co-travel due to collective movement (individuals
+            with similar travel behaviors but no other similarities) and functional group-based co-travel
+            among individuals with behaviorally relevant relationships. CTCOP makes this definition
+            explicit, but warns that we might not want to exclude seemingly incidental co-travelers
+            simply because we are unaware of their relationship.
+        o   Other factors, such as contact chains and target COMSEC behaviors (frequent power-down,
+            handset swapping, SMS behavior), might assist in determining whether co-travelers are
+            associated through their travel behaviors alone or through behaviorally relevant
+            relationships.
+
+
+                                 TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                            3
+
+
+                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Should geography play a role in co-travel?
+       o   Because it is difficult to know where a GSM target is located within a GCID or VLR, many of
+           the GSM co-travel analytics use the mathematical central point in the VLR or GCID as a
+           reference point. We could postulate that traveling targets will be located along roads, train
+           tracks, or footpaths where network service exists. This type of geographical information
+           could theoretically be used to inform a co-traveler analytic in identifying candidates
+           (especially those that are traveling via the same means of transportation). Geographical
+           information might also be used to "fill in the gaps" when data is missing between locations
+           that a target visited.
+       o   Analytics in this study that make use of such geographical information include DSD's Co-
+           travel analytic and the Geospatial Analysis Tradecraft Center's (GATC's) Opportunity Volume
+           analytic.
+
+Should device and collection sampling play a role in determining co-travelers?
+       o   We may collect hundreds of events from one target's mobile phone while collecting only a
+           few events from his co-traveler's mobile phone. The number of events collected may be due
+           to collection bias, differences in network service, and/or target COMSEC behavior. Analytics
+           should take these considerations into account when attempting to identify co-travelers.
+
+Should co- travelers seen in different source databases be considered?
+       o   Depending on a target's preferred communication behaviors, some co-travelers may be
+           seen largely in DNR GSM data, and other co-travelers may be seen largely in DNI data. We
+           may be able to construct a more complete picture of a target's locations over time if we
+           combine DNR and DNI data sources. It might be worth considering the degree to which
+           considering multiple data sources will significantly increase the number of false positives.
+       o   Databases that do not contain geolocation information might also be considered. For
+           instance, air travelers on the same reservation number are probably co-traveling on the
+           same flight. Users sharing a MAC address are probably co-located using the same device
+           even though we may not know where that device is located. Consistent observations of
+           devices within the same LAIC may provide evidence of co-location, even if the LAIC's
+           physical service area is unknown. Finally, similarities between IP addresses may indicate
+           proximity on the same LAN, even if the physical location of the LAN nodes is unknown.
+       o   The one analytic in this study that attempts to combine multiple sources of information to
+           build a more holistic picture of a target's travel pattern is the TAC/Cafe/TMAC Co-travel
+           analytic.
+
+Can co-travel be considered a series of meetings?
+       o   We attempted to limit this study to targets co-traveling through two or more locations
+           within an analyst-specified time and space window. If those locations are defined, however,
+           we might consider co-travel as a series of "meetings" at known locations. Analytics that
+           detect co-location may be different in nature from those that detect co-travel. The specific
+           analytic need will define which of these approaches is more appropriate and efficient.
+
+
+                               TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                           4
+
+
+                                 TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+        o    In this study, examples of meeting analytics that detect instances of co-location include the
+            GATC Opportunity Volume Analytic and the ^ ^ ^ Meet&Greet Spatial Chaining Analytic.
+
+
+Analytics
+
+CHALKFUN
+
+
+Background
+(TS//SI/REL TO USA, FVEY) Chalkfun's Co-Travel analytic computes the date, time, and network location
+of a mobile phone over a given time period, and then looks for other mobile phones that were seen in
+the same network locations around a one hour time window. When a selector was seen at the same
+location (e.g., VLR) during the time window, the algorithm will reduce processing time by choosing a few
+events to match over the time period. Chalkfun is SPCMA enabled1.
+
+(S//SI/REL TO USA, FVEY) Note: As of 6 September 2012, the events that are chosen depend on the
+"sampling method" chosen by the analyst (most active, most per day, first/last/most, or
+first/last/spread). The "sampling rate" specifies how many events are chosen to match. As Chalkfun
+moves to the cloud, this option will be discontinued.
+
+(TS//SI/REL TO USA, FVEY) The cloud-based version of Chalkfun (see R6 SORTINGLEAD Co-traveler
+Analytic section), which may be released as early as September 2012, will have a number of additional
+features and options:
+
+    •   The system will run one query (rather than separate queries) for all of the IMSIs, MSISDNs, VLRs,
+        and GCIDs that an analyst enters (as if the selectors and areas of interest were joined with an
+        "OR"). The system currently runs separate queries for each, returning separate sets of results for
+        each combination of selector and areas of interest. The cloud-based version will also enable the
+        user to set the size of the time window that the analytic considers, rather than defaulting to one
+        hour (as described above).
+    •   The user will be able to choose the countries or locations of interest. Blacklist and whitelist
+        features will enable the user to instruct the system to ignore activity within a region, or restrict
+        analysis to specified regions of interest (e.g., ignore activity in        or use only activity from
+
+
+    •    In considering potential co-travelers, the analyst will have the option to ignore activity in which
+        the target is in his home country
+
+
+1
+ (S//SI//REL) SPCMA enables the analytic to chain "from," "through," or "to" communications metadata fields
+without regard to the nationality or location of the communicants, and users may view those same
+communications metadata fields in an unmasked form.
+
+                                 TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                               5
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+    •   The analyst will be able to filter in or out potential co-travelers with specified prefixes (for
+        instance, return only          mobiles, remove all           mobiles, them, or include only mobiles
+        that are from the same country as the target).
+
+Status and Summary
+Status                               Source Data                           Caveats
+- Operational; Available at          - All FASCIA data containing VLR      - Current version is not cloud-
+analysts desktops                    and GCID information                  based and can have long
+- Cloud version could be                                                   processing times, however
+available as early as September                                            cloud-based solution is
+2012.                                                                      imminent.
+                                                                           - Analytic will only return co-
+                                                                           travelers on the same provider
+                                                                           network
+
+
+DSD Co-Travel Analytic
+
+
+Background
+(S//SI/REL TO USA, FVEY) The DSD Co-Travel analytic predicts target locations and co-travelers by
+calculating time-based travel trajectories. Probable travel routes are calculated using observed locations
+and determining the most likely paths and travel times similar to that used in turn-by-turn navigation
+systems. These target travel paths are represented as a series of LAT/LONG waypoints or line segments
+along the probable travel routes, such as roads. The travel paths are divided into segments (e.g. 20 to
+50km along the road). The analytic predicts the approximate time that the target would theoretically
+arrive at each segment waypoint based on projected travel times between known locations. Then,
+within the travel window, the analytic discovers candidate co-travellers that intersect locations along
+the buffered travel path. The next step in the analytic is performed using interactive Renoir analysis of a
+two mode graph representing the route segments and selectors observed on these route segments
+within the time windows. Once the data is clean and candidate co-travellers are identified detailed
+analysis can be done in Renoir or other tools such as GeoTime incorporating other supporting data such
+as communications events and content.
+
+(S//SI/REL TO USA, FVEY) The analytic currently runs on a Netezza-based architecture, called Hectic
+Snare, that rapidly executes MySQL-based QFDs. This architecture enables interactive exploratory
+analysis and rapid pattern matching. The analytic is distributable and could be implemented in
+Hadoop/MapReduce or Accumulo.
+
+(S//SI/REL TO USA, FVEY) This analytic was tested using an                terrorist case study. The case
+study used approximately 80,000 base stations locations and 16 billion mobiles location records for
+CDRs (Call detail records) and infrastructure collect from DRT and Juggernaut systems. This case study
+showed that more candidate co-travellers were discovered by analyzing the travel paths than by
+considering common meeting locations alone.
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                             6
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Status and Summary
+Status                              Source Data                          Caveats
+Analytic implemented and            - Mobile CDRs and residing in        - Requires Netezza (current
+tested at DSD.                      Netezza-based architecture.          implementation)
+                                                                         - Requires Renoir
+
+
+Future Work
+(S//SI/REL TO USA, FVEY) DSD would like to integrate key meeting locations into this analytic, such as
+safehouses. Plans are also underway to identify targets based on COMSEC behaviors such as identifying
+mobiles that are turned off right before convergence between two travel paths occurs.
+
+
+Geospatial Analysis Tradecraft Center (GATC) Opportunity Volume
+Analytic
+
+
+Background
+(TS//SI/REL TO USA, FVEY) The opportunity volume analytic determines whether two entities (e.g.
+devices) could have been co-located by considering the possibility of their travel paths intersecting. The
+opportunity volume analytic requires pairs of event locations and times for each entity, and computes
+the possible locations and times in which the two entities could have been co-located. It does this by
+computing possible travel route surfaces for each entity between the specified events, using a travel
+cost surface computed from terrain, land cover, and road network data. These possible travel route
+surfaces include the temporal dimension (that is, the period of time in which the entity could have been
+at the given location); the intersection between these multidimensional surfaces represents the places
+and times during which the entities could have been co-located. The analytic was developed using GPS
+point event data, but the analytic actually uses a 1-km grid for the spatial resolution and a 15-minute
+period for the temporal resolution, so it can be applied to any data that can be expressed in these
+terms.
+
+Status and Summary
+Status                              Source Data                          Caveats
+Prototype service implemented       - Geohashes of GPS point event       - Requires event locations and
+on NGANet. Not yet ported to        data.                                times for every selector.
+NSANet.                                                                  - Designed for 1 km grid-based
+                                                                         locations and 15 minute time
+                                                                         intervals.
+                                                                         - Co-travel capability would
+                                                                         require analyst to define a series
+                                                                         of meetings at specified
+                                                                         locations.
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                             7
+
+
+                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Future Work
+(TS//SI/REL TO USA, FVEY) The purpose of this service is to determine whether two entities could have
+been co-located given observed event locations for those entities. To detect co-travel, the analyst would
+need to define a series of meeting locations and times. The opportunity volume analytic could also
+provide a mechanism for vetting co-travel analytics by testing for possible co-location events along co-
+travel routes.
+
+
+                            TMI Co-Traveler Analytic
+
+
+Background
+(TS//SI/REL TO USA, FVEY) The                             Track Mutual Information (TMI) cloud analytic
+was developed as a study under their graph analytics, alerting, and target development program. The
+analytic is oriented to work on 7 to 30 days worth of regional collection. It has been tested on RT-RG
+data from the ^ ^ ^     region. Instead of using GCID information as co-travel reference points, the
+analytic works cross-network by computing target "closeness" based on the GCID Lat/Long GEO
+information and time. The Lat/Long information is obtained from RT-RG.
+
+(TS//SI/REL TO USA, FVEY) The analytic starts by computing event sequences of LAT, LONG, and time for
+each selector. These are called "tracks". It then computes a value that measures how far the sel

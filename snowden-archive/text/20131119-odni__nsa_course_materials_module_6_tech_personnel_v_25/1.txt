@@ -1,0 +1,290 @@
+AME ID: 7090
+
+
+                                                          (U) Mission Capabilities
+BACK FRAME ID: 7070
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Have the Storage, Presentation, and
+Maintenance of the Metadata box expand
+to reveal the Mission Capabilities and
+                      boxes as shown
+
+
+•fFS#SWNF) (Technical Character): Now let's discuss the work roles responsible for the storage, presentation, and                   ie BR and PR/TT
+ metadata. This category of technical staff currently includes the technical professionals in Mission Capabilities and
+
+
+                                                           TOP SECRET//SI//NOFORW-
+                                                                 Page 7 of 30
+
+
+                                                         TOP SECRET//SI//NOFOR-N-
+
+DATE/PREPARER: SLS                                              Topic                        Page Classification              Screen Number
+                                                    (U) Storage, Presentation, and                 TOP                            9 of 20
+                                                  Maintenance of the Metadata by TP     OECRET//COMINT//NOrORN
+                                                                Home                    Exit     Glossary        Back                  Next
+FRAME ID: 7090
+                                                 (U) Storage, Presentation, and Maintenance of the Metadata
+
+
+                                                            (U) Storage, Presentation, and Maintenance of the Metadata
+NEXT FRAME ID: 7100
+                                                                                               (TS//SI//NF) Mission Capabilities is
+                                                                                                         responsible for:
+BACK FRAME ID: 7080                                      (U) Mission Capabilities              •   Developing, maintaining, and operating
+                                                                                                   repositories that store and present BR and
+ALT TAG: (U) Mission Capabilities Logo                                                             PR/TT metadata
+GRAPHIC/AV:
+(U) Have the TDJj
+and grey out the \                  _
+boxes while the Mi              Hit    Fifo is
+displayed.
+td-logo-small.gif (or td-logo-med.gif)
+                                                   (TB//BI//NF) Some of the rules that apply to Mission Capabilities:
+                                                      • Metadata must be maintained in secure NSA repositories
+                                                      • Data must be identifiable as BR or PR/TT
+                                                      • Implement technical controls to prevent unauthorized access
+                                                      • Restrict intelligence analysis queries to RAS-approved identifiers (e.g. the EAR)
+                                                      • Ensure intelligence analysis queries remain within authorized number of hops
+                                                      • Create auditable records of all intelligence analysis queries
+                                                      • Destroy all metadata before the end of the five year authorized retention period (no
+                                                          exceptions!)
+                                                      • Changes to systems must be certified by the TD Compliance Office before
+                                                          implementation
+                                                      • Automated queries are prohibited without approval
+
+
+                                                         TOP SECRET//SI//NOFORW-
+                                                               Page 7 of 30
+
+
+                                                          TOP SECRET//SI//NOFOR-N-
+(TS//SI//MF) (Technical Character): You will recall that Mission Capabilities supports collection and metadata I           land other branches of Mission
+Capabilities support storage, presentation, and maintenance of the metadata. For the latter, the staff is typically database management and user interface
+professionals who are responsible for developing, maintaining, and operating the               |that store and present BR and PR/TT metadata, as well as
+
+
+(TS//GI//MF) Some of the rules that apply to Mission Capabilities include:
+    •    Metadata must be maintained in secure NSA repositories
+    •   Data items must be identifiable as BR or PR/TT metadata
+    •   Implement technical controls to prevent unauthorized access
+    •   Implement technical controls to restrict intelligence analysis queries to RAS-approved identifiers (e.g. the EAR)
+    •   Implement technical controls to provide reasonable assurance that the results of intelligence analysis queries remain within the authorized number
+        of hops
+    •   Create auditable records of all intelligence analysis queries
+    •   Destroy all metadata before the end of the five year authorized retention period (no exceptions for backup data)
+
+
+(TS//SI//NF) This staff will come in contact with human intelligible BR and PR/TT metadata.
+
+
+                                                          TOP SECRET//SI//NOFORW-
+                                                                Page 7 of 30
+
+
+                                                                  TOP SECRET//SI//N0F9RN
+
+DATE/PREPARER: SLS                                                     Topic                                     Page Classification                   Screen Number
+                                                           (U) Storage, Presentation, and                                    TOP                           10 of 20
+                                                         Maintenance of the Metadata by PE
+                                                                     Home                              Exit            Glossary             Back                 Next
+FRAME ID: 7100
+                                                     (U) Storage, Presentation, and Maintenance of the Metadata
+
+
+                                                                        (U) Storage, Presentation, and Maintenance of the Metadata
+NEXT FRAME ID: 7110
+
+
+BACK FRAME ID: 7090                                                                                              (TS#Sf//NF) Protocol Exploitation is
+                                                                                                                          responsible for:
+                                                                                                                   •       Ensuring data is normalized and is
+GRAPHIC/AV:
+                                                                                                                           presented in a usable format
+(U) Have the PE logo and info box appear
+and grey out the Mission Capabilities boxes
+                                                                                                                   •       Providing support to intelligence analysts
+while the I                • i n f o is
+displ lyedl
+     Logojpg
+
+                                                        (TG//SI//NF) For B R . | I                    lerfomis unique functions including:
+                                                            •    Normalizing"
+                                                            •    Reviewing data to ensure records include only data I
+                                                            •    Assist in ensuring that data to be presented to analysts will be in a usable format
+                                                            •    Providing operational support to intelligence analysts; support is limited to RAS-approved identifiers
+                                                                 within the authorized number of hops
+
+
+(TS/.                        haracter): As you recall for k k / i i .                      » r o v i a e s support t o i                                                I for
+BR, ^ ^ ^ ^ ^ ^ K s s i s t s in ensuring accurate representation and integrity of the metadata. In this context                                             performs both a
+tech                        upporting role for intelligence analysts. Because of this dual role,                                     must apply the rules governing the specific
+function it is performing at the time. W h e n n e r f o r m i n ^ t g o h n i n a l role, the technical rules apply which allow broader access to the data. However, when
+supporting the intelligence analyst, t h e s t a f f                                 must operate within the same rules applicable to the intelligence analyst which are more
+
+                                                                  TOP SECRET//SI//NOFORN
+                                                                        Page 16 of 30
+
+
+                                                         TOP SECRET//SI//NOFOR-N-
+restrictive.
+
+(TS//SI//NF) For BR, M                      ¡performs unique functions to include:
+    •    Normalizing all of the disparate data formats
+    •    Reviewing the data to validate that the records include only data!
+         Assist in ensuring that the data to be presented to the analysts will be in a usable format
+         Providing operational support as necessary to intelligence analysts; support is limited to RAS-approved identifiers within the authorized number of
+
+
+                                                         TOP SECRET//SI//NOFORW-
+                                                               Page 7 of 30
+
+
+                                                          TOP SECRET//SI//NOFOR-N-
+
+DATE/PREPARER: SLS                                 Topic                              Page Classification                                       Screen Number
+                                                 Knowledge                                                                                          11 of 20
+                                                  Check 2
+                                                   Home            Exit                 I         Glossary             |           Back             |            Next
+FRAME ID: 7110                                (U) Knowledge Check 2
+
+                                              4. -fFStfSI/ZNF) Which one of these is not one of the roles and responsibilities of the technical personnel?
+                                                   a) (U//FOUO) Manipulating and validating the metadata to make it usable for intelligence analysis
+                                                        purposes
+NEXT FRAME ID: 7130                               b)   (^S#SI//NF) Developing new tools to support querying of BR and PR/TT metadata
+                                                  c) -{SIISU/REhrf Running an intelligence analysis query using a RAS-approved identifier for an analyst
+                                                     who is experiencing problems recreating their query results
+
+BACK FRAME ID: 7100                               d) -(S#SI//RCb) Running an intelligence analysis query using a non-RAS-approved identifier for
+                                                      an analyst who is experiencing problems recreating their query results
+ALT TAG:
+                                                  e)   (U) Both C and D
+GRAPHIC/AV:
+                                              5. ( T S / / S I / / N F ) | ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ K ) r o v i d e s support to the BR program by doing the following (check all
+                                              that apply):                                                                                     ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+                                                   a) (U) Normalizing all of the disparate data formats
+                                                   b) ^ ^ ^ ^ t e w i n g the data to validate that the records include data
+
+                                                  c)   (U) Ensuring metadata is maintained in secure NSA repositories.
+                                                  d)   (U) Assist in ensuring that the data to be presented to the analysts will be in a usable format
+                                                  e)   (U) Destroy all metadata before the end of the five year authorized retention period (no exceptions
+                                                      for backup data
+                                                  f) -(S#StffREfc)-Providing operational support as necessary to intelligence analysts on RAS-
+                                                      approved identifiers within the authorized number of hops
+
+                                              R fFiWS4#W£}-natahaRP mananpiriFnt anrl nspr intprface professionals in                                                   develop,
+                                              maintain, and operate the ^ ^ ^ ^ • t h a t store and present BR and PR/TT metadata, and develop
+                                              algorithms/processes that prepare, optimize, and characterize the metadata for analytic utilization.
+                                                          a)
+                                                          b)
+                                                          c)
+                                                          d) (U) Homeland Mission Coordinators
+
+(U) (Technical Character): Let's check what y ou remember from this topic!
+Question 4. (TS//Si//NF)-Correct! Running an intelligence analysis query using a non-RAS-approved identifier for an analyst who is experiencing problems
+
+                                                          TOP SECRET//SI//NOFORW-
+                                                                Page 7 of 30
+
+
+                                                           TOF SECRET//SL7NOFORK-
+recreating their query results is not one of the roles and responsibilities of the technical personnel.
+-(TG//GI//Nr) Incorrect. The correct answer is d). Running an intelligence analysis query using a non-RAS-approved identifier for an analyst who is
+ experiencing problems recreating their query results is not one of the roles and responsibilities of the technical personnel.
+
+Question 5. fFO//Ot//NFfr Correct!                     provides support to the BR program by doing the following:
+         a) (U) Normalizing all of the disparate data formats
+         b) (U) Reviewing the data to validate that the records include data | |
+         d) (U) Assist in ensuring that the data to be presented to the analysts will be in a usable format
+         f) (3//3i//REb) Providing operational support as necessary to intelligence analysts on RAS-approved identifiers within the authorized
+         number of h o g ^ ^ ^ ^ ^ ^ ^ ^ ^
+(TG//GI//NT) Incorrect                      provides support to the BR program by doing the following:
+         a) (U) Normalizing all of the disparate data formats
+         b) (U) Reviewing the data to validate that the records include data ||
+         d) (U) Assist in ensuring that the data to be presented to the analysts will be in a usable format
+         f) (S//SÍ//REL) Providing operational support as necessary to intelligence analysts on RAS-approved identifiers within the authorized
+         number of hops
+
+       on 6. (TS#SI#NF)-Correct! Database management and user interface professionals in Mission Capabilities develop, maintain, and operat
+       hat store and present BR and PR/TT metadata, and develop algorithms/processes that prepare, optimize, and characterize the metadatal
+
+(TS//SI//NF)inmggcLThe correct answer is a). Database management and user interface professionals in Mission Capabilities develop, maintain, and
+operate the ^ ^ ^ ^ W t h a t store and present BR and PR/TT metadata, and develop algorithms/processes that prepare, optimize, and characterize the
+metadata
+
+
+                                                           TOF SECRET//SI//NOFORN
+                                                                 Page 19 of 30
+
+
+                                                        TOP SECRET//SI//NOFOR-N-
+
+
+DATE/PREPARER: SLS                                      Topic                     Page Classification                        Screen Number
+                                                (U) The Compliance
+                                                Certification Process
+                                                        Home             Exit |        Glossary          |         Back          |         Next
+FRAME ID: 7130
+                                              (U) The Compliance Certification Process
+
+                                              (U//FOUO) Compliance certification is a mandatory check for all systems handling U.S.
+                                              person or FISA data
+NEXT FRAME ID: 7140
+                                              (U) Guidelines governing the certification process are maintained by the TD Compliance
+                                              Office
+
+BACK FRAME ID: 7110                           (U) Compliance should be integrated into the development process
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Image of Technical Character sitting at
+a desk
+
+
+             (Technical Character): Next we will discuss the compliance certification process used by technical personnel who develop mission
+technologies to include those supporting the BR and PR/TT Programs. Compliance certification is a mandatory check for all systems handling U.S. person
+or FISA data. Guidelines governing the certification process are maintained by the TD Compliance Office. This process supports compliance with the
+applicable laws and authorities and supports the NSA Way. The NSA Way is a unified framework for building large (or small), complex, primarily software
+systems that meet the diverse needs of NSA missions. An important point is that compliance should be integrated into the development process.
+
+
+                                                        TOP SECRET//SI//NOFORW-
+                                                              Page 7 of 30
+
+
+                                                            TOP SECRET//SI//NOFOR-N-
+
+DATE/PREPARER: SLS                                        Topic                       Page Classification                          Screen Number
+                                                  (U) The Compliance                                                                   13 of 20
+                                                  Certification Process
+                                                          Home                 Exit          Glossary                       Back                 Next
+FRAME ID: 7140
+                                                (U) Following the Compliance Certification Process
+
+                                                (U) The goal of the compliance certification process is to integrate compliance into the
+                                                development phase
+NEXT FRAME ID: 7150
+
+
+BACK FRAME ID: 7130
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Insert Compliance Gates image - if
+image is too large for the window, create a
+separate pop-up to view in full screen.
+Note: Compliance Gates graphic from
+Compliance_Gates_updated 2-28-11 .pptx
+
+Display the screen shot of I
+when the "To begin the cei
+process..." topic is discussed
+
+Redisplay the Compliance_Gates.png
+graphic
+            r (Technical Character): The goal of the compliance certification process is to integrate compliance into the dev

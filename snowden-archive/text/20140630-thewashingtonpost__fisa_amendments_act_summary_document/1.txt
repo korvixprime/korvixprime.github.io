@@ -1,0 +1,307 @@
+                                someone merely because he is located outside the US; there has to be
+                                some reason to believe that the targeting will acquire foreign
+                                intelligence. This requirement, and most of the factors listed in this
+
+
+                             TOP SECRET//COMINT//NOFORN//20320108                                        6
+
+
+                               TOP SECRET//COMINT//NOFORN//20320108
+
+
+2. Targeting Procedures          section are intuitive to NSA analysts, and include information that
+cont’d                           indicates the target has communicated with someone associated with
+     2008-A Exhibit A            a foreign power or territory, information in public directories that link
+                                 a phone number to someone associated with a foreign power or
+                                 foreign territory.
+
+
+  b. Part II –Location           Part 2 – Detecting target location or status changes
+     change detection            Part 2 describes steps that will be taken by NSA after targeting has
+                                 begun to ensure that it detects when a target has entered the United
+                                 States, despite a reasonable belief to the contrary when targeting was
+                                 initiated. These steps are designed to prevent NSA from collecting
+                                 domestic communications as well as any targeting of persons who are
+   i.   Detect if a target       inside the United States. NSA looks at registers of roaming cell
+        enters the United        phones, IP addresses of Internet communications and similar
+        States                   technical information, but in many cases, it will be the content of a
+                                 communication that indicates that a target has entered the United
+                                 States. If NSA determines that a target has entered the United States
+  ii.   Or if the target is      or that a target thought to be a non-US person is in fact a US person,
+        a US person              it must terminate collection without delay and take additional steps
+                                 described in Part 4 below.
+
+ c. Part III – identify the      Part 3 – Identifying the foreign power
+    foreign power                Part 3 states that before collection can begin, analysts must document
+                                 one or more citations to the information that led them to believe that a
+                                 target was located outside the United States. They must also identify
+                                 the foreign power or foreign territory about which they expect to
+                                 obtain foreign intelligence so that people conducting oversight of
+                                 NSA’s collection can see how the Agency is meeting the
+                                 requirements established by the AG and DNI in their certification.
+
+ d. Part IV – Oversight          Part 4 – Oversight and reporting
+                                 Part 4 describes oversight and compliance responsibilities associated
+   i.   O&C/OGC                  with collection done pursuant to Certification 2008-A. The SID
+                                 office of Oversight and Compliance (O&C), together with the OGC,
+                                 is required to develop training on the rules associated with FAA
+                                 collection. O&C must also ensure that raw traffic from FAA
+                                 collection is labeled and stored only in authorized repositories and
+                                 accessible only to those who have had such training. O&C is also
+                                 required to conduct periodic spot checks to ensure that NSA is
+                                 meeting its responsibilities with regard to targeting, dissemination
+                                 and other activities associated with FAA collection.
+
+  ii.   DOJ/ODNI                 The Department of Justice (DOJ) and the Office of the Director of
+                                 National Intelligence (ODNI) also conduct independent oversight of
+                                 NSA’s activities, with reviews at least once every 60 days.
+
+
+                              TOP SECRET//COMINT//NOFORN//20320108                                       7
+
+
+                         TOP SECRET//COMINT//NOFORN//20320108
+
+
+2. Targeting Procedures     NSA must report to DOJ, the ODNI Office of General Counsel and
+cont’d - 2008-A Exhibit A   the to the ODNI Civil Liberties Protection Officer, any incidents of
+                            noncompliance with targeting procedures that result in intentional
+   iii. Reporting incidents targeting of persons reasonably believe to be located in the United
+  to ODNI CLPO, DOJ, and States or the intentional acquisition of domestic communications.
+  ODNI OJC for:             These reports must be made within 5 days of NSA learning of the
+                            incident. Any information acquired by intentionally targeting a US
+        1. Intentional      person or a person nor reasonably believed to be outside the United
+           violations       States at the time of targeting has to be purged from NSA
+                            databases.
+
+                             Part 4 also repeats the requirement that if NSA targets someone in
+       2. Mistakes           the reasonable belief that he is a non-United States person outside
+                             the United States and later finds out that the target is inside the
+                             United States or is in fact a US person (no matter where he is
+                             located), it must cease the targeting without delay. Any
+                             information gathered prior to determining that the target was a US
+                             person or located inside the United States has to be handled in
+                             accordance with the relevant minimization procedures (Exhibit B,
+                             discussed below.) In addition, NSA must report the incident to
+                             DOJ, the ODNI Office of General Counsel and the ODNI Civil
+                             Liberties Officer within 5 days.
+
+
+ 3. Minimization             Minimization Procedures (Exhibit B)
+    Procedures (Exhibit B)
+    2008-A Exhibit B         The minimization procedures for Certification 2008-A are modeled
+                             on NSA’s Standard Minimization Procedures (Annex A to USSID
+   a. Govern info            18), but contain some significant differences. It is important to
+      concerning US          keep in mind that they govern the
+      persons obtained       processing/retention/dissemination of information concerning US
+      while targeting non-   persons that is collected in the course of targeting non-United
+      US persons             States persons reasonably believed to be outside the United States.
+                             Any restrictions on the handling of data that does not concern US
+                             persons come from another source (e.g., concerns about the
+                             potential risk to sources and methods.) All of the requirements in
+                             the procedures will not be repeated verbatim here, but NSA
+                             personnel working with FAA data should review their terms
+                             closely.
+
+   b. Definitions            The definitions section is the first substantive portion of the
+                             procedures and should be reviewed carefully for obvious reasons.
+                             Restrictions on the handling of information concerning “US
+                             persons” can not be properly applied unless one understands what
+
+
+                       TOP SECRET//COMINT//NOFORN//20320108                                        8
+
+
+                         TOP SECRET//COMINT//NOFORN//20320108
+
+
+3. Minimization Procedures falls within the definition of “US person.” The same is true for
+ cont’d                    “foreign communication” and similar terms.
+    2008-A Exhibit B
+
+   c. Section 3 -              Section 3 – Acquisition and processing
+      Acquisition              Highlights of section 3, which addresses acquisition and
+                               processing in general, include the following:
+      i.   Inadvertent
+           communications                     -   inadvertently acquired communications of or
+           retained 5 yrs                         concerning US persons can be retained no
+                                                  longer than 5 years (unless the Signals
+                                                  Intelligence Director authorizes a longer
+     ii.   No US person                           retention period in accordance with Section 5)
+           names in                           -   computer selection terms used for scanning
+           querying                               collected data to identify communications for
+                                                  analysis shall not include US person names or
+    iii.   Stop targeting of                      identifiers
+           US location or                     -   if NSA is targeting someone in the reasonable
+           US status is                           belief that he is a non-US person outside the
+           identified                             United States and subsequently learns that
+                                                  either of these beliefs is incorrect, it must
+                                                  terminate the targeting without delay. Any
+                                                  communications collected through such
+                                                  targeting, prior to the determination that the
+                                                  person’s status or location was incorrect, must
+                                                  be handled in accordance with the procedures
+                                                  governing “domestic communications”,
+                                                  discussed in Section 5)
+
+   d. Section 4 –              Section 4 – Attorney-Client communications
+      Attorney- Client         Section 4 states that privileged attorney-client communications
+                               must be handled with particular care. Any proposed
+                               dissemination of information from privileged attorney-client
+                               communications must be reviewed by the NSA OGC
+
+   e. Section 5 –              Section 5 – Domestic communications
+      Domestic                 Section 5 governs the handling of domestic communications.
+      Communications           Generally, domestic communications shall be promptly
+                               destroyed. However, DIRNSA can authorize an exception to
+      i.   Normally            this requirement if he determines, in writing, that the
+           Destroy             communications in question fall within one of 4 specified
+     ii.   Waiver if:          categories:
+                                              - domestic communications reasonably
+           1. foreign                             believed to contain significant foreign
+              intelligence                        intelligence shall be disseminated to the FBI,
+
+
+                        TOP SECRET//COMINT//NOFORN//20320108                                       9
+
+
+                     TOP SECRET//COMINT//NOFORN//20320108
+
+3. Minimization Procedures                       for possible further dissemination in
+cont’d                                           accordance with its minimization
+     2008-A Exhibit B                            procedures
+    ii. Waiver if: cont’d                    -   domestic communications that do not
+                                                 contain foreign intelligence information but
+           2. Evidence of                        are reasonably believed to contain evidence
+              a crime                            of a crime may be referred to the NSA
+                                                 OGC for possible further dissemination in
+                                                 accordance with procedures established
+                                                 within the Executive Branch
+           3. Technical                      -   domestic communications that do not
+              database                           contain foreign intelligence or evidence of
+              information                        a crime, but contain technical database
+                                                 information or information necessary to
+                                                 understand or assess a communications
+                                                 security vulnerability may be disseminated
+                                                 to the FBI and other elements of the US
+                                                 Government
+           4. Threat of                      -   the communication contains information
+              serious                            pertaining to a threat of serious harm to life
+              harm to life                       or property
+              or property
+                              Section 5 also states that ordinarily the maximum amount of
+    iii.   The ordinary       time that unencrypted domestic communications may be
+           storage limit of   retained in technical databases is 5 years, unless the Signals
+           raw data is 5      Intelligence Director determines in writing that retention for a
+           years              longer period is required to respond to authorized foreign
+                              intelligence requirements. Notwithstanding any of these
+                              limitations, if a domestic communication indicates that a
+                              target has entered the United States, NSA may advise the FBI
+                              of that fact.
+   f. Section 6 - Foreign
+                              Section 6 – Foreign communications of US
+      communications of
+      US persons
+                              persons
+                              Section 6 governs the handling of foreign communications of
+                              or concerning US persons. Unencrypted foreign
+      i.    The ordinary
+                              communications can be retained for up to 5 years, while they
+           storage limit of
+                              are being evaluated, unless the Signals Intelligence Director
+           raw data is 5
+                              determines in writing that a longer retention period is
+           years
+                              required. They can also be retained if dissemination of the
+                              communications would be permissible with the US person
+                              information included or if they contain evidence of a crime.
+     ii.   Ordinarily mask
+                              Ordinarily, reports based on foreign communications of or
+           US person
+                              concerning US persons are supposed to be disseminated in a
+           identities
+                              manner that masks the US person identities. However, US
+
+
+                   TOP SECRET//COMINT//NOFORN//20320108                                     10
+
+
+                  TOP SECRET//COMINT//NOFORN//20320108
+
+
+                             person identity information may be disseminated to
+3. Minimization Procedures   recipients requiring it for the performance of their official
+cont’d                       duties if the identity is necessary to understand or assess
+     2008-A Exhibit B        foreign intelligence information or otherwise fits within the
+                             criteria outlined in Section 6 (b).
+
+   g. Section 7 - Foreign    Section 7 – Foreign communications of Non-
+      communications of      US persons
+      non-US persons         Section 7 states that information from foreign
+                             communications concerning non-United States persons can
+                             be disseminated in accordance with NSA’s normal rules for
+                             handling intercept.
+
+
+   h. Section 8 – FAA        Section 8 – FAA and collaboration with other
+      and collaboration      governments
+                             Section 8 provides the rules for handling information
+                             collected pursuant to Section 702 of FAA in the context of
+       1. This is not
+                             collaboration with foreign governments. It is distinct from
+          sharing reports
+                             the dissemination of reporting to foreign governments,
+                             which is governed by Section 6. NSA can share or
+       2. NSA can share
+                             exchange foreign communications with the governments of
+          raw data with
+                             Australia, Canada, the United Kingdom and New Zealand,
+          Second Party
+                             but only with their written assurance that they will use the
+          partners
+                             communications subject to the limits on retention and
+                             dissemination within the procedures. Domestic
+       3. NSA may not
+                             communications may not be shared with them, and
+          share Domestic
+                             ordinarily, NSA analysts must remove US person identifiers
+          Communications
+                             that are not necessary to understand or assess the foreign
+          and ordinarily
+                             intelligence contained within foreign plain text
+          minimize data
+                             communications.
+
+                             Encrypted communications may also be shared, as may
+       4. Encrypted
+                             communications for which the Second Parties’ linguistic or
+          communications
+                             technical assistance is required. However, there are
+          may be shared
+                             significant limitations on what the Second Parties can do
+          unminimized
+                             with such unevaluated communications and NSA has
+          with limitations
+                             additional responsibilities with regard to ensuring that the
+                             material is handled properly.
+
+
+                TOP SECRET//COMINT//NOFORN//20320108                                    11
+
+
+                  TOP SECRET//COMINT//NOFORN//20320108
+
+
+4. Target list (Exhibit F)
+                             The foreign government groups that are the
+     2008-A Exhibit F        subject of Certification 2008-A (Exhibit F)
+                             The foreign governments, factions, foreign entities and
+                             foreign based political organizations that are the subject of
+                             Certification 2008-A (Exhibit F)
+
+                             In 2008-A, the DNI and AG state that the foreign
+                             intelligence information to be acquired pursuant to the
+                             certification concerns foreign powers as defined in specific
+                             parts of FISA. They also state that the entities listed in
+                             Exhibit F fit within these definitions. This means that NSA
+                       

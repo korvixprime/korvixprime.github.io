@@ -1,0 +1,371 @@
+                                                          TOP SECRET//SI//NOFORN
+                                                                                                                          Version 16 (Final)
+COURSE: (TS//S!//NF) OVSC1205 Special Training on FISA (Analytical)                                                     Last Updated 10/11/11
+                                                                                                                   Includes CAO feedback changes
+COURSE: (TS//SI//NF) OVSC1206 Special Training on FISA (Technical)
+Module 2: (TS//SI//NF) BR and PR/TT Metadata
+
+DATE/PREPARER: TAP                                   Topic                     Page Classification                            Screen Number
+                                                  (U) Module              TOP SECRET/'/'COMINT/'/NOFORN                           1 of 11
+                                                  Introduction
+                                                     Home                Exit            Glossary                                           Next
+FRAME ID: 2010
+                                                (U) MODULE 2
+
+NEXT FRAME ID: 2020                             (TS//S1//NF) BR and PR/TT Metadata
+
+                                                (U) This module will enable you to:
+                                                    •    (TS//SI//NF) Distinguish differences between BR and PR/TT metadata
+BACK FRAME ID: n/a
+                                                   •   (TS//SI//NF) Recognize restrictions placed on BR and PR/TT metadata storage and retention by the
+ALT TAG:                                               BR and PR/TT Bulk Metadata Programs
+
+GRAPHIC/AV:
+(U) Present learning objectives in the travel
+journal
+
+
+(TS//SI//NF) (OGC Attorney): During this part of our trip we discuss the BR and PR/TT metadata in greater detail. Specifically, we look at the metadata
+which may be obtained, how bulk metadata is collected under these authorities, and the storage restrictions with which NSA must comply. Other modules
+will address restrictions related to the dissemination and processing of the bulk metadata.
+
+(U) This module will enable you to:
+    •    (TS//SI//NF) Distinguish differences between BR and PR/TT metadata
+    •    (TS//SI//NF) Recognize restrictions placed on BR and PR/TT metadata storage and retention by the BR and PR/TT Bulk Metadata Programs
+
+(TSZ/SIZ/NF) Note that other restrictions will be addressed in other modules.
+
+
+                                                                                                             Derived From: NSA/CSSM 1-52
+                                                                                                                            Dated: 20070108
+                                                                                                                    Declassify On:
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 1 of 12
+
+
+                                                     TOP SECRET//SI//NOrORN
+
+
+DATE/PREPARER: TAP                                        Topic                     Page Classification                 Screen Number
+                                            (TS//SI//NF) Differences Between              TOP                               2 of 11
+                                                BR and PR/TT Metadata          ÎECRET//COMINT//NOFORN
+                                                          Home                 Exit     Glossary              Back                    Next
+FRAME ID: 2020
+
+
+NEXT FRAME ID: 2030
+
+
+BACK FRAME ID: 2010
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Possible cutaway images may include:
+    •   Image depicting telephony and
+        internet communications
+
+
+ (TS//SI//NF) (OGC Attorne                 differences between BR and PR/TT metadata is the type of metadata that each Ordei_permits NSA to obtain
+  as well as thel                                              This lesson will focus specifically on the kinds of metadata a n d ~
+
+
+                                                     TOP SECRET//SI//NOFORN
+                                                           Page 2 of 12
+
+
+                                                       TOP SECRET//SI//NOrORN
+
+
+DATE/PREPARER: TAP                                        Topic                    Page Classification                       Screen Number
+                                                  (TS//SI//NF) BR Bulk                    TOP                                    3 of 11
+                                                   Metadata Program             SECRET//COMINT//NOFORN
+                                                          Home                Exit     Glossary                   Back                    Next
+FRAME ID: 2030
+
+
+NEXT FRAME ID: 2040
+                                                    (TS//S!//NF) These Business Records
+                                                    Include Examples Such As:
+
+                                                        • Originating and terminating telephone
+BACK FRAME ID: 2020
+                                                          numbers
+ALT TAG:                                                • IMSI
+                                                        • IMEI
+GRAPHIC/AV:                                             • Trunk identifiers
+(U) Possible cutaway images may include:                • Telephone calling card numbers
+    •   images pertinent to
+        telecommunications and records,
+        messaging such as billing
+
+
+(TS//SI//NF) (OGC Attorney): Let's take a look at the BR Bulk Metadata Program. As we mentioned in Module 1, the BR Primary Order pertains specifically
+to telephony metadata which is kept by U.S.-based telecommunications companies as part of their normal business operations. They retain this
+information, in part, so they can send their subscribers a bill every month.
+(TS//SI//NF) The business records include, for example, originating and terminating telephone numbers, International Mobile Subscriber Identity (IMSI),
+International Mobile Station Equipment Identity (IMEI), trunk identifiers, and telephone calling card numbers.
+
+
+                                                       TOP SECRET//SI//NOFORN
+                                                             Page 3 of 12
+
+
+                                                           TOP SECRET//SI//NOrORN
+
+
+DATE/PREPARER: TAP                                             Topic                       Page Classification                       Screen Number
+                                                  (T3//3I//NF) BR Bulk Metadata                   TOP                                    4 of 11
+                                                          Program (cont.)             3ECRET//COMINT//NOFORN
+                                                               Home                   Exit     Glossary                   Back                      Next
+FRAME ID: 2040
+
+
+NEXT FRAME ID: 2050
+
+
+                                                                                                  (TS//SÎ//NF) These Business
+                                                                                                  Records Do Not Include:
+BACK FRAME ID: 2030
+                                                                                                      • Content of any communication
+ALT TAG:
+                                                                                                      • Name, address, or financial
+GRAPHIC/AV:                                                                                             information of a subscriber or
+(U) Possible cutaway images may include:                                                                customer
+    •   images pertinent to querying
+        metadata producing contact
+        chaining diagrams and other query
+        formats
+
+
+                    Attorney): As you can imagine, NSA is interested in the same kinds of telephony information f o r ^ ^ ^ ^ ^ ^ ^ J and contact chaining
+analysis. Because these business r e ç o r d s a l s o k n o w n a s c a l l d e t a ^                              U.S.-based telecommunication companies as part
+of their normal business                                                                                                   the FISC stipulates that we are not
+permitted to obtain the content of an                                                                          of a subscriber or customer.
+                                                                        data Program, which allows NSA to collect internet communications metadata I
+
+
+                                                           TOP SECRET//SI//NOFORN
+                                                                 Page 4 of 12
+
+
+                                                           TOP SECRET//SI//NOrORN
+
+
+DATE/PREPARER: TAP                                             Topic                       Page Classification                       Screen Number
+                                                     (TS//SI//NF) PR/TT Bulk                      TOP                                    5 of 11
+                                                        Metadata Program              SECRET//COMINT//NOFORN
+                                                               Home                   Exit     Glossary                   Back                      Next
+FRAME ID: 2050
+
+
+NEXT FRAME ID: 2060
+
+
+BACK FRAME ID: 2040
+
+ALT TAG:
+
+GRAPHIC/AV:
+(TS//SI//NF) Possible cutaway images may
+include:
+
+
+(TS//SI//NF) (OGC Attorney): In the case of Internet communications, there are no easily accessible comparable business records that could provide NSA
+with the kind of information in which we are interested. Subscribers do not receive a bill based on who the , i m n l ^ ^ ^ ^ ^ M In o i d n to acquire the bulk
+metadata for internet communications, the FISC permits NSA to
+PR/TT metadata and forward it back to NSA for analysis.
+
+(TS//SI//NF) As we discussed in Module 1, NSA is not permitted to collect communications content under either of these Orders, so |
+           |in such a way as to exclude content.
+
+
+                                                           TOP SECRET//SI//NOFORN
+                                                                 Page 5 of 12
+
+
+                                                       TOP SECRET//SI//NOrORN
+
+
+DATE/PREPARER: TAP                                        Topic                      Page Classification                     Screen Number
+                                                (T3//GI//NF) PR/TT Bulk                    TOP                                   6 of 11
+                                                Metadata Program (cont.)        SECRET//COMINT//NOFORN
+                                                          Home                  Exit      Glossary                 Back                    Next
+FRAME ID: 2060
+                                             (TS//SI//NF) For example, FISC requirements that affect PR/TT include:
+                                                • Which U.S.-based telecommunications |
+                                                • The specific
+                                                • The types of                                                 and
+NEXT FRAME ID: 2070
+                                                • Which specif
+
+
+BACK FRAME ID: 2050
+
+ALT TAG:
+
+GRAPHIC/AV:
+
+
+             (OGC Attorney): The FI3C goes into great detail in the Orders about many aspects of the collection to provide reasonable assurance that N3A
+is not overreaching its authority.
+
+           For example, FI3C requirements tha£af£eçt.PE/Iimç]ude i -
+       Which U.S.-based telecommunications!
+       The specifici
+       The types of                                           and
+       Which specific
+
+
+                                                       TOP SECRET//SI//NOFORN
+                                                             Page 6 of 12
+
+
+                                                     TOP SECRET//SI//NOrORN
+
+
+DATE/PREPARER: TAP                                        Topic                      Page Classification          Screen Number
+                                            (T3/73I/VNF) PR/TT Bulk Metadata               TOP                        7 of 11
+                                                      Program (cont.)          3ECRET//COMINT//NOFORN
+                                                          Home                  Exit      Glossary         Back              Next
+FRAME ID: 2070
+                                            (REMOVE THE CLICK HERE BUTTON FROM THE PROGRAMMED MODULE)
+
+
+NEXT FRAME ID: 2080
+
+
+BACK FRAME ID: 2060
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Possible cutaway images may include:
+    •   images pertinent to email and
+        instant message
+    •   Images depicting some metadata
+        being collected from a batch of
+        larger metadata - illustrating an
+        aspect of sorting_
+(TS//SI//NF) (OGC Attorney):|
+
+
+(T3//3I//NF) In addition,
+
+
+                                                     TOP SECRET//SI//NOFORN
+                                                           Page 7 of 12
+
+
+                               TOP SECRET//SI//NOrORN
+
+
+DATE/PREPARER: TAP                  Topic                   Page Classification              Screen Number
+                      (TS//SI//NF) PR/TT Bulk Metadata               TOP                         8 of 11
+                                Program (cont.)          SECRET/'/'CGMINT/'/'NGFGRN
+                                    Home                  Exit      Glossary          Back              Next
+FRAME ID: 2080
+                      (REMOVE THE CLICK HERE BUTTON FROM THE PROGRAMMED MODULE)
+
+
+NEXT FRAME ID: 2090
+
+
+BACK FRAME ID: 2070
+
+ALT TAG:
+
+GRAPHIC/AV:
+
+
+                               TOP SECRET//SI//NOFORN
+                                     Page 8 of 12
+
+
+                                                       TOP SECRET//SL7NOEORN
+
+
+DATE/PREPARER: TAP                                          Topic                    Page Classification                     Screen Number
+                                               (TS//SI//NF) Storage of the Bulk               TOP                                9 of 11
+                                                           Metadata               SECRET/'/'COiMINT/'/'NOFORN
+                                                            Home                    Exit     Glossary             Back                     Next
+FRAME ID: 2090
+
+
+NEXT FRAME ID: 2100
+
+
+BACK FRAME ID: 2080
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Possible cutaway images may include:
+    •   images pertinent to storage
+
+
+(TS//SI//NF) (OGC Attorney): Both Orders maindate that the BR and PR/TT bulk metadata must be stored in repositories within secure networks under
+NSA's control. The methods for storing the re suits of approved queries of thebulkmetadatawill be explained in Module 4. BR and PR/TT bulk metadata
+may only be stored in authorized and specific ally designated repositories,
+
+(TS//SI//NF) The FISC also requires NSA to mark and tag the BR and PR/TT metadata so that software and other control mechanisms may provide
+reasonable assurance that the information is only accessed by authorized personnel who have completed the required training and have the necessary
+credentials.
+
+(TS//SI//NF) The bulk BR and PR/TT metadata coming into the repositories has an expiration date set by the FISC. NSA does not have the authority to
+maintain the unselected BR and PR/TT metadata indefinitely. The FISC permits NSA to maintain this metadata for 60 months from the date of collection at
+which time it must be destroyed.
+
+
+                                                       TOP SECRET//SI//NOFORN
+                                                             Page 9 of 12
+
+
+                                                         TOP SECRET//SI//NOrORN
+
+
+DATE/PREPARER:                                     Topic                Page Classification                                      Screen Number
+                                               (U) Knowledge       TOP SECRET/'/COMINT/'/NOFORN                                      10 of 11
+                                                   Check
+                                                   Home           Exit           Glossary                             Back                      Next
+FRAME ID: 2100                                (U) Knowledge Check
+
+                                              1. (TS//SI//NF) Which of the following describe the BR Bulk Metadata Program:
+                                                       a) (TS//SI//NF) The BR Order pertains to telephony metadata which is kept by U.S.-based
+                                                           telecommunication companies.
+                                                       b) (TS//SI//NF) BR refers to Business Records which is information U.S.-based telecommunications
+NEXT FRAME ID: 2110
+                                                           companies already have in their possession and use as part of their normal business.
+                                                       c) (TS//SI//NF) NSA uses Business ReçordJnformationsuch as terminating telephone numbers,
+                                                           IMSI, IMEI and trunk identifiers f o r ^ ^ ^ ^ ^ ^ ^ ^ ^ l c o n t a c t chaining analysis.
+                                                       d) (U) All of the above.
+BACK FRAME ID: 2090
+                                              2. (TS//SI//NF) Which of the following does not describe the PR/TT Bulk Metadata Program?
+ALT TAG:                                               a) (TS//SI//NF)[
+                                                       b) (TS//SI//NF) NSA only collects limited metadata from the communications of approvec
+GRAPHIC/AV:
+                                                           targets.
+(U) Knowledge checks in the travel journal
+                                                       c) (TS//SI//NF) NSA collects specific categories of metadata to include the "to," "from," "cc," and
+                                                           "bcc" lines of an email.
+                                                       d) (U) None of the above.
+
+                                              3. (TS//SI//NF) Which of the following statements is true?
+                                                       a) (TS//SI//NF) Bulk BR and PR/TT metadata may not be kept for longer than 48 months.
+                                                       b) (TS//SI//NF) Non-U.S. person metadata may be kept at NSA indefinitely.
+                                                       c) (TS//SI//NF) The bulk metadata is tagged to provide reasonable assurance that the data is
+                                                           only accessed by authorized personnel.
+                                                       d) (U) All of the above.
+                                                       e) (U) None of the above.
+
+(U) (OGC Attorney): Let's check what you remember from this topic!
+
+
+ANSWERS:
+Question 1. (TS//SI//NF) Correct! All of the above describe the BR Bulk Metadata Program.
+(TS//SI//NF) Incorrect. The correct answer is d). All of the above describe the BR Bulk Metadata Program.
+
+Question 2. (TS//SI//N                                                                                                           L from the communications
+of approved targets. \
+                                                         TOP SECRET//SI//NOFORN
+                                                 

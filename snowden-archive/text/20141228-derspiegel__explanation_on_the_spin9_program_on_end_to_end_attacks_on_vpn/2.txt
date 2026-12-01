@@ -1,0 +1,363 @@
+ SOAP
+                    the decrypted packets extracted
+                   from the VPN tunnel and inserted                   VPN4
+                    into the TURMOIL input stream.                   *T: Secure Socket (SSL)"
+                                                                      C: IKE Messages
+                                                                      F: SOAP
+ EXOPUMP
+           I
+           I   VPN11
+               T: ITx (JMS)
+               C: Selected Appi Sessions*
+                                                       PRESSURE-
+               F: XML/SOTF
+                                                         WAVE
+
+                                                                                                                                            27
+                                                       TOP SECRET//COMINT//20320108
+
+
+                                                                             TOP SECRET//COMINT//20320108
+  Stage 0       TURMOIL          KEYCARD          TUBE         XKEYSCORE            EXOPUMP        VAO             PWv   VPN Metrics    VPN Analytic    CES Watch      TOYGRIPPE
+
+
+  m-,    IKE
+        Packet"
+                               Aggregate/Sessionize
+
+                                IKE Metadata-
+                                                               1
+                                                               IKE Metadata
+
+                          IKE Select                                                           IKE Metadati
+                    0       Query                                                                                        IKE Metadata
+TRANSFORM or        __L_IKE Selectj                                                                                                         (ty—       IKE Metadata-
+ (TRANSFORM         ^ ^ Response"
+ and SURVEYS    '
+                              Aggregate
+
+                     H1
+                                                 -IKE Messages-                                                                            0      Socket
+
+                     H                                -VPN Metrics (SOAP)-                                                                 (J)    MAILORDER
+  HD    Packet"
+                    © SPQuery
+                          Select                                                                                                           O      ISLANDTRANSPORT (JMS)
+
+TRANSFORM or          ¡ E S P Select                                                                                                       (Hi   Secure Socket Layer (HTTPS)
+ (TRANSFORM (             Response"    Ö
+ and_SURVEY) "
+                      L     ) Aggregate
+
+                     ft                1—       -ESP Key R e q u e s t —
+                                                      i                  i
+                     H                                -VPN Metrics (SOAP)-
+
+       Key                                  •ESP Key Response-
+    Recovered
+                               Decryption
+
+                     H                                -VPN Metrics (SOAP)-
+
+
+                               if (TRANSFORM and SURVEY) Recursion for Sessionization
+                                      i             i
+                                      i             i
+                              •Sessionized Decrypted Packets         >
+                                       i            i
+                                      i             i
+                                       i            i
+                               if (TRANSFORM) Recursion for Tunnel Selection and Application Processing
+                                       i              i
+                                                      I
+                                  Selected
+                            Application Sessions"                 Selected
+                                                            Applicatio n Sessions                 Selected
+                                                      1
+                                                      1                               ©     Application Sessions
+                                                      1
+                     H                                1
+                                                      1
+                                                                                  -PIQ Blade Monitoring
+
+                                                                             TOP SECRET//COMINT//20320108                                                                     28
+
+
+                                                                                         TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                VPN Spin 9 Metadata Design Details
+
+                     Packet l"ocftsslnfl F ^ m e w o r i t
+
+
+                                            Stateti»
+                           •w in
+                                    PPF
+                                     EV
+                                             Fvent
+                                            Cenerata                I   ~Euëm
+                                                                         Filter I
+
+                                          fyP
+
+
+                                                                     <sotf>                          <sotf
+
+                                                                 (via socket)
+
+
+             Stage Ü
+          DFID Allocator
+                                                                                                                                     TDK Component
+
+                                                                                            Packet Data      •   PPF Component
+                                                                                    Keyword Management       *                           Mission
+                                                                                           Session Data                                 Application
+                                                                                                                 External Serv.ee-      'omponent
+
+
+TOP SFnRFT//CDMIMT//RFI    USA     AUS HAM HRR         N71 / / P m ? n i O f t                                                                        29
+
+
+                                                                                 TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+               VPN Spin 9 Decryption Design Details
+
+
+                                                                                                                             Application
+                                                                                                                             "ornponent
+
+
+TOP RFnRFT//CDMIMT//RFI   IJfiA   AUS HAM HRR   N 7 I / / ? f l 3 ? r i 1 flfi                                                         30
+
+
+                                                                               TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                 VPN Spin 9 Interfaces
+     «F        Source        Destination              Content                Format         Schema / ICD       Changes    Transport
+
+    VPN1      TURMOIL        KEYCARD         Selector Query/Response         Binary           cns.xsd            No        Socket
+
+    VPN2      PIQ Blade         CES                 VPN Metrics            SOAP/HTTPS      VPNMetrics.xsd        Yes     Socket (SSL)
+
+                                               ESP Crypto-variable                          VAOESP.xsd           Yes     Socket (SSL)
+    VPN3      PIQ Blade      CES VAO                                       SOAP/HTTPS
+                                                Request/Response
+
+    VPN4      PIQ Blade      CES VAO               IKE Message             SOAP/HTTPS        VAOIKE.xsd          Yes     Socket (SSL)
+
+                                                                                        DataBundleOutput.xsd
+    VPN5     TML Home          TUBE             IKE Data/Metadata             SOTF                               Yes        Socket
+                                                                                         VPNDataBundle.xsd
+
+                                           Selected Session, Decrypted &                    TURMOIL/core
+    VPN6     TMLHome           TUBE                                           SOTF                               Yes        Socket
+                                               Recursively Processed                       VPNDecrypt.xsd
+
+                                                                                            TURMOIL/core
+    VPN7     TML Home       XKEYSCORE           Decrypted Session             SOTF                               Yes        Socket
+                                                                                           VPNDecrypt.xsd
+
+                                                                                        DataBundleOutput.xsd
+    VPN8        TUBE         EXOPUMP             IKE Data/Metadata            SOTF                               Yes     MAILORDER
+                                                                                         VPNDataBundle.xsd
+
+                                           Selected Session, Decrypted &                    TURMOIL/core
+    VPN9        TUBE         EXOPUMP                                          SOTF                               Yes     MAILORDER
+                                               Recursively Processed                       VPNDecrypt.xsd
+
+                                                                                        DataBundleOutput.xsd
+    VPN10     EXOPUMP           PWV              IKE Data/Metadata            SOTF       VPNDataBundle.xsd       Yes         ITx
+                                                                                            PWV Schema
+
+                                                                                            TURMOIL/core
+                                           Selected Session, Decrypted &                   VPNDecrypt.xsd        Yes         ITx
+    VPN11     EXOPUMP           PWV                                           SOTF
+                                               Recursively Processed
+                                                                                             PWV Schema
+
+                                                                                        DataBundleOutput.xsd
+    VPN 12      PWV         VPN Analytic         IKE Data/Metadata            SOTF       VPNDataBundle.xsd       Yes         ITx
+                                                                                            PWV Schema
+
+    VPN 13   VPN Analytic   TOYGRIPPE            IKE Data/Metadata            TGIF            TGIF ICD           No      MAILORDER
+
+                                                                                            TURMOIL/core
+    VPN14     TML Home       TEC WC2.0            Bundled Decrypt             SOTF                               Yes     MAILORDER
+                                                                                           VPNDecrypt.xsd
+
+TOP SFC.RFT//OOMINT//RFI    USA AUS CAN GRR     N 7 I //?n3?mr>R                                                                      31
+
+
+                                                                                    TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                     VPN Specific BME
+           Tag               ID     Type              Value                  Context                             Description
+                                                 xxxxxxxx-xxxx-           • Recursed packets
+                                                                                               16-byte Universally Unique ID that associates
+          vpnID            900791   string          xxxx-xxxx-           XKEYSCORE session
+                                                                                               IPsec packets in processing history
+                                                  xxxxxxxxxxxx              • WC2.0 decrypt
+
+    protocolNamespace      900667   string          'ipsec/ike'            • PWV Metadata      Identify IPsec as transport protocol layer
+
+
+       keyExchange         600533   string             'IKE'               • PWV Metadata      Flags IPsec IKE event
+
+                                                                         XKEYSCORE session
+          espspi           55002    uint32          xxxxxxxx                                   4-byte SPI from ESP packet
+                                                                           • WC2.0 decrypt
+
+                                                                         XKEYSCORE session
+       nextProtocol        37007     uint8        IPTUNNEL=4                                   Identifies IP Tunnel in processing history
+                                                                           • WC2.0 decrypt
+
+                                                                         XKEYSCORE session
+          appID            114000   string          'vpn/esp'                                  Identifies VPN/ESP in XKEYSCORE Session
+                                                                           • WC2.0 decrypt
+
+         ikeCookie         900683   string           8 chars               • PWV Metadata      Destination cookie from IKE packet
+
+
+        ikePayload         900682   string           68 chars               PWV Metadata       Raw pay load extracted from IKE packet
+
+                                                                                               Identifies VPN/ESP in protocol history as weakly
+          survey           900790   string          'vpn/esp'            XKEYSCORE session     selected indicating session should not be
+                                                                                               forwarded to PRESSUREWAVE.
+
+                                                                          • Recursed packets
+         protocol           2001    String          'vpn/esp'            XKEYSCORE session     Identifies VPN in processing history
+                                                                            • WC2.0 decrypt
+
+
+TOP SFC.RFT//COMINT//RFI   USA AUS CAN f ï R R    N 7 I //?ri3?ri1 flR                                                                            32
+
+
+                                                               TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                                          Questions?
+
+
+TOP SFnRFT//CDMIMT//RFI   USA AUS HAM H R R   N71 //PO^POIOR                                                        33
+
+
+                                                                            TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                                               Background
+
+
+TOP RFnRFT//CDMIMT//RFI   IJfiA A U S H A M H R R   N 7 I //?fl3?ri1 flfi                                                        34
+
+
+                                                                       TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                    KEYCARD
+   (U) Inputs
+   • (U) Application ID: VPN
+   • (U//FOUO) Raw Selectors: IP addresses of sessions carrying the IKE exchange
+   • (U) Context: Packet IP addresses both source and destination (properly identified)
+   with realm derived from network universe
+   (U) Processing
+   • (S//SI//REL) Lookup raw selectors and report hit/no-hit results.
+   • (S//SI//REL) Return tasking for hits.
+
+   (U) Outputs
+   • (U//FOUO) Evaluated Selectors:
+        • Hit or No-Hit indicators
+        • Target match data if necessary
+
+
+TOP SFr.RFT//COMIMT//RFI   USA AUS HAM   GRR   N 7 I //?fl3?ri1 flfi                                                        35
+
+
+                                                                      TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                 TURMOIL VPN Metadata Processing
+
+    (U) Inputs
+    • (U) Raw packets
+    (U) Processing
+    • (S//SI//REL) Detect IKE exchanges at UDP source and destination ports 500
+    • (S//SI//REL) Extract IP addresses, responder cookie, message ID, ISAKMP
+      payload
+    • (S//SI//REL) Bundle all IKE detect messages with SRI
+    (U) Outputs
+    • (S//SI//REL) SOTF object containing metadata and IKE packets
+
+
+TOP SFr.RFT//r.DMINT//RFI   USA AUS CAN GRR   W7I / / ? n S ? m n «                                                        36
+
+
+                                                                            TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+               TURMOIL VPN Decrypt Processing
+   (U) Inputs
+   • (U) Raw packets
+   • (U) Selection results from KEYCARD
+   (U) Processing
+  • (S//SI//REL) Detect ESP packets and extract IP addresses and SPI
+  • (S//SI//REL) Match tasked IKE exchange packets with an ESP packet stream
+  • (S//SI//REL) Generate UUID and assign to VPNID for unique exchange ID
+  • (S//SI//REL) Send Crypto-variable Request to the CES VAO
+  • (TS//SI//REL) If the key is returned, decrypt the ESP packets
+  • (TS//SI//REL) Send decrypt metrics to the CES VPN Metrics service
+  • (TS//SI//REL) Recurse all decrypted packets from the VPN.
+  • (TS//SI//REL) Sessionize all decrypted packets, pass sessions to XKEYSCORE
+  X (TS//SI//REL) Forward all decrypted packets to a WC2.0 for application processing.
+   (U) Outputs
+  X (TS//SI//REL) Decrypted packets to a WC2.0
+  • (TS//SI//REL) Decrypt metrics to VAO
+  • (TS//SI//REL) Sessionized decrypted packets to XKEYSCORE
+  • (S//SI//REL) Selected application SOTF
+
+TOP RFnRFT//CDMIMT//RFI   IJfiA A U S H A M H R R   N 7 I //?fl3?ri1 flfi                                                        37
+
+
+                                                                       TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                  XKEYSCORE
+
+    (U) Inputs
+    • (S//SI//REL) Sessionized collect in SOTF format.
+    (U) Processing
+    • (S//SI//REL) Recovers and archives session content. Databases metadata for
+    query by analysts. XKEYSCORE can also perform keyword scanning and optionally
+    forward selected data back to PIN WALE. Presence tips can also be sent to
+    TRAFFICTHIEF.
+
+
+TOP SFr.RFT//COMIMT//RFI   USA AUS HAM   GRR   N 7 I //?fl3?ri1 flfi                                                        38
+
+
+                                                                      TOP SECRET//COMINT//REL USA, AUS, CAN, GBR, NZL//20320108
+
+
+                TUBE (ID and Decryption)
+    (U) Inputs
+    • (U) SOTF objects.
+
+    (U) Processing
+    • (C//SI//REL) Defragments fragmented sessions, creating an SOTF object with the
+      complete session.
+    • (C//SI//REL) Examines the BME to determine if the session should go to PWV.
+    • (C//SI//REL) Creates a new SOTF object, placing the received or defragged
+      SOTF object into the data section. The BME of the newly created object contains
+      classification metadata*, as well as certain fields such as sessionID and
+      signalUpTime replicated from the BME of the original received SOTF object.
+          * NOTE: Classification metadata needs more discussion to determine appropriate
+          origination. TURMOIL may assume some responsibilities.
+    • (U) Determines appropriate routing (MAILORDER FDI) and forwards the new
+      SOTF object to EXOPUMP via MAILORDER.
+    • (U) Optionally (configurable) wrap multiple objects destined for EXOPUMP/PWV
+      into one MAILORDER file to reduce the number of individual files transmitted.
+    (U) 

@@ -1,0 +1,177 @@
+                                                                           TOP SECRET STRAP1 COMINT
+
+
+                                                                             CNE End Point Requirements
+ CATEGORY             REO TYPE          PRIORITY
+
+  O      Experim«      O   Capability   O    Priority                                                                                                                Requirements are divided into a number of C A T E G O R I E S
+                                                                                                                                                                     identifying the a m o u n t of I N N O V A T I O N required to satisfy the
+                                        O    Priority                This spreadsheet contains the collated C N E user requirements
+  O      Refinemer     O   Convergenc                                                                                                                                requirement
+                                                                     captured                      the Endpoint initiative lead.
+  O   B u g Fix        O   Query        O    Priority                                                                                                                Requirements are labelled by T Y P E - referring to the primary issue
+                                                                     To cut d o w n the a m o u n t of information visible select the
+  Oall                 O   Taskir       Oall                         material you w a n t to see via the Radio Buttons and then
+                                                                                                                                                                     associated with the requirement
+                                                                     press "GO".
+                       O   Viewe                                                                                                                                     Requirements are P R I O R I T I S E D - Priority 1 being the highest
+                                                                                                                                                                     (essential) and Priority 3 the lowest (nice to have)
+                       OALL
+
+                                                        REQUIREMENTS                                                                                                               PLANNED DEVELOPMENT WORK
+      Category              Type            Priority      Number                                             Description                                                               Individual T a s k s - with R A G status
+Refine               Capability                1           Cap.01        Request d o c u m e n t / file properties and task on the basis of                             S T A R G A T E (Manual authorisation tool)
+                                                                         the same (author/etc)
+Experiment
+
+
+Experiment
+                     Capability
+
+
+                     Capability
+                                               1
+
+
+                                               1
+                                                           Cap.02
+
+
+                                                           Cap.03
+                                                                     I   Detect internal network activity (volumes and m o v e m e n t of
+                                                                         specific data types)
+                                                                         Low latency presence data for use in tip-off collection
+Experiment           Capability                1           Cap.04        Remote indexinq                                                                                 ROCK O P E R A remote indexing
+Experiment           Capability                1           Cap.05        Use API type functions of operating systems like their
+                                                                         indexing
+Experiment           Capability                2           Cap.06        characterisation of unallocated or deleted space - potentially                                 S T A R G A T E (Daredevil remote forensics pluqin)
+                                                                         a source of intelligence on internet-facing target machines                                    Ouincey pluqin
+Experiment           Capability                2           Cap.07        Destination IP address from m e s s e n g e r client packet capture
+
+
+Experiment           Capability                2           Cap.08        P C S - capability against mobile devices                                                       Research in C N E a n d ICTR
+Experiment           Capability                2           Cap. 09       ability to list programs a n d applications c o m m o n l y used on
+                                                                         the machine (pulled from Registry a n d program files?) - a n d
+                                                                         to monitor frequency of use
+Experiment           Capability                2           Cap. 10   •   Follow/monitor m o v e m e n t of files / m o v e m e n t of users (key
+                                                                         to identifying the valuable parts of a network)
+                                                                                                                                                                        S T A R G A T E (network s u m m a r y plugin)
+                                                                                                                                                                        S T A R G A T E (Endpoint data characterisation)
+Experiment           Capability                2           Cap.11        R e i f f & ^ i f t l l ^ e i f l & i S l D S f e ^ r v e s t e r {with logics applied to
+                                                                         implant on USB to auto-retrieve data).
+Refine               Capability                2           Cap. 12       web browsinq content (html, cookies etc)
+Experiment           Capability                3           Cap. 13       C h a n g e the registry (eg browser stain)
+Experiment           Capability                3           Cap. 14       Collect the first line of the d o c u m e n t text / the first 'n'
+                                                                         characters.
+
+
+Experiment   Capability    3    Cap. 15 • C N A / CND profiling - Be able to search on hacking                          STARGATE (Endpoint data characterisation)
+                                        Hprofile/signature so can spot attacks leaving a box. Need
+Experiment   Capability    3    Cap. 16      iRemote hashing of files
+Experiment   Convergence   1   Conv.01        Data must be of a format which enables it to be merged with               STARGATE ROADMAP iteration 7-10 (corporate framework,
+                                              data from other sources ! tools in any future converged                   native viewing, CMS, convergence)
+                                              platform. E.g. putting internet selector (TDI) related material
+                                              into passive events systems and auto-correlating activity
+                                              from a CNE implant to the same intercept collected in
+                                              passive
+
+Experiment   Converqence   1   Conv.02        Metadata must be exportable to other relevant tools.                      STARGATE (Graphical query enqine)
+Experiment   Convergence   1   Conv.03        Geolocation information Google earth / C . O . R . E . ! K.I.M            STARGATE ROADMAP iteration 7-10 (corporate framework,
+                                                                                                                        native viewing, CMS, convergence)
+Experiment   Converqence   2   Conv.04 M A b i l i t v to compare EndPoint data with JTRIG forensic data &              CNE metadata into the CMS
+Experiment   Convergence   2   Conv.05 M D e v e l o p afinqerprint concept (includes characterisation) -               STARGATE (Endpoint data characterisation)
+                                       ^ a p p l i c a t i o n profiles exportable to search in XKEYSCORE               STARGATE (Machine survey/summary component)
+Experiment   Convergence   2               B H ^ f S t m ^ i f e ^ u W S ^ t V a ^ Q B ^ f i d h & t m f f l tracking   STARGATE ROADMAP iteration 7-10 (corporate framework,
+                                               standards, shareable with other tools to enable cross                    native viewing, CMS, convergence)
+                                           H q u e r y i n g across the 5-eyes.
+Refine       Convergence   2   Conv.07        EndPoint data should send / generate metadata for the new                 CNE metadata into the CMS
+                                              Content Metadata Store (CMS)                                              GOLDEN EYE 2
+Experiment   Convergence   2   Conv.08 • E n r i c h m e n t of EndPoint content and metadata from other                STARGATE ROADMAP iteration 7-10 (corporate framework,
+                                       H t o o l s / d a t a b a s e s (BroadOak, UTT, JTRIG, Globalreach,              native viewing, CMS, convergence)
+                                       ^ G l o b a l Surge, THUGGEE)                                                    LOOKING GLASS
+Experiment   Convergence   2   Conv.09        Events data containing End Point internet activity material               STARGATE ROADMAP iteration 7-10 (corporate framework,
+                                              e.g. this public IP has been seen in MARINA.                              native viewing, CMS, convergence)
+Experiment   Convergence   2   Con v. 10      Flexibility to keep pace with tools developments,                         Eclipse platform/framework
+                                              compatibility with others' efforts, and accessible to e.g. ICTR
+                                              (Applied Research)
+Experiment   Convergence   2   C o n v . l l • P S C tipping to EREPO / other passive collection (see                   STARGATE (Alerting Components)
+                                             H t a s k i n g requirement)
+Experiment   Convergence   2   Con v. 13      Data feeds in & out of Endpoint: Radio values and MAC                     STARGATE (Machine survey/summary component)
+                                              addresses / IP addresses - take data to, and lookup from                  STARGATE ROADMAP iteration 7-10 (corporate framework,
+                                              Global S u r g e ! Roadbed / Overhead / wifi m a p p i n g !              native viewing, CMS, convergence)
+Experiment   Convergence   2   Con v. 16                                                                                STARGATE ROADMAP iteration 7-10 (corporate framework,
+                                              webmail cookie as an Active User entry/IP & Datetime in                   native viewing, CMS, convergence)
+                                              HAUSTORIUM/MARINA/(via Shareown?)/MUTANT BROTH
+                                              or other corporate solutions
+Experiment   Convergence   3   Con v. 17      Ability to view collected items with reports that have been               STARGATE ROADMAP iteration 7-10 (corporate framework,
+                                              written from them - MOONRAKER (assume this would be                       native viewing, CMS, convergence)
+                                              done using the source record for reports)
+Refine       Convergence   3   Con v. 19      Be able to launch queries in other SIGINT systems from                    STARGATE ROADMAP iteration 2
+                                              within EndPoint e.g. Send identified selectors to events tools            LOOKING GLASS
+Experiment   Convergence   3   Conv.20        Carbon Rod - show me a man in the middle between this                     MUGSHOT
+                                              End Point network and this website. {Vulnerability                        STARGATE (Machine survey/summary component)
+
+
+                                         assessment)                                                                       STARGATE (Nelwork visualisation)
+                                                                                                                           STARGATE (network summary pluqin)
+                                                                                                                           HIGH NOTE (CNE TD tools)
+                                                                                                                           NAC Network Visualisation work
+Experiment   Convergence   3   Conv.21   If the network contains wireless bridges, show me pictures of                     STARGATE (Network visualisation)
+                                         where that RF has been seen). Having the ability to connect                       NAC Network Visualisation work
+Experiment   Convergence   3   Conv.24   K r i l T f ^ & ^ W f f i ^ t y f i t Knowledge Base. Feed BROAD                  STARGATE ROADMAP iteration 7-10 (corporate framework,
+                                         OAK and other summarisation tools.                                                native viewing, CMS, convergence)
+                                                                                                                           STARGATE (Endpoint data characterisation)
+Experiment   Convergence   3   Conv.25   Link out to (mirrored) open source resources such as Web /                        GOLDEN EYE 2
+                                         Wiki - look up machine / hardware info E.g. This MAC                              HIGH NOTE (CNE TD tools)
+Experiment   Convergence   3   Conv.26   t f l e ^ S M f i S ' i i S M e ^ & i B i ® 9ff8FWI«iBAnind router configs,
+                                         in relation to your network - noting any outbound traceroutes
+                                                                                                                       •   STARGATE (Task management component)
+                                                                                                                           HIGH NOTE (CNE TD tools)
+                                         that cross an EREPO access.                                                       STARGATE (Network visualisation)
+Refine       Query         1    Qry.01   Result summaries - users need to be able to see results and                       Migrate STARGATE plugins to LOOKING GLASS
+                                         refine/summarise the dataset prior to launching further                           STARGATE (Graphical guery engine)
+                                         analytics/viewing formats. Also histogram, count, filter                          LOOKING GLASS
+Refine       Query         1    Qry.02   l^flfeMll^ll^l^ifm^MI'ga^iaWliilding                                              Migrate STARGATE plugins to LOOKING GLASS
+                                         time, using Boolean expressions.                                                  CNE metadata into the CMS
+                                                                                                                           STARGATE (Graphical guery engine)
+                                                                                                                           LOOKING GLASS
+Experiment   Query         1    Qry.03   Query using indexed values from files (indexed remotely or                        ROCK OPERA remote indexing
+                                         locally) with ability to apply Boolean logic, including foreign                   UDAQ2
+Refine       Query         1    Qry.04                             the CNE datastore                                       STARGATE (Graphical guery engine)
+                                           * target user
+                                           * machine/folder
+                                           Mime
+                                          * most recently viewed files
+
+Refine       Query         1    Qry.06   Save gueries                                                                      STARGATE (collaboration components)
+                                                                                                                           STARGATE (Graphical guery engine)
+Refine       Query         1    Qry.07   Tag-based searching: tags are given to items that fit the                         STARGATE (Endpoint data characterisation)
+                                         description e.g. "yahoo", "voip" (similar to fingerprints in X-
+                                         Keyscore).
+                                         Ability to compile 'common' tag-based searches. Essential to
+                                         the knowledge sharing process and corresponding use at
+                                         scale of end point.
+
+
+Experiment   Query         2    Qry.08   Show me what IP messaging clients have connected to,
+                                         suggests new targets. Query on peer to peer connections
+
+
+Refine       Query         2    Qry.09   Ability to add notes to items/machines/networks/projects to                       STARGATE (collaboration components)
+                                         support collaboration, notes pushed up the chain. Click on a                      LOOKING GLASS
+Experiment   Query         2    Qry.10   ft^tSlSbBfttertSWittiiBr    egress ('which boxes can 1 get >1MB                   STARGATE (Shopping basket full functionality)
+                                         files from?')                                                                     EKB information
+
+
+                                     :
+Refine       Query     2   Qry.12    Import data from another source (eg 3rd party filelisting) - for     GOLDEN EYE 2
+                                     example a CSV file into Eclipse
+Refine       Query     2    Qry.13   Pull out all applications seen on a box / network                    STARGATE (Machine survey/summary component)
+                                                                                                          STARGATE (Endpoint data characterisation)
+Experiment   Query     2    Qry.14   pull out all selectors seen on a box / in docs                       STARGATE (Summarisation)
+                                       * Telephone numbers, emails, passwords etc retrieved               STARGATE (Graphical query enqine)
+Refine       Query     2    Qry.16                                                                        STARGATE (Graphical query engine)
+                                     machines / users / TDIs + latency & tip off                          STARGATE (Endpoint data characterisation)
+Experiment   Query     2    Qry.17   Schedule queries on collected data                                   STARGATE (Graphical query enqine)
+Refine       Query     2    Qry.18   Share queries                                                        STARGATE (collaboration components)
+Experiment   Qu

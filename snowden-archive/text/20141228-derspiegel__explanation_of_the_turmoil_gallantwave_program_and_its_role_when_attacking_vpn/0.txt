@@ -1,0 +1,152 @@
+TURMOIL GALLANTWAVE - Wikilnfo
+
+
+     (U//FOUO) TURMOIL GALLANTWAVE
+     From Wikilnfo
+
+      (U//FOUO) VALIANTSURF: TURMOIL GALLANTWAVE
+
+                    I? Support Delivery Pldns Test Architecture Deuelopers LibraryBME Tags FAQ POCXK5-5tage2
+
+
+     (U//FOUO) The TURMOIL CIET (Common Internet Encryption Technologies) Thrust's mission is to ensure that the GALLANTWAVE team's TUKMOIL-relabed requirements are fulfilled. Two sub-projects under CIET are
+     VALIANTSURF and GALLANTWAVE.
+     (TS//SI//REL) GALLANTWAVE (GW) is a CES Mission Application hosted on TURMOIL that enables exploitation of target communications Uiat employ Data Network Session Cipher (DNSC) technologies. The GALLANTWAVE
+     mission application integrates with TURBULENCE-based solutions at the front end. After interacting with T5's LONGHAUL key recovery service via ISLANDTRAN SPORT. it exploits the cipher at the front end, exposing the
+     plain text to follow-on selection and collectìon.
+     BULLRUN"
+     (S//SI//REL) Information revealing any capability NSA has to exploit a specific target's or company's implementation of encryption for GALLANTWAVE technologies is BULLRUN.
+
+
+      Contents
+          • 1 (U//FOUO) VALIANTSURF: TURMOIL GALLANTWAVE
+               • 1.1 GALLANTWAVE Detailed Description
+               • 1.2 Data Flow Diagrams
+          m 2 (U) Open GALLANTWAVE DRs
+               • 2.1 (U) Old GALLANTWAVE DRs
+               • 2.2 Spin 12.2
+               • 2.3 Spin 12.1
+          • 3 Spin 22
+               • 3.1 Stories
+               • 3.2 (U) RFCs
+          • 4 Spin 21
+               • 4.1 Stories
+
+
+     GALLANTWAVE D e t a i l e d D e s c r i p t i o n
+
+     (TS//SI//REL) GALLANTWAVE (GW) implements TML Stage 1 PPF graphs (1 per host) with dedicated instances of the TechPromote (GWAeg) and the PS PSeg (GWSeg). GW PPF graphs identify and promote DNSC packets that
+     meet criteria specified in a Rules.cfg file. ATE GALLANTWAVE graph subsequently sessionizes the selected traffic, injects control-flow metadata, and forwards targeted DNSC Sessions to a GW mission-application hasted on a
+     CA Server. The GW-CAServer interacts with SCARLET FEVER (a CES LONGHAUL component) to transform those sessions for IP-addresses within an approved set of target IP-addresses. The GW-CAServer transformed sessions
+     are sent to XKEYSCORE via a modified TURMOIL XKS-SESSIONS graph for session processing, strong-selection, and forwarding to follow-on processing systems and Corporate Repositories.
+
+     Data Flow D i a g r a m s
+
+
+     (U) Open GALLANTWAVE DRs
+     (U) Note - This table can b t dynamically-edited icei/s edited, rows added). Changes are saved toCiET/Gallantwave   DHs.
+
+                                                   DR Number                           Date                                                                                         Responsible       TML
+                 Headline                          (TU or TML)                       Submitted                             Description Version                 Resolution/Status component/project               Tes ting/ Deployment notes
+                                         X7I-T000 54264
+                                                                                                    The GwModule as delivered start the
+                                                                                                    DnscPromotionFilterEngine as part of the FspfProcess.
+                                                                                                    According to the TURMOIL Core team, no processes
+     DnscPromotionFilterEngine                                                                      should be added to the FspfProcess. as this 'strictly
+                                                                                                    forbidden'.                                                Medium                                GW        Fixed with the release of GW
+     is part of FspfProcess and                                                      kpr2013
+     should not be                                                                                  Due to this configuration, we have observed a number of    State: fixed                          4.0.0-3.0 4.0.0-3.1 (MF#109912)
+                                                                                                    occurrences where the message queues for
+                                                                                                    DnscPromotionFilter are not created, and this results in
+                                                                                                    100% loss of Dnsc misson for the affected Fspf.
+
+                                                                                                                                                                                                              Submitted B v i ^ ^ ^ ^ ^ ^ ^ H
+                                                                                                                                                                                                              Adddate: 2013-03-28 15:05:06
+                                                                                                    For several months, GW transformed sessions requiring                                                     Correction to the previous
+     XKS HttpDemux Problem                                                                          http decompression and detunneling have been rendered                                            XKS      statement:
+     at DGO                                                                          Dec 2012                                                                                                        1.5,7
+                                                                                                    useless by an XKS 1.5.7 deficiency                                                                        tjse t3 does in fact have XKS
+                                                                                                                                                                                                              1.5.10 installed, and guerying in
+                                                                                                                                                                                                              XKEYSCORE has
+
+
+                                                                                                                                                                                                                                                  1 of 2
+
+
+TURMOIL GALLANTWAVE - Wikilnfo
+
+
+                                                                                                                                                                                      shown that, for the past week,
+                                                                                                                                                                                      there have been successful
+                                                                                                                                                                                      GALLANTWAVE decrypts
+                                                                                                                                                                                      that have resulted in hits on
+                                                                                                                                                                                       compression/http decompressed'
+                                                                                                                                                                                      but not any results that are still
+                                                                                                                                                                                      in the gzip compressed state.
+                                                                                                                                                                                      Thus, we can feel confident that
+                                                                                                                                                                                      XKS 1.5.10 also resolves this
+                                                                                                                                                                                      issue, though it has not been
+                                                                                                                                                                                      deployed to any live sites as of
+                                                                                                                                                                                      yet.
+                                                                                               Both the TtSessionToPacketEngine and
+                                                                                               TtPacketlnjectorEngine engines have multiple crashes and
+                                                                                               restarts due to memory allocation errors (see below).
+                                                                                               TUMMS graph showing restarts is attached.
+
+     Memory allocation errors                                                   Mar 2013 /c2/run.d/cemebery/TepMTsunamiPiocess                  High          Assigned:   Tt
+                                                                                         /2013-03-13 04:48:19.487/process.log:2013-03-13        State: Open               4.0.0-1.3
+                                                                                         04:48:18,249 ERROR
+                                                                                         tdk.adapter.spte.SessionToPacketTransformEngineAdapter
+                                                                                         Root cause: St9bad alloc: Calling
+                                                                                         Session ToPacketTransformEngine-processSession:
+                                                                                         Unexpected bad alloc exception caught: St9bad alloc
+
+
+     (U) Old GALLANTWAVE DRs
+
+        • see Old GALLANTWAVE DRs for closed, resolved, rejected etc DRs
+
+
+     Spin 12.2
+        • GW 3,1-3.1 uses UTT/Core SSC or Static Target files to target.
+     (U) GALLANTWAVE and NetDef Brief
+
+
+     Spin 12.1
+
+     (U//FOUO) Feathers
+        • GW 3.1-2.0 uses KEYCARD to target and has the SLIDETACKLE capability.
+
+        • GW 3.1-3.0 uses Core SSC and IPCollector to target and works at both U and NET Def sites
+
+     Spin 22
+     Stories
+     (U//FOUO) Support GALLANTWAVE Deployments
+     (U//FOUO) Prototype Stage 1' Reinjection USI 31 TA1563
+
+     (U) R F C s
+
+      RFC Number                           Description                         Related DR(s) Resolution/             Date
+      (TU ur TML)                                                                              Status              Submitted
+      2981             Instructions to change targeting file           None                                   week of 6 Dec 2010
+      3120             Instructions to change MHS Live targeting file |None                                   week of 17 Jan 2011
+
+     Spin 21
+
+
+     GALLANTWAVE
+     (U//FOUO) Feather Deliveries
+     (U//FOUO) Deploy/activate CA Servers to POLARSTARKEY
+     (U//FOUO) Interagency pairing
+     (U//FOUO) GALLANTWAVE 3.0 Design
+              from
+     Category: W i k i c l a s s ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+                                                                                                                                                                                                      •ndNSUCS» ¡ 52 Dakd: 200701 OS
+
+
+                                                                                                                   TO P SECRET//S U/RE L TO USA, FVEY
+
+
+                                                                                                                                                                                                                                       2 of 2
+
+

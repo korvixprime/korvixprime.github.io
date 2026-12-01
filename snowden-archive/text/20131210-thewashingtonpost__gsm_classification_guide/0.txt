@@ -1,0 +1,103 @@
+                  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//MR
+
+
+    Description of Information             Classification/   Reason   Declass         Remarks
+                                             Markings
+   b. (U) In association with NSA,     SECRET//COMINT        1.4(c)   20291123
+      SIGINT or Intelligence.
+
+
+A3. (S//SI) The fact that NSA            SECRET//COMINT      1.4(c)   20291133   (U) No additional
+targets, collects, and processes GSM                                             details.
+(encrypted or unencrypted).
+
+A4. (S//SI) The fact that NSA can        SECRET//COMINT      14 (c)   20291123
+collect GSM calls through the global
+telecommunicati ons infrastructure.
+B. (U) EQUIPMENT
+B1. (FOUO) Commerical and                 UNCLASSIFIED/      N/A      N/A        (U) No association
+government equipment that consists           FOUO                                with NSA, SIGINT
+of general purpose components, such                                              or Intelligence.
+as receivers, digital signal
+processors, personal computer, etc.,
+when not running or loaded with
+GSM SIGINT collection software
+and not associated with a SIGINT
+system.
+B2. (S//SI) Commercial and               SECRET//COMINT      14(c)    20291123
+government equipment that consists         At a minimum
+of general purpose components, such
+as receivers, digital signal
+processors, personal computer, etc,
+when running or loaded with GSM
+SIGINT collection software and
+associated with NSA, SIGINT or
+Intelligence.
+C. (U) PROCESSING
+C1. (S//SI) The fact that NSA can      SECRET//COMINT REL    14 (c)   20291123
+process unencrypted GSM.               AUS/CAN/GBR/NZL/USA
+
+C2. (S//SI) The fact that NSA can      SECRET//COMINT REL    14 (c)   20291123
+process encrypted GSM when the         AUS/CAN/GBR/NZL/USA
+cryptovariable is known.                   At a mimimum
+C3. (TS//SI) The fact that NSA can          TOP SECRET//     14 (c)   20291123   (U) Details may
+process encrypted A5/1 GSM when               COMINT                             require protection
+the cryptovariable is unknown.                  REL                              via a special access
+
+                  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//MR
+
+
+                   TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//MR
+
+
+    Description of Information             Classification/   Reason   Declass         Remarks
+                                             Markings
+  b. Technical reports (TACREPs      SECRET//COMINT          14(c)    20291123
+     or Klieglights)                 at a minimum
+
+F3. (S//SI) Reporting locations of
+GSM users in:
+
+   a. SIGINT product                                         14(c)    20291123   May be TOP
+      --country                      SECRET                                      SECRET//COMINT
+      --city                         SECRET                                      depending on the
+      --VLR Global Title             SECRET//COMINT                              source.
+      --Location Area Code           SECRET//COMINT
+      --Cell ID                      SECRET//COMINT
+      --Latitude/Longitude           SECRET//COMINT
+
+   b. Technical reports (TACREPs                                      20291123   May be TOP
+                                                             14(c)
+or Klieglights)                                                                  SECRET//COMINT
+       --country                     SECRET                                      depending on the
+       --city                        SECRET                                      source.
+       --VLR Global Title            SECRET//COMINT
+       --Location Area Code          SECRET//COMINT
+       --Cell ID                     SECRET//COMINT
+       --Latitude/Longitude          SECRET//COMINT
+
+F4. (S//SI) Any reporting from GSM   SECRET//COMINT at a     14(c)    20291123   May be TOP
+Short Message system (SMS)           minimum.                                    SECRET//COMINT
+messages                                                                         depending on the
+                                                                                 source.
+G. (FOUO) GSM PRECISIONAL ACCURACY
+G1. (S//SI) The fact that GSM Cell     SECRET//COMINT        14(c)    20291123   A GSM handset in
+Towers can be used as a physical-                                                relationship to a
+geolocational reference point in                                                 GSM Cell tower
+relation to a GSM handset of                                                     should be portrayed
+interest:                                                                        in a 2-3 KM ellipse
+                                                                                 estimate that takes
+                                                                                 into consideration
+                                                                                 urban and rural
+                                                                                 environmental
+                                                                                 dependencies
+                                                                                 (power, terrain and
+                                                                                 interference).
+G2. (S//SI) The fact of a singular           SECRET          14(c)    20291123   GEO periodically
+SIGINT GSM handset metadata                                                      issues a geospatially
+point with no exact timing                                                       presented (ArcView,
+
+
+                   TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//MR
+
+

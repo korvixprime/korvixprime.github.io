@@ -1,0 +1,126 @@
+
+
+ (U//FOUO) H ow do w e describe the
+collection capabilities and posture of
+     our S IG IN T infrastructure?
+
+
+                                         O
+
+
+                                    T O P SECRET//SV/N OFORN
+
+
+j f l f l l ' T he O ld W a y
+  (U //FO UO ) Typical SIGINT Data Calls/Questions
+
+  1.   How many sites do we have in the region? How many records are they
+       producing?
+  2.   W hat type of coverage do we have on country X?
+  3.   W hat type of collection and volume do we get out of site A? How do these
+       types/volumes compare against site B? Against site C?
+
+
+  (U //FO UO ) Wavs to Get Answers
+
+  1.   Map out the physical location of SIG IN T assets
+  2.   Send out a data call based on best guesses for who can answer the
+       question
+  3.   Review static reports/spreadsheets from previous data calls
+  4    Ask a 30-year SIGINTer
+
+
+                                    TOP SECRET//SWNOFORN
+
+
+                                       TOP SECRET/i’SV/NOFORN
+
+
+             T h e N e w W ay                       b o u n d l e s s in f o r m a n t
+
+
+(U//FOUO) Use Big D ata technology to query S IG IN T collection in the cloud to
+produce near real-tim e business intelligence describing the a gen cy’s available
+S IG IN T infrastructure and coverage.
+
+
+(U//FOUO) Key Questions
+
+i     How m any records are collected for an organizational unit (e.g. f o r n s a t ) or
+     country?
+2.   A re there any visible trends?
+3    W h a t assets collect against a specific country? W h a t type o f collection?
+4    W h a t is the field o f view for a specific site? W h a t type of collection?
+
+
+(U//FOUO) Potential Users
+1    Strategic decision m akers (leadership team)
+2    Tactical users (mission and collection managers)
+
+
+                                       TOP SECRET//SWNOFORN                                 O
+
+
+                                         TOP SECRET/i’SV/NOFORN
+
+
+          ' D e t a il s
+1)    (U//FOUO) Current focus is on S IG IN T /C O M IN T
+
+
+2)    (U//FOUO) R eview every valid D N I and D N R m etadata record passing
+
+      through the N S A S IG IN T infrastructure
+
+     a)   ( u // f o u o ) For the Map View, only display aggregated counts of records with a
+
+          normalized number or an administrative region populated.
+
+     b)   ( u // f o u o ) For the Org View, display aggregated counts of every valid record.
+
+
+3)    (U//FOUO) R a w data, analytics, and back-end d ata b a s e are all conducted in
+
+      the cloud (H D F S , M ap R e d u c e , Cloudbase).
+
+
+(U//FOUO) B O U N D L E S S IN F O R M A N T is hosted entirely on corporate services
+and leverages F O S S technology (i.e. available to all NSA developers).
+
+                                         TOP SECRET/i’SWNOFORN
+
+
+               TOP SECRET//SWNOFORN
+
+
+■GAO
+* « S S rit
+
+
+              D emo
+
+
+              Road Map
+1)   (uz/Fouo) Add technology type (e.g. j u g g e r n a u t , l o p e r ) to provide additional
+     granularity in the num bers
+
+
+2)   (U//FOUO) Integrate Site Similarity capability (i.e. Gephi Charts)
+
+
+3)   (U//FOUO) A nom aly detection and alerts
+
+
+4)   (u//Fouo)O th e r “INT" data (e.g. ELIN T, F IS IN T )
+
+
+5) (u//Fouo) Add survey data and display delta betw een collected m etadata
+     and survey data
+
+
+6)   (u//Fouo) Add in selected (vs. unselected) d ata indicators
+
+
+                                          TOP SECRET//SWNOFORN
+
+

@@ -1,0 +1,275 @@
+lector Profile Search
+
+       Selector Profile
+
+       Search Name:                        Setector Profile [                  ©gmal.com<goc«3le> ]
+       Xetflcation:                            Ml                 c l H- . B    —            H I
+       Start Dato:                         20111110           *     00:00:00     v      FndDatr-             20120210   °   23:59:59   v
+                                                                                                                                             sESEE.
+        Selectors                                                                                                                            •foday
+                                                                                                                                             Yesterday
+             Add ^ Remove tj Correlale                                                                                                       This Week
+                                                                                                                                             Lasi Week
+             Identifier                                                                             Reafti                      Ir*«
+                                                                                                                                                          L..
+                                                                                                                                             This Month
+                        SgimaLicOm                                                                  googie                      Parameters
+                                                                                                                                           Last Month
+                                                                                                    skypeMaltofcen              Parameters 1 Day
+
+         n _              tremai, can                                                               QOOQte                      Parameters 2 Days
+
+         H mm                                                                                       skypeMai'fcfcen             Parameters 3 Days
+                                                                                                                                           5 Days
+         O: mm                                                                                      skypeMattoken               Parameters
+                                                                                                                                           7 Days
+         Qi —                                                                                       skypeMaffoken               Parameters 14 Days
+         • mm >3)Qniò.cliom                                                                         google                      Par «meters 3 Month
+                                                                                                                                             3 Months
+         Ouiefc Add:        •:tk or trcrc selector : separate-:' by c c m m o ' a r o f i t enter
+                                                                                                                                             6 Months
+        Authority Filter»                                                                                                                    1 Year
+
+         xj) Add ^     Remove
+
+
+     4
+             (TS//SI//REL) Once the query finishes, look at the Equivalent IDs section and make
+             note of any new <yahoo>, <hotmail>, <yahooBcookie>, and <facebook> selectors and
+             do the same process to identify additional selectors.
+     I r j i i i v o l r n t I D t : 16
+
+             Page 1           of 1                      Frtc* iNbne) -   layout (Dclaiit) *                        • Visunfiieh*   StweAs*         *      Statu: .oadnjEmcfcnusTt:      Woitng fer swve» restflruc
+
+         •                                Application                                       Entity A                       ¿ à ®    >   J,   fit                             Activity                                 Fntity B
+
+1        n   cf, i3<
+                '                                                            l.'J'crroi. com <QOOQto >                                                 has (JscWy n a r *
+
+2
+         •*>»'                                                               #jpCrM< corr < o c o ç k >
+                                                                               :
+                                                                                   i><jr>yi. cotr- « j c o ç h >
+                                                                                                                                                       hasdtstÈsy nama
+
+                                                                                                                                                       has <tep'ov nom»
+3~       •   «Mil
+4                                                                                           . com                                                      hos desi<n none
+
+5        •   efrW                                                            ^5>Smal. c w <gço&e>                                                      bàsdépfovnerie
+
+6        •   «Mai                                                            KJiçrnal. corncgcoçie >                                                   11» ¿il «J                             New Facebook Selector
+7        QeMal                                                                                                                                         h a i (fcptay narre
+                                                                                                                                                                                                                /
+                                                                                                                                                                                                                »
+8        •    « M                                                             i & ç r r & c o r r <i>:oçte>                                            haîdisp'aynar-ns
+
+         n                                                                    iJigrivW.cor- « y o ç h >                                                h—      .i                          —              y
+         i_i                                                                                                                                                                                                 £              <yohco>
+10       •   eMol                                                                                                                                      hos-rtid                                    • ¡ • • • ^ • « f a c c b o o l o
+
+rn • fonjm                                                                                   <fac«bock>                                                remuer e d w t h
+
+12       •   «Mal                                                             bornai.cofn<geoçj«>                                                              ad                                                         cyahoo>
+
+13       •   eMal                                                        •   Spq-rvarf ,c<yr. <Qcock >                                                 hasàtid                                                 <9M(K>
+
+
+                                                                    All Unique Selectors Found From Both Searches:
+                                                                    i      B                <yahoo>   (Known Selector
+                                                                         )
+                                                                    z              @gmail.com<google> (New Selector)
+                                                                    a            P^Hl<yahooBcookie> (New Selector)
+                                                                                     HBi<tacebook>     (New Selector)
+
+
+(TS//SI//REL) Once you have a list of your selector(s), you will want to look at each one
+separately to check for the likelihood of successfully exploiting your tarqet via NSA
+QUANTUM. We are checking to see if the target itself is seen at US-           and if it is active.
+(TS//SI//REL) First we want to run a Marina Active User/Presence (Federated) search on
+                    <facebook> for the past 14 days.
+
+                                                                                                                                                                                                       | 14 Days
+                                                           Active Utcr/Prcsence (Federated)
+
+                                                                                                                                            F i c a b o o k ID
+                                                                                                                                                                                                               /
+             ; ACPv* Uier/Pmencv
+                 " Atttv* Use»iPr««rce ( F o i e . ¿»Cd)
+                                                              teuton:
+
+                                                           Stufati?                                  20130319          1    00:00:00        "
+                                                                                                                                                       ili.^l
+
+                                                                                                                                                    End Dot-:           20130401
+                                                                                                                                                                                -A
+
+                                                                                                                                                                                     23:59:59   ~   14 Days/       ~   t3
+
+                                                           «-strKt LoadCxato CWr                 •
+              SCOHQ              W Evvnt Bv Ss»J«Cr
+                                                              t
+      Jl      Ar>:twry
+      jtL      fr'Jfus                                        -.••Ada     - Rarove              Ccrrtìete            Faeiren       | - • • . -eeiT tn -.tiected             "                              Saettali-1
+           I ] Charts
+                                                                  Wort*,«                                                                                       Rtata                Input             ®       A       >
+      J»l_               (ChariG* DetetMon)
+      -dC»P3C                                                                                                                                                   facet ock                              •
+                                                             Quck AiW                er>; c i   i<          < i : « • ! - r « ! b y c v n r -: ardii» e n t e                                         J (¿»Ada
+      m l _ Reirtor (•;<»> «(«ton)
+      -M LJSpoirHePOny
+      a CjSuwvry
+                                                           EfWb* A/>y RMkn:                      •
+              Uset toovty (ScfaGtor/ldantfar Actrv          Authonty Filler»
+      * C j Wlrf.Ti»»
+                                                             ^ AtM        »v R a s a v o
+      -n O Vaditshop
+                                                             Authority
+
+
+                                                            M.Urtili (troth Options
+                                                                                                                                 If you have OVSC1700, check this
+                                                                                                                                   box to search GCHQ databases
+                                                                      M*ar< f»i*tyAS T O » ) :
+
+                                                                            litoc:                    s i G P j r o?v<?ti*T*-.t
+
+                                                             tnteftgence rcpcttcroo"!:
+
+
+                                                                  SUxr*                 Res«          Open New M M o w - ¡ y
+
+
+(TS//SI//REL) You will either have results or not have results. The key is to look at the
+SIGAD for the results and if the SIGAD is capable of doing QUANTUM then you most
+likely have a vulnerable target! To check for SIGADs that NSA and GCHQ QUANTUM
+can target, type GO QUANTUM in your browser, if GCHQ QUANTUM is needed, then
+work with your R&T Analyst to follow the appropriate steps on the wiki to set up a PAR
+
+(TS//SI//REL) You will want to ¡ook at the Marina results and make note of the most
+frequent SI GAD/IP CIDR for each Active User/Presence (Federated) query
+
+   1) Selector
+ a) SIGAD
+
+  b) Active User IP CIDR-   The CIDR will be added to the TLNs Whitelist.
+
+     -A TLNrs Whitelist is a list containing the IP CIDRs your target uses. It is where the
+FOXACID server will only continue with exploitation if the external IP Address of
+the target/redirection is on the Whitelist for the TLN your R&T Analyst requests,
+
+
+                                 Is My Selector Tasked for
+                                                                                                                                     ?
+      If you sent your R&T analyst a selector to task for
+      QUANTUMTHEORY and you want to see if it has been tasked y e t
+      you can enter the selector in Target Profiler and if you see "tasked
+      for survey" and the Technique to be QUANTUMTHEORY or
+      QUANTUM NATION then it is tasked! You can also see when the last
+      FOXACID redirection took place.
+               m f f < y a h O O ^                            ret&Fved email fr ¿ui3-Aur ui                            l 3
+         j-| vullrn?r<tblq
+        O
+        ©
+             t a s k e d fr: r                                                        ts        Activity
+
+        ©
+                Tasked for            Survey
+
+                T e c h n i q u e : QUAJH~r|jMTHEORV
+                                 20 ¿¿^«$26 ifl                                                             <
+       T«r< L H t j A t t K i n f t ] Z 0 1 3 - M i h - U I                                          •           yaliOO;>    L-tffVt onuitl * .NJ 1 : < - f l n r - U l U i l J ; . : ^   L?
+
+                                                                              I t f l t ^ e d fia> A j ' V V y
+
+                                                                            ©
+                                                                            © Talked for Slirtrey                                                           is      Activity
+
+                                                                               W hni q i if ; <5 U^HTU« N^TI OH
+                                                                           fan LMt AUemplilOli-Fil-li (fdutlf)                                              In:
+
+
+TOP   SE CRETilCO MI NT/fR E L TO USA. FVEV
+
+
+                                        QUANTUMNATION
+  QUANTUM NATION uses new TAO CNE tradecraft and a u t o m a t i o n to drive broad
+  scale initial access, specifically an SSG cloud-anafytic to identify selectors in SSO
+  passive collection that are viable for end-point access, and the use of lightweight
+  CNE implants to obtain initial access and survey data delivered to the TOPI offices
+  via corporate SEGINT repositories. For More Information on QUANTUMNATfON check
+  t h e QUANTUMNATION wiki page
+
+  Target Profiler now shows if a selector is v u l n e r a b l e to a QUANTUM exploit. If your
+  t a r g e t is valid for QUANTUMNATfON, A "VulnerabEe11 link in Target Profiler will
+  a p p e a r Simply click the link t h a t sends an email to request QUANTUMNATION
+  tasking.
+                                         ^ f a e e b o o k 1 *                 rE.-ijiiti.'i-L'iJ w i l l i     2U1 J      ¡-vk-2 2                       i   [i
+
+                      VLiln^r^bk
+                  D      Vulnerabilities
+                  o
+                                                    - i k i i.      (13   -Jit, -yw.s
+                  Tari   U . n r i i f l t f l M ' l - j s i l l « / 5 . 0 fiPad: CPU OS 5_0_1 l i k a        OS M) A p p l i W o b K i y 5 S 4 , 4 6 ( K H T M L C k a   V*riiW5,l   M i b i l ^ i AJ05
+
+
+  Note: QUANTUMNATION and standard QUANTUM tasking results in the same
+  exploitation technique. The main difference is QUANTUMNATION deploys a stage 0
+  i m p l a n t and is able t o be s u b m i t t e d by the TOPI. Any ios device will aiways g e t
+  VALIDATOR deployed.
+
+
+TOP SECRETtfCOMlNTtfREL TO USA. FVEY                                                                                                                                                                       17
+
+
+(TS//SI//REL) Once you have a selector, 5IGAD, and iP CiDR t you are ready to start
+the process for a FOXACfD TLN and Tag request,
+
+(TS//SI//REL) Depending on the teams, either an R&T analyst or the Branch Chief can
+create a TLN (Twisty Lobby Number). Contact your Branch Chief for information on
+creating a TLN for each selector you want to target,
+
+(TS//SI//REL) Note: You will need 1 TLN and 1 FOXACID Tag per selector you task with
+QUANTUM.
+
+
+Step 8:
+« (TS//SI//REL) Once you have a TLN, you will need to submit a FOXACID Tag request.
+4
+  (TS//SI//REL) Go to hups:/              nsa/cgi-bin/                             and fill out the appropriate
+  information in the top and within the body of the ticket update this information accordingly. Here is an example:
+  - C T o r NQn-CT; Non-CT
+     Second Party/Partnering: No
+     Country Reg,iQn/Typg:
+     FISA Target; No
+     Type of Op: QUANTUM
+  - Utilising WPTT: No
+     Project Name:
+     TLN: 12345 D Insert Your TLN
+                                   D
+     IP Range:                         Insert Your Active User IP CIDR I WHITELIST
+     MAC Addresses: Unknown
+     Payioad R e q u e s t : vai
+
+
+     pocsi^m
+     MSQ Support: No
+
+
+(TS//SI//REL) Once the ticket is completed, you will receive an email with the FOXACID
+Tag for your TLN.
+
+(TS//SI//REL) Go to https://                               .nsa.ic.gov,     /index.php and
+fill out the appropriate information in the form to task your selector and tag for
+QUANTUM.
+
+(TS//SI//REL) Once your selector is tasked for QUANTUM you will see the status
+changed to complete.
+
+(TS//SI//REL) The last step it to monitor the TLN in FOXSEARCH
+https://P"n                              ft/^nsa                            to look for
+redirections and update the plugins or WHITELIST if needed.
+
+(TS//SI//REL) De-task your QUANTUM request when you hook your target!
+
+

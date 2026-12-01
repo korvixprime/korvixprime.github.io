@@ -1,0 +1,306 @@
+ Cn> N^A M C x V Vrrhn ED">**rrh Tnnl-, Cx> ^.rARCI II T«SI IT Cx> Wrh I lr=lp CsV Iwwft
+           ¿1 | IC_R.EACH l.O                                 I    (U//FOUO) Tary^L Df v^lupin=-i il           <. ..                                                                                   a
+                                                                      I>ynaivii<: l'A€•»!•;- IIK;III:N' r I'OKSIMIjI'! CI.AKSII' ICA I IOIN IS
+                                                                         Ut M             r* ^ 1N   OTV
+                                                                                                     M
+                                                      •                     F«Kd©rat«id Gluory'          A c c o u n t Info    Logoff
+                                  1
+
+
+                                                                                     ( 2 0 0 6 0 9 2 4 to 2 00<5X02 4)
+                                                                                     JL>«iUi S o i n ces .Sem ciiecl:
+                                                                                                 GNDB
+                                                                                              iNJVJL\K.s.Yr
+                                                                                                   JPST.N
+                                                                                                     JPCJS
+
+                                                                                                   GMDB
+
+              IN UAUtULJK.       CJO U JN 'l'-KYJfJbLO VJUNCii LOCATIOJN                     INSJf            c: TRY
+                                                                                                              COT>TT JNJL>C LKOC SUi^SCKJUKKJK. IN «IN JNJi'l'WOKK STATUS
+
+                                                                                                                                                  XJOC                      P.L.MJM           A
+
+
+                                                                                                     PCS
+
+                JLXATJb.'   JDUJK. JUV1SJL JLJVJLSJL UN'UbTl                          JVUL>JN CJL1 JDSA'JJb.' OSIXlit' VJLJbL JV1CC AUXO JLA.C CRT.T.
+                                                                                                                                                TT>
+                                                                                                                                                                      ttattint:
+                                                                                                                                                                        AT>V          JL.AJL JLOJN O
+             21:11:16 10 11
+               1:1 € 02 1 1
+             2006100Y
+              060002
+             20061001
+               /•y -1
+                    ^ Gffi {T^j I DIIMIIIIHIII: HI 11 IH (H.ISS shi S)                                                                                                                          ïalr^
+
+
+                                                                                                                                                     TO P S E C RET// CO MINT//NOFORN//20320108
+
+
+                 I
+                                             A           1
+                                                 r   •
+•e: "e'co *c *c*o *c*o *c• co *c•<:•: •<:•: 'c?
+                                             C¥'
+                                                         *c*o *c*o
+                                                     'C' '
+
+
+                                         ICREACH ARCHITECTURE
+                                                                     NSA
+                                                                                     Display
+
+
+                                                                                     Middleware
+
+
+                                                                                     Data
+
+
+                                                                           CONFIDEI\iriAL//REL TO USA, FVEY//20320108
+
+
+^ArtsOj,
+           ICREACH ARCHITECTURE
+
+
+  SA
+   j n sç*
+                          ICREACH ARCHITECTURE
+     Intelligence community                                                             Second Parties
+     _ and Proton
+                                           User \ / User \ / User
+                                         Interface J ( Interface J ( Interface
+                                                                                                                        GCHQ
+                                                                                                                        Broker
+
+
+                        Proton
+                         Data                                                                       DSD
+                                                                                                   Broker
+                        Broker                    NSA Data Broker
+
+
+                                                                                                                    CSE
+                                                                                                                   Broker
+             Other IC
+             Brokers*
+                                                                                          GCSB
+                                                                                          Broker
+
+
+As ICREACH evolves, IC partners may wish to develop their own brokers, as 2 nd parties are doing            SECRET//NOFORN//20320108
+
+
+^ArcsoJ,
+                  ICREACH ARCHITECTURE
+
+
+                                  Global IC
+                                   Analytic   SORTINGLEAD
+
+             Tools
+                                 Community
+
+           Data                                          SCORECARD
+
+
+                      5-Eyes
+                     Shareable
+
+                                                    Content
+                                                  Preparation
+                                                  Environment
+
+
+                                                SECRET//COMINT//NOFORN//20320108
+
+
+SECRET//COMINT//REL TO USA, FVEY//20320108
+
+
+  ^ArcsoJ,
+                                                      Recap
+             •   (C//REL) ICREACH is a large scale expansion of communications metadata
+                 shared with IC partners
+
+
+             •   (C//REL) Enables federation of community metadata across IC agencies
+
+
+             •   (C//REL) Makes greater use of NSA' s communications metadata which is
+                 information about content (but not the content itself)
+                  - Definition: Information used by networks, services, or applications to route
+                     communications or make the content usable including:
+                         •   Dialing, routing, addressing, location, or signaling data used for network management
+                         •   Formats and protocols used to render the information for people and systems
+
+
+             •   (S//SI//REL) Expands NSA sharing in three dimensions:
+                  -   Includes more modes of communications (PSTN, INMARSAT, PCS, DNI)
+                  -   5x increase in types of metadata shared (from 5 fields to 33 fields)
+                  -   12x increase in volume shared (from 50 billion to 800+ billion records)
+
+
+                                                                                  SECRET//COMINT//REL TO USA, FVEY// 20320108
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+  ^ArcsoJ,
+
+
+                 (U) Pilot development underway - IOC June
+             •   (U) CCP Funded for first year
+                                             nd
+                 (U//FOUO) Agreements on 2 Party sharing (bi-
+                 directional)
+                 (U) Expansion to open source?
+                 (U//FOUO) Limitations and responsibilities related
+                 to operational use
+                 (U) Software licensing
+
+
+                                                      UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+            Preliminary Thinking on ICREACH Roll-out
+^AnsoJ,
+
+
+          (S//NF) From date of sponsorship:
+
+          Train the trainers
+          Account Set-up
+          Scrub PROTON NOFORN data for release to ICREACH & Second Parties
+          Establish ICREACH Configuration Control Board (CCB) across IC
+
+
+          (U//FOUO) 2008:
+
+          Reach out to other databases
+          ICREACH Enhancements
+
+
+                                                                     SECRET//NOFQRN//20320108
+
+
+                          ICREACH Timeline
+
+(U//F0U0) 2005
+     Fall: initiative conceptualized
+     Dec: informally proposed to CIA DIR who suggests staffs meet to
+     discuss it and consider other options before submitting to DNI
+
+(U//FOUO) 2006
+      Spring-Summer: discussions with policy reps & technical experts from
+      several U.S. IC agencies; broached with Second Parties
+     Summer-Fall: briefed Program Manager/Info Sharing Environment,
+     ODNI/CIO/lnfo Sharing & Customer Outreach, & ODNI/CIO/IC Enterprise
+     Architecture
+     Oct: formally proposed to DNI
+     Late Nov: interim response from DNI, recommending we continue
+     working initiative with ODNI/CIO & DDNI/Collection
+
+(U) 2007
+     May: Pilot development begins
+     June: Pilot IOC
+
+                                                              UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+UNCLASSIFIED
+
+
+               Additional slides
+  ^ArtsOj,
+
+
+                                   UNCLASSIFIED
+
+
+SECRET//REL TO USA, FVEY//20320108
+
+
+                                   ICReach Deployment 1 Schedule
+  ^iisoj,
+
+
+            (S//REL) ICREACH requires between $2.7M and $3.9M in FY07 to implement the
+            initial phase, depending on the pace of the development effort.
+
+
+                                                                 FY2007
+
+   Following Sponsorship     30 days                  60 days                    90 days                   120 days                  150 days
+
+                   1.0
+                                                    2.0
+                                                                                               3.0
+   Phase 1                                                                                                                 3.1
+   • Establish IT and training POC" s across the
+       IC
+                                                                                                       Phase 4 and out years
+   • Add DNI and other NSA data sources (e.g.,            Phase 3
+     PCS, GNDB) to Federated Query Service                                                             • Develop interface with IC data
+                                                          • Transition and Integrate ICR to              sources and brokers
+   • PKI Validation and Acct Establishment                  Operational Hardware
+     Process                                                                                           • Enhancements to improve
+                                                          • Initiate User training sessions (Final       analytic tool integration
+   • Design User and Metadata Use Training                  schedule & staffing requirement: TBD)
+     Course
+                            Phase 2
+                              Code and Test User Interface (Ul) and                  Phase 3,1
+                              Web Service
+                              Test Account Authentication and                        • Optimize hardware
+                                                                                       performance
+                              Security for User Interface
+                              Conduct "Train the Trainer ' for Ul
+                              and Account Management process
+
+                                                                                                           SECRET//REL TO USA, FVEY//20320108
+
+
+SECRET//NOFORN//20320108
+
+
+         ICReach Post Deployment 1 Schedule
+                                                               FY2Ö08
+
+
+                                             Deployment 1 Life Cvcle Support
+                                             • Estimated Life Cycle (per year: 1- 5) = $2.5 - 4.5M
+
+
+          1.0
+
+                                              2.0
+
+                                                                                                               3.1
+        Post Deployment 1 Activity
+        • Develop interface with IC data sources and brokers
+            • Second Party Brokers (as made available)
+            • PROTON Data Broker
+            • Other IC Agency Data Brokers
+        • Enhancements to improve analytic tool integration
+
+
+                                        Resources                    Estimated NRE Cost
+                                       1 FTEUSGPM
+                                                                  4.75 FTE = $1.350M
+                                       .25 FTE Account Access
+                                                                  Hardware = TBD
+                                       1.0 FTE GUI
+                                       .5 FTE Web Service
+                                       .5 FTE Config Mgt and Test
+                                       1.0 Training Development
+                                       .5 Database Engineer/Admin
+
+
+                                                                                                     SECRET//COMINT//NOFORN//20320108
+
+

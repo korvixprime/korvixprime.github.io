@@ -1,0 +1,381 @@
+ntal sync locking to keep the display se t on the N IG H TW A TC H display.
+ • fram e averaging up to 2A16 (65536) fram es.
+
+(U) C o n c e p t o f O p e ra tio n
+                                                                                                                 I
+(TS //S I//R E L TO U S A ,FV E Y ) The vide o output from an appropriate collection
+system , such as a C TX 4000, P H O TO A N G LO , or ge neral-purpose receiver, is
+connected to the vide o input on the N IG H TW A TC H system . The user, using the
+appropriate tools either w ithin N IG H TW A TC H or externally, determ ines the
+horizontal and vertical sync frequencies o f the targeted m onitor. O nce the user
+m atches the proper frequencies, he activates "S ync Lock" and fram e averaging
+to reduce noise and im prove readability o f the targeted m onitor. If w arranted, the
+user then forw ards the displayed fram es over a netw ork to N SAW . w here
+analysts can look at them for intelligence purposes.
+ U nit Cost: N/A
+ Status: This system has reached the end of its service life. All w ork concerning
+ the N IG H TW A TC H system is strictly for m aintenance purposes. T h is system is
+ slated to be replaced by the V IE W P LA TE system .
+ P O C :|                  ■ S 3 2 2 4 3 .1   H i
+                                                                              D e n ve d F ro m : NSA/CSSM 1-S2
+                                                                                                  D ated: 20070108
+                                                                                      O e c la * s .fy O iv 20320108
+
+
+                           TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                         TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                     PHOTOANGLO
+                                                                 ANT Product Data
+
+(TS//SI//R EL TO U SA.FVEY) P H O TO A N G LO is a jo in t N S A/G C H Q project to
+develop a new radar system to take the place o f the CTX4000.                                    24 J u l 2008
+
+
+(U) C a p a b ilitie s
+(TS//SI//R EL TO U S A .FV E Y ) The planned cap abilities for this system are:
+•Frequency range: 1 - 2 G H z. w hich w ill be later extended to 1 - 4 GHz.
+•M axim um bandw idth: 450 MHz.
+•Size: Sm all enough to fit into a slim briefcase.
+•W eight: Less than 10 lbs.
+•M axim um O utput Power: 2 W
+•Output:
+•Video
+•Transm it antenna
+•Inputs:
+•E xternal oscillator
+•R eceive antenna
+
+(U) C o n c e p t o f O p e ra tio n
+(TS //S I//R E L TO U SA.FVEY) TS //S I//R E L TO U S A .FV E Y ) The radar unit
+generates an un-m odulated. con tinuo us w ave (CW ) signal. The oscillator is
+either generated internally, or exte rna lly through a signal ge nerator or cavity
+oscillator. The unit am plifies the signal and sends it ou t to an RF connector,
+w here it is directed to som e form o f transm ission antenna (horn, parabolic dish,
+LPA, spiral). The signal illum inates the target system and is re-radiated. The
+receive antenna picks up the re-radiated signal and directs the signal to the
+receive input. The signal is am plified, filtered, and m ixed w ith the transm it
+antenna. The result is a hom odyne receiver in w hich the RF signal is m ixed
+directly to baseband. The baseband vide o signal is ported to an external BNC
+connector. This connects to a processing system , such as N IG H TW A TC H . an
+LFS-2. or V IE W P LA TE , to process the signal and provide the intelligence.
+
+
+U nit Cost: S40k (planned)
+
+Status: Development. Planned IOC is 1st QTR FY09.
+
+POC:                 S32243. |        |
+                                                                             D e rive d F ro m : NSAJCSSM 1-52
+                                                                                                  Bailed: 20070108
+                                                                                     D e c la s s ify O n : 20320108
+
+
+                         TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                               TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                               SPARROW II
+                                          W ireless Survey - Airborne Operations - UAV
+
+  (TS//SI//REL) An embedded computer system running BLINDDATE
+  tools. Sparrow II is a fully functional WLAN collection system with
+  integrated Mini PCI slots for added functionality such as GPS and                                  07/25/08
+
+  multiple Wireless Network Interface Cards.
+
+
+    (U //F O U O ) S y s te m S p e c s
+
+Processor: IBM Power PC 405GPR
+Memory: 64MB (SDRAM)
+           16MB (FLASH)
+
+Expansion: Mini PCI (Up to 4
+devices) supports USB. Compact
+Flash, and 802.11 B/G
+
+OS: Linux (2.4 Kernel)
+                                                     SPARROW II Hardware
+Application SW: BLINDDATE
+                                                                                                                     I
+Battery Time: At least two hours
+
+ (TS//SI//REL) The Sparrow II is a capable option for deployment where
+ small size, minimal weight and reduced power consumption are required.
+                                                                                                                     I
+ PCI devices can be connected to the Sparrow II to provide additional
+ functionality, such as wireless command and control or a second or third
+ 802.11 card. The Sparrow II is shipped with Linux and runs the
+ BLINDDATE software suite.
+
+
+ U nit Cost: $6K
+
+ Status: (S//SI//REL) Operational Restrictions exist for equipment deployment.
+ POC:              S32242. |        |
+                                                                                 D e rive d F ro m : NSAJCSSM 1-52
+                                                                                                      Bailed: 20070108
+                                                                                         D e c la s s ify O n : 20320108
+
+                               TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                           TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                        TAWDRYYARD
+                                                                          ANT Product Data
+
+(TS//SI//R EL TO U S A .FV E Y ) Beacon RF retro-reflector. P rovides return                          07 A pr 2009
+w hen illum inated w ith radar to provide rough positional location.
+
+(U ) C a p a b ilitie s
+(TS //S I//R E L TO U S A .FV E Y ) TA W D R Y Y A R D is                     32NDS
+used as a beacon, typically to assist in locating
+and identifying deployed R A G E M A S TE R units.
+                                                                          8     16
+C urrent design allow s it to be detected and located
+quite easily w ithin a 50’ radius o f the radar system
+being used to illum inate it. TA W D R Y Y A R D draw s
+as 8 pA at 2.5V (20pW ) allow ing a standard lithium
+coin cell to pow er it for m onths or years. The
+sim plicity o f the design allow s the form factor to
+be tailored for specific operational requirem ents.
+Future cap abilities being considered are return of
+G PS coordinates and a unique target identifier and
+autom atic processing to scan a target area for
+presence o f TA W D R Y Y A R D s. All com ponents are
+                                                                                                                      I
+C O TS and so are non-attributable to NSA.
+(U ) C o n c e p t o f O p e ra tio n
+(TS //S I//R E L TO U S A .FV E Y ) The board ge nerates a square w ave operating
+at a preset frequency. This square w ave is used to turn a FET (field effect
+                                                                                                                      I
+transistor) on and off. W hen the unit is illum inated w ith a C W signal, the
+illum inating signal is am plitude-m odulated (A M ) with the square w ave. This
+signal is re-radiated, w here it is picked up by the radar, then processed to
+recover the clock signal. Typically, the fundam ental is used to indicate the
+unit's presence, and is sim ply displayed on a low frequency spectrum
+analyzer. TA W D R Y Y A R D is part o f the A N G R Y N E IG H B O R fam ily o f radar
+retro-reflectors.
+
+
+U nit Cost: S30
+
+Status: End processing still in development
+
+                         S32243.                       Kg n s a .ic.gov
+                                                                                  o e fiv e d £com : NSA/CSSM 1-62
+                                                                                                       D ated: 20070108
+                                                                                           O e c ta * s .fy O i* 20320108
+
+
+                           TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                             TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                                        GINSU
+                                                                                             ANT Product Data
+
+
+(TS//SI//REL) GINSU provides software application persistence for the ONE implant.                                      06 / 20/08
+KONGUR, on target systems with the PCI bus hardware implant, BULLDOZER.
+
+
+                            Field
+                           Network
+
+
+                   (TS //S I//R E L) G IN S U E x te n d e d C o n c e p t o t O p e ra tio n s
+
+
+                                                                                                                                         I
+(TS//SI/REL) This technique supports any desktop PC system that contains at least
+one PCI connector (for BULLDOZER installation) and Microsoft Windows 9x, 2000.
+2003. XP. or Vista.
+(TS//SI//REL) Through interdiction. BULLDOZER is installed in the target system as
+a PCI bus hardware implant. After fielding, if KONGUR is removed from the system
+as a result of an operating system upgrade or reinstall. GINSU can be set to trigger
+on the next reboot of the system to restore the software implant.
+
+
+Status: Released / Deployed. Ready for                                  U nit C ost: $0
+Immediate Delivery
+
+POC:                    . S32221.                                 |     )nsa.ic.Qov               O t f iv t d f r o m : NSAJCSSM 1-S2
+                                                                                                                          D ated: 20070108
+                                                                                                             O e c la s s tfy O n : 20320108
+
+
+                             TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                               TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                              HOWLERMONKEY
+                                                                          ANT Product Data
+
+(T S //S I//R E L ) HOWLERMONKEY is a custom Short to Medium Range Implant RF
+Transceiver. It is used in conjunction with a digital core to provide a complete
+implant.
+
+
+               H O W LER M O N KE Y •
+                                                    H O W LER M O N KE Y - YELLO W PIN
+                 SU TU R ESAILO R
+
+
+                123* (31.25 mm)                         2* (50.8 mm) x 0.45* (11.5 mm)
+                x 0.48* (12.2 mm)
+                                        (Actual Size)
+               H O W LER M O N KE Y                         H O W LER M O N KEY
+                 SU TU R ESAILO R                                FIR EW ALK
+
+       Front
+
+        Back
+
+                 1.20* (30.5 mm)
+                 x 0.23* (6 mm)
+                                                               0.63* (16 mm) x
+                                                                0.63* (16 mm)
+                                                                                                                             I
+
+(TS//SI//REL) HOWLERMONKEY is a COTS-based transceiver designed to be
+compatible with CONJECTURE/SPECULATION networks and STRIKEZONE                                                               I
+devices running a HOWLERMONKEY personality. PCB layouts are tailored to
+individual implant space requirements and can vary greatly in form factor.
+
+
+        Implant 1                          Implant 2
+                                                                                  Target
+
+
+   H O W LER M O N KE Y
+       Transceiver
+
+
+Status: Available - Delivery 3 months                   U nit Cost:     40 units: $750/ each
+                                                                        25 units: $1.000/each
+POC:                         S3223,                                                 D e rive d Prom : NSA/CSSM 1-52
+                                                                                                         OfttCd: 20070108
+ALT POC:                   S3223, ■ ^ ■ 1 .                   ic.QQv                        D e c la s s ify O n: 20320108
+
+                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                       IRATEMONK
+                                                                                              ANT Product Data
+
+(TS//SI//REL) IRATEMONK provides software application persistence on desktop
+and laptop computers by implanting the hard drive firmware to gain execution                                               06/20/08
+through Master Boot Record (MBR) substitution.
+
+
+                                                               WtSTFULTOU
+
+
+                                                                                         TUNING FORK
+
+
+R *T Ara*,*i
+
+
+                                                                                                         T a rg e t
+                                                                                                       Systems
+                                                        UNITE DRAKE
+
+
+                (TS //S I//R E L) IR A T E M O N K E x te n d e d C o n c e p t o f O p e ra tio n s
+
+
+(TS//SI//REL) This technique supports systems without RAID hardware that boot                                             J f
+from a variety of Western Digital. Seagate. Maxtor, and Samsung hard drives. The
+supported file systems are: FAT. NTFS. EXT3 and UFS.
+(TS//SI//REL) Through remote access or interdiction. UNITEDRAKE, or
+STRAITBAZZARE are used in conjunction with SLICKERVICAR to upload the hard
+drive firmware onto the target machine to implant IRATEMONK and its payload (the
+implant installer). Once implanted. IRATEMONK's frequency of execution (dropping
+the payload) is configurable and will occur when the target machine powers on.
+
+Status: Released / Deployed. Ready for                                   U nit C ost: $0
+Immediate Delivery
+
+POC:                      S32221.                                                                      O M iv td F ro m : NSAICSSM 1-52
+                                                                                                                           D ated: 20070108
+                                                                                                               O e c la a s ify O n : 20320108
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                                                  JUNIORMINT
+                                                                                                                            ANT Product Data
+
+       (TS//SI//REL) JUNIORMINT is a digital core packaged in both a mini Printed Circuit Board
+       (PCB). to be used in typical concealments, and a miniaturized Flip Chip Module (FCM). to
+       be used in implants with size constraining concealments.
+
+       (TS//SI//REL) JUNIORMINT uses the TAO standard implant architecture. The architecture
+       provides a robust, reconhgurable. standard digital platform resulting in a dramatic performance
+       improvement over the obsolete HC12 microcontroller based designs. A mini Printed Circuit
+       Board (PCB) using packaged parts will be developed and will be available as the standard
+       platform for applications requiring a digital core. The ultra-miniature Flip Chip Module (FCM)
+       will be available for challenging concealments. Both will contain an ARM9 microcontroller.
+       FPGA. Flash. SDRAM and DDR2 memories.
+                       uController                           Plash                     SORAM                FPGA                DDR2
+
+                             ARM 9                                             MT48H16M32LF              XC4VLX25            MT47H64M16
+                                                         32 MBytes
+                            400 Mhz                                              64 MBytes               10752 Slice          128 MBytes
+
+                                                                                                                                     3 0 Stack
+                                                                                                                                     Component
+                                                                                                              64MB
+                                                                     SP1                                     SDRAM
+                                                                                     32MB
+                                                                                                              1<MXJ2
+                            USART*
+                              use
+                                                    ARM9
+                                              AT9ISAM M >?0
+                                                                                     Flash
+                                                                                                              1SVIO                                                       I
+ R M II 1 M il                                    400 MHz
+                                                  !<V « *•
+                                                  i cv->yv 10
+                                                                                                                                                                          I
+I >5              i WCMM*                             i" - "
+me               k* ^ v .
+
+ A ur.           tvrp-.t
+                                                                               FPOA                           128MB
+                                                       contg
+                                                                             XC4 V U 2 5                       DDR2
+                                                                           Virtox 4-5                         W M X16
+                                  JTAG
+                                                                                                              w’ C -tty H
+                                J2C_                                       1 2 V / 1 O v e e r#
+                                                                           i ev-y5v vo                         18VlO
+                 I nKJllM
+                 | » It- c * c or BIT £ r w w r
+
+
+       S tatus: Availability - mini-PCB and Dev Board by April 2009
+                Availability - FCM by June 2010         U nit Cost: Available Upon Request
+                   

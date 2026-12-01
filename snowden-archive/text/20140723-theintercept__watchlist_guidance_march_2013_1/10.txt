@@ -1,0 +1,292 @@
+share with the
+            interagency community consistent with their legal authorities and executive policy.81
+
+     5.2    Definitions.
+
+            5.2.1 ENCOUNTER. An ENCOUNTER is defined as an event in which an individual is identified
+                  during a screening process to be a "POSITIVE MATCH," "POTENTIAL MATCH," or
+                  "INCONCLUSIVE MATCH," to an individual who has been designated in the TSDB as a
+                  KNOWN or SUSPECTED TERRORIST. An ENCOUNTER can be a face-to-face meeting with a
+                  KNOWN or SUSPECTED TERRORIST, electronic or a paper-based ENCOUNTER (e.g., the
+                  KNOWN or SUSPECTED TERRORIST has submitted an application for a benefit liked a visa,
+                  Electronic System for Travel Authorization (ESTA) application, or information is
+                  provided to the United States by a foreign government, aircraft operator, or other private
+                  entity). Chapter 5 is only concerned with POSITIVE MATCHES, which occur when the
+                   I S C d e t e r m i n e s t h a t i n f o r m a t i o n a b o u t a s u b j e c t e n c o u n t e r e d b y a SCREENER m a t c h e s a
+                  TSDB r e c o r d .
+
+            5.2.2 TERRORISM INFORMATION. TERRORISM INFORMATION in this chapter includes purely
+                  domestic terrorism as defined in the T5C MOU and incorporates the definition found in
+                  in section 1016 of the 1RTPA (6 U.S.C 485), as amended. The term "TERRORISM
+                  INFORMATION" means -
+
+
+                  5.2.2.1    all information, whether collected, produced, or distributed by intelligence,
+                        law enforcement, military, homeland security, or other activities relating to—
+                          5.2.2.1.1     the existence, organization, capabilities, plans, intentions,
+                                vulnerabilities, means of finance or material support, or activities of foreign
+                                or international terrorist groups or individuals, or of domestic groups or
+
+     32
+        Sharing information for reasons not related to KNOWN or SUSPECTED TERRORIST categories should be limited to
+     updating biographic identifiers, and the sharing of relevant information that may assist in making decisions related to a
+     change in a p e r s o n ' s status in the T S D B and/or TERRORISM INFORMA HON.
+     33
+        Obligations include those imposed by IRTPA section 1021 or by interagency agreement (e.g., the Information
+     Sharing MOU (Appendix 5), the TSC MOU (Appendix 3) and Addendum B to the TSC MOU (Appendix 4)).
+
+
+          UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                                             Page I 58
+
+
+       UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                               i n d i v i d u a l s i n v o l v e d in t r a n s n a t i o n a l TERRORISM;
+
+                         5.2.2.1.2        threats posed by such groups or individuals to the United States, U.S.
+                               PERSONS, or U.S. interests, or to those of other nations;
+
+                         5.2.2.1.3        communications of or by such groups or individuals; or,
+                         5.2.2.1.4    groups or individuals reasonably believed to be assisting or associated
+                               with such groups or individuals; and
+
+
+             5.2.2.2   includes w e a p o n s o f mass destruction information.
+
+
+                  5.2.2.2.1 Weapons of Mass Destruction Information. Information that could
+                        reasonably be expected to assist in the development, proliferation, or use of a
+                        weapon of mass destruction (including a chemical, biological, radiological, or
+                        nuclear weapon) that could be used by a TERRORIST or a terrorist organization
+                        against the United States, including information about the location of any stockpile
+                        of nuclcar materials that could be exploited for use in such a weapon that could be
+                        used by a TERRORIST or a terrorist organization against the United States.
+
+II.         PROCESSING TERRORISM INFORMATION FROM ENCOUNTERS
+            WITH POSITIVELY IDENTIFIED KNOWN OR SUSPECTED
+            TERRORISTS
+
+      5.3    This section describes the major types of ENCOUNTERS by various Departments and Agencies.
+             ENCOUNTER PACKAGES obtained from a KNOWN or SUSPECTED TERRORIST ENCOUNTER will be
+             processed as follows:
+
+      5.4    Department of Homeland Security ENCOUNTERS. DI IS has more ENCOUNTERS with
+             KNOWN or SUSPECTED TERRORISTS than any other U.S. Government component.         The
+             descriptions below provide information for the majority of DHS ENCOUNTERS, although it is
+             not an exhaustive list of ENCOUNTER opportunities or the types of TERRORISM INFORMATION
+             available for collection. When lawful and available, both biographic and biométrie
+             information will be collected as part of the ENCOUNTER PACKAGE.
+
+             5.4.1 U.S. Customs and Border Protection. CBP ENCOUNTERS occur at ports of entry
+                   (POL), between POEs, or at the last point of departure to the United States at foreign
+                   airports through CBP programs like Pre-Clearance and the Immigration Advisory
+                   Program (IAP). Information available for collection from these ENCOUNTERS may
+                   include, but is not limited to, pocket litter, travel information, identification documents,
+                   travel companions, legal documents, and other information gathered during interviews
+                   and the examination process. CBP receives international travel reservation information
+                   of KNOWN or SUSPECTED TERRORISTS for commercial air travel to and from the United
+                   States (which may include travel companion information) and international private and
+
+
+        UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+      Page I 59
+
+
+    UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+             commercial flight manifests, as well as, commercial vessel manifest for travel to and
+             from the United States. With the exception of passenger information required by law to
+             be transmitted to DHS prior to a passenger's arrival, most information is generally
+             collected by CBP when the person is interviewed or apprehended. The National
+              Targeting Center - Passenger (NTC-P) and NTC-Cargo (NTC-C) are CBP entities
+             responsible for communicating with the TSC regarding ENCOUNTERS with KNOWN or
+                                                                                             84
+             SUSPECTED TERRORISTS, to include providing relevant ENCOUNTER information.          NTC-
+             P and NTC-C also provide a copy of the examination results to the TSOU for
+             dissemination to the appropriate investigating Agencies.
+
+       5.4.2 Transportation Security Administration. TSA generally encounters KNOWN or
+             SUSPECTED TERRORISTS through screening commercial aircraft passengers against
+             subsets of the TSDB and during the application process for a credential or benefit in the
+             transportation or critical infrastructure environment (e.g., Transportation Worker
+             Identification Credential (TWIC)). When an airline encounters subjects who arc
+             possible matches to the No Fly or Selectee List, the air carriers arc required to supply the
+             passenger's name and one piece of identifying data (in the form of a government-issued
+             photo identification that contains a date of birth) to the TSA's Office of Intelligence and
+             Analysis (OIA). TSA OIA submits that information, along with information regarding
+             the carrier, flight number, time of departure, and destination to the TSC.
+
+             5.4.2.1      Absent an arrest warrant, or unless probable cause arises during the
+                    ENCOUNTER, SCREENERS are reminded that placement on the No Fly or Selectee
+                    List is not a legal basis to detain a KNOWN or SUSPECTED TERRORIST. T O the
+                    extent legal authority exists to question a KNOWN or SUSPECTED TERRORIST,
+                    encounters with No Fly subjects at the airport may provide an additional
+                    opportunity to lawfully obtain ENCOUNTER PACKAGE information. For No Fly
+                    subjects who have made a domestic reservation, DHS will notify TSC in advance
+                    as well as when the No Fly subject presents at the airport ticket countcr. TSC will
+                    then notify the T S O U who will notify both the FBI case agent and the airport
+                    liaison agent to coordinate the appropriate operational response.
+             5.4.2.2     For KNOWN or SUSPECTED TERRORIST ENCOUNTERS as a result of an
+                   individual applying for a TSA benefit or credential, ENCOUNTER PACKAGE
+                   information can include any supporting documents or information collected as a
+                   part of the application process. The ENCOUNTER, and any corresponding
+                   information, is communicated to the TSC and other Government Agencies, as
+                   appropriate through TSA OIA.
+
+       5.4.3 United States Citizenship and Immigration Services. U.S. Citizenship and
+             Immigration Services (USCIS) interact with millions of individuals every year and
+
+u
+  C B P may also encounter such individuals in the course of processing an application and/or conducting an interview
+of an applicant for a trusted traveler program (e.g., N E X U S , Free and Secure Trade (FAST), Global Entry, SF.NTRI,
+etc.).
+
+
+    UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                             Page I 60
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+             ENCOUNTERS KNOWN or SUSPECTED TERRORISTS who file petitions or applications for
+             immigration benefits internationally and domestically.85 The USCIS official contacts
+             the TSC to report an ENCOUNTER with a KNOWN or SUSPECTED TERRORIST. Before
+             making a decision on the immigration application or benefit, USCIS contacts the
+             ORIGINATOR/NOMINATOR to obtain additional information that may help determine
+             whether the individual is eligible or ineligible to receive the immigration benefit. In
+             such cases, USCIS seeks further information from the record owner or case agent and
+             may seek de-classification of information relating to the application. In addition, USCIS
+             contacts the ORIGINATOR/NOMINATOR to discuss whether the USCIS decision to grant or
+             deny the application or benefit would interrupt or negatively affect any ongoing
+             investigation.
+
+             5.4.3.1      USCIS maintains a presence at law enforcement and intelligence Agency
+                   entities to further information sharing regarding KNOWN or SUSPECTED
+                   TERRORISTS. USCIS maintains information, including the subject's Alien File (A-
+                   File) and other records. The type of information that may be contained in USCIS
+                   files, including the A-File, could be biometric data (fingerprints and photographs);
+                   identity documents; information relating to the application; addresses, as well as
+                   family and work history information; immigration benefit application information;
+                   and records of previous ENCOUNTERS that DHS has had with the subject. Other
+                   SCREENERS — as well as other appropriate organizations who are considering
+                   nominating a potential KNOWN or SUSPECTED TERRORIST or who have ENCOUNTERS
+                   with a person who is a POSITIVE MATCH to a KNOWN or SUSPECTED TERRORIST— are
+                   advised that they can request, on a casc-by-case basis, a copy of the KNOWN or
+                   SUSPECTED TERRORIST'S A-File from USCIS if the KNOWN or SUSPECTED
+                                                                                    86
+                   TERRORIST has applied for immigration or citizenship benefits.
+
+
+       5.4.4 U.S. Immigration and Customs Enforcement. Immigrations and Customs
+             Enforcement (ICE) is the principal investigative arm of DHS. ICE is also the federal
+             law enforcement organization responsible for immigration and customs-related
+             investigations and detention within the interior and at the borders of the United States.
+             ICE frequently ENCOUNTERS potential KNOWN or SUSPECTED TERRORISTS during
+             enforcement activities under its purview. Such ENCOUNTERS are documented within ICE
+             Enforcement and Removal Operations (ERO) via the Known Suspected Terrorist
+             Encounter Protocol and reported to the TSC and ICE's Homeland Security
+             Investigations (HSI). ICE HSI Special Agents frequently encounter KNOWN or
+             SUSPECTED TERRORISTS internationally, domestically, at U.S. POEs, and when KNOWN or
+             SUSPECTED TERRORISTS are the subjects of an ICE investigation. These ENCOUNTERS are
+
+
+85
+   For example, a U.S. PERSON who is a KNOWN or SUSPECTED TERRORIST may file a petition for a foreign national or a
+U.S. PERSON w h o is not a KNOWN or SUSPECTED TERRORIST may file a petition for a foreign national who is a KNOWN or
+SUSPECTED TERRORIST.
+86
+   Because USCIS is the custodian of information acquired through the immigration process relating to an individual
+and because the A-File is not routinely attached to the T S D B or TIDE, a specific request to USCIS is necessary in order
+to obtain information from the A-File.
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 61
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+               documented by HSI Special Agents in Reports of Investigation (ROI). All ROls
+               documenting ENCOUNTERS/interviews with a KNOWN or SUSPECTED TERRORIST are
+               shared with the IC.
+
+               5.4.4.1      In addition, under section 428 of the Homeland Security Act, the Secretary of
+                     Homeland Security has the authority to refuse visas in accordance with the law and
+                     to assign employees of DHS to diplomatic and consular posts to review visa
+                     applications and conduct investigations.87 ICE, through the Visa Security
+                     Program, exercises this authority. Reviews of visa applications and interviews
+                     with applicants can result in the encounter of KNOWN or SUSPECTED TERRORISTS,
+                     facilitators, and associates as well as reveal previously unknown information
+                     relating to KNOWN or SUSPECTED TERRORISTS. HSI personnel assigned to the Visa
+                     Security Program, and to U.S. Embassies and Consulates abroad, work closely
+                     with their DOS counterparts to identify KNOWN or SUSPECTED TERRORISTS and
+                     report findings through established processes. Finally, ICE may encounter KNOWN
+                     or SUSPECTED TERRORISTS awaiting immigration hearings who are housed in
+                     service processing/detention centers. These detention facilities can document
+                     interactions with the aliens while they are detained in the facility, as well as
+                     document materials found on the individual at the time of processing. For all
+                     immigration and enforcement activities, ICE will communicate with the TSC
+                     regarding encounters with watchlisted individuals, and will submit relevant
+                     ENCOUNTER information to the TSC.
+
+
+         5.4.5 United States Coast Guard. The U.S. Coast Guard's Coastwatch branch screens crew
+               and passenger information on vessel manifests, which are required by regulation to be
+               transmitted to the National Vessel Movement Center (NVMC) prior to a vessel's arrival
+               in a U.S. port. Coastwatch communicates with the NTC-P and TSC regarding any
+               KNOWN or SUSPECTED TERRORIST ENCOUNTERS during this process. The Coast Guard
+               physically encounters few KNOWN or SUSPECTED TERRORISTS, and such ENCOUN TERS
+               could occur from random and regular inspections of vessels and port facilities, ship
+               boardings, investigations, or Coast Guard licensing activities. The type of information
+               available for collection is dependent on the type of ENCOUNTER. The ENCOUNTER, and
+               any corresponding information, is communicated to the TSC through Coast Guard
+               Office of Intelligence and Criminal Investigations. Based on the encountering situation,
+               intelligence reporting will be written to provide situational awareness to the IC.
+
+         5.4.6 United States Secret Service. Although United States Secret Service (USSS) docs not
+               encounter many KNOWN or SUSPECTED TERRORISTS, such ENCOUNTERS usually involve
+               KNOWN or SUSPECTED TERRORISTS with a domestic nexus to TERRORISM. Such
+               encounters can be the result of investigations or for event screening (e.g., National
+               Security Special Events, political events, large scale sporting events). These
+s/
+     Consistent with section 428 of the Homeland Security Act and the Memorandum      of Understanding   between    the
+Secretaries of Slate and Homeland Security Concerning Implementation ofSection 428 of the Homeland Security Act of
+2002, the Secretary o f I lomeland Security may direct a consular officer to refuse or revoke a visa.
+
+
+     UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                   Page | 62
+
+
+UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+            ENCOUNTERS will be coordinated with the FBI, who will handle them as they do all other
+            F B I KNOWN o r SUSPECTED TERRORIST ENCOUNTERS.
+
+
+      5.4.7 Department of Homeland Security Intelligence & Analysis. DHS I&A provides end
+            products and analytical reports, which are generally available to the NCTC and the
+            broader counterterrorism analytic community, including fusion centers. DHS I&A
+            works closely with DHS components to ensure non-traditional streams of information
+            are fused with traditional sources of information from other members of the IC to give a
+            complete picture of potential threats to the nation. DHS I&A "connects the dots" for
+            intelligence reporting and ENCOUNTERS of the DHS components, and as such, has
+            limited opportunity for ENCOUNTERS with KNOWN or SUSPECTED TERRORISTS.
+
+5.5   Department of State E N C O U N T E R S . For DOS ENCOUNTERS with a person who is a POSITIVE
+      MATCH to a KNOWN or SUSPECTED TERRORIST, the DOS unit at the TSC will do the following:
+
+
+      5.5.1 Visa Applications. DOS/TSC will upload the electronic visa application from the CCD
+            to the individual's EMA record. DOS/TSC wil

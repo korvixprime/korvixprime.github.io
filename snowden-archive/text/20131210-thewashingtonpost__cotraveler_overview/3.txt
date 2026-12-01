@@ -1,0 +1,126 @@
+d/or VLRs. The itinerary    production                                              - Processing is memory
+Co-Traveler        is based on a series of           CHALKFUN co-                                           intensive
+Analytic           waypoints. The analytic           traveler tool                                           - Analytic is sensitive to large
+                   searches for other selectors                                                             cells, VLRs, and dense areas
+                   that were "near" these                                                                    - Not directly applicable to sat
+                   waypoints in space and time.                                                             phones with LAT/LONG
+                   Candidates are scored and                                                                information
+                   prioritized.                                                                             - Results can be sensitive to
+                                                                                                            timeframe chosen as input
+
+
+                                                TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                                                          21
+
+
+                                                  TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Name of Analytic     Summary                            Source Data        Architecture   Status               Caveats
+                                                                                                               (not effective for large queries
+                                                                                                               across multiple countries and
+                                                                                                               large time frames)
+                     (TS//SI/REL TO USA, FVEY).         - Currently        Cloud-based    - QFD available at   - Requires pre-computing all
+                     This analytic computes             running on RT-                    RT-RG analyst        selectors against all selectors,
+                     "movement summaries" of            RG                                desktop.             which can be expensive
+                     tasked selectors. These are        - Could possibly                  - RT-RG Tools:       - Current output includes only
+                     lists of locations that a target   scale to FASCIA                   Goldminer, CHET,     tasked selectors
+                     visited during the timeframe       event                             GEOT                 - Analytic is not designed for
+                     of interest. Then, the system      summaries                                              stationary targets
+                     discovers pairs of targets that
+                     could be traveling together by
+                     comparing their movement
+RT-RG Sidekicks      summaries, factoring out pairs
+                     that could not have
+                     reasonably arrived at the
+                     meeting waypoints within 10
+                     minutes of each other.
+                     Because this analytic
+                     considers physical (LAT/LONG)
+                     locations and travel velocities,
+                     it can provide co-traveler
+                     results that include selectors
+                     on different provider
+                     networks.
+                     This QFD first generates           - Geohashes of                    Analytic tested on   - Analytic designed for GSM
+                     geohashes using GSM event          GSM event data                    90 days of GSM       data, but could be applied to
+Scalable Analytics   data, and then calculates          retrieved from                                         other types of data
+                                                                                          event data from
+Tradecraft Center
+                     transition lines indicating that   FASCIA.                           •                    - Oriented to targets that
+(SATC) Geospatial
+                     a device traveled from one                                                                remain in one location for at
+Lifelines Co-
+                     geohash to another.                                                  Code is available    least 2 hours
+Travel QFD
+                     The likeliness of co-travel is                                       through SATC, but    - Requires Geocoded source
+                     based on dwell times at travel                                       analytic is no       data for generating
+
+
+                                                  TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                                                             22
+
+
+                                                  TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Name of Analytic       Summary                          Source Data        Architecture   Status               Caveats
+                       endpoints, and the following                                       longer under         Geohashes
+                       measurements: net distance,                                        development.
+                       time of transition (mins),
+                       speed (kph), Azimuth, and
+                       number of travel segments.
+                       This SEDB JEMA model finds       OCTAVE and         Tower QFD      Operational,         - Cell tower locations in
+                       SIM card activity seen on cell   FASCIA data                       available in JEMA.   OCTSKYWARD can be
+                       tower panels in multiple                                                                imprecise.
+                       areas.                                                                                  - The SEDB Tower QFD
+                       The analyst inputs areas of                                                             summarizes IMSIs by LAIC by
+SSG Common
+                       interest and time range. The                                                            day.
+IMSIs Analytic
+                       analytic returns an excel file                                                          - Summaries by MSISDN or
+                       with a list of IMSIs seen in                                                            IMEI are not available.
+                       those areas at that time,
+                       enriched with OCTAVE tasking
+                       information.
+                       Discovers candidate co-          - Tasked DNI       Cloud-based    Available to         - Tasked targets provided as
+T a r g e t Analysis   travelers based on how many      selectors (UTT)    GM-PLACE       developers with      input; results include tasked
+Center                 times selectors were seen in     - Geotagged                       access to            and untasked targets
+(TAC)/Cafe/            the same countries and cities    ASDF data                         Ghostmachine         - Analytic operates at the
+T r a v e l and        during the same months as        - User-provided                   (GM-PLACE)           country level, and designed to
+Mobility Analysis      tasked targets. Locations are    travel patterns                                        provide monthly QFD roll-up
+Center (TMAC)          given by DNI selector IP                                                                - Proxies can make IP
+DNI Co-Travel          geolocation, provided by ASDF                                                           resolution challenging
+Analytic               enriched with GEO reference
+                       data.
+                       (TS//SI/REL TO USA, FVEY) The    - FASCIA data on   Cloud-based    Under                - Analytic only considers
+                       DNR cloud-based analytic         Ghostmachine       GM-PLACE       development          tasked selectors as seeds.
+TAC/Cafe/ TMAC         considers all known targets      - 40.7B rows in
+DNR Co-Traveler        (tasked in OCTAVE) that have     the CLOUDBASE
+Analytic               traveled within a given month,   table
+                       and attempts to find their co-   - CHALKFUN
+                       travelers. Co-travelers are      Enrichment (VLR
+
+                                                  TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                                                            23
+
+
+                                              TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Name of Analytic   Summary                          Source Data    Architecture   Status   Caveats
+                   defined as individuals that      Country
+                   were seen in the same area       mapping)
+                   (defined by Country, VLR, or     - CLOUDBASE
+                   Cell ID) around the same time    Events
+                   as the targets. The output       (IMSI,IMEI)
+                   includes both tasked and         rounded to
+                   untasked selectors as possible   nearest hour
+                   co-travelers with the tasked
+                   seeds.
+
+
+                                              TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                     24
+
+

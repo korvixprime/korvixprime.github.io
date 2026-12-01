@@ -1,0 +1,275 @@
+ignated as BR
+
+Query access to BR raw metadata              FISA Query Analysis.                                                                                of ensuring that the data is compliant.
+
+is limited to individuals trained and
+                                                                                                                                                 (TS//SI//NF) The BR metadata is
+designated as BR FISA Query                                                                                                                      authorized to be stored in two NSA
+                                                                                                                                                 repositories—|
+Analysts.
+                                                                                                                                                 Authorized Query Analysts are
+The BR metadata is authorized to be           "The BR Analyst"                                                                                   permitted to query BR raw metadata
+                                             The BR metadata is authorized to be stored in two NSA repositories-                                 within
+stored in two NSA repositories—                                                                                                                           po receive query results.
+
+
+                                                                                                                                      J      \                                         _J
+
+
+                                     I " wtw*Ìfe™-1 #i
+                                  Iy ™                                       Ifi SIn $ § t i'WkJ?'I" " w f i %
+
+
+                                                                              (TS//SI//NI") Signals Intelligence
+                                  Oversight for Access Restrictions
+                                                                              Directorate's Office of Oversight and
+                                                                              Compliance has implemented a series
+                                                                              of auditing controls designed to limit
+                                                                              access to the BR FISA metadata only
+                                                                              to those who have been briefed by the
+                                                                              OGC and those who have completed
+                                                                              all of the required training.
+
+
+                                                                          •(T3//31//NF) When the raw metadata is
+                                                                           accessed in order to perform a query,
+                                                                           an automatic audit log is recorded that
+                                                                           includes:
+BR Court order requires logging for auditing purposes:                          • Query request
+                                                                                • User login
+ • Query requests                                                               • Internet protocol address
+ • User login                                                                   • Date and time of the access
+
+ • IP address
+ • Date and time of the access
+
+
+                                                                      J   V                                            J
+
+
+Lesson 5: Accessing, Sharing, Dissemination, and Retention L5S4
+
+
+                                                                                              (TS//SI//NF) Remember only a select
+                                                                                              number of analysts are authorized to
+                                                                                              query the raw metadata.
+Distributing BR FISA query results
+                                                                                              (TS//SI//NF) When distributing BR
+                                                                                              FISA query results the distributions are
+                                                                                              categorized as t h o s e f e t e m g l J o - W ^ ^
+                                                                                              which will be called 'STTaring' and
+                                                                                              those outside of NSA which will be
+                                                                                              called 'Dissemination'.
+
+
+                                                                                              (TS//SI//NO It is the BR FISA Query
+                                                                                              Analyst's responsibility to ensure that
+                                                                                              the recipient of the query results is
+                                                                                              approved to receive BR derived
+                                                                                              information.
+
+
+It lis the BR FISA Query Analyst's responsibility to ensure fiat the recipient of the query
+results is approved to receive BR derived information.
+
+
+              (U//rOUO) Before we discuss
+              distribution, it is important to define
+              query results. So, what are query
+              results?
+
+              (T0//QI//NO A "query result" is a piece
+              of information that would not have
+              been known, or a statement of fact or
+              opinion that would not have been
+              made, but for information revealed
+              following a BR or Pen Register and
+              Trap and Trace (PR/TT) query using a
+              RAS (Reasonable Articulable
+              Suspicion) -approved selector.
+
+                • This definition includes information
+                  in the form in which it appears
+                  immediately followir
+                  PR/TT query,
+                  well as information1
+                  changed form, e.g., a statement
+                  describing certain links in a
+                  contact chain. Summaries derived
+      I M H       from BR chaining are also query
+wMm               results.
+                • This definition makes no
+                  distinction between minimized and
+                  unminimized information.
+
+
+     (TS//SI//NF) The term "query result" does
+     not govern properly disseminated SIGINT
+     products containing information derived
+     from authorized queries of the BR or
+     PR/TT metadata.
+
+
+     (TS//S1//NI-) The term "query result" does
+     not extend to identifiers discovered as a
+     result of authorized queries of the BR or
+     PR/TT metadata, to the extent those
+     identifiers are used for tasking purposes
+     elsewhere. E.g., a foreign identifier
+     discovered as a result o^r^uthorized BR
+     query may be tasked in
+     neither the tasking information contained in
+              | nor the collection that results
+     would continue to require the sharing
+     restrictions applicable to BR query results.
+
+
+J   V.
+
+
+                                                                               (TS//SI//NF) The person who is
+                                                                               sharing a query result is responsible
+                                                                               for ensuring that the recipient is
+                                                                               authorized to receive it. To see your
+                                                                               current responsibility please refer to
+You are responsible for following current Order's rules when sharing           the job-aid entitled BR FISA Query
+                                                                               Analyst Responsibilities.
+                       BR FISA query results
+                                                                               (TG//SI//Nr) Individuals who receive
+                                                                               BR derived information (query results)
+                                                                               must be briefed by the OGC and have
+                                                                               current OVSCI8OO training. They will
+                                                                               be authorized by SID Office of
+                                                                               Oversight and Compliance SV4 to
+                                                                               receive BR query results. Remember,
+                                                                               authorization to receive query results
+                                                                               does not authorize access to BR raw
+                                                                               metadata.
+
+
+                                                                       J   \
+
+
+ Lesson 5: Accessing, Sharing, Dissemination, and Retention L5S8
+
+
+                                                                    (TS//SI//NF) If any BR FISA derived
+Sharing         Procedures                                          metadata is to be shared or
+                                                                    coordinated beyond the personnel who
+                                                                    are approved to receive it, contact the
+                                                                    Office of Oversight and Compliance or
+                                                                    OGC BEFORE you share!
+
+
+    If any BR FISA derived metadata is to be shared or
+    coordinated beyond the personnel who are approved to
+    receive it, contact the Office of Oversight and Compliance or
+    the Office of General Counsel B E F O R E you share!
+
+
+                                                                     (TS//SI//NF) The court-ordered
+                                                                     minimization procedures for BR FISA
+                                                                     disseminations differ from NSA's
+                                                                     standard USSID SP0018 procedures
+                                                                     in the following key aspects:
+
+
+                                                                       1 .The Chief of S12 (or approved
+The Court Ordered procedures for disseminations of                       officials named in the court order)
+                                                                         or the National Security
+   query results apply from USSID SP0018. In addition,                   Operations Center Senior
+                                                                         Operations Officer (NSOC SOO)
+   there are a couple of unique requirements:                            must approve the dissemination of
+                                                                         US person information, (please
+                                                                         refer to the glossary for a definition
+    1.   Chief S12 or the NSOC SOO (or one of the three other            of dissemination)
+                                                                      2. Dissemination of US person
+         named positions in the BR FISA Order) must approve              information must be for a
+         the dissemination of US person information                      counterterrorism purpose and only
+                                                                         if necessary to understand or
+                                                                         assess the counterterrorism
+    2. Any US person information disseminated must be for a              purpose. This applies to both BR
+                                                                         FISA Query analysts and
+         counterterrorism purpose and necessary to understand            individuals who have received
+                                                                         query results.
+         the counterterrorism information or assess its               3. Further, all disseminations must
+                                                                         be reported in a weekly report to
+                                                                         the FISC.
+
+
+                                                                -j                                            J
+
+                                mo             WTJ
+
+
+                                                                                          (TS//SI//NF) Retention of raw
+                                                                                          metadata, chain summaries, and
+                                                                                          query results is limited to 5 years.
+
+
+                                                                                          (TS//SI//NF) This applies to all
+                                                                                          repositories holding BR FISA
+                                                                                          metadata.
+Retention of raw metadata, chain summaries, and query results Is limited to 5 years
+
+
+                                                                                      J                                          jf
+
+
+Lesson 5: Accessing, Sharing, Dissemination, and Retention L5S11
+
+
+Lesson Summary
+
+                                                                   Distinguish between
+                                                                   analysts authorized to
+                                                                   query BR FISA metadata
+You should now be able to                                          and individuals
+                                                                   authorized to receive
+                                                                   results of those queries
+                                                                   Identify further limitations
+        Distinguish between analysts authorized to query           on accessing, sharing,
+                                                                   disseminating, and
+        BR FISA metadata and individuals authorized to             retaining BR FISA
+                                                                   metadata
+        receive results of those queries
+
+       Identify further limitations on accessing, sharing
+       disseminating, and retaining BR FISA metadata
+
+
+Where do we go from here?" L5S12
+
+                                                                                              (TS//SI//NF) If you have not already
+                                                                                              done so, please read the BR Order
+                                                                                              and RAS Memo located in the Legal
+                                                                                              Readings icon. Then proceed to the
+                                                                                              Final Exam to take the test. After you
+         Homeland Mission Coordinators                                                        have completed the test, to gain
+                                                                                              access to the metadata, SV4 will need
+          DL S2I41_HMC (ALIAS) S2I5                                                           to review and approve your access.
+
+                                                                                              (U//FOUO) As always, it is important
+                                                                                              to remember that your Homeland
+             Oversight and Compliance                                                         Mission Coordinator, Oversight and
+                                                                                              Compliance, and the Office of General
+                  SV4 DL SV42                                                                 Counsel are available to answer any
+                                                                                              specific questions you may have
+                                                                                               relating to these authorities.
+                    General Counsel                                                            Remember that this is the BR FISA
+                                                                                               course and does not replace training
+                       'go go' or                                                              on other FISA authorities.
+                                                                                               Here are some contacts:
+                                                                                               Homeland Mission Coordinators:
+                                                                                               DL S2I41_HMC (ALIAS) S2I5
+                                                                                               Oversight and Compliance:
+                                                                                               SV4 DL_SV42
+                                                                                                General Counsel:
+                                                                                                               'go gc' or
+
+
+                                      fgi
+                                      • f W'sl gifà»»»» » HMF'Mt" S _f --"-Sf
+                                                   USI 11111           w i-'-sS' -à » -*« :
+
+

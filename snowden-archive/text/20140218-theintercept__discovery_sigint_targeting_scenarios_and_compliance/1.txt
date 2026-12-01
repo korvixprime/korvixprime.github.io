@@ -1,0 +1,122 @@
+y.org...can we go back into XKS-
+                               SIGINT (using a custom created fingerprint) to search for traffic containing that password in foreign traffic just before the release?
+
+                               NOC RESPONSE: Normally a password would not be considered equivalent to a U.S. person, since it is not necessarily unique to any one
+                               individual, but in this case, we will have an equivalency record (as will the public!), so I am not sure of the legality from that standpoint. But more
+                               importantly, the tasking of the passwords in this case is consistent with the SIGINT Consensual Collection package signed by Cmdr.
+                               USCYBERCOM and DIRNSA. appropriate to both of his hats. Refer to this document for full context:
+                                                                                                                                                        ¡ 0 . (Source #003)
+                               OGC RESPONSE: OGC agrees. (Source #003)                         URL r e d a c t e d
+
+
+                               [edit] (TS//SI//REL) Botnet on US box, foreign actor
+                               If we have evidence that malicious activity is originating from an US IP via a foreign controlled botnet, can we target that IP using the
+                               botnets port number (thus filtering out any US citizen communication)?
+
+                               NOC RESPONSE: Yes. you would only be collecting the foreign target's use of the U.S. IP in this case, with the appropriate filters C'ands").
+                               (Source #003)
+
+                               OGC RESPONSE: Again, it is critical that foreignness is established and that there is effective filtering. (Source #003)
+
+
+                               [edit] (TS//SI//REL) Definition of Malicious Activity
+                               In reference to the many queastions above, please define 'malicious activity'. Malware server, C&C node, responsible for attacks against a
+                               US system, a site containing US persons passwords and other confidential data, a site containing .mil passwords/data, etc?
+
+                               NOC RESPONSE: The DJP-maintained Cyber Lexicon does not define "malicious activity", so will have to table that for now. But the activity
+                               you've described clearly constitutes a security threat to National Security Systems.
+
+                               OGC RESPONSE: OGC agrees.
+
+
+                               [edit] (S//SI//REL) Using SIGINT system for defensive means?
+                               Example: Can we query XKS-SIGINT using a DOD IP address as the selector to look for foreign targets?
+
+                               Unanswered at this point.
+
+
+                               [edit] (S//SI//REL) SPCMA: Query against US selector
+                               (S//SI//REL) When querying with a SPCMA enabled tool (i.e. Synapse Workbench) against a US selector (i.e. an IP address), what are
+                               some scenarios that would be considered "Foreign Intelligence purposes"? Based upon the link|                                         URL r e d a c t e d
+                           I                                                         we can query the said US selector "regardless of the known or unknown
+                               foreignness of the communicants". Is this a scenario where we are able to query/chain through comms, but must simply de-task if it is
+                               revealed to be US origin?
+
+                               (S//SI//REL) EXAMPLE: We have an US IP hitting the NIPRNet with an attack. That attack could very well have a foreign actor behind it,
+                               utilizing that US box as a last hop. But it could just as easily be a US person hitting us...we have no idea. Can we assume it is a foreign
+                               actor until we have evidence to the contrary? If chaining back through the link (utilizing a SPCMA tool) reveals a US source (as opposed
+                           to foreign), do we simply de-task, or would that incidental targeting of a US person need to be reported to you guys as well?
+
+                           NOC RESPONSE: (S//SI//REL) If SPCMA analysis reveals a U.S. actor behind an intrusion, then per SPCMA guidance "Existing rules for
+                           collection and dissemination of US person information are unchanged by the Supplemental Procedures." Therefore, you would de-task the U.S.
+                           actor (if previously tasked vs. incidentally discovered), and this would be a reportable incident. However, if not previously tasked, the discovery of
+                           this U.S. Person would be incidental to a legitimate foreign intelligence task and therefore discovery via authorized SPCMA chaining is not an
+                           incident. (Source #005)
+
+
+                           [edit] (TS//SI//REL) Querying on Case Notation
+                           XKS-SIGINT queries being made with a 'case notation' as the selector. There are two scenarios...
+
+                           1) An XKS query being made with only one or more case notations and a time range (typically in days and always exceeding 2 hours)
+                           being used as selectors.
+
+                           2) A query being made with a case notation selector AND a minimal amount of effort to narrow down the query...such as looking for
+                           executables only - see example #2 below.
+
+                           In neither case, are there any sort of FVEYs defeats, timeframe limitations (such as a 2 hour window), nor 'malicious' fingerprints being
+                           used. And in case it matters...these are typically Cyberquest personal at remote field sites whose tasking includes survey work such as
+                           characterizing links for possible SIGINT value. If BLACKPEARL shows the case notation/link to be foreign (Saudi Arabia, Denmark, etc.)
+                           is that justification enough to query on that case notation alone with no other defeats?
+
+                           NOC RESPONSE: For the purpose of characterization activity, the queries are supportable, given the confirmation from BLACKPEARL that the
+                           case notations are foreign. A case notation is also considered a strong selector and any additional limiters would be more to restrict the volume of
+                           the return than anything else. Although not recommended for sustained collection, but are fine for survey purposes: consistent with the mission
+                           being worked by the Cyberquest personnel. (Source #004)
+
+
+                           [edit] (UD//FOUO) Other guidance to review
+                           If your answer is not on this page try this OGC roundtable link Q
+
+                           [edit] (TS//SI//REL) Sources
+                           Source #001 Analytic round-table on 25-JUL-2011 @ 0930                                          NSA-V07 USA CIV:|                IJ NSA-V222 USA Cl V: |
+                                           NSA-D21 USA                               NSA-D24 USA                                NSA-V222 USA CIV;|                         IM NSA-V07 USA
+                                                                   NSA-V07 USA                                NSA-V225 USA CIV:|                        INSA-V3 USA
+                           NSA-V222 USA CTR
+
+
+                           Source #002 Email from:                          T NSA-V222 USA CIV (U) change in auditing policy 6/15/2011 media:Change_in_auditing_policy.doc
+
+
+                           Source #003 Email                                   NSA-V07 USA CIV (U) FW: (U) USSID18 questions from a V252 analyst Friday. June 24. 201110:29
+                           media:USSID18_questions_from_a_V252_analyst.doc
+
+
+                           Source #004 Email                                 NSA-V07 USA CIV RE: (U) Question about querying on Case Notations Wed 8/24/201112:02
+                           media:Question_about_querying_on_Case_Notations.doc
+
+
+                           Source #005 Email from:                    M NSA-V07 USA CIV. RE: (U) QUESTION: SPCMA clarification. Wednesday. August 31. 2011
+                           4:46 PM media:QUESTION_SPCMA_clarification.doc
+                           TOP SECRET//SI//REL TO USA. FVEY                                                             NSA e m p l o y e e n a m e s r e d a c t e d
+                           Derived From: SI Classification Guide. 02-01. Dated: 20060711
+                           and NSA/CSSM 1-52. Dated: 20070108
+                           Declassify On: 20320108
+
+
+                          This page was last modified on 1 March 2013. at 16:10.
+
+                          This page has been accessed 232 times.
+
+                          1 watching user
+
+
+                          Privacy policy    About Wikilnfo   Disclaimers                                                                                        i : m ;i
+                                                                                                                                                                l : * 11 MediaWiki
+
+
+Derived From: SI Classification Guide, 02-01, Dated: 20060711
+and NSA/CSSM 1-52, Dated: 20070108
+Declassify On: 20320108
+TOP SECRET//SI//REL TO USA, FVEY
+
+

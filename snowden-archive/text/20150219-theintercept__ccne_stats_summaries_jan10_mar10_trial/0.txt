@@ -1,0 +1,33 @@
+                                                          TOP SECRET STRAP 1
+
+                                                 Stats I summaries
+  Identify all email addresses found near Ki data
+  Reference all original UDAQ items
+  Show breakdown of Kis found by network
+  Show breakdown of activity by network
+   Emails:
+   107 i t e m s
+   184                                       @huawei.com
+   184                                  (Shuawei. com
+   295                                          @trusted-logic.com
+
+   UDAQ I t e m I d e n t i f i e r s    used:
+   # Kis              UDAQ ID
+   3                  xxb:
+   3                  xxb:
+   1                  xxb:
+
+   U n i q u e IMSI and K i d a t a i d e n t i f i e d f o r n e t w o r k s :
+   Code              # Occurrences
+   63701                                 Globetel, Somalia
+   41902                                 MTC,       Kuwait
+   42004                                 Zain_SA, Saudi_Arabia
+   41201                                 AWCC, A f g h a n i s t a n
+   43235                                 MTN_IRANCELL, I r a n
+   42602                                 MTC_Vodaphone        ;    Bahrain
+
+                         u s iniormation is exempt irom disclosure unaer                                                            ion une
+                       other U K information legislation. R e f e r disclosure r e q u e s t s to G C H Q on   (non-sec) or email
+IGCHQ                  © C r o w n Copyright. All rights r e s e r v e d .
+
+

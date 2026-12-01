@@ -1,0 +1,190 @@
+    TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+(TS//SI//REL) Peeling Back the Layers of TOR with
+
+EGOTISTICALGIRAFFE
+
+
+      This briefing is classified
+TOP SECRET//COMINT//REL USA, FVEY
+
+
+• (U) What is TOR?
+• (S//SI//REL)TheTOR Problem
+• (TS//SI//REL) EGOTISTICALGOAT
+• (TS//SI//REL) EGOTISTICALGIRAFFE
+• (U) Future Development
+
+
+• (U) "The Onion Router"
+• (U) Enables anonymous internet activity
+  D
+      General privacy
+  D
+      Non-attribution
+  ° Circumvention of nation state internet policies
+• (U) Hundreds of thousands of users
+      Dissidents (Iran, China, etc)
+      (S//SI//REL)
+      (S//SI//REL) Other targets too!
+
+
+(U) What isTOR?
+
+
+(U)What isTOR?
+
+
+   Client       TOR            OCONUS
+ Browsing      ENTRY          Internet Site
+ The Web
+I TOR client
+  Installed
+
+
+                       TOR
+                       EXIT
+                TOR
+               RELAY
+
+
+  (U)What isTOR?
+
+• (U) TOR Browser Bundle
+  ° Portable Firefox 10 ESR (tbb-firefox.exe)
+  ° Vidalia
+  ° Polipo
+  n
+      TorButton
+  ° TOR
+  ° "Idiot-proof"
+
+
+  (S//SI//R E L) Th e TO R Problem
+
+• (TS//SI//REL) Fingerprinting TOR
+• (TS//SI//REL) Exploiting TOR
+• (TS//SI//REL) Callbacks from TOR
+
+
+Windows XP                            Ubuntu 11.10
+Firefox 10.0.5 ESR?                   Firefox 10.0.7 ESR?
+• 32-bit Windows 7                    • 32-bit Windows 7
+•   Firefox/io.o                      • Firefox/io.o
+
+64-bit Mac OS X                       64-bit Windows 7
+Firefox 10.0.4 ESR?                   Firefox 10.0.10 ESR?
+• 32-bit Windows 7                    • 32-bit Windows 7
+•   Firefox/io.o                      • Firefox/io.o
+
+
+                   32-bit Windows 7
+                   Firefox/io.o
+
+
+(TS//SI//REL) Build ID gives a timestamp for
+    when the Firefox release was built
+
+
+        Year   Month   Day   Hour   Min   Sec
+
+
+    (TS//SI//REL) tbb-firefox's BuildID:
+
+
+• (TS//SI//REL) TorButton cares a bout TOR
+  users being indistinguishable from TOR users
+• (TS//SI//REL) We only care a bout TOR users
+  versus non-TOR users
+• (TS//SI//REL) Thanks to TorButton, it'seasy!
+
+
+(S//SI//R E L) Th e TO R Problem
+/ t   ^   i i/ - *» i i i r \ i ™ i   \
+
+Vi             rn iyci pi ii im ly i ui\
+(TS//SI//REL) Exploiting TOR
+(TS//SI//REL) Callbacks from TOR
+
+
+• (T5//SI//REL) tbb-firefox is barebones
+  D
+      Flash is a no-no
+  D
+      NoScript addon pre-installed...
+      ...but not enabled by default!
+  D
+      TOR explicitly advises against using any addons or
+      extensions other than TorButton and NoScript
+• (T5//SI//REL) Need a native Firefox exploit
+
+
+• (T5//SI//REL) ERRONEOUSINGENUITY
+  ° Commonly known as ERIN
+  D
+      First native Firefox exploit in a long time
+  ° Only works against 13.0-16.0.2
+• (T5//SI//REL) EGOTISTICALGOAT
+  ° Commonly known as EGGO
+      Configured for 11.0-16.0.2...
+      ...but the vulnerability also exists in 10.0!
+
+
+• (T5//SI//REL) Type confusion vulnerability in
+  E4X
+• (T5//SI//REL) Enables arbitrary read/write
+  access to the process memory
+• (T5//SI//REL) Remote code execution via the
+  CTypes module
+
+
+• (T5//SI//REL) Can't distinguish OS until on box
+  n
+      That's okay
+• (T5//SI//REL) Can't distinguish Firefox version
+  until on box
+  D
+      That's also okay
+• (T5//SI//REL) Can't distinguish 64-bit from 32-
+  bit until on box
+      I think you see where this is going
+
+
+   (S//SI//R E L) Th e TO R Problem
+
+• (T3//3i/'/REL) Fii iyci pi ii ilii iy TOR
+• ( T 5 / / 5 i/'/R EL) Expiuiln iy T O R
+• (T5//SI//REL) Callbacks from TOR
+
+
+• (T5//SI//REL)Tests on Firefox 10 ESR worked
+• (T5//SI//REL)Tests on tbb-firefox did not
+  D
+      Gained execution
+  • Didn't receive FINKDIFFERENT
+• (T5//SI//REL) Defeated by Prefilter Hash!
+  ° Requests EGGI: Hash(tor_exit_ip || sessionjd)
+      Requests FIDI: Hash(target_ip || sessionjd)
+
+
+                                 J
+
+
+  (TS//SI//REL) Callbacks from TOR
+
+• (T5//SI//REL) Easy fix
+  ° Turn off prefilter hashing
+  • FUNNELOUT
+• (TS//SI//REL)OPSEC Concerns
+  ° Pre-play attacks
+    • PSPs
+      Adversarial Actors
+    Targets worth it?
+
+
+• (T3//SÎ//REL) Fu ly e i pi M lin ly T O R
+• (T5//5Ì//REL) ExpiuiLii ly T O R
+• (TS//SI//REL) Cdllbdckb frurnTGR
+
+

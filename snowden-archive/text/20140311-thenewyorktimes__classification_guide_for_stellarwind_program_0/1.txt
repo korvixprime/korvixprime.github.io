@@ -1,0 +1,203 @@
+            amended, Paragraph 1.4(c)
+program.                                                                  (hereafter 1. 4(c ))
+
+                                                         TOP SECRETIISIIIORCONINOFORN                                                             5
+
+
+                                                           TOP SECRETIISII/ORCONINOFORN
+
+
+        Description of Information                  Classification            Reason              Declassification              Remarks
+                                                      IMarkings                                        Date
+11. (SIINF) The fact that the Presidentially-   SECRETIINOFORN                  1.4(c)               25 Years*
+authorized TSP at NSA was a component of
+STELLAR WIND.
+12. (UIIFOUO) The association of the terms      UNCLASIFIEDII         Freedom oflnformation Act        N/A
+STELLAR WIND and NSA - no further               FOUO                    Exemption 3 (hereafter
+details.                                                                    Exemption 3)
+13. (SIINF) The terms and markings "TSP"        SECRETIINOFORN                  1.4(c)               25 Years*       (SIINF) This classification
+or "COMPARTMENTED" or STARBURST                                                                                      determination classifies the fact
+when associated with the STELLARWIND                                                                                 that "TSP", STARBURST and
+cover term and NSA.                                                                                                  "COMPARTMENTED"
+                                                                                                                     markings were used to identify
+                                                                                                                     the STELLARWIND program.
+14. (TSIISIIINF) Association of the             TOP SECRETIISIII                1.4(c)               25 Years*       (TSIISIIINF) Clarifies that the
+STELLARWIND Program (with no                    NOFORN                                                               sequence of transition events
+additional details) with:                                                                                            leading up to PAA enactment
+                                                                                                                     and its associated operational
+a. Activity under the Large Content FISA                                                                             considerations do not require
+(LCF) and/or;                                                                                                        STL W compartmented
+                                                                                                                     protection for LCF and PAA
+b. activity under the Protect America Act                                                                            data.
+(PAA).
+15. (U//FOUO) The fact that a specific          UNCLASSIFIEDII              Exemption 3                N/A           (U//FOUO) Information that a
+single individual of the Executive Branch is    FOUO                                                                 specific individual in the
+cleared for access to STELLAR WIND with                                                                              Executive Branch is cleared for
+no amplifying details where such information                                                                         STL W with no amplifying
+has not been publicly released by the                                                                                details may be protected from
+Executive Branch.                                                                                                    disclosure under FOIA.
+
+
+                                                        TOP SECRETIISII/ORCONINOFORN                                                               6
+
+
+                                                           TOP SECRETIISI//ORCONINOFORN
+
+
+        Description of Information                   Classification         Reason        Declassification             Remarks
+                                                       IMarkings                               Date
+16. (U//FOUO) The full list of all individuals   TOP SECRETIISTLWI           1.4(c)          25 Years*       (SIINF) The full list of all
+cleared for STELLARWIND or who had               SII/ORCONINOFORN                                            individuals cleared for
+access to STELLARWIND data.                                                                                  STELLARWIND or who had
+                                                                                                             access to STELLARWIND
+                                                                                                             data is classified TOP
+                                                                                                             SECRETIISTLW/SIII
+                                                                                                             ORCONINOFORN due to
+                                                                                                             identifiable relationships
+                                                                                                             between individuals and with
+                                                                                                             other agencies, to include
+                                                                                                             name, organization, and
+                                                                                                             position. Classified due to
+                                                                                                             revealing the totality of the
+                                                                                                             STLW program.
+17. (U//FOUO) The entire listing ofNSA                                       1.4(c)          25 Years*       ---
+personnel cleared for STELLARWIND
+
+            a.   (U//FOUO) with no               a. TOP SECRETII
+                 amplifYing details (such as     NOFORN
+                 detailed organization,
+                 mission, role, etc.).
+
+            b. (UIIFOUO) with amplifYing         b. TOP SECRETIISIII
+               details.                          NOFORN
+
+
+                                                         TOP SECRETIISI//ORCONINOFORN                                                    7
+
+
+                                                       TOP SECRETIISII/ORCONINOFORN
+
+
+        Description of Information               Classification          Reason       Declassification              Remarks
+                                                   IMarki                                  Date
+18. (U) Identity of Department of Justice    UNCLASSIFIED              Exemption 3         N/A           (U//FOUO) Comments:
+(DOJ) attorneys who publicly represent or                                                                Consult NSA OGC for a list of
+have represented NSA or have been publicly   (U) See Remarks                                             those specific DOJ attorneys
+identified as cleared for "TSP."                                                                         whose association with the
+                                                                                                         TSP program is
+                                                                                                         UNCLASSIFIED.
+
+                                                                                                         (SIINF) This determination
+                                                                                                         addresses the fact that in many
+                                                                                                         cases the phrase "cleared for
+                                                                                                         TSP", with no amplifying
+                                                                                                         details, was used to identify
+                                                                                                         DOJ attorneys working STL W
+                                                                                                         program matters.
+19. (U//FOUO) Names of Executive (not        TOP SECRETIISTLWII           1.4(c)         25 Years*       (U//FOUO) The names of
+including NSA), Legislative, or Judicial     SIIIORCONINOFORN                                            specific individuals in the
+Branch personnel cleared for STL W who                                                                   Government who have not
+have not been publicly identified by the                                                                 been publicly identified by the
+Executive Branch.                                                                                        Executive Branch as cleared
+                                                                                                         for STL W remains classified as
+                                                                                                         STL W because of identifiable
+                                                                                                         relationships between
+                                                                                                         individuals and with other
+                                                                                                         agencies, to include name,
+                                                                                                         organization, and position.
+
+
+                                                     TOP SECRETIISII/ORCONINOFORN                                                     8
+
+
+                                                         TOP SECRETIISIIIORCONINOFORN
+
+
+        Description of Information                 Classification         Reason        Declassification              Remarks
+                                                     IMarkings                               Date
+20. (TS//SIIINF) STLW counterterrorism          TOP SECRET//SI!!           1.4(c)          25 Years*       (TS//SVIOCINF) Specifically
+information used to evaluate the quantity or    ORCONINOFORN                                               addresses the number of
+value of STELLARWIND collection based                                                                      reports, tippers, or leads
+on products/tippers/leads provided without                                                                 generated under STL W. Any
+reference to targets, methods or techniques.                                                               information revealing or
+                                                                                                           naming Special Source
+                                                                                                           Operations (SSO) programs
+                                                                                                           supporting STELLARWIND
+                                                                                                           must also include additional
+                                                                                                           markingslExceptional
+                                                                                                           Controlled Information (ECI)s
+                                                                                                           for the program(s) as specified
+                                                                                                           by SSO.
+21. (TS//SIIINF) Information that reveals the   TOP SECRET//SI!!           1.4(c)          25 Years*       (TS/lSI!INF) This classification
+scope of STELLARWIND collection against         ORCONINOFORN                                               determination allows
+various methods of communication,                                                                          information concerning the fact
+including voice, data networks, facsimile,                                                                 of various methods of
+etc. without details of the special                                                                        collection under STL W, and
+authorization                                                                                              subsequently authorized under
+                                                                                                           FISA (17 Jan 2007) or PAA (5
+                                                                                                           Aug 2007), to be handled
+                                                                                                           outside of STL W
+                                                                                                           compartmented channels -
+                                                                                                           Example: Data Flow X is
+                                                                                                           Digital Network Intelligence
+                                                                                                           (DNI) collection under the
+                                                                                                           STL W program - no further
+                                                                                                           details.
+
+
+                                                        TOP SECRETIISII/ORCONINOFORN                                                    9
+
+
+                                                            TOP SECRETIISI//ORCONINOFORN
+
+
+         Description of Information                   Classification         Reason        Declassification              Remarks
+                                                        IMarkings                               Date
+22. (TSIISIIINF) Information that reveals the      TOP SECRETIISIII           1.4(c)          25 Years*       Example: (TSIISIIIOCINF)
+breadth and success of STELLARWIND                 ORCONINOFORN                                               The number of Requests For
+collection against specific terrorism-related                                                                 Information (RFls) generated
+entities such as the number of tippers                                                                        under the STELLAR WIND
+published, number of published product                                                                        program was 15,000.
+reports, and numbers of Requests for
+Information answered without detailing
+target selectors, without details of the special
+authorization
+23. (TSIISIIINF) Information that reveals          TOP SECRETIISTLWI          1.4(c)          25 Years*       (CIISIIIREL TO USA, FVEY)
+details of the operational relationship            SIIIORCONINOFORN                                           Note: SSO may require that
+between the STELLAR WIND program, the                                                                         this information be marked
+FISA Large Content, FISA BR, and FISA                                                                         with additional caveats (ECI
+PRITT Orders, the PAA collections, and the                                                                    WPG for WHIPGENIE).
+FAA collections.                                                                                              Please see the ECI WPG
+                                                                                                              classification guide.
+
+                                                                                                              (TSIISIIINF) Information
+                                                                                                              comparing ongoing
+                                                                                                              FISNP ANFAA operations to
+                                                                                                              the specifics of the
+                                                                                                              Presidentially-Authorized
+                                                                                                              Program will remain
+                                                                                                              compartmented as STL W.
+24. (TSIISIIINF) STLW counterterrorism             TOP SECRETIISTLW/          1.4(c)          25 Years*       (TSIISI/INF) Dictates that all
+listings or reports detailing the totality of      SIIIORCONINOFORN                                           program reports & briefings
+specific techniques and selectors targeted                                                                    containing detailed
+under the STELLARWIND program                                                                                 STELLARWIND target lists or
+                                                                                                              specific techniques, with
+                                                                                                              association to the special
+                                                                                                              authorization continue to be
+                                                                                                              marked TOP SECRETIISTLW/
+                                                                                                              SIIIORCONINOFORN
+
+                                                                                                              (U) See also Portal section.
+
+                                                           TOP SECRETIISII/ORCONINOFORN                                                      10
+
+
+                                                          TOP SECRETIISIIIORCONINOFORN
+
+
+        Description of Information                  Classification          Reason       Declassification              Remarks
+                                                      IMarkin                                 Date
+25. (SIINF) Information that reveals the         TOP SECRETIISTLWI           1.4(c)         25 Years*       (SIINF) Information that
+scope of operations under the Presidential       SIIIORCONINOFORN                                           summarizes or otherwise
+authorization. (Such as collection                                                                          specifies the scope of
+techniques, targets, or other operational                                                                   operations authoriz

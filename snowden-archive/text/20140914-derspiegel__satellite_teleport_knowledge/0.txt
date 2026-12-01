@@ -1,0 +1,356 @@
+                                       TOP SECRET STRAPl
+
+
+                                ~
+                    .;;-CHQ
+          Bude Sigint Development I
+
+
+         NAC BUDE Partnership
+    SATELLITE TELEPORT KNOWLEDGE
+                                        Contents
+
+                                        UStellar
+                                        Autonomous System: 35207
+                                        IP Ranges:
+                                        Servers of Interest
+                                        Routers Found on Tidal Surge:
+                                        Edge Routers:
+                                        Employees:
+                                        Customers/Partners:
+                                        Other information of interest:
+
+                                        UCe-Tel
+                                        Autonomous System: 39151
+                                        IP Ranges:
+                                        Servers of Interest
+                                        Edge Routers:
+                                        Customers/Partners:
+
+                                        UIABG
+                                        Autonomous System: 29259
+                                        IP Ranges:
+                                        Servers of interest
+                                        Routers Found on Tidal Surge:
+                                        Edge Routers:
+                                        Gateway Routers:
+                                        Employees:
+                                        Customers/Partners:
+
+                                ~
+                    ~CHQ
+          Bude Sigint Developrnent I
+
+                                                          1 of26
+ This information is exempt from disclosure under the Freedom of lnfnrr=tir~n
+other UK mformation legislation. Refer disclosure requests to GCHQ
+
+
+                                       TOP SECRET STRAPl
+
+
+                                               TOP SECRET STRAPl
+
+Summary:
+
+Development of in depth knowledge of key Satellite IP service providers in
+Germany in support of a wider TR requirement on developing German IP transit
+knowledge.
+
+For each of the following companies
+
+Stellar (AS35207)
+Cetel (AS39151)
+IABG (AS29259)- (Note this may have already been looked at by NSA NAC.. )
+
+Develop a detailed understanding of network infrastructure, focusing on:
+
+- IXP points. Points where the teleport (ground station) connects to the wider
+Internet. In particular looking for potential access chokepoints.
+
+Develop a wider understanding of the network as a whole.
+
+- Develop and task key engineers I staff.
+- Identify key customers, IP allocations and frequency plans in support of survey.
+- Examine potential equipment suppliers and future tech trends.
+
+This task is part of a wider task to look at developing possible access opportunities
+with Sigint partners requested                     and ITT. It is also designed to
+allow NAC Bude to begin looking at network analysis that directly connects to their
+access, and encourages new SD work against key ISPs in future.
+
+
+                                                                      2 of26
+
+                                                                       ..
+ This information is exempt from disclosure under the Freedom of I nforma tioll  lllllil
+                                                                              nIAct            d mailyllllbe
+                                                                                        lilailnllill
+                                                                                     2000                  illlli
+                                                                                                              sulbjec
+                                                                                                                  ilill
+                                                                                                                      t tllll
+                                                                                                                          o ex em  lllipll
+                                                                                                                                         tio
+                                                                                                                                           i lnllliulll
+                                                                                                                                                     nde
+                                                                                                                                                       iil
+                                                                                                                                                         r
+other UK mformation legislation. Refer disclosure requests to GCHQ on•                                                       1 1111
+
+                                               TOP SECRET STRAPl
+
+
+                                                                                                           TOP SECRET STRAPl
+Stellar
+
+
+Autonomous System: 35207
+
+            (
+               --------------------~~
+               :.. ·~ I ::: 'Iii 'It   I   Lio t.     I I'll ANI'I"" ~~l::'t::io 'lll tJ ~~no.t: ri   1_                                                                                                                       J
+                                                                                                                                                       .~_:_~ •_-··_···_·_·'_'·'_.•__!~~_··.· _~_._-_·-_·_~_·-.i__._~.._·'_'_.-~
+                                                                                                                                                   {.__ ..
+                                                                                                                                      ..,.,...,.--~-
+
+                                                                                                                 ------------------~-----       ,-------------------------------~
+
+
+               ~--------------------~-----
+             I ,~,;eo~~~ \ ETC OLC :. \ E tJ: .:cL')CN: ..,;
+
+ 610: R· f"UT IY • l~ :~~:; ~, ~           ~-=II LA '($; !S <;'"" 1.· • )($. '"i'"'I U· . ::O•r'fttr •,ll] ' \
+        r r•r•.i n 1~ t-r w• •flo"'I " 1· tt-r"'"~ 'r• r t~~"T>-1i . l1 t •'"'l l     1
+   : run e f<r 0: . 1 ~(.( ') U "1 Jr.ldl, Z~ 'U 0< ~:~" ;::)( ) 1 O: : ~J ]1 r \4 . /
+
+
+From Serve rSn iff
+
+
+                                                                                                                     3 of26
+ This information is exempt from disclosure under the Freedom of lnfnrrru•tinon
+other UK mformation legislation. Refer disclosure requests to GCHQ
+
+
+                                                                                                           TOP SECRET STRAPl
+
+
+                                                TOP SECRET STRAPl
+
+
+From Robtex
+
+
+                                                                       4 of26
+
+ This information is exempt from disclosure under the Freedom of I nfor...l
+                                                                        ma . tiollniAct
+                                                                                     lllllll2iilillla
+                                                                                              000 ilndllilmlil
+                                                                                                            ayibeilli
+                                                                                                                   suiibljeciltllltollellxiem
+                                                                                                                                            l ipltli
+                                                                                                                                                  ioll
+                                                                                                                                                    niunde
+                                                                                                                                                       liirl
+other UK mformation legislation. Refer disclosure requests to GCHQ o, 1
+
+
+                                                TOP SECRET STRAPl
+
+
+                                      TOP SECRET STRAPl
+                                                    6.59
+
+
+                                            Gateway Communications
+
+
+Generated via TeasureMap
+
+
+IP Ranges:
+
+80.92.48 .0/20
+
+
+Servers of Interest:
+
+FTP: 80.92.48
+
+Dns2.stellar-dbs.com: 80.92.48.-
+Dns2.stellar-pcs.com
+Dns2 .stellar-bbs.com
+Dns2.onf.stellar-pcs.com
+
+DnsO.stellar-dbs.com: 80.92.
+DnsO.stellar-pcs.com
+DnsO.stellar-bbs.com
+bellini.stellar-pcs.com
+
+Mxl.stellar-dbs.com: 80.92.
+Mxl.stellar-pcs.com
+Mxl.onf.stellar-pcs.com
+
+
+                                                           5 of 26
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on· · · · · · · · · · · · · · · · ·
+
+
+                                      TOP SECRET STRAPl
+
+
+                                                 TOP SECRET STRAPl
+
+ Routers Found on Tidal Surge:
+
+                                                                                                                                            Router:
+Router                                         FastEthernet0/1                   255.255.255.128 No                                         CGN-
+Interface                                                                                        Description                                    _
+                                                                                                                                            7206 7
+                                                                                                                                            Router:
+Router
+                                               FastEthernet0/0                   255.255.255.252 No                                         Cisco7206-
+Interface                                                                                        Description
+                                                                                                                                            2
+                                                                                                                   ***
+                                                                                                                   PAKSAT
+Router                                                                                                             SIMPLEX 3 Router:
+                                             FastEthernet5/110 255.255.255.0
+Interface                                                                                                          E3        rwp44d2
+                                                                                                                   TESTING
+                                                                                                                   ***
+                                                                                                                   *** Policy
+                                                                                                                   Routing for
+Router                                                                                                                         Router:
+          80 92                                       Async1                     255.255.255.0                     Touchstone
+Interface   · ·
+                                                                                                                   to 3rd/1st
+                                                                                                                               rwp44d2
+                                                                                                                   STM1 ***
+
+
+                                                                         6 of 26
+
+  This information is exempt from disclosure under the Freedom of I nfornma
+                                                                         llitlioniiiAct
+                                                                                    lllllll2000
+                                                                                           llillllialll
+                                                                                                     ndilma
+                                                                                                         llil
+                                                                                                            yllll
+                                                                                                              beilsu
+                                                                                                                   l bl jec
+                                                                                                                         l tl toileill
+                                                                                                                                    xeilmllilpllll
+                                                                                                                                              tiolll
+                                                                                                                                                   n unde
+                                                                                                                                                        lliilll
+                                                                                                                                                            r
+ other UK mformation legislation. Refer disclosure requests to GCHQ o. 1                                                                            1111
+
+
+                                                 TOP SECRET STRAPl
+
+
+                                             TOP SECRET STRAPl
+
+Edge Routers:
+
+See attached file Stellar.jmz for more detail
+
+
+                                                                   7 of 26
+
+ This information is exempt from disclosure under the Freedom of Infornma
+                                                                       litlioln1Act
+                                                                                lllll12000
+                                                                                      llilllali
+                                                                                              ndlma
+                                                                                                  lilylbe
+                                                                                                       llisulbljec
+                                                                                                               i tl tlolelxlelm
+                                                                                                                              lpltliolnl u
+                                                                                                                                         l nde
+                                                                                                                                           llillrl
+other UK mformation legislation. Refer disclosure requests to GCHQ o, ~
+
+
+                                             TOP SECRET STRAPl
+
+
+                                       TOP SECRET STRAPl
+
+Employees:
+
+
+Customers/Partners:
+
+
+Sirius
+
+     •    PlanetSky
+     •    Horizon
+
+
+                                                          8 of 26
+ This information is exempt from disclosure under the Freedom of lnfnrr=tir~n
+other UK mformation legislation. Refer disclosure requests to GCHQ
+
+
+                                       TOP SECRET STRAPl
+
+
+                                                  TOP SECRET STRAPl
+
+Other information of interest:
+The log in details to the stellar hub are as fo llows.
+> 82 .205 .224-           or 8 0 . 92 . 4 9.
+
+
+> horizon
+
+
+> h0r1 z0 n
+
+
+Hori z on NMS server #1 : 00 : 21 : 5E ~~~~~~~~-I
+>Horizon NMS server #2 : 00 : 21 : 5E
+
+
+                                                                          9 of 26
+
+ This information is exempt from disclosure under the Freedom of lnfornma
+                                                                        . tiollniAct
+                                                                                  llllllli2000
+                                                                                           1iiilliallndilma
+                                                                                                         lllylliblllllll
+                                                                                                                  e suiibljec
+                                                                                                                           litl ltoilellllxli
+                                                                                                                                           emllp
+                                                                                                                                               illtli
+                                                                                                                                                   ionlllllll
+                                                                                                                                                          unde
+                                                                                                                                                             liilll
+                                                                                                                                                                 r
+other UK Information legislation. Refer disclosure requests to GCHQ on11
+
+
+                                                  TOP SECRET STRAPl
+
+
+                                                                                       TOP SECRET STRAPl
+Ce-Tel
+
+
+Autonomous System: 39151
+                   ~-------------------.,
+                 I  l.'::i "J "l .t!O u A:.:i UeL -:set-~ elekc Tl A:.:                  I
+                  ~~--------------------/--
+                                                                                                --~----.._.rk:
+    ~----------------------------~                                                                                -~~--------------~
+                                                                                                                ~; 1 J               .\~ -~ :'t- ~ l       ' 1---""
+                                                                                                                     W I CL I _L ;;;e:elht~ lnt~n ~t ':J:eM ,
+                                                                                                                                    

@@ -1,0 +1,366 @@
+                    TOP SECRETIISI//NOFORN
+
+
+             NATIONAL SECURITY AGENCY
+             CENTRAL SECURITY SERVICE
+
+
+          (U/IFOUO) CLASSIFICATION GUIDE FOR
+FOREIGN INTELLIGENCE SURVEILLANCE ACT (FISA)IPROTECT
+AMERICA ACT (pAA)IFISA AMENDMENTS ACT (FAA) ACTIVITIES
+                         (2-48)
+
+
+                                   Effective Date: 4 August 2009
+
+                                   Revised Date(s): 8 February 2012
+
+
+                                   Classified by: William M. Crumm
+                                   SIGINT Director
+
+
+                                   Reason(s) for Classification:
+                                   E.O. 12958 1.4(c)
+
+                                   Declassify on: 25 years*
+
+
+                                   Endorsed by: Joseph J. Brand
+                                   Associate Director for
+                                             Community Integration, Policy &
+                                             Records
+
+
+                    'fOP SECRE'I'IISII/NOFORN
+
+
+                              TOP SECRETIISIIINOFORN
+
+
+                                   (U) Change Register
+Change No.                                Change                        Date Made     By
+                                                                         mmJdd/yy   (initials)
+    1.       (U) Added change register.                                  02/07112     nnh
+    2.       (UIIFOUO) Included the two S02 OCA decisions in the 25      02107112     nnh
+             October 2010, "Classification Decision Regarding NSA
+             Activities Conducted under the Foreign Intelligence
+             Surveillance Act Amendments Act" SPF as items 2.1 o. and
+             2.11. Renumbered the rest of section 2 appropriately.
+
+
+                              I'OP SECRET'IISI//NOFORN
+
+
+                                 TOP SECRET//SI//NOFORN
+
+
+(U) NSAlCSS CLASSIFICATION GUIDE NUMBER: 2-48
+
+(U) PUBLICATION DATE:
+
+(U//FOUO) PROJECT ACTIVITY NAME: Foreign Intelligence Surveillance ActlProtect
+America Act/FISA Amendments Act (FISAlPAAlFAA) Activities
+
+(U) OFFICE OF ORIGIN: SID Oversight & Compliance, SV
+
+(U//FOUO) POC: Stephanie Schneider, Chief Oversight & Compliance
+
+(U) PHONE: 966-2479(s)
+
+(U//FOUO) CLASSIFIED BY: S, SIGINT Director, William M. Crumm
+
+(U) DECLASSIFICATION DATE: 25 Years*
+
+        (U/IPOUO) This guide provides classification guidance for FISAIPAAIPAA. FISA
+governs the conduct of certain electronic surveillance activities within the United States and
+against U.S. persons, regardless oflocation, and requires surveillances be authorized by the
+United States Foreign Intelligence Surveillance Court (USFISC), or in certain limited
+circumstances, by the Attorney General. PAA was an interim version of the FISA modernization
+legislation and allowed the DNI and the Attorney General to jointly authorize the acquisition of
+foreign intelligence information concerning persons reasonably believed to be outside the United
+States. FAA is the permanent FISA modernization legislation and is authorized by the USFISC.
+
+      (TS/INF) FISA includes all NSA FISA (to include Business Records, Large Content &
+FAA) and FBI FISA (to include Pen Register Trap Trace).
+
+        (U//FOUO) The phrases, "seeks or obtains FISA authority" and "seeks or obtains PAA
+authority" used throughout this document include the fact that NSA collects/ processes/ analyzes/
+retains/ produces and then disseminates foreign intelligence information and data.
+
+      (U//FOUO) Unless otherwise specified, classification guidance which concern NSA
+FISA activities apply to all forms ofNSA FISA, including FAA.
+
+      (U/IPOUO) Consult with the Office of General Counselor the SID Office of Oversight
+and Compliance for guidance on when FISA or other special authorities are needed to conduct
+SIGINT activities.
+
+       (U/IPOUO) Note: Timetable for FISAlPAAlFAA: FISA, 1978 - present; PAA and
+Continuation, August 2007 - July 2008; FAA, July 2008 - present.
+
+
+                                 TOP SECRET'/ISI//NOFORN
+
+
+                                 TOP SECRET//SIIINOFORN
+
+
+ (U) FISA/PAA/FAA Activities:
+    Description of                 Classification/   Reason    Declassification       Remarks
+     Information                     Markings                       Date
+ 1. GENERAL FACTS
+1.1. (U) The fact that NSA       UNCLASSIFIED        N/A       N/A
+conducts activities under
+Foreign Intelligence
+Surveillance Act (FISA) or
+Protect America Act
+(PAA).
+1.2. (U) The fact that NSA       UNCLASSIFIED        N/A       N/A                (U) Section 2
+targetsl co 11 ectsl processes                                                    provides
+the communications of                                                             classification
+unspecified foreign                                                               guidance when
+governmentsl                                                                      communications
+organizationsl terrorist                                                          entities are
+groupsl individuals under                                                         specified.
+FISAlPAA.
+ 1.3. (U) The fact that          UNCLASSIFIED        N/A       N/A                (U) See Section 2.18
+unspecified selectors are                                                         for classification
+targeted and collected                                                            guidance when
+under FISA/P AA.                                                                  selectors are
+                                                                                  specified.
+  1.4. (U) The fact that the     UNCLASSIFIED        N/A       N/A
+  P AA allows electronic
+  surveillance of
+  communications of persons
+  reasonably believed to be
+  foreign and outside the
+  U.S.
+  1.5. (U) The fact that NSA     UNCLASSIFIED        N/A       N/A                (U) Identifying a
+. acquires foreign                                                                specific
+  intelligence information                                                        communications
+  from or with the assistance                                                     provider would
+  of an unspecified                                                               make this fact
+  communications provider                                                         classified.
+  to collect P AA-authorized
+  data.
+  1.6. (SIIREL TO USA,           SECRETII            1.4(c)*   25 Years*
+  FVEY) The fact that PAA-       REL TO USA, FVEY
+  authorized activities were
+  or may be conducted at an
+  unspecified
+  communications facility in
+  the U.S.
+  1.7. (SIIREL TO USA,           SECRETII            I.4(c)*   25 Years*          (SIIREL TO USA,
+  FVEY) The fact that the        REL TO USA, FVEY                                 FVEY) The CIA
+  Foreign Intelligence                                                            also receives this
+  Surveillance Court (FISC)                                                       raw data.
+  approved, on 22 July 2002,                                                      (U//FOUO)
+  a motion to allow NSA to                                                        Classified based on
+
+
+                                 -rop SECRET'//SI//NOFORN
+
+
+                                  TOP SECRET//SIIINOFORN
+
+
+receive raw data from                                                       Docket number 02-
+Court-authorized electronic                                                 431, 22 July 2002.
+surveillance and physical
+search acquired by the FBI
+of international terrorist
+groups, their agents, and
+related targets.
+1.8. (S/IREL TO USA,              SECRETII           1.4( c)*   25 Years*   (TSIISI//NF) For
+FVEY) The fact that FBI           REL TO USA, FVEY                          FBI Pen Register
+obtains FISA                                                                Trap Trace (PRITT),
+counterterrorism court                                                      classification is
+orders on behalf ofNSA.                                                     TOP SECRETIISI/!
+                                                                            NOFORN.
+  1.9. (S/IREL TO USA,            SECRETII           1.4(c)*    25 Years*   (S/IREL TO USA,
+  FVEY) The fact that FBI         REL TO USA, FVEY                          FVEY) This will
+ enables FISA-authorized                                                    apply to either NSA-
+ surveillances, without                                                     or FBI-secured court
+  identification of targets, on                                             orders.
+  behalf ofNSA.
+, 1.10. (SIISI/IREL TO USA,       SECRETIISI/!       1.4(c)*    25 Years*
+  FVEY) The fact that NSA         REL TO USA, FVEY
+ acquired or acquires
+  signaling, dialing, routing
+  and addressing information
+ of electronic
+  communications targeted
+  under PAA from
+  communications service
+  providers.
+  1.11. (UI/FOUO) The             UNCLASSIFIEDII     Ex. 3*     N/A         (U//FOUO) These
+  association of any              FOUO                                      data labels will be
+  RAGTIME data labels,                                                      applied to FISA raw
+  e.g., RAGTIME-C, etc.,                                                    traffic to ensure that
+  with NSA FISA or PAA                                                      only those who are
+  activities.                                                               properly trained to
+                                                                            handle, retain, and
+                                                                            disseminate FISA or
+                                                                            PAA -authorized
+                                                                            collection may do
+                                                                            so.
+1.12. (CllREL TO USA,             CONFIDENTIAL!!     1.4(c)*    25 Years*
+FVEY) The fact that NSA           REL TO USA, FVEY
+FISA surveillances are
+subject to an Interagency
+Review Panel (IRP) policy
+approval process, with or
+without mention of the
+specific participants in that
+process or their roles.
+2. (U) TARGETING/COLLECTION/PROCESSING
+ 2.1. (U) The fact that NSA       SECRETIISI!!       1.4(c)*    25 Years*
+ seeks or obtains FISA            REL TO USA, FVEY
+
+
+                                   l'OP SECRE'I//SI//NOFORN
+
+
+                               TOP SECRET//SIIINOFORN
+
+
+authority against a
+specified country, with        at a minimum
+identification of specific
+foreign target facilities or
+their locations outside of
+the U.S.
+2.2. (U) The fact that NSA     TOP SECRETIISI!!   1.4(c)*    25 Years*
+seeks or obtains FISA          NOFORN
+authority against a
+specified country, with
+identification of specific
+foreign target facilities or
+their locations inside the
+U.S.
+2.3. (U) The fact that NSA     TOP SECRETIISI!!   1.4(c)*    25 Years*   (U//FOUO) When
+seeks or obtains FISA          NOFORN                                    the foreign target
+authority against a                                                      entity or location is
+specified country, without                                               not specified, the
+identification of specific                                               default is that the
+foreign target facilities or                                             activity could be
+their locations.                                                         taking place in the
+                                                                         U.S., and therefore
+                                                                         such information is
+                                                                         classified at the
+                                                                         TOP SECRETIISI!!
+                                                                         NOFORN level in
+                                                                         accordance with 2.2
+                                                                         above.
+2.4. (TSIISIIINF) The fact     TOP SECRETIISI!!   1.4(c)*    25 Years*   (TSIISIIINF) The
+that NSA seeks or obtains      NOFORN                                    classification level is
+FISA authority against an                                                TOP SECRETIISI!!
+international organization                                               NOFORN regardless
+inside the U.S., with or                                                 of whether the
+without identification of                                                international
+specific communications                                                  organization is
+entities.                                                                specified for which
+                                                                         NSA is seeking or
+                                                                         obtaining FISA
+                                                                         authority.
+2.5. (TSIISIIINF) The fact     TOP SECRETIISI!!   1.4(c)*    25 Years*
+that NSA seeks or obtains      NOFORN
+FISA authority against an
+international organization
+that includes 2nd Party
+governments, with or
+without identification of
+specific foreign target
+entities or locations.
+
+2.6. (TSIISIIIREL TO           TOP SECRETIISI!!   1.4( c)*   25 Years*   (TSIISIIIREL TO
+USA, FVEY) The fact that       REL TO USA, FVEY                          USA, FVEY) The
+NSA seeks or obtains FISA                                                classification level is
+authority, if necessary,                                                 TOP SECRETIISI!!
+
+
+                                rap SECREI'//SI//NOFORN
+
+
+                              TOP SECRETI/SIIINOFORN
+
+
+against an international                                               REL TO USA,
+organization outside of the                                            FVEY regardless of
+U.S. that does not include                                             whether the
+2nd Party governments,                                                 international
+with or without                                                        organization is
+identification of specific                                             specified for which
+foreign target entities.                                               NSA is seeking or
+                                                                       obtaining FISA
+                                                                       authority.
+2.7. (TSIISI/INF) The fact    TOP SECRETIISII/   l.4(c)*   25 Years*   (TSIISI/INF) The
+that NSA seeks or obtains     NOFORN                                   classification level is
+FISA authority against                                                 TOP SECRETIISII/
+financial or commercial                                                NOFORN regardless
+organizations, with or                                                 of whether the
+without identification of                                              financial or
+specific target entities or                                            commercial
+locations.                                                             organization is
+                                                                       specified for which
+                                                                       NSA is seeking or
+                                                                       obtaining FISA
+                                                                       authority.
+2.8. (TSIISI/INF) The fact    TOP SECRETIISII/   1.4(c)*   25 Years*
+that NSA seeks or obtains     NOFORN
+FISA authority against an
+agent of a foreign power in
+the U.S., with or without
+specific foreign target
+entity locations.
+2.9. (U//FOUO) The fact       TOP SECRETIISII/   1.4(c)*   25 Years*   (U//FOUO) Refer to
+that NSA seeks or obtains     NOFORN                                   the FAA web site
+FISA authority against                                                 located at
+specified U.S. persons.                                                httn:1I siteworks .nsal
+                                                                       'In id=9969 for
+                                                                       additional
+                                                                       information
+                                                                       concerning FAA
+                                                                       authority.
+
+                                                                       (U) When the U.S.
+                                                                       person is not
+                                                                       specified, this fact is
+                                                                       UNCLASSIFIEDII
+                                                                       FOR OFFICIAL
+                                                                       USE ONLY.
+2.10. (U) The fact that       UNCLASSIFIED       N/A       N/A         (UIIFOUO) S02
+NSA conducts activities                                                OCA decision, 25
+and/or targets and collects                                            October 2010,
+under FAA against an                                                   "Classification
+unspecified person.                                                    Decision Regarding
+                                                                       NSA Activities
+                                                                       Conducted under the
+                                                                       Foreign Intelligence
+                                                                       Surveillance Act
+
+
+                               lOP SECRET'IISIIINOFORN
+
+
+                                TOP SECRETIISlIINOFORN
+
+
+                                                                          Amendments Act"
+2.11. (U) The fact that,        UNCLASSIFIED       N/A        N/A         (U//FOUO) S02
+pursuant to sections 702,                                                 OCA decision, 25
+704 and/or 705 of the FAA,                                                October 2010,
+NSA conducts electronic                                                   "Classification
+surveillance activities                                                   Decision Regarding
+and/or targets and collects                                               NSA Activities
+against an unspecified                                                    Conducted under the
+person.                                                                   Foreign Intelligence
+                                                                          Surveillance Act
+                                                                          Amendments Act"
+2.12. (U) The fact that         UNCLASSIFIED       N/A        N/A         (U) See Sections
+NSA seeks or obtains FISA                                                 2.11,2.12, and 2.15
+authority or sought PAA                                                   for classification
+authority against                                                         guidance when
+unspecified terrorists or                                                 terrorists or terrorist
+terrorist groups.                                                         groups are specified.
+2.13. (U) The fact that         SECRETIISI/I       1.4(c)*    25 Years*   (

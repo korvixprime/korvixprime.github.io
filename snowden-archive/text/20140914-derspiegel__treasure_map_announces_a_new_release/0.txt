@@ -1,0 +1,125 @@
+SIDToday - TREASUREMAP Announces a New Release
+
+
+                  DYNAMIC PAGE --HIGHEST POSSIBLE CLASSIFICATION IS
+                   TOP SECRET II SI I TK II REL TO USA AUS CAN GBR NZL
+
+
+                (UIIFOUO) TREASUREMAP Announces a New Release
+       FROM: NTOC, Office of Technology Development (V45)
+
+
+                                                                         1 o£4
+
+
+SIDToday - TREASUREMAP Announces a New Release
+
+
+       Run Date: 0 1/ll/20 11
+       (S//REL) On 10 Janu ary, the Office of Technology Development (V45) released a
+       new version ofTREASUREMAP, the global IP network-mapping and -exploration
+       system.
+          • TREASUREMAP on NSANet: https:Uweb.treasuremap.proj.nsa.ic.gov:7002
+            /treasuremap/web/guest/1
+          • TREASURE MAP on JWICS: https ://gateways.mall.nsa.ic.gov/treasuremap/
+          • TREASUREMAP on SIPR: http://web.treasuremap.proj.nsa.smil.mil/
+       (S//REL) The TREASUREMAP system provides a near real-time, interactive map of
+       the global Internet. ult shows you the public Internet, everywhere, as it is today ...
+
+            ~ TREASUREMAP l ogo
+
+
+       (S//REL) This release ofTREASUREMAP on NSANet and]WICS includes many new
+       features:
+          • Reorganized search pane for increased networking analysis
+          • Export router configurations as OPNET File( .rna); ability to export all router
+            configurations at once*
+          • Increased traceroute query speed
+
+
+                                                                                                2 o£4
+
+
+SIDToday - TREASUREMAP Announces a New Release
+
+
+          • Router Telnet access list records now available for routers 'INith configuration
+            files*
+          • You now have the ability to identify IPv4 tunneling through IPv6 tunnels (new
+            icons)*
+          • Improved identification and sel ection enhancements, such as:
+                o Select contained routers directly from registered netblock nodes and
+                  prefix nodes to determine which IP's are within the specified range
+                o Copy and paste from summary pane which provides detailed information
+                  on selected nodes in a graph
+                o Enhanced graph find menu options to easier identify targets on a graph
+                o Data source information more easily accessible on the fly in the Help
+                  menu (Ctrl+Alt+S)
+                o Improvements made to the Graph Compare tool to more easily identify
+                  changes with the Highlight Layers feature
+                o With one click in the outline view you are able to find any node or link in
+                  your graph
+                o New watermarks will indicate if it is an Analytic Capable Graph*
+          • New double-click functionality
+                o Double-click a network interface, router interface, network, netblock,
+                  prefix or switch to graph public routers
+                o Double-click a wireless access point to show wireless reports
+                o Double-click a cluster to expand
+          • Double click on a saved TREASUREMAP file to automatically launch the
+            TREASUREMAP application to more easily view your graphs and tables
+          • Enhanced clustering options
+                o New Automated Cluster options which allow you to create clusters by
+                  various attributes including AS, Range of IPs, Country and more
+                o Ability to drag and drop nodes into clusters and you can now add and
+                  attach notes to clusters
+          • New option to Show MAC Su mmaries*
+          • Enhanced website functionality
+                o Query and view Tracerou tes from the TREAS UREMAP website's
+                  Advanced Query tab
+                o Parse IP and MAC addresses from text with the IP MAC Parser now on
+                  the TREASUREMAP website's Tools tab.
+       * (U//FOUO) NSANet users only.
+       (U//FOUO) Everyone with access to NSANet or Intelink with a valid PKI certificate
+       can access the system. Type "Q'O TR£ASUREMAP" in your browser and download
+       the new system today!
+                                 office would like to see a demonstration, please contact
+                                                or call our TREAS UREMAP Help Desk at
+
+
+                                                                                                3 o£4
+
+
+SIDToday - TREASUREMAP Announces a New Release
+
+
+                                                      or send an email to
+
+
+                                                  (U//FOUO) SIDtoday
+                                                 11
+
+
+                                                  artic les may not be
+                                                     republished or
+                                                    reposted outsi de
+                                                  NSANet without the
+                                                   consent of 50121
+                                                   ( DL sid comms):•
+
+
+                                                   DYNAMIC PAGE --
+                                                  HIGHEST POSSIBLE
+                                                  ClASSIFICATION IS
+                                                 TOP SECRET I I SI I TK
+                                                  II REL TO USAAUS
+                                                     CAN GBRNZL
+                                                    DERIVED FROM:
+                                                    NSA/CSSM 1-52,
+                                                  DATED 08 JAN 2007
+                                                   DECLASSIFY ON:
+                                                       20320108
+
+
+                                                                            4 o£4
+
+

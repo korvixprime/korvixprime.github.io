@@ -1,0 +1,311 @@
+ligence Information Reports (IIRs), as
+     described further in Section V, infra. TSC will also coordinate with Fusion Centers on law
+     enforcement and other ENCOUNTERS impacting their Area of Responsibility. This
+     coordination will include a request for record enhancing information from the Fusion Center,
+     which if received, will be added to the subject's KNOWN or SUSPECTED TERRORIST record.
+
+       5.14.1 Any new TERRORISM INFORMATION recorded in, or attached to an EMA record by
+             TSC will be provided to NCTC via an automated ingest process.89 Such daily ingests of
+             EMA records update NCTC's TIDE to reflect the fact of the ENCOUNTER, any new
+             identifiers used to confirm the KNOWN or SUSPECTED TERRORIST POSITIVE MATCHES, or
+             those identified in an IIR. Once TIDE has been updated, an automated ingest from
+             TIDE to TSDB is used to update the various TSDB subsets (e.g., No Fly or Selectee
+             Lists). At this point, the process is complete and the watchlisting, screening and law
+
+8y
+  An "automated ingest" is one where the contents of T S C ' s E M A records are incorporated into N C T C ' s FIDE
+database via a system-to-system transfer of information that identifies new or changed information. This process allows
+N C T C to spot KNOWN or SUSPECTED TERRORIST records that have been amended or updated. This process also
+accommodates the transfer of attached ENCOUNTER PACKAGES received from SCRF.F.NF.RS. In those instances, the
+ENCOUN TER PACKAGES appear as attachments to the KNOWN or SUSPECTED TERRORIST record. ENCOUNTER PACKAGE
+attachments must be moved to another system in order to give the broader counterterrorism community access to the
+TERRORISM INFORMATION. That process is described in Section V, infra.
+
+
+     UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                            Page | 70
+
+
+     UNCL ASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                 enforcement communities have the most current and thorough TERRORISM INFORMA TION
+                 available about a KNOWN or SUSPECTED TERRORIST. Most—but not all—of that
+                 TERRORISM INFORMATION is available in a structured format as part of the KNOWN or
+                 SUSPECTED TERRORIST record (e.g., discrete elements such as a date of birth, country of
+                 origin). The unstructured TERRORISM INFORMATION, while also in digitized format (e.g.,
+                 a computer disk, a scanned image of a business card, an encountering officer's report), is
+                 handled by NCTC.
+
+     5.15 NCTC Actions. NCTC will post to TIDE Online any digitized ENCOUNTER PACKAGE it
+          receives from TSC or directly from a SCREENER. ENCOUNTER PACKAGES can be found under
+          the subject's main page.
+
+V.      ROLES AND RESPONSIBILITIES FOR UPDATING EXISTING KNOWN
+        OR SUSPECTED TERRORIST RECORDS AND NOMINATING NEW
+        KNOWN OR SUSPECTED TERRORISTS BASED ON INFORMATION
+        FROM POSITIVE ENCOUNTERS
+
+     5.16 This section describes the roles and responsibilities of the watchlisting, screening, and
+          counterterrorism communities for exploitation and analysis of the TERRORISM INFORMATION
+          lawfully collected and shared when there is a POSI TIVE MATCH to a KNOWN or SUSPECTED
+          TERRORIST. In this context the following definitions apply:
+
+
+          5.16.1 " I N I T I A L R E V I E W " means a quick review of the ENCOUNTER PACKAGE to identify
+                obvious, new TERRORIST IDENTIFIERS about the KNOWN or SUSPECTED TERRORIST.
+
+          5.16.2 " A D V A N C E D A N A L Y S I S " means a thorough review of the TERRORISM INFORMATION
+                contained in an ENCOUNTER PACKAGE obtained as a result of the ENCOUNTER with the
+                KNOWN or SUSPECTED TERRORIST. ADVANCED ANALYSIS includes the adding of
+                TERRORIST IDENTIFIERS to existing KNOWN or SUSPECTED TERRORIST records and
+                identifying new KNOWN or SUSPECTED TERRORISTS who should be nominated through
+                the existing nomination process. In this context, ADVANCED ANALYSIS is being done on
+                a tactical matter related to the specific KNOWN or SUSPECTED TERRORIST to identify
+                information useful in "connecting the dots" between and among that KNOWN or
+                SUSPECTED TERRORIST and other KNOWN or SUSPECTED TERRORISTS or potential KNOWN
+                or SUSPECTED TERRORISTS. It is also when the need for foreign language translation
+                services will be identified.
+
+          5.16.3    " T A R G E T E D A N A L Y S I S " means further exploitation of a targeted set of ENCOUNTER
+                 PACKAGES and ADVANCED ANALYSIS products to assist in identifying TERRORIST trends
+                 and changes to methods, tactics, and practices. ENCOUNTERS for TARGETED ANALYSIS
+                 are selected using contemporaneous threat criteria and research in additional
+                 repositories. Contemporaneous threat criteria includes association with a priority
+                 terrorist group (e.g., NIPF Tier I or II); ENCOUNTERS with KNOWN or SUSPECTED
+
+
+       UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+     Page | 71
+
+
+UNCL ASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+           TERRORISTS designated as No Fly or associated with violent activity; or at the request of
+           any Department or Agency that identifies a need.
+
+5.17 Results of INITIAL REVIEW, ADVANCED ANALYSIS, and TARGETED ANALYSIS efforts
+     (collectively, "Exploitation") by Departments or Agencies will be reported to the watchlisting,
+     screening and counterterrorism communities using standard templates when available.
+
+     5.17.1   TSC Actions.
+
+           5.17.1.1   First Stage Review. TSC actions with KNOWN or SUSPECTED TERRORIST
+                ENCOUNTERS occur in two stages.      The first stage occurs when the ENCOUNTERING
+                AGENCY and TSC exchange TERRORIST IDENTIFIERS to determine whether the
+                individual is watchlisted (i.e., a POSITIVE MATCH to a TSDB record). TSC records
+                any new TERRORIST IDENTIFIERS provided during this stage in TSC's EMA
+                application.
+           5.17.1.2 Second Stage Review. The second stage occurs after TSC has confirmed
+                 there is a POSITIVE MATCH to a KNOWN or SUSPECTED TERRORIST. For each
+                 POSITIVE MATCH to a KNOWN or SUSPECTED TERRORIST, the TSC's Office of
+                 Intelligence (TSC/Ol) will generate an IIR for dissemination to the
+                 counterterrorism community that provides a summary about the KNOWN or
+                 SUSPECTED TERRORIST ENCOUNTER (e.g., basic facts about the ENCOUNTER such as
+                 date, time, and place). If available at the time the initial IIR is prepared, TSC/OI
+                 will conduct an INITIAL REVIEW of the ENCOUNTER PACKAGE and provide a
+                 thumbnail summary of the TERRORISM INFORMATION. For example, a summary
+                 might highlight the existence of a new KNOWN or SUSPECTED TERRORIST ("KNOWN
+                 or SUSPECTED TERRORIST was traveling with three other associates not previously
+                 identified in the car where the explosives were found in a hidden compartment") or
+                 the possibility that new TERRORIST IDENTIFIERS are available ("approximately 80
+                 pages carried by the KNOWN or SUSPECTED TERRORIST were converted to electronic
+                 documents ranging from the KNOWN or SUSPECTED TERRORIST'S calendar/address
+                 book to bank account and credit card numbers").
+
+     5.17.2    National Media Exploitation Center Actions. Much of the TERRORISM
+           INFORMATION generated by ENCOUNTERS from a person who is a POSITIVE MATCH to a
+           KNOWN or SUSPECTED TERRORIST is expected to be in a foreign language that may hinder
+           prompt exploitation. The National Media Exploitation Center (NMEC) has the
+           capability to translate foreign language information and the experience necessary to
+           understand the efforts used to hide their activities. When TSC receives ENCOUNTER
+           PACKAGES with information in a foreign language, or when NCTC receives them
+           directly from an ENCOUNTERING AGENCY, TSC or NCTC will forward/notify NMEC that
+           it has the action to translate the ENCOUNTER PACKAGE. Once the ENCOUNTER PACKAGE
+           has been translated and returned to TSC and NCTC, the assigned roles and responsibility
+           for exploitation will apply.
+
+
+  UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                            Page | 72
+
+
+       UNCL ASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+             5.17.3    FBI Actions. The majority of the FBI's ENCOUNTERS with KNOWN or SUSPECTED
+                   TERRORISTS occur in the United States.    The FBI has ADVANCED ANALYSIS responsibility
+                   for ENCOUNTER PACKAGES on KNOWN or SUSPECTED TERRORISTS for whom the FBI has
+                   an open investigation, no matter where the individual is encountered. If the FBI does
+                   not have an open investigation on a KNOWN or SUSPECTED TERRORIST encountered in the
+                   United States, or if the KNOWN or SUSPECTED TERRORIST is a U.S. PERSON, then TSOU
+                   will send a lead directing the appropriate FBI field office to conduct an assessment of
+                   the individual and the ENCOUNTER circumstances to determine whether to open a
+                                                           QO      •
+
+                   preliminary or full investigation. This assessment includes ADVANCED ANALYSIS
+                   packages when provided by ENCOUNTERING AGENCIES. If no investigation is opened, an
+                   IIR will be sent to the NOMINATING AGENCY and NCTC which will be used to enhance
+                   the TIDE record with additional FBI-derived information.
+             5.17.4    DHS l&A Actions. DHS I&A has ADVANCED ANALYSIS responsibility for
+                   ENCOUNTER PACKAGES where the KNOWN or SUSPECTED TERRORIST is denied entry,
+                   denied ESTA, denied boarding, or is subject to a no board recommendation at a foreign
+                   location, or identified through ICE's visa security processes.
+
+             5.17.5     NCTC Actions. On occasion, DOS, USAID, and foreign governments have
+                   ENCOUNTERS with KNOWN or SUSPECTED TERRORISTS, usually in the form of a record
+                   ENCOUNTER (e.g., the KNOWN or SUSPECTED TERRORIST has submitted an application for
+                   a benefit like a visa or grant or information is provided to the United States by a foreign
+                   government). NCTC has ADVANCED ANALYSIS responsibility for ENCOUNTER PACKAGES
+                   in these instances.
+
+                   5.17.5.1     For TARGETED ANALYSIS, NCTC offers this capability for a select set of
+                          ENCOUNTER PACKAGES based on internal or interagency tasking.      Since all
+                          ADVANCED ANALYSIS products created by FBI, DHS, or NCTC will be
+                          disseminated to the U.S. Government via an IIR, these materials are available to
+                          any organization seeking to further exploit specific ENCOUNTERS. NCTC will
+                          leverage these ADVANCED ANALYSIS products as part of its typical intelligence
+                          analytic process to highlight emerging threats, issues or concerns.
+
+             5.17.6 A chart depicting the roles and responsibilities by Department or Agency may be
+                   found at the end of this Chapter.
+
+VI.        RESPONSIBILITY TO COORDINATE ANY ACTIONS
+           CONTEMPLATED BASED ON INFORMATION FROM ENCOUNTERS
+           WITH A KNOWN OR SUSPECTED TERRORIST
+
+      90
+        Under governing authorities, the EBI can conduct "assessments" for an authorized purpose, such as obtaining
+      information about a threat to national security, without a particular factual predication. T o open an investigation -
+      whether a "preliminary" or " f u l l " investigation - there must be a specific factual predication.
+
+
+           UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+      Page | 73
+
+
+        UNCL ASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+       5.18 Information Sharing MOU Requirements. Departments and Agencies are reminded of
+            their agreement to provide transparency between and among them with regard to their
+            "activities to preempt, prevent, and disrupt TERRORIST attacks against U.S. PERSONS and
+            interests.91" As a practical matter, that type of transparency demands, to the greatest extent
+            possible, prior coordination with affected Departments or Agencies before action within a
+            Department or Agency's authorities is taken based on TERRORISM INFORMATION from a person
+            who is a POSITIVE MATCH to a KNOWN or SUSPECTED TERRORIST. For example, FBI, Central
+            Intelligence Agency (CIA) or DOD, as lead counterterrorism Agencies in their respective
+            domains, must be consulted prior to taking any action based on ENCOUNTERS with a person
+            who is a POSITIVE MATCH with KNOWN or SUSPECTED TERRORIST. This guidance is subject to
+            existing policies and coordination procedures when action against or pertaining to the KNOWN
+            or SUSPECTED TERRORIST is contemplated.
+
+       5.19 Requests for Withholding of Action. In certain circumstances, law enforcement or the 1C
+            may request that a SCREENER not take action (e.g., not to refuse the visa, to allow individual to
+            enter the United States, to not deny an individual to obtain an immigration benefit or access to
+            the secure area of an airport) although action may be taken under the law. This request, to the
+            extent practicable, shall be in writing, by a senior official, and include a statement of
+            justification and risk mitigation. Departments and Agencies will establish mutually
+            acceptable processes and procedures to implement a detailed plan.
+
+VII.        EXAMPLES OF TERRORISM INFORMATION TYPICALLY
+            AVAILABLE FROM ENCOUNTERS
+
+       5.20 The following examples of various types of ENCOUNTERS and the type of information typically
+            generated from those ENCOUNTERS is offered to assist Departments and Agencies in
+            understanding what additional or new information may become available as a result of
+            following the guidance provided in this document.
+
+              5.20.1    Ports of Entry. Types of documents that could be included in the ENCOUNTER
+                     PACKAGE typically include:
+                       1. Business cards
+                       2. Copies of passport and visa entries
+
+       91
+         See Paragraph 3(b) of the Information Sharing MOU (Appendix 5): "Reciprocity and Transparency. All information
+       collected by any entity relevant to the missions and responsibilities of any other covered entities should be shared, to the
+       greatest extent possible, between and a m o n g all covered entities. Likewise, the parties agree that, to the greatest extent
+       possible, there should be transparency between and a m o n g the covered entities with regard to their activities to preempt,
+       prevent, and disrupt TERRORIST attacks against U.S. PERSONS and interests. Except as otherwise specified in this
+       Agreement, or mandated by relevant Federal statutes or Presidential Directives, procedures and mechanisms for
+       information sharing, use, and handling shall be interpreted and implemented consistently and reciprocally regardless of
+       the role a particular covered entity plays as a provider or recipient of covered information. In other words, for example,
+       international TERRORISM INFORMATION collected by the Border Patrol should be shared by D H S with the IC to the same
+       extent foreign intelligence information on TERRORISM is shared by the 1C with D H S . "
+
+
+            UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                          Page | 74
+
+
+UNCLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+               3.   Driver's license
+               4.   Resumes
+               5.   Conference literature
+               6.   Correspondence not in possession of the U.S. Postal Service.
+               7.   Letters of introduction
+               8.   Checks, bank deposit slips
+               9.   Calendar/schedule
+              10.   Address book
+              11.   Notepad entries
+              12.   Mariner's certificates
+              13.   Telephone data
+              14.   Location and duration of previous travel stops on current or past travel
+                    itinerary
+
+     5.20.2     Law Enforcement E N C O U N T E R S . Information collected from law enforcement
+            ENCOUNTERS with a person who is a POSITIVE MATCH to a KNOWN or SUSPECTED
+            TERRORIST can include any information that would be collected when a law enforcement
+            officer speaks with a KNOWN or SUSPECTED TERRORIST. Typically information that
+            could be included in the ENCOUNTER PACKAGE can include, but is not limited to:
+                1. Associates
+                2. Telephone numbers (home, business, cell, pager, or fax)
+                3. Other forms of identification
+                4. Physical descriptors
+                5. Family members
+                6. Occupation and work history
+                7. Travel plans or history
+                8. Vehicle information
+
+     5.20.3     Visa Applications. A typical DOS ENCOUNTER PACKAGE with a person who is a
+            POSITIVE MATCH to a KNOWN or SUSPECTED TERRORIST will be a visa application for
+            entry to the United States, which identifies basic information about the encountered
+            KNOWN or SUSPECTED TERRORIST and the ENCOUNTER. Types of documents that could
+            be included in the ENCOUNTER PACKAGE typically include:
+                1. I lome and work address
+                2. Copies of passport and visa entries
+                3. National Identification Number (if applicable to the country)
+                4. Phone numbers (home, business, cell, pager, or fax)
+                5. Sponsorship information (when available, to include individual's
+                      name/Company/Government, address and contact information)
+                6. Family member names (e.g., spouse, parents, children)
+                7. Police Certificates (if applicable)
+                8. Biometrics (Photos and Fingerprint Identification Number (FIN))
+                9. Resumes (when applying for business visas)
+               10. Letters of introduction
+
+
+  UN CLASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page | 75
+
+
+UNCL ASSI FI ED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+           11.   Military related documents
+           12.   Education
+           13.   Prior travel
+           14.   Occupation and work history
+           15.   Financial information used to support visa application including bank
+                 statements, salary slips/letters, property records
+           16.   Photos
+           17.   Email

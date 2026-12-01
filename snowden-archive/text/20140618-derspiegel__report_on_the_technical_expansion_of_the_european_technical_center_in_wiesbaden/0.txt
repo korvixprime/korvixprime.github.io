@@ -1,0 +1,73 @@
+        (C//REL) NSA C o m m u n i c a t i o n s Hub in Europe Is M o d e r n i z e d
+
+Director, European Technical Center (F25)
+Run Date: 10/20/2011
+
+(C//REL) Introduction: The European Technical Center (ETC) in Wiesbaden,
+Germany, is NSA's primary communications hub in t h a t p a r t of the world, providing
+communications connectivity, SIGINT collection, and data-flow services to NSAers,
+
+
+                                                                                          1 of 3
+
+
+warfigliters and foreign p a r t n e r s in Europe, Africa and the Middle East, That's why
+it is essential t h a t ETC's capabilities keep u p with t h e demand,..
+
+
+(C//REL) On 19 September, NSA officials* proudly hosted a ribbon-cutting
+ceremony to officially mark t h e completion of GODLIKELESION •• ETC's
+Communications Center modernization project. The p r o j e c t initially b e g a n as a
+limited effort to a d d r e s s challenges in cooling, e g u i p m e n t configuration, cable
+m a n a g e m e n t , and space in t h e room. Over time t h e effort grew into a much
+b r o a d e r joint p r o j e c t to completely rebuild the room f r o m the ground up into a
+state-of-the-art communications center.
+
+
+            ETC ribbon cutting
+
+
+(C//REL) Many y e a r s of high operations tempo and expansion had resulted in
+incorrect rack configurations, p o o r airflow, insufficient rack size, installation
+shortcuts, s u b s t a n d a r d safety and security measures, inconsistent cable
+m a n a g e m e n t , and lackluster documentation. In early 2010, over 150 power
+supplies failed over several months, spurring an a g r e e m e n t b e t w e e n NSA's I&L,
+Technology Directorate and ETC leadership to expand t h e scope of t h e
+GODLIKELESION project to include a new supporting power i n f r a s t r u c t u r e ,
+
+(C//REL) The GODLIKELESION project was completed in seven phases, all without
+any interruption to t h e mission data flowing through ETC, Work alternated
+b e t w e e n Enterprise IT Services (T3) and I&L elements to replace legacy flooring
+and e g u i p m e n t racks; close partnering among t h e organizations allowed for timely
+completion of t h e various p h a s e d tasks. As an example, all e g u i p m e n t supporting
+communications for 27 Third Party p a r t n e r dataflows was moved, re-installed and
+documented within 12 days,
+
+(U//FOUO) The work completed by I&L included new Uninterrupted Power Supply
+(UPS), UPS distribution system, grounding system, r a i s e d access floor, rack p o w e r
+distribution elements (PDE), and computer room air-conditioner (CRAC) units and
+
+
+                                                                                                 2 of 3
+
+
+condensation piping, ETC p a r t n e r e d with T32 personnel to remove 81 legacy racks,
+Install 89 n e w e q u i p m e n t racks, move 253 pieces of equipment, install 5,668 feet of
+new fiber, and create 1,076 p a q e s of documentation. The new racks r e p r e s e n t a
+670% increase in available e q u i p m e n t space with coolinq capacity doubled from
+2009 conditions. The newly outfitted space will provide reliable and robust IT,
+communications, and data-transport services for t h e foreseeable future.
+
+
+(U) Notes:
+
+* (U//FOUO) Hostinq t h e event w e r e ]                 ¡Director of t h e Eurot
+TochnictUC enter, t o q e t h e r with|                       Chief, NCEUR;|
+            Director, Technoloqy Directorate,- Mr. |                     I Assistant Deputy
+Director for Data Acquisition; and                         iChief, Installations and
+Facilities Services,
+
+
+                                                                                                3 of 3
+
+

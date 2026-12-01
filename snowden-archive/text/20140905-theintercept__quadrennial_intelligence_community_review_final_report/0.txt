@@ -1,0 +1,304 @@
+SECRET//REL TO USA, FVEY
+
+
+SECRET//REL TO USA, FVEY
+
+
+SECRET//REL TO USA, FVEY
+
+
+SECRET//REL TO USA, FVEY
+
+
+SECRET//REL TO USA, FVEY
+
+
+                           Final Report
+                                  April 2009
+
+
+SECRET//REL TO USA, FVEY
+
+
+SECRET//REL TO USA, FVEY
+
+
+SECRET//REL TO USA, FVEY
+
+
+                                                  SECRET//REL TO USA, FVEY
+
+
+(U) FOREWORD
+
+(U) If one does not consider the long-range future, one will never cease to be surprised. The Director of
+National Intelligence (DNI) has an annualized planning/programming process to guide short-term (1-5 years)
+perspectives. The National Intelligence Strategy (NIS) and Vision 2015 provide mid-term (5-10 years) perspec-
+tives. The Quadrennial Intelligence Community Review (QICR) provides an essential long-term piece, looking
+out between 10 and 20 years. This longer term view complements shorter term assessments, challenges basic
+assumptions, exposes the potential risks of extrapolating tomorrow’s needs from today’s conditions, and
+examines missions and capabilities in light of alternative futures.
+
+
+(U) This report describes the results of the 10-month QICR. Building on the National Intelligence Council’s
+Global Trends 2025: A Transformed World, experts from across the Intelligence Community (IC), other U.S.
+departments and agencies, academia, think tanks, and industry assessed the implications of the year 2025 for
+the IC.
+
+
+(U) QICR 2009 developed alternative future scenarios based on Global Trends 2025 to explore concepts and
+capabilities the IC may need to fulfill critical missions in support of U.S. national security. It does not purport
+that any one future will materialize, but rather outlines a range of plausible futures so that the IC can best
+posture itself to meet the range of challenges it may face.
+
+
+(S//REL) This Final Report summarizes six concepts for how the IC may need to operate by 2025. Of particular
+note, QICR 2009 identifies three concepts that are critical to the success of the IC across a wide range of future
+scenarios (“safe bets”) and suggests that these concepts merit attention in the IC’s longer term planning
+efforts, including the NIS, Intelligence Planning Guidance, and other guidance documents. The first concept
+is the development of a sensing and learning environment capable of handling massive amounts of infor-
+mation (Sentient Enterprise). The second is the adoption of a more dynamic and tailored customer-services
+model (Segmented Customers, Differentiated Services). The third is the adoption of an expeditionary mindset
+that can project operational capability and enhanced analytic connectivity in both physical and virtual
+venues (Responsive Presence).
+
+
+(U) We hope this report will stimulate spirited debate and rigorous thinking as to how the IC can best posture
+and prepare for a range of future environments.
+
+
+David R. Shedd
+Deputy Director of National Intelligence
+Policy, Plans & Requirements
+
+
+                                                                            Quadrennial Intelligence Community Review Final Report 2009
+
+                                                  SECRET//REL TO USA, FVEY                                                                i
+
+
+                                                      SECRET//REL TO USA, FVEY
+
+
+     (U) EXECUTIVE SUMMARY
+     (U) Introduction. The Quadrennial Intelligence Community Review (QICR) 2009 used scenario-based analysis to help the Intel-
+     ligence Community (IC) consider how to best minimize strategic surprise and manage institutional risk to meet challenges that
+     may emerge by 2025.
+
+     (C//REL) Drawing on the National Intelligence Council’s Global Trends 2025: A World Transformed, QICR made three key assump-
+     tions about the future landscape for intelligence. First, other actors will increase in power and relevance relative to the United
+     States. Second, the information environment will radically transform in scope, complexity, and intensity, with intelligence targets
+     operating seamlessly and simultaneously between the physical and virtual worlds. Third, customers and the IC workforce will be
+     “digital natives” with different operating models and expectations for how to perform and leverage the business of intelligence.
+
+     (U) Concepts for Intelligence in 2025. In this landscape, certain organizing principles for performing intelligence functions—
+     “concepts” in this report—could help turn future challenges into opportunities. QICR identified three concepts (“safe bets”) that
+     appear critical to the success of the IC across a wide range of possible futures and therefore merit consideration in today’s long-
+     term planning activities.
+
+       • (C//REL) Sentient Enterprise is an IC that creates a sensing and learning environment for humans and intelligent machines to
+          analyze “exabytes” of data in near-real time to generate and test hypotheses, autonomously process and evaluate insights to
+          cue collection, and self-update/self-correct.
+       • (C//REL) Segmented Customers, Differentiated Services envisions an IC postured to provide more customized tools, products,
+          and services to an expanding set of customers with different styles and end uses.
+       • (C//REL) In Responsive Presence, the IC has an expeditionary intelligence capacity to deploy small teams to hostile (physical or
+          virtual) environments with minimal infrastructure, while readily drawing on more diverse and instantly collaborative analytic
+          expertise to guide operations and directly leverage the insights gained.
+
+     (U) “Strategic hedges” are concepts deemed highly relevant in some possible futures but less relevant in others, which the IC may
+     need to develop as circumstances warrant.
+
+       • (C//REL) Technology Acquisition by All Means envisions the IC aggressively employing a mix of overt means, clandestine
+          penetration, and counterintelligence tactics to address severe U.S. technological erosion vis-à-vis near-peer competitors and
+          global corporations.
+       • (C//REL) In Human Terrain in the Virtual World, the IC confronts environments dominated by non-state actors, requiring uncon-
+          ventional human collection methods with more flexible sets of analytic partners to track highly empowered, cyber-immersed
+          individuals and groups.
+       • (C//REL) Money Mastery describes an operating concept that requires the IC to compensate for the possible loss of access to
+          reliable financial and economic data (at the global, national, and sector levels) by penetrating corporations, foreign finance
+          ministries, central banks, and market participants to create an “economic operating picture.”
+
+     (S//REL) Conclusion. Four broader implications arise from the QICR 2009. First, the IC will have to manage highly fluid relation-
+     ships to deal with the dynamism of a more competitive national security environment. Second, it will need to manage a singular
+     operational architecture to deal with the new ways that a greater volume of information will flow. Third, the IC will need to main-
+     tain strong information and identity assurance to address the likely erosion in its technological advantage and the new dynamics
+     of the digital medium. Fourth, the IC will need to change the role of the intelligence officer to deal with a dynamic external envi-
+     ronment and adapt to new customer needs. To posture the IC to deal with these implications, QICR suggests the value of further
+     study by appropriate IC elements in the areas of policy, regulation, and law; organization and structure; workforce management;
+     and information and identity assurance.
+
+
+ii                                                    SECRET//REL TO USA, FVEY
+
+
+                                     SECRET//REL TO USA, FVEY
+
+
+(U) TABLE OF CONTENTS
+
+
+     (U) INTRODUCTION							                                                  1
+          (U) Methodology							                                              1
+          (U) Key Assumptions						                                           2
+
+
+     (U) CONCEPTS FOR INTELLIGENCE IN 2025				                                5
+          (U) Safe Bet: Sentient Enterprise					                              6
+          (U) Safe Bet: Segmented Customers, Differentiated Services		        8
+          (U) Safe Bet: Responsive Presence					                              10
+          (U) Strategic Hedge: Technology Acquisition by All Means		          12
+          (U) Strategic Hedge: Human Terrain in the Virtual World		           14
+          (U) Strategic Hedge: Money Mastery				                              16
+
+
+     (U) CONCLUSION							                                                    19
+
+
+                                                             Quadrennial Intelligence Community Review Final Report 2009
+
+                                     SECRET//REL TO USA, FVEY                                                          iii
+
+
+SECRET//REL TO USA, FVEY
+
+
+SECRET//REL TO USA, FVEY
+
+
+                                                 SECRET//REL TO USA, FVEY
+
+
+(U) INTRODUCTION
+
+(U) Every 4 years, the Intelligence Community (IC)            from seven recognized geo-strategic scenario sets
+assesses the most challenging issues it could face            developed by public, private, U.S., and foreign sources.
+beyond the standard planning cycle. This process is           (See the QICR Scenarios Report, January 2009, for a full
+known as the Quadrennial Intelligence Community               discussion of the scenarios.)
+Review (QICR).
+                                                              (U) The scenarios served as the basis for analysis of
+(U) QICR 2009 was a scenario-based strategic planning         missions the IC might be asked to perform in support
+activity that looked out to the year 2025 and consid-         of national objectives and the concepts and capabili-
+ered alternative future environments (i.e., “scenarios”),     ties the IC would need to perform these missions. (The
+missions the IC might be called on to perform, and the        four scenarios are summarized in the figure on page
+concepts and some illustrative capabilities that would        2.) Each scenario implied a core set of missions for the
+be needed to fulfill those missions. This Final Report        IC that was not exhaustive but highlighted the key de-
+summarizes the key findings and recommends next               mands customers would likely place on the IC in 2025
+steps to help position the IC to address the challenges       beyond the array of established intelligence activities:
+of the future.
+                                                                  • (C//REL) World Without the West: Although a coali-
+(U) Methodology                                                      tion of four well-armed competitor states calls for
+                                                                     continued robust military analysis, understanding
+(U) The QICR 2009 applied best practices of scenario
+                                                                     energy, natural resources, and technological inno-
+planning used in both industry and government. Using                 vation emerges as a critical mission for the IC.
+as a starting point Global Trends 2025: A Transformed
+                                                                  • (C//REL) BRIC’s* Bust-Up: As the United States
+World, produced by the National Intelligence Council
+                                                                     struggles to maintain its world standing amidst
+(NIC), QICR developed four scenarios that were de-
+                                                                     competing and insular blocs, the IC is predomi-
+signed to be divergent, plausible, challenging, and rel-
+                                                                     nantly focused on economics and commercial
+evant to the IC. These scenarios are not predictive, but
+                                                                     science and technology (S&T) missions.
+illustrate the range of possible challenges we might
+confront. QICR organized the scenarios along two key              • (C//REL) Politics Is Not Always Local: With non-state
+                                                                     affinity groups driving international politics, the
+dimensions of uncertainty—the relative importance
+                                                                     IC is focused on transnational threats, particularly
+of the nation-state and the extent of global coop-
+                                                                     crime and cyber attack.
+eration—and then incorporated additional relevant
+features of possible future environments gleaned
+
+
+                                                              *
+                                                                  (U) The acronym BRIC refers to Brazil, Russia, India, and
+                                                              China, or more generally, the big developing economies.
+
+
+                                                                           Quadrennial Intelligence Community Review Final Report 2009
+
+                                                 SECRET//REL TO USA, FVEY                                                            1
+
+
+                                                SECRET//REL TO USA, FVEY
+
+
+    (U) QICR Scenarios
+
+
+      • (C//REL) October Surprise: Amidst the rise of mega-     them and consider long-lead development of essential
+         corporations as the purveyors of traditional state     elements, while monitoring ongoing events to assess
+         functions, the IC focuses on uncovering economic,      whether more aggressive action is appropriate.
+         financial, and corporate ground truth, as well as on
+         providing early warning on outbreaks of infectious     (U) The QICR process also delineated sample capabili-
+         disease and natural disasters.                         ties to clarify the intent and impact of these concepts
+                                                                for activities, people, technology, etc. These capabilities
+    (U) QICR developed concepts to illustrate how today’s
+                                                                are not meant to be either definitive or exhaustive, but
+    operating model will have to change for the intel-
+                                                                rather serve as a starting point for further analysis.
+    ligence enterprise to remain effective. QICR identified
+    two sets of concepts. Concepts that were critical to the
+                                                                (U) Key Assumptions
+    success of the IC across all the scenarios were labeled
+    “safe bets,” indicating that we should begin planning       (C//REL) Based on the NIC’s Global Trends 2025 study,
+    for their eventual adoption. Concepts that were critical    the QICR identified three key assumptions that set
+    to only one or two scenarios were deemed “strategic         the context for the future posture of the IC. First, the
+    hedges,” implying that we should experiment with            United States will remain among the most prominent
+
+
+2                                               SECRET//REL TO USA, FVEY
+
+
+                                                  SECRET//REL TO USA, FVEY
+
+
+forces in world politics, but the relative ascent of           Information will also move at ever increasing speeds,
+other state and non-state actors across the full range         and it will exist in greater ranges of formats that
+of power dimensions—military , economic, technologi-           change more frequently.
+cal, and social—will place new and different demands
+on the IC.                                                       • (C//REL) Most intelligence targets will increasingly
+                                                                    operate simultaneously in the physical and virtual
+  • (C//REL) The proliferation, differentiation, and                worlds, requiring the IC to adopt a seamless ap-
+     sophistication of actors in global politics will               proach between the two domains as well.
+     make it far more difficult to access targets
+     (whether in the physical or virtual world),                 • (C//REL) Balancing intelligence with the protection
+     maintain a consistent and continuous presence,                 of privacy and civil liberties will be even more chal-
+     and influence populations.                                     lenging in 2025. The IC will need socially, constitu-
+                                                                    tionally, and politically acceptable ways to handle
+  • (S//REL) With more tenuous U.S. technological                   exponentially more information no matter what
+     leadership in key sectors such as biotechnology,               future comes to pass. In many cases, meeting the
+     nanotechnology, and computing, the IC may have                 challenge will come down to more effective data
+     less unilateral advantage in critical intelligence             management. Automated analysis of “anonymized”
+     capabilities (e.g., penetrating encrypted informa-             data could detect threats much earlier without
+     tion networks).                                                infringing upon privacy. Role-based access could
+  • (S//REL) The IC will increasingly rely on information           help mitigate the risk of abuse.
+     and communication technology that is at least
+     partly of foreign origin, rendering critical IC func-     (C//REL) The third key assumption about the operating
+     tions more vulnerable to attack or manipulation in        environment of 2025 is that IC customers and part-
+     increasingly hard-to-detect ways.                         ners will be “digital natives” and will have a signifi-
+                                                               cantly different set of expectations of the IC. They will
+(C//REL) The second key assumption about the world in          tend to behave in two fundamentally different ways,
+2025 is the transformation in the information (and             both of which contravene current orthodoxy.
+thus cyber) environment, specifically in the volume,
+velocity, and variability with which information flows           • (U) Having grown up with the likes of Wikipedia,
+between and among individuals, groups, and states.                  Facebook, Flickr, and Google Earth, customers will
+This new environment will be enabled by two paral-                  be accustomed to building their own context, un-
+lel and reinforcing phenomena: the incorporation of                 derstanding, and in many cases, technical details.
+sensors and processors into many more items (from                • (U) Customers will be much less reliant on official
+weaponry to foodstuffs) and almost universal access to              intermediaries and much more comfortable reach-
+inexpensive networked computing and communica-                      ing out directly to networks of experts and data
+tions technologies. As such, there will be an exponen-              (whether or not they are inside the IC).
+tial increase in the amount of data of all types poten-
+tially available to the IC, its U.S. Government customers,
+hostile governments, and adversary non-state actors.
+
+
+                                                                         Quadrennial Intelligence Community Review Final Report 2009
+
+                                                  SECRET//REL TO USA, FVEY                                                         3
+
+
+SE

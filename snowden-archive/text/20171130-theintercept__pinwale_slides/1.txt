@@ -1,0 +1,362 @@
+                                                       Ed1;
+                                                                                                                                L,oa.d
+                                                                       SGRNSPe,YNKE                              Btm ove
+       Betr'le'Ve
+                MeuO'.na        OH                         •            OF
+                                                                       SQX
+       send Resucls To          c1equ 1c1e                 •           Sl OVTl-lEAR
+                                                                                 l
+        Modello Vse:            Non •                      •           SUGAA+W.f LEX
+                                                                                          •
+            ,,
+                                               •
+                  Visibiltty Group                 F,om                I        To
+
+IR.::..II                                                                                      '.                                                   -
+                                     Sate O~ ;     r;:n                                                                     I
+                                                                                                              New-QueryNamll!            'lj
+--
+
+                TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                                                                             17
+
+
+    (U) Date Range - Enter the date range in the From and To
+    fields. It is important to remember to leave the fields blank
+    for the PINWALE_DI SSEM as it is a continuous running
+    search.
+    (U) Visib ility Group Table - By clicking the Add you are
+    able to insert the visib ility groups and the date range into
+    the Visibility Group table. Please note that if there is no
+    data for any day \vithin the date range you will get an
+    informational window popping up and saying "Data is not
+    available for the entire date range specified".
+            -   (U) Max Docs/Max Hits - Max Docs limits the number
+                of documents that ,viii be returned by the queries
+                associated with a Full Search. tvla x Hits limits the
+                nun1ber of bits that wi ll be returned by the queries
+                associated with a Hits Only query. Keep in n1ind that
+                the system lirnits are 20,000 Max docs and I000000
+                Max hits.
+                (U) Save Days - Detenn ines the length of tirne that the
+                results from a search 1111111remain in the folder manager.
+
+
+TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123             18
+
+
+'I UIS: Nu:1.1,Se,,r c h fd1101 [mod1hcdl                                                                                              r;:,@(g_
+
+                                                                                                                                         tit Ip
+
+
+N--i
+    ~
+    .....
+Searel\fr'lfOm'l&IIOtl
+  .{!leJos~FISAprU
+                          Q... ~ ~ I ~
+                       '-· .... .... -
+                          .....
+                                                JQesc.l{ptlon
+                                                                 -
+                                                          ·ln Hsoc1atu           , n SEA
+                                                                                              ~
+                                                                                              ·-·                                            I
+oa1ese1ee11on                                                                                 OUetyAssotla_lloo
+
+       Seite:hEn,gioe                                            a Vl!!l>
+                                                                        U"R!.Q!,.._                                        Edit
+        seaftl'I ~e :
+                                   PINWALE_DISSEM •
+                                   FUii SHreh             •
+                                                                 PSC-Tb'I
+                                                                 SORNSPC·'ttll<E
+                                                                                      -
+                                                                                      •                       "'"
+                                                                                                            8•move         l,oad
+      ae111eve
+             Mtlad3ta.             ON                     •      SQF
+                                                                 SOX
+      SfD,dAts',11:STO             ckqulck                •      STOU™EART
+       Moelel
+           ToVse·                 None                    •      SVO>JHW.fl.EX
+                                                                                      •
+           f !,in'I('fn"(')lllriDO ~                          TOCV"NYIIM
+                                                                     Q!?l,1
+I                                              I                                          I
+      ..
+     11      1~ r i•llltf 2, •• ,          1         .
+                                                   f,{! 111      ,.        Ii.
+    Remove   I                                                                            !
+                                       S~Oays : !D                                                       NewOuertt~sme.l           I
+·-                                     "
+
+
+                    TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                                                                  19
+
+
+•   (U) Query Association Area - This area conta ins a list of queries
+    associated with the search as well as functions to edit the queries.
+    Re1nember if you do not wish to submit a query you had prev iously
+    open ed in the editor, you must remove it from the association list,
+    before hitting the submit button.
+•   (U) Nev, Que1y Na1ne - This is probabl y the easies t function in
+    PIN WALE. Type the query na1ne then either press the Return or
+    Enter keyboard button s or click the Ne\\' button. Try and use
+    something related to what you are going after.
+•   (U) Query Button s
+               -   New - Creates a new query and is given the name in the New Query
+                   Name Field
+                   Edit - Opens a selectedquery fromthe QueryAssociation List, or
+                   brings the selected que1ywindow to the front if multiple queries are
+                   open
+               -   Ren1ove- Simplyremovesthe selectedqueries from the Query
+                   Association List. Keep in mindthat the queriesarc not deleted from
+                   the Saved Queries fofdcr.
+                   Load - Opensthe Load Query dialog box, allowing you the user to
+                   add a personal or shared Saved Que1y.
+
+
+         TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                20
+
+
+, lUS NlollllJ SM1cl'o [d, t o, {modW-11ad)                                                                                                 (g .Q.®
+                                                                                                   ,r<"'I
+
+
+    "' ..... 0..
+[ ii•                 l!u• ,Y     i,e arcl'l                                                                                                  tf• lp
+
+
+  jJ         =•
+                 rill ~ _!J~
+                          -·                   b ••
+                                                                                -                  ~
+                                                                                                   .....
+ S.~hlnforn»tton
+ tlam • t;s o,a ~Aon 1                          l1Qei.tnpl0ft.:'ll~ nsocu tn          111   sv.                                                   I
+ O.lla~on:
+
+         8f¥'(1!£~                PIHWALE_DISSIM ..
+                                                           • 1......-. .......
+                                                                   FSC.Tor!                  _:i
+                                                                                                                 ....I ••~ I
+                                                                                                       M~od.:IIIOn
+
+
+                                                                                                            I
+          Suitn ll1i•             Full sea.rch            •        SQRNSPC-
+                                                                         'rt lk'.E                          l .&•mov• l           J.o•• I
+        aemMMtt:lcl~II
+         $1(!1JRtt1111JTo
+                        ·
+                                  ON
+                                  ckqukk
+                                                          •
+                                                          •
+                                                                   ""
+                                                                   ""
+                                                                   .-,                        i ""-""'
+          ~To        VW           Hone                    . -·- ---       "'1.fUX            ~
+
+                                                                                             •
+
+                "                              •
+                                                              To
+
+
+        Add     f~ i•llti-      ftntt,1D   I          om
+                                                      .
+                                                                   I
+                                                                                  .
+  Rtmov• J
+                 .                                                                                                                           -
+                                       ,~om ·li:J                                                            N-011orrH   1111
+                                                                                                                            1 I        •
+..
+ ~ rl Sl,Jlrt l                                                    ~Qf (El
+  F~e SE•l)p •          optio n s Forms
+                    TOP SECRET!/COMINTt/202&1 123                         .:,
+ Dosu ipllorf~
+   r,1eft);M.011ttr 1
+                                                                              I
+ •
+                                                                              I
+        TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                                                                                   21
+
+
+(U) Query Forn1s - Vary in complexity from the Smart
+  Form , which performs syntax for1natting to the Freeform
+  which requires you to forn1at the entire query in the
+  11ativequery language.
+
+
+a. Valid LIONHEART_FUSION (RW) forms are
+   SmartForm, SmartFor1n II, Fi elded Search , and
+   Freeform
+
+b. Valid LIONROAR/PINWALE_DISSEM (PSL) forn1s
+   are SmartFor1n, S1nartForm II, Zoned Search, String-
+   Smart Forn1, Set Ops , and Freefor1n
+   Select "Smartform "
+
+       TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   22
+
+
+ , UIS N•nn           s.~,.h I d,10, lmod!htclj                                                                                                ";""_@®
+
+
+     ...
+f: ilt       i41C        A•t<Y t•mri
+                                                                                                                                                     ~·"
+        - -I
+   ~ -· °'-
+' hn.fl~~'°"
+             _!j ! !J -
+                      ~                           IE]
+
+
+                                         -- -
+ Ne          ~:IS.#     prH                           Q.011<ll~(lft ~n   ·"'~"'!.!1'1.•
+                                                                                     ,,. st.o.                                                         I
+ OJ!lt&tltdlon
+
+            SN1t11El'1~              PINWM.E_01'1(M •
+                                     F'u•t • m h               •
+                                                                        1-,J..-..O~
+                                                                        !PS0,1'"1
+                                                                                         ;.,,
+                                                                                                .
+                                                                                                        0Utl)'M~•~
+
+                                                                                                                          .... ..
+                                                                                                                       8 tll'IO\l t   _l.01d
+                                                                         S~SPC ·vtw.E
+             e.lfCII ""''
+           ft~Mofl1'..ICUUI          ON                        • ~" ,,,,                                ....,,,
+           $f(Jll fttwllt To         CIC~UiCk                  • ~..,,,.
+                                                                 Isa<
+             lfC,O~T
+                   tVtt            I Hon•                      . ~"""'""""'•
+                f                                                  To
+                                                  •
+  I ...
+  :R.tlMY!,
+                 -fi:"'""'         CN•p     j
+                                                       fNffl
+                                                          .              I          To
+                                                                                    .               I
+                                         ........E:]                                                                 NptO'*Y_Nlftlt
+
+..
+  ...""-'"'
+   F -'•     H-•nit•        Optl,O .QI
+                                                                                                                                               "'~   l!I
+
+
+ Ottcnf:OQll
+    rttt,oimOllt., 1                     ·-
+                                         FNe FOt'JlltOU•f'Y
+
+
+                                         SIIUIU' Otffl It
+                                         s.ro,,
+                                         Strll'I Q • SmanF onn
+                                                                          RETJ:COMINTf!Z02911n
+                                                                                                                                                     ~
+
+                                         Z.on,crS•1rth
+                                         F1, 10,4 SHrcri
+                                     .JI OC Fletcf form
+                                                                                                                                                     :d
+         TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                                                                                      23
+
+
+(U) As you type the terms into a fo1m the native
+  rendition of the term will be displayed above the
+  field for information and feedback purposes.
+  (U) When using forms associated with RW, if
+  you type something incon·ect, the feedback will
+  tum red, ale11ing you to the fact that the term
+  needs to be fixed in some way.
+   ;...-Enter FISA target case notations in the fields/
+        blanks.
+
+
+      TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   24
+
+
+' UIS "-'~ ......... l(h I cl!IOI (mod!lfitd)                                                                                                         ~I ®
+......                  .Qu.ry      a ea rch                                                                                                               tl • lp
+
+
+r~ ~~ _!]~ _!1!
+Sf"'1'11W!ffllkn
+                                                                                                        ~
+                                                                                                                                                              .I
+                                                                                                                              ..,, ..
+NIQI~ jOSOf!Su.tH                                J QtWg. ~J!,•tM(Httto                         In SU
+OAt S•ttoofl
+       $twP>(~                    " PIHWAU!,..OISSEM .,.
+                                                              .
+                                                                     ..,.,.       .. .                  Out,,..-..O<IJl!Ofl
+
+
+         Stl •UIl'l'S'I
+      ijtlr-       -aaiu          .""
+                                    Full SH rCh
+                                                              •
+                                                                     PSC.T•ct
+                                                                     to,:111$1>¢-'!M!I
+
+                                                                     "'                                 ir·="
+                                                                                                                        R•mov•            LH IS
+
+
+      $tOtl RHlllt To
+        ~ITOV&f                     ....
+                                    Ck~\lkl                   •
+                                                              •
+                                                                     ""
+                                                                     -~-
+                                                                     t'fO'-'nlE,tJtt
+
+                                                                     '"""""'"" .
+
+ 111.
+     ...
+  em,w• I
+               ~
+
+
+                   s
+                       vi.- •-or.     •-
+                                             '
+                                                    FA a
+                                                      .
+                                                                     I                 To
+                                                                                         .
+
+                                       $,rt01n liJ                                                                   ,...~,~-·
+..
+ ...
+...C..~111
+         ll ·b\' • OPooat             'Offll
+                                        '
+                                                                                                                                                      d' .r Iii
+
+
+                                                                                                                                                            ~
+                                                          TOP Sl CFIETJfCOMINTtn0::29112:J
+OOK                H._a:!~"10        ,n $t• ~,a\              (Ollt-<t1 ...
+                              ~   flh111tl
+ ,_,,              1 OOCUMEHT •
+                          .
+                                                          '
+                                                                     .. ...   . ....· .~ l .. . -·. -
+                                                                                                         !~~-':~               ·-····i"                .
+                                                                                                                                                  I    ~
+   ~Ot'O-U1U                                          OtOOisa
+
+
+                                                                                                                

@@ -1,0 +1,348 @@
+                                                                      TOP SECRET II COMINT
+I   ^   I   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                               Pay attention to that man behind the
+                                             curtain:
+                             Discovering aliens on CNE infrastructure
+
+
+                                                                      CSEC Counter-CNE
+
+                                                                Target Analytics thread
+                                                                 SIGDEV Conference
+                                                                  N S A - J u n e 2010
+                          Safeguarding Canada's security through information       superiority
+                          Préserver la sécurité du Canada par la supériorité de l'information    v v d i   I c l Q c l
+
+
+                                                                       TOP SECRET II COMINT
+I   ^   I   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                       The need for Counter-CNE...
+
+            Foreign and friendly actors often encountered
+            CNE operators do not pursue them beyond their targets
+            Reporting groups need to be made aware
+            OPSEC evaluation is needed
+            Active pursuit of CNE actors: a different ballgame
+
+
+    Safeguarding Canada's security through information                superiority             / n
+    Préserver la sécurité du Canada par la supériorité de             l'information
+                                                                                              Canada
+
+
+                                                                       TOP SECRET II COMINT
+            Communications Security   Centre de la sécurité
+l   +   l   Establishment Canada      des télécommunications Canada
+
+
+                                                            Outline
+
+    • Introduction CCNE at CSEC
+    • CCNE tools and methods
+    •       SNOWGLOBE
+    •       De-confliction
+
+
+    Safeguarding Canada's security through information                superiority             / n
+    Préserver la sécurité du Canada par la supériorité de             l'information
+                                                                                              Canada
+
+
+                                                                    TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                   CCNE Group at CSEC
+
+  •     Part of CSEC CNE operations (KO)
+  •     Recently formed matrix team
+  • Analysts and operators from CNE Operations, IO Reporting
+    Lines and Global Network Detection
+  •     Mandate:
+        -     Provide situational awareness to CNE operators
+        -     Discover unknown actors on existing CNE targets
+        -     Detect known actors on covert infrastructure
+        -     Pursue known actors through CNE
+        -     Review OPSEC of CNE operations
+
+
+  Safeguarding Canada's security through information               superiority             / n   11*1
+  Préserver la sécurité du Canada par la supériorité de            l'information
+                                                                                           Canada
+
+
+                                                                       TOP SECRET II COMINT
+            Communications Security   Centre de la sécurité
+l   +   l   Establishment Canada      des télécommunications Canada
+
+
+                                                     CCNE team
+                                                                         Reverse engineering
+
+             Target development                                                                       nderstand
+                                                                                                    foVeign CNE actors
+
+               Active collection                                                                     oreign CNE
+                                                                                                    persona
+
+                             Passive collection                                       Develop
+                                                                                      ColLrction signatures
+
+    Safeguarding Canada's security through information                superiority                             / n
+    Préserver la sécurité du Canada par la supériorité de             l'information
+                                                                                                              Canada
+
+
+                                                                       TOP SECRET II COMINT
+I   ^   I   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                     CNE Toolkit: WARRIORPRIDE
+
+            WARRIORPRIDE (WP):
+            - Scalable, Flexible, Portable CNE platform
+            - Unified framework within CSEC and across the 5 eyes
+            - Do more with less effort
+                     •    Common framework for sharing code/plugins across the 5 eyes
+                     •    WARRIORPRIDE is an implementation of the "WZOWSKI" 5-eyes API
+
+            - WARRIORPRIDE@CSE/etc. == DAREDEVIL@GCHQ
+            WARRIORPRIDE
+            - xml command output to operators
+            - Several plugins used for machine recon / OPSEC assessment
+
+
+    Safeguarding Canada's security through information                superiority             / n
+    Préserver la sécurité du Canada par la supériorité de             l'information
+                                                                                              Canada
+
+
+                                                                                          TOP SECRET II COMINT
+                  Communications Security               Centre de la sécurité
+l       +   l     Establishment Canada                  des télécommunications Canada
+
+
+                                                                   WARRIORPRIDE
+                                                                         1-Output                                                                        1
+
+                                                                           Transact i o n I d : 138546
+                                                                           Core s t o r a g e f i l e s f o r i m p l a n t       1 2 7 . 0 .. 0 . 1
+    ;
+        - C o m m a n d Prompt - U_Base x
+                                                                          Plugin Store :            c:\Temp\~DF3BE9.tmp
+    pink ¡localhost>               clistpeer
+    pink¡localhost>                rtlist                                 Config Store :            c : \ T e m p \ c o n f i g F i l e S y s .• s y s
+    pi nk ¡ l o c a l h o s t >    sllistplugin                           Hote t h a t t U         command d o e s n o t l i s t p l u g i
+    pink ¡localhost> ?
+    p i n k ¡ l o c a l h o s t > si 1 i s t p e r s i s t e n t
+                                                                                          /                                                                            real work
+    pink¡localhost>                slliststore
+    pink ¡localhost>               cgetimplantid
+    pi nk ¡ l o c a l h o s t >
+
+
+                                                LP Side                                                                                                      Implant Side
+                                                 Plugin                                                                                                       ' Plugin
+                                                                                                                          comms
+
+
+        Safeguarding Canada's security through information                              superiority                                                                  / n
+        Préserver la sécurité du Canada par la supériorité de                           l'information
+                                                                                                                                                                     Canada
+
+
+                                                                      TOP SECRET II COMINT
+•   J*. •   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+            WARRIORPRIDE plug-ins and output
+
+    • Several WP plugins are useful for CCNE:
+            - Slipstream : machine reconnaissance
+            - ImplantDetector : implant detection
+            - RootkitDetector : rootkit detection
+            - Chordflier/U ftp : file identification / retrieval
+            - NameDropper : DNS
+            - WormWood : network sniffing and characterization
+
+
+    • Already used for CNE OPSEC
+
+
+    • Used for precise identification and heuristics
+
+
+                                                                    TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                   WP xml output (raw)
+
+  <?xml version-'1.0" encoding-'UTF-8"?>
+  cresponse xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="U_FileCollectorLp/U_FileCollectorLp_2.15.xsd"><implantl
+      d>51.1.2.160</implantldxtransaction><transactionSource>50.0.0.101</transactionSourcextr
+      ansactionld>320453</transactionldx/transaction><timestamp><TLT>2010-02-
+      23T15:53:06.366</TLT><UTC>2010-02-
+      23T15:47:43.448</UTCx/timestampxerrors><errorPlugin>0</errorPlugin><errorOs>0</error
+      Osx/errorsxcommandlnfo>fcstart</commandlnfoxresponseDetailsxfcstartxstatus>Succe
+      ss</statusxstandbyMode>FALSE</standbyModex/fcstartx/responseDetailsx/response>
+
+
+  Safeguarding Canada's security through information               superiority             / n   11*1
+  Préserver la sécurité du Canada par la supériorité de            l'information
+                                                                                           Canada
+
+
+                                                                           TOP SECRET II COMINT
+                Communications Security    Centre de la sécurité
+  l   +    l    Establishment Canada       des télécommunications Canada
+
+
+                   WP SLIPSTREAM output (parsed)
+[2010/05/18 - 16:28:05 (UTC)] Transaction Id: 582966
+U_SLIPSTREAM - <ssservices>
+Impiantici: <51.8.1.13>
+Timestamp (UTC): 2010/02/09 06:42:42
+
+P A G E : 1 of 1
+
+
+PID       ¡Service Name                   IStatus    |Startup Type   |Service Process Type|Display Name                             |Binary Path
+
+
+924  lAeLookupSvc                      |RUNNING         |AUTOMATIC        | SHARED                 ication Experience Lookup Service                |
+      C:\WINDOWS\system32\svchost.exe -k netsvcs
+0   lAlerter                    |STOPPED       |DISABLED        |SHARED             lAlerter                                  |C:\WINDOWS\system32\svchost.exe -k
+      LocalService                                  |
+3184 |ALG                          IRUNNING       |MANUAL         |OWN P R O C E S S        |Application Layer Gateway Service                   |
+      C:\WINDOWS\System32\alg.exe
+0   lAppMgmt                        |STOPPED       | MANUAL         |SHARED             |Application Management                          |C:\WINDOWS\system32\svchost.exe
+      -k netsvcs                                     |
+924   lAudioSrv                     IRUNNING       IAUTOMATIC          |SHARED            ¡Windows Audio                               |C:\WIND OWS\Syste m 32\svc host, exe
+      -k netsvcs
+0   |BITS                       |STOPPED        ¡MANUAL        ¡SHARED              |Background Intelligent Transfer Service
+      C:\WINDOWS\system32\svchost.exe -k netsvcs                                             I
+0   |Browser                      |STOPPED        ¡AUTOMATIC        ¡SHARED                                                            ¡C:\WINDOWS\system32\svchost.exe
+                                                                                         ¡Computer Browser
+      -k netsvcs                                     |
+1028 |ccEvtMgr                       IRUNNING        |AUTOMATIC        ¡SHARED                                                               ¡"C:\Program Files\Common
+                                                                               I
+                                                                                           ¡Symantec Event Manager
+      Files\Symantec Shared\ccSvcHst.exe" /h c c C o m m o n
+1028 |ccSetMgr                       ¡RUNNING         ¡AUTOMATIC        ¡SHARED                                                               ¡"C:\Program Files\Common
+                                                                                           ¡Symantec Settings Manager
+      Files\Symantec Shared\ccSvcHst.exe" /h c c C o m m o n                   I
+1708 |Cissesrv                      IRUNNING        ¡AUTOMATIC
+      Files\HP\Cissesrv\cissesrv.exe"                                 ¡OWN  | PROCESS          ¡HP Smart Array SAS/SATA Event Notification Service         ¡"C:\Program
+0   |CiSvc                       ISTOPPED       ¡DISABLED        ¡SHARED
+                                                                                     ¡Indexing Service                             ¡C:\WINDOWS\system32\cisvc.exe
+0   ¡ClipSrv                     ISTOPPED        ¡DISABLED
+                                                                ¡OWN P R O C E S S         ¡ClipBook
+
+
+                                                                                                                                                   / n             ii*i
+
+
+                                                                                                                                                   Canada
+                                                                                                                           iO^^m
+
+
+                                                                                         TOP SECRET II COMINT
+                 Communications Security          Centre de la sécurité
+     l   +   l   Establishment Canada             des télécommunications Canada
+
+
+                  WP SLIPSTREAM output... drivers
+U_SLIPSTREAM - <ssdrivers>  (parsed)
+[2010/05/18 - 16:28:06 (UTC)] Transaction Id: 582968
+
+Impiantici: <51.8.1.13>
+Timestamp (UTC): 2010/02/09 06:42:43
+
+PAGE : 1 of 1
+-I                                            i                 i               i
+SCM¡Driver Name                     |Status              ¡Startup Type   ¡Driver Type      ¡Display Name                         ¡Binary Path
+       I
+-I                             I         I                                                                         I
+ ¡ntoskrnl.exe                  ¡RUNNING             |                                                        ¡C:\WINDOWS\system32\ntoskrnl.exe
+ ¡hal.dll                    ¡RUNNING      |                                                               ¡C:\WINDOWS\system32\hal.dll
+                                  ¡RUNNING                   |                                                   ¡C:\WINDOWS\system32\KDCOM.DLL
+ ¡KDCOM.DLL
+                                  ¡RUNNING               |                                                      ¡C:\WINDOWS\system32\BOOTVI D.dll
+ ¡BOOTVID.dll
+       I                        ¡RUNNING            |                                                        ¡ACPl.sys
+ ¡ACPl.sys                        ¡RUNNING                   |                                                 ¡C:\WINDOWS\system32\DRIVERS\WMILIB.SYS
+ ¡WMILIB.SYS
+             I                ¡RUNNING     |                                                               ¡pci.sys
+ ¡pci.sys
+                                ¡RUNNING       |                                                             ¡isapnp.sys
+ ¡isapnp.sys
+                               ¡RUNNING      |                                                              ¡pciide.sys
+ ¡pciide.sys
+                                  ¡RUNNING                   |                                                   ¡C:\WINDOWS\system32\DRIVERS\PCIIDEX.SYS
+ ¡PCIIDEX.SYS
+ ¡MountMgr.sys                     ¡RUNNING       |                                                              ¡MountMgr.sys
+ ¡ftdisk.sys                   ¡RUNNING     |                                                               ¡ftdisk.sys
+ ¡dmload.sys                     ¡RUNNING       |                                                              ¡dmload.sys
+ ¡dmio.sys                      ¡RUNNING      |                                                              ¡dmio.sys
+ ¡volsnap.sys                    ¡RUNNING       |                                                              ¡volsnap.sys
+
+
+         Safeguarding Canada's security through information                             superiority                                                         / n
+         Préserver la sécurité du Canada par la supériorité de                          l'information
+                                                                                                                                                            Canada
+
+
+                                                                    TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                       REPLICANTFARM
+
+  • Extend WP output to a signature based system:
+    REPLICANTFARM
+
+  • Module based parser/alert system running on real-time
+    CNE operational data
+
+  • Custom/module based analysis:
+         -     Actors
+         -     Implant technology
+         -     Host based signatures
+         -     Network based signatures
+
+  Safeguarding Canada's security through information               superiority             / n   11*1
+  Préserver la sécurité du Canada par la supériorité de            l'information
+                                                                                           Canada
+
+
+                                                                                                     TOP SECRET II COMINT
+g , CCNE/Opsec WPID Alerts •
+
+File Edit View History Bookmarks l a a l s Help
+
+<«*         • c                                                                                                                                                                                                                             û   -ME-
+                                                                                                              5
+  Most Visited l j Getting Started             ..j Latest Headlines     * LTT < Operations < TW...                Opsec - klsvn - Trac           CCNE/Opsec Systems ,_, http://obelix/systemInfo/
+
+ _ CCNE/Opsec WPID Alerts                  x     ( J Expioits                                     _ j rrttp://obeli>/                                  CCNE/Opsec WPÏD Alerts                        Q CCNE/Opsec WPID Alerti                    x
+
+
+CCNE/Opsec WPID Alerts
+                                                                                                                                     REPLICANTFARM
+Note that the search is done with the fields as perl regular expressions...
+Example
+
+       Data O     

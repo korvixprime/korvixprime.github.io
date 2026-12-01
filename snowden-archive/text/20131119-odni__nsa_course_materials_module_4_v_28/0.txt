@@ -1,0 +1,299 @@
+                                                     TOP SECRET//SI//NOFORN                              Version 28 (Final)
+                                                                                                         Updated 10/17/11
+                                                                                                  Includes CAO Review feedback
+
+COURSE: (TS//SI//NF) OVSC1205 Special Training on FISA (Analytical)
+COURSE: (TS//SI//NF) OVSC1206 Special Training on FISA (Technical)
+Module 4: (TS//S!//NF) Access, Sharing, Dissemination, and Retention Under the BR and PR/TT FISC Orders
+
+DATE/PREPARER: SLS                              Topic                  Page Classification                      Screen Number
+                                             (U) Module          TOP SECRET//CO MINT//NOFORN                        1 of 27
+                                             Introduction
+                                                Home            Exit            Glossary               Back                 Next
+FRAME ID: 4010
+                                           (U) Module 4
+
+NEXT FRAME ID: 4020                        (TS//SI//NF) Access, Sharing, Dissemination, and Retention Under the BR and PR/TT
+                                           FISC Orders
+
+BACK FRAME ID: n/a
+                                           (U) This module will enable you to:
+                                               • (TS//SI//NF) Distinguish between the analysts authorized to query BR and PR/TT
+ALT TAG:                                          metadata and those authorized to view query results
+GRAPHIC/AV:                                   •   (TS//SI//NF) Recognize the contact chaining restrictions for RAS-approved
+(U) Image of OGC Attorney, HMC                    identifiers
+Character, and SV Character sitting at a
+table                                         •   (TS/ZSIZ/NF) Recognize what constitutes unique BR and PR/TT query results
+                                              •   (TS//SI//NF) Identify limitations that impact the access, sharing, dissemination, and
+                                                  retention of BR and PR/TT query results
+                                              •   (TS//SI//NF) Recognize the BR and PR/TT dissemination tracking requirement and
+                                                  the additional CT nexus requirement for U.S. person identifiers
+
+
+                                                                                                  Derived From: NSA/CSSM 1-52
+                                                                                                                 Dated: 20070108
+                                                                                                         Declassify On: 20360101
+                                                     TOP SECRET//SI//NOFORN
+                                                           Page 1 of 39
+
+
+                                                          TOP SECRET//SI//NOFORN
+
+
+(TS//SI//NF) (OGC Attorney): During this part of our trip we will identify the limitations regarding access, sharing, disseminating, and retaining of BR and
+PR/TT query results.
+
+(U) This module will enable you to:
+    •   (TS//SI//NF) Distinguish between the analysts authorized to query BR and PR/TT metadata and those authorized to view query results
+    •   (TS//SI//NF) Recognize the contact chaining restrictions for RAS-approved identifiers
+    •   (TS//SI//NF) Recognize what constitutes unique BR and PR/TT query results
+    •   (TS//SI,'/NF) Identify limitations that impact the access, sharing, dissemination, and retention of BR and PR/TT query results
+    •   (TS//SI,'/NF) Recognize the BR and PR/TT dissemination tracking requirement and the additional CT nexus requirement for U.S. person identifiers
+
+(TS//SI,'/NF) If you are a technical person, you might be asking yourself if this information is directly applicable to you and your team. Compliance with the
+FISC Orders could be jeopardized by inadvertent or unintended changes in the infrastructure maintained by technical personnel. Therefore, an
+understanding of the requirements outlined in the Orders is important in the event that any technical support functions (data access, presentation,
+underlying system support - both hardware and software, etc.) cause changes to the support infrastructure that would bring NSA's compliance with the BR
+and PR/TT Court Orders into question.
+
+
+                                                          TOP SECRET//SI//NOFORN
+                                                                Page 2 of 39
+
+
+                                                             TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: SLS                                           Topic                       Page Classification                              Screen Number
+                                                  (TS//SI//NF) BR and PR/TT         TOP SECRET//COMINT//NOFORN                                2 of 27
+                                                       Data Access and
+                                                          Governance
+                                                             Home                  Exit          Glossary                      Back                      Next
+FRAME ID: 4020
+                                                 (TS//S!//NF) BR and PR/TT Credentials - who can query, who can view results
+
+                                                                    (TS//SI//NF) Access to BR and PR/TT raw
+NEXT FRAME ID: 4025                                                 metadata and query results is restricted to those
+                                                                    who have the required training and appropriate
+                                                                    credentials
+
+BACK FRAME ID: 4010
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Image of OGC Attorney, HMC
+Character, and SV Character sitting at a
+table
+
+(TS//SI//NF) (SV Character): Access to BR and PR/TT raw metadata and query results is restricted to those who have the required training and appropriate
+credentials. The Office of the Director of Compliance (ODOC) through the Signals Intelligence Directorate's Office of Oversight and Compliance (SV)
+controls access to the BR and PR/TT FISA metadata, ensuring that only those who have completed all of the required training and have been granted the
+appropriate credentials are permitted to touch the metadata.
+
+(TS//SI//NF) Within the analyst workforce, a distinction is made between individuals who are permittedtoauerythedataandthose who are permitted only
+to view the query results. Individuals who are authorized to query BR and PR/TT metadata sets h a v e ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ l c r e d e n t i a l s . Division level
+management within a production center determines when query permissions will be granted to analysts based on a mission need, not solely on completion
+of BR and PR/TT FISA Training. Some technical personnel may also require query access, but their queries are for the purposes of data accuracy and
+integrity, not for target or intelligence analysis. Managers of technical personnel who require query permissions will make the determination in concert with
+their organization's compliance office, usually either SV or TV (the Technology Directorate's office of compliance).
+
+
+                                                             TOP SECRET//SI//NOFORN
+                                                                   Page 3 of 39
+
+
+TOP SECRET//SI//NOFORN
+
+
+TOP SECRET//SI//NOFORN
+      Page 4 of 39
+
+
+                                                               TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: SLS                                             Topic                            Page Classification                            Screen Number
+                                                  (TS//SI//NF) BR and PR/TT Data                       TOP                                         3 of 27
+                                                      Access and Governance                  SECRET//COMINT//NOFORN
+                                                               Home                        Exit       Glossary                          Back                      Next
+FRAME ID: 4025
+                                                 (TS//SI//NF) How Do I Determine Who Has the Proper Credentials?
+
+                                                 (U) Type               access                    check credentials.
+
+NEXT FRAME ID: 4030
+
+
+BACK FRAME ID: 4020
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U//FOUO) View of                  images
+pertinent to checking for credentials
+
+
+(TS//SI//NF) (SV Character): So, how do you determine if an analyst or technical colleague has the appropriate c r e d e n t i a l s ? ^ ^ ^ ^ ^ H s a tool that can
+hglpvouchecksomeoneelse's credentials against your own. From your NSANet machine, t y p e ^ H ^ B n your web browser. This takes you to the
+                              Lookup Utility. Insert the sid of the analyst or t e c h n i c a l w i t h and hit search, the formal accesses you
+share in common are displayed. From that you can determine if they hold t h e ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ p e d e n t i a l s . If the utility is not functioning for
+some reason, you should contact SV4 to verify the individual's credentials before proceeding.
+
+
+                                                               TOP SECRET//SI//NOFORN
+                                                                     Page 5 of 39
+
+
+                                                            TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: SLS                                             Topic                        Page Classification                         Screen Number
+                                                  (TS//SI//NF) BR and PR/TT Data                   TOP                                      4 of 27
+                                                      Access and Governance              SECRET//COMIN T// NOFORN
+                                                      Home              Exit                Glossary                        Back                       Next
+FRAME ID: 4030
+                                                 (U) Auditing and Access
+
+                                                 (TS//SI//NF) The Court Orders require that when the metadata is queried for intelligence
+                                                 analysis purposes that an auditable record be generated.
+NEXT FRAME ID: 4040
+                                                     (TS//SI//NF) The        audit log includes:
+                                                        • Query requests
+                                                        • User login
+BACK FRAME ID: 4025
+                                                        • IP address
+ALT TAG:                                                • Date and time of the access
+GRAPHIC/AV:
+                                                 (TS/ZSIZ/NF) What is the EAR and how does it function as a compliance safeguard?
+(U) Image of OGC Attorney, HMC
+Character, and SV Character sitting at a
+table
+
+(TS//SI//NF) (SV Character): The BR and PR/TT Court Orders require that an auditable record be generated whenever metadata is queried for intelligence
+analysis purposes. When th>               and PR/TT metadata is queried in |           |an automatic audit log is generated to enable appropriate oversight of Comment [SLS1]: Note for audio recording, this
+these Authorities. SV audits ^ ^ ^ ^ ^ q u e r i e s performed by both analysts and technical personnel and reviews the following on a periodic basis:         is pronounced as a w o r d
+
+    •    Query requests
+    •    User login
+    •    Internet Protocol (IP) address
+    •    Date and time of the access
+
+(TS//SI//NF)jyM£^haracter): While these audits are one way to verify that only RAS-approved identifiers are used as seeds to query the BR and PR/TT
+metadata,             the analytic tool used to query this metadata, employs an Emphatic Access Restriction (EAR) software to provide reasonable                    C o m m e n t [ S L S 2 ] : Note for audio recording, this
+assurance that only RAS-approved identifiers are queried by analysts. While the EAR is of great benefit for analysts, it should not lessen awareness and            is pronounced as a word " E A R " (not as letters)
+
+attention to detail while using the NSA tools and applications associated with BR and PR/TT. We'll discuss the EAR in greater detail later in this module.
+
+
+                                                            TOP SECRET//SI//NOFORN
+                                                                  Page 6 of 39
+
+
+                                                        TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: SLS                                       Topic                         Page Classification                     Screen Number
+                                            (TS//SI//NF) BR and PR/TT Data                   TOP                                   5 of 27
+                                                Access and Governance             SECRET//COMIN T// NOFORN
+                                                         Home                   Exit I      Glossary                    Back                    Next
+FRAME ID: 4040
+                                            (TS//SI//NF) Sourcing of BR and PR/TT Metadata Records
+
+                                            (TS//SI//NF) Within NSA's source systems of record, BR and PR/TT metadata records are
+                                            tagged as to their origin, which allows for:
+NEXT FRAME ID: 4050                            • Determining if information is derived from the BR or PR/TT repository
+                                               • Software and other management controls to function properly
+
+BACK FRAME ID: 4030
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Image of OGC Attorney, HMC
+Character, and SV Character sitting at a
+table
+
+
+(TS//SI//NF) (OGC Attorney): Another aspect of data access and governance is the requirement for the sourcing of BR and PR/TT metadata records. As we
+mentioned in Module 2, the metadata must carry unique markings, or tags. These tags allow the analyst to determine if a particular piece of information is
+derived from either the BR or PR/TT repository. In addition, these markings enable the EAR software and other management controls to function properly.
+
+
+                                                        TOP SECRET//SI//NOFORN
+                                                              Page l of 39
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER: 11/23/2010 SLS                      Topic                  Page Classification                                    Screen Number
+                                               (U) Knowledge        TOP SECRET//CO MINT//NOFORN                                      6 of 27
+                                                  Check 1
+                                                   Home            Exit           Glossary                            Back                     Next
+FRAME ID: 4050                                (U) Knowledge Check 1
+
+                                              1. (TS//SI//NF) Identify the individuals or groups below who are authorized to receive and view results of
+NEXT FRAME ID: 4060                           queries that contain BR and/or PR/TTdata(please check all that apply).
+                                                           a) Individuals w i t ^ ^ ^ ^ ^ H ^ ^ l c r e d e n t i a l s
+                                                           b) HMCs with ^ ^ ^ ^ ^ ^ ^ ^ ^ E n d analysts with |
+BACK FRAME ID: 4040                                        c) Technical p e r s o n n e l w i t ^ ^ ^ H c r e d e n t i a l s
+                                                           d) Your office chief and oversight personnel by virtue of their positional responsibility
+ALT TAG:                                                   e) None of the above
+GRAPHIC/AV:
+                                              2. (TS//SI//NF) What should you do before sharing the results of a BRor PR/TT query with a co-worker
+                                              working on a target reasonably believed to be associated with t h e ^ ^ V
+                                                           a) Read your e-mail to see if your co-worker asked youror the information
+                                                           b) Call one of the SOOs in the NSOC to find out if information about your target can be
+                                                               released to your co-worker
+                                                           c) Verify that the co-worker has the proper credentials to have access to BR and PR/TT
+                                                               information
+                                                           d) All of the above
+
+(U) (SV Character): Let's check in and make a few quick notes in our travel journal and see what we remember from this topic.
+
+ANSWERS:                                                                                                     ^
+Question 1. (TS//SI/NF) Correct! a), b), and c) describe individuals and groups holding ^ ^ ^ ^ ^ ^ ^ ^ ^ r e d e n t i a l s .
+(TS//SI/NF) Incorrect. Positional authority does not supersede the requirement to have these specific credentials. Not all managers or SV personnel may
+require these credentials for their specific jobs. The correct answers are a), b), and c).
+
+Question 2. (TS//SI/NF) Correct! Before you share any BR or PR/TT query results with a co-worker, you must first verify that he or she has the proper
+credentials to have access to BR and PR/TT information.
+(TS//SI/NF) Incorrect, The answer is c). Before you share any BR or PR/TT query results with a co-worker, you must first verify that he or she has the
+proper credentials to have access to BR and PR/TT information.
+
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 8 of 39
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+
+DATE/PREPARER:                                           Topic                     Page Classification                           Screen Number
+                                               (TS//SI//NF) Querying the     TOP SECRET//CO MINT//NOF ORN                            7 of 27
+                                                BR and PR/TT Metadata
+                                                         Home               Exit |        Glossary          |         Back           |         Next
+FRAME ID: 4060
+                                               (TS//S!//NF) Analyst Queries of the BR and PR/TT Metadata
+
+                                               (U) Have RAS, will query? How?
+NEXT FRAME ID: 4070                            (TS//SI//NF) How do I recognize BR and or PR/TT results, and what are "unique" results?
+
+                                               (U) Once I have results, how do I handle them? Are there any restrictions?
+BACK FRAME ID: 4050
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Display and fade out the questions
+shown as an intro to the topics to be
+covered in this section.
+
+(U) For the transcript paragraph spoken by
+the Technical Character, consider using a
+creative treatment that shows the character
+for a brief period and then fades her out
+(perhaps a news bulletin or a postcard??).
+(TS//SI//NF) (HMC Character): In this section of the module, we'll cover how analysts query the BR and PR/TT metadata. In addition, we'll go into detail on
+what constit

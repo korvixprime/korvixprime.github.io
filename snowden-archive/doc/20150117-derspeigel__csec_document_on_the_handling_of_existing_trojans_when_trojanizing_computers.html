@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSEC Document On The Handling Of Existing Trojans When Trojanizing Computers · Snowden Archive · Korvix Prime</title>
+  <meta name="description" content="Full-text search of the Snowden documents published by news outlets from 2013 to 2018, with dates, outlets and classification markings.">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="CSEC Document On The Handling Of Existing Trojans When Trojanizing Computers · Snowden Archive · Korvix Prime">
+  <meta property="og:description" content="Full-text search of the Snowden documents published by news outlets, 2013 to 2018.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../snowden-archive/archive.css">
+</head>
+<body class="page-graph page-archive">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html" aria-label="Korvix Prime home">
+        <img src="../../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../../index.html#cover">What we cover</a>
+        <a href="../../index.html#latest">Latest</a>
+        <a href="../../index.html#about">About</a>
+        <a href="../../usaid-files-graph.html">USAID Files</a>
+        <a href="../../snowden-archive.html">Snowden Archive</a>
+        <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="d-title">
+      <div class="wrap">
+        <p class="muted"><a href="../../snowden-archive.html">← Back to search</a></p>
+        <div class="page-hero">
+          <span class="section-label">Snowden Archive · Der Spiegel · 2015-01-17</span>
+          <h1 id="d-title">CSEC Document On The Handling Of Existing Trojans When Trojanizing Computers</h1>
+        </div>
+        <p><a class="btn btn-ghost arc-pdf" href="../pdfs/2015/20150117-derspeigel__csec_document_on_the_handling_of_existing_trojans_when_trojanizing_computers.pdf" rel="noopener">Open the original PDF</a></p>
+        <dl class="arc-meta"><dt>Published</dt><dd>2015-01-17 by Der Spiegel</dd><dt>Pages</dt><dd>30</dd><dt>File size</dt><dd>3.9 MB</dd><dt>Text source</dt><dd>Embedded PDF text</dd><dt>Highest marking found</dt><dd>None detected</dd><dt>Markings found</dt><dd>None detected</dd><dt>Declassify on</dt><dd>None found</dd><dt>Dates mentioned</dt><dd>None found</dd><dt>File name</dt><dd>20150117-derspeigel__csec_document_on_the_handling_of_existing_trojans_when_trojanizing_computers.pdf</dd></dl>
+        <p class="arc-nav"><a data-prev href="20150117-derspeigel__csec_document_about_the_recognition_of_trojans_and_other_network_based_anomaly.html">← Previous document</a> <a data-next href="20150117-derspeigel__document_explaining_the_role_of_the_remote_operations_center_roc.html">Next document →</a></p>
+        <details class="arc-text" open><summary>Extracted text</summary><pre id="t">TOP SECRET II COMINT
+I   ^   I   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                               Pay attention to that man behind the
+                                             curtain:
+                             Discovering aliens on CNE infrastructure
+
+
+                                                                      CSEC Counter-CNE
+
+                                                                Target Analytics thread
+                                                                 SIGDEV Conference
+                                                                  N S A - J u n e 2010
+                          Safeguarding Canada&#x27;s security through information       superiority
+                          Préserver la sécurité du Canada par la supériorité de l&#x27;information    v v d i   I c l Q c l
+
+
+                                                                       TOP SECRET II COMINT
+I   ^   I   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                       The need for Counter-CNE...
+
+            Foreign and friendly actors often encountered
+            CNE operators do not pursue them beyond their targets
+            Reporting groups need to be made aware
+            OPSEC evaluation is needed
+            Active pursuit of CNE actors: a different ballgame
+
+
+    Safeguarding Canada&#x27;s security through information                superiority             / n
+    Préserver la sécurité du Canada par la supériorité de             l&#x27;information
+                                                                                              Canada
+
+
+                                                                       TOP SECRET II COMINT
+            Communications Security   Centre de la sécurité
+l   +   l   Establishment Canada      des télécommunications Canada
+
+
+                                                            Outline
+
+    • Introduction CCNE at CSEC
+    • CCNE tools and methods
+    •       SNOWGLOBE
+    •       De-confliction
+
+
+    Safeguarding Canada&#x27;s security through information                superiority             / n
+    Préserver la sécurité du Canada par la supériorité de             l&#x27;information
+                                                                                              Canada
+
+
+                                                                    TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                   CCNE Group at CSEC
+
+  •     Part of CSEC CNE operations (KO)
+  •     Recently formed matrix team
+  • Analysts and operators from CNE Operations, IO Reporting
+    Lines and Global Network Detection
+  •     Mandate:
+        -     Provide situational awareness to CNE operators
+        -     Discover unknown actors on existing CNE targets
+        -     Detect known actors on covert infrastructure
+        -     Pursue known actors through CNE
+        -     Review OPSEC of CNE operations
+
+
+  Safeguarding Canada&#x27;s security through information               superiority             / n   11*1
+  Préserver la sécurité du Canada par la supériorité de            l&#x27;information
+                                                                                           Canada
+
+
+                                                                       TOP SECRET II COMINT
+            Communications Security   Centre de la sécurité
+l   +   l   Establishment Canada      des télécommunications Canada
+
+
+                                                     CCNE team
+                                                                         Reverse engineering
+
+             Target development                                                                       nderstand
+                                                                                                    foVeign CNE actors
+
+               Active collection                                                                     oreign CNE
+                                                                                                    persona
+
+                             Passive collection                                       Develop
+                                                                                      ColLrction signatures
+
+    Safeguarding Canada&#x27;s security through information                superiority                             / n
+    Préserver la sécurité du Canada par la supériorité de             l&#x27;information
+                                                                                                              Canada
+
+
+                                                                       TOP SECRET II COMINT
+I   ^   I   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                     CNE Toolkit: WARRIORPRIDE
+
+            WARRIORPRIDE (WP):
+            - Scalable, Flexible, Portable CNE platform
+            - Unified framework within CSEC and across the 5 eyes
+            - Do more with less effort
+                     •    Common framework for sharing code/plugins across the 5 eyes
+                     •    WARRIORPRIDE is an implementation of the &quot;WZOWSKI&quot; 5-eyes API
+
+            - WARRIORPRIDE@CSE/etc. == DAREDEVIL@GCHQ
+            WARRIORPRIDE
+            - xml command output to operators
+            - Several plugins used for machine recon / OPSEC assessment
+
+
+    Safeguarding Canada&#x27;s security through information                superiority             / n
+    Préserver la sécurité du Canada par la supériorité de             l&#x27;information
+                                                                                              Canada
+
+
+                                                                                          TOP SECRET II COMINT
+                  Communications Security               Centre de la sécurité
+l       +   l     Establishment Canada                  des télécommunications Canada
+
+
+                                                                   WARRIORPRIDE
+                                                                         1-Output                                                                        1
+
+                                                                           Transact i o n I d : 138546
+                                                                           Core s t o r a g e f i l e s f o r i m p l a n t       1 2 7 . 0 .. 0 . 1
+    ;
+        - C o m m a n d Prompt - U_Base x
+                                                                          Plugin Store :            c:\Temp\~DF3BE9.tmp
+    pink ¡localhost&gt;               clistpeer
+    pink¡localhost&gt;                rtlist                                 Config Store :            c : \ T e m p \ c o n f i g F i l e S y s .• s y s
+    pi nk ¡ l o c a l h o s t &gt;    sllistplugin                           Hote t h a t t U         command d o e s n o t l i s t p l u g i
+    pink ¡localhost&gt; ?
+    p i n k ¡ l o c a l h o s t &gt; si 1 i s t p e r s i s t e n t
+                                                                                          /                                                                            real work
+    pink¡localhost&gt;                slliststore
+    pink ¡localhost&gt;               cgetimplantid
+    pi nk ¡ l o c a l h o s t &gt;
+
+
+                                                LP Side                                                                                                      Implant Side
+                                                 Plugin                                                                                                       &#x27; Plugin
+                                                                                                                          comms
+
+
+        Safeguarding Canada&#x27;s security through information                              superiority                                                                  / n
+        Préserver la sécurité du Canada par la supériorité de                           l&#x27;information
+                                                                                                                                                                     Canada
+
+
+                                                                      TOP SECRET II COMINT
+•   J*. •   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+            WARRIORPRIDE plug-ins and output
+
+    • Several WP plugins are useful for CCNE:
+            - Slipstream : machine reconnaissance
+            - ImplantDetector : implant detection
+            - RootkitDetector : rootkit detection
+            - Chordflier/U ftp : file identification / retrieval
+            - NameDropper : DNS
+            - WormWood : network sniffing and characterization
+
+
+    • Already used for CNE OPSEC
+
+
+    • Used for precise identification and heuristics
+
+
+                                                                    TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                   WP xml output (raw)
+
+  &lt;?xml version-&#x27;1.0&quot; encoding-&#x27;UTF-8&quot;?&gt;
+  cresponse xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot;
+      xsi:noNamespaceSchemaLocation=&quot;U_FileCollectorLp/U_FileCollectorLp_2.15.xsd&quot;&gt;&lt;implantl
+      d&gt;51.1.2.160&lt;/implantldxtransaction&gt;&lt;transactionSource&gt;50.0.0.101&lt;/transactionSourcextr
+      ansactionld&gt;320453&lt;/transactionldx/transaction&gt;&lt;timestamp&gt;&lt;TLT&gt;2010-02-
+      23T15:53:06.366&lt;/TLT&gt;&lt;UTC&gt;2010-02-
+      23T15:47:43.448&lt;/UTCx/timestampxerrors&gt;&lt;errorPlugin&gt;0&lt;/errorPlugin&gt;&lt;errorOs&gt;0&lt;/error
+      Osx/errorsxcommandlnfo&gt;fcstart&lt;/commandlnfoxresponseDetailsxfcstartxstatus&gt;Succe
+      ss&lt;/statusxstandbyMode&gt;FALSE&lt;/standbyModex/fcstartx/responseDetailsx/response&gt;
+
+
+  Safeguarding Canada&#x27;s security through information               superiority             / n   11*1
+  Préserver la sécurité du Canada par la supériorité de            l&#x27;information
+                                                                                           Canada
+
+
+                                                                           TOP SECRET II COMINT
+                Communications Security    Centre de la sécurité
+  l   +    l    Establishment Canada       des télécommunications Canada
+
+
+                   WP SLIPSTREAM output (parsed)
+[2010/05/18 - 16:28:05 (UTC)] Transaction Id: 582966
+U_SLIPSTREAM - &lt;ssservices&gt;
+Impiantici: &lt;51.8.1.13&gt;
+Timestamp (UTC): 2010/02/09 06:42:42
+
+P A G E : 1 of 1
+
+
+PID       ¡Service Name                   IStatus    |Startup Type   |Service Process Type|Display Name                             |Binary Path
+
+
+924  lAeLookupSvc                      |RUNNING         |AUTOMATIC        | SHARED                 ication Experience Lookup Service                |
+      C:\WINDOWS\system32\svchost.exe -k netsvcs
+0   lAlerter                    |STOPPED       |DISABLED        |SHARED             lAlerter                                  |C:\WINDOWS\system32\svchost.exe -k
+      LocalService                                  |
+3184 |ALG                          IRUNNING       |MANUAL         |OWN P R O C E S S        |Application Layer Gateway Service                   |
+      C:\WINDOWS\System32\alg.exe
+0   lAppMgmt                        |STOPPED       | MANUAL         |SHARED             |Application Management                          |C:\WINDOWS\system32\svchost.exe
+      -k netsvcs                                     |
+924   lAudioSrv                     IRUNNING       IAUTOMATIC          |SHARED            ¡Windows Audio                               |C:\WIND OWS\Syste m 32\svc host, exe
+      -k netsvcs
+0   |BITS                       |STOPPED        ¡MANUAL        ¡SHARED              |Background Intelligent Transfer Service
+      C:\WINDOWS\system32\svchost.exe -k netsvcs                                             I
+0   |Browser                      |STOPPED        ¡AUTOMATIC        ¡SHARED                                                            ¡C:\WINDOWS\system32\svchost.exe
+                                                                                         ¡Computer Browser
+      -k netsvcs                                     |
+1028 |ccEvtMgr                       IRUNNING        |AUTOMATIC        ¡SHARED                                                               ¡&quot;C:\Program Files\Common
+                                                                               I
+                                                                                           ¡Symantec Event Manager
+      Files\Symantec Shared\ccSvcHst.exe&quot; /h c c C o m m o n
+1028 |ccSetMgr                       ¡RUNNING         ¡AUTOMATIC        ¡SHARED                                                               ¡&quot;C:\Program Files\Common
+                                                                                           ¡Symantec Settings Manager
+      Files\Symantec Shared\ccSvcHst.exe&quot; /h c c C o m m o n                   I
+1708 |Cissesrv                      IRUNNING        ¡AUTOMATIC
+      Files\HP\Cissesrv\cissesrv.exe&quot;                                 ¡OWN  | PROCESS          ¡HP Smart Array SAS/SATA Event Notification Service         ¡&quot;C:\Program
+0   |CiSvc                       ISTOPPED       ¡DISABLED        ¡SHARED
+                                                                                     ¡Indexing Service                             ¡C:\WINDOWS\system32\cisvc.exe
+0   ¡ClipSrv                     ISTOPPED        ¡DISABLED
+                                                                ¡OWN P R O C E S S         ¡ClipBook
+
+
+                                                                                                                                                   / n             ii*i
+
+
+                                                                                                                                                   Canada
+                                                                                                                           iO^^m
+
+
+                                                                                         TOP SECRET II COMINT
+                 Communications Security          Centre de la sécurité
+     l   +   l   Establishment Canada             des télécommunications Canada
+
+
+                  WP SLIPSTREAM output... drivers
+U_SLIPSTREAM - &lt;ssdrivers&gt;  (parsed)
+[2010/05/18 - 16:28:06 (UTC)] Transaction Id: 582968
+
+Impiantici: &lt;51.8.1.13&gt;
+Timestamp (UTC): 2010/02/09 06:42:43
+
+PAGE : 1 of 1
+-I                                            i                 i               i
+SCM¡Driver Name                     |Status              ¡Startup Type   ¡Driver Type      ¡Display Name                         ¡Binary Path
+       I
+-I                             I         I                                                                         I
+ ¡ntoskrnl.exe                  ¡RUNNING             |                                                        ¡C:\WINDOWS\system32\ntoskrnl.exe
+ ¡hal.dll                    ¡RUNNING      |                                                               ¡C:\WINDOWS\system32\hal.dll
+                                  ¡RUNNING                   |                                                   ¡C:\WINDOWS\system32\KDCOM.DLL
+ ¡KDCOM.DLL
+                                  ¡RUNNING               |                                                      ¡C:\WINDOWS\system32\BOOTVI D.dll
+ ¡BOOTVID.dll
+       I                        ¡RUNNING            |                                                        ¡ACPl.sys
+ ¡ACPl.sys                        ¡RUNNING                   |                                                 ¡C:\WINDOWS\system32\DRIVERS\WMILIB.SYS
+ ¡WMILIB.SYS
+             I                ¡RUNNING     |                                                               ¡pci.sys
+ ¡pci.sys
+                                ¡RUNNING       |                                                             ¡isapnp.sys
+ ¡isapnp.sys
+                               ¡RUNNING      |                                                              ¡pciide.sys
+ ¡pciide.sys
+                                  ¡RUNNING                   |                                                   ¡C:\WINDOWS\system32\DRIVERS\PCIIDEX.SYS
+ ¡PCIIDEX.SYS
+ ¡MountMgr.sys                     ¡RUNNING       |                                                              ¡MountMgr.sys
+ ¡ftdisk.sys                   ¡RUNNING     |                                                               ¡ftdisk.sys
+ ¡dmload.sys                     ¡RUNNING       |                                                              ¡dmload.sys
+ ¡dmio.sys                      ¡RUNNING      |                                                              ¡dmio.sys
+ ¡volsnap.sys                    ¡RUNNING       |                                                              ¡volsnap.sys
+
+
+         Safeguarding Canada&#x27;s security through information                             superiority                                                         / n
+         Préserver la sécurité du Canada par la supériorité de                          l&#x27;information
+                                                                                                                                                            Canada
+
+
+                                                                    TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                       REPLICANTFARM
+
+  • Extend WP output to a signature based system:
+    REPLICANTFARM
+
+  • Module based parser/alert system running on real-time
+    CNE operational data
+
+  • Custom/module based analysis:
+         -     Actors
+         -     Implant technology
+         -     Host based signatures
+         -     Network based signatures
+
+  Safeguarding Canada&#x27;s security through information               superiority             / n   11*1
+  Préserver la sécurité du Canada par la supériorité de            l&#x27;information
+                                                                                           Canada
+
+
+                                                                                                     TOP SECRET II COMINT
+g , CCNE/Opsec WPID Alerts •
+
+File Edit View History Bookmarks l a a l s Help
+
+&lt;«*         • c                                                                                                                                                                                                                             û   -ME-
+                                                                                                              5
+  Most Visited l j Getting Started             ..j Latest Headlines     * LTT &lt; Operations &lt; TW...                Opsec - klsvn - Trac           CCNE/Opsec Systems ,_, http://obelix/systemInfo/
+
+ _ CCNE/Opsec WPID Alerts                  x     ( J Expioits                                     _ j rrttp://obeli&gt;/                                  CCNE/Opsec WPÏD Alerts                        Q CCNE/Opsec WPID Alerti                    x
+
+
+CCNE/Opsec WPID Alerts
+                                                                                                                                     REPLICANTFARM
+Note that the search is done with the fields as perl regular expressions...
+Example
+
+       Data O      are
+       frifigla-
+       diiracter
+       wildcards
+       Dot-Star (..*) DnnektUbdiJu:              modi UKl_YC_irLplant.pl   ttioc_ 3 5 jtta ¿Parsa I j.pl mod_300_SD_ME0.pl                     tiv[HÎ_24_Eîïp3eleâArj^aaisîLl^.pl        Ml LTiE VttïPAtPpL              mod j 10_DNÏ_WIDOWKEÏ4J ma
+                      n»jJ_H&gt;X&#x27;_WELtiçil^.t pi
+       maaas any
+                      mDi_lW_MJl_iHEPHEED.pl
+                                                 •.v.c-i_ i l_doaksi.p I   opd_ 1&amp;_iecyclere»L.pl modjü l_SD_MHiFIP.Fl                               J .•_pri&#x27;[.=EE-: .j [        aMd_afl5_UMI_IASEX.pl!                 œrf_3 ll_UMK_CKETCAT.pl nie
+       aiantar of
+                      jMd_l0l_HM_CARBON.pl       mpd_l 2flö_AF_ALOOFNESS pimoi_ 1              pi            tri- l&quot;-_j what iv.ifìi-.H11- n pi]                                  mad_30S_UNE_WlMjPDATE pi               ma&lt;i_5_irLq»reteii!£e: pt ma
+       characters
+                      a»a_102_MM_KEGBAetDi|^ mod_ 12_systKm3 2vir.fl              13 _p is LViC&#x27;ifil c a-=. pmod_2
+                                                                                                               I    l_5c£«fcil4al.pl           moi_iC:_UKK_BLAZKGANGEL.pt mod_3C7_UKK_QLT.&quot;EHKGiQUli.pl mod_MO_ES_WlHEEE.pl                        111&quot;
+       :ingl= WPID: mad_lM_MM_DOGHOUSE. l inni_13_farpa£iT^aiG.pl          tiiM_19_ksrnsloLDatijiE.pl fiiM_22_ntLiiui^t alluse.pi avo4J02 TBiYWEBçâ                               H U H L 3 0 S _ U N K _ \ V I N D O pi mci+01_Si_4SLINST pi      ma
+          ,                                    F
+       3l ..B,.l\.13                                                              l_pockfid.pl               m 2 Ò _hiik-2i. pi                ^.jJJÜJJJm.CYDLL .pi               o»d_3(KL™ï_DIESELRATTLE.ïpI t^.J_+D2_!È_3Lnj)E_îi:               ma
+                      nMd_104_KIM_WALKER.pl
+       CLaeC
+       WPID
+       51vsy.1v
+       Infraitnicliire:
+       Sit
+
+
+                                                                                                                                                                                                                             Type:
+                                 Regeip:                                                                                        Moduls Rigsip: MM                                                                           ItLlcrie:   ^
+
+
+  Submit Query
+
+
+ALERTS
+
+IryjKrrv                  Module:                                           Date:                                   Tag:         File name: ../dalaslaie/arcîiive/2010yBl/21/15
+                          mod_i 03_MM_DOGHOUSE p!                           2010-01-2 ITI 5:36:39.968               MM           •&#x27;•naDOO&amp;02724g5_lS_Y2Q10MÛlD21_H15M2ES59_MSfi42MU500NSO_RXro05D_K&gt;0_0
+ Details:
+ Possible MM DOGHOUSE driver Be: G-\WINNT($NlUninstallQ24459:8t.
+ Possible MM DOGKOUSE driver fle: C:\WINNTs$NtUiiistallQ244598$ , HfA^y|
+ Possible MM DOGHOUSE driver file: C:AVTNTvT\SNtUmistallQ24459gS,netbt.sys.
+ Possible MM DOGKOUSE driver He: C:\WIMNT.$NlUcinstanQ2445?g$s.1cp5).sys.
+ Possible MM DOGHOUSE driver file: C:\WINI«n\lNfeninsl3ttQ24459g$,.hotSx inf
+   —PULLEDPORK—-
+
+
+                                                                                                                                                                                  1 . 3
+
+
+                                                                                                                                                TOP SECRET II COMINT
+            •       j*. •        Communications Security                           Centre de la sécurité
+                                 Establishment Canada                              des télécommunications Canada
+O    CCNE/Opsec Mondumpprtracker viewer - Mozilla Firefox
+File Edit View History Bookmarks Tools Help
+
+                -     C             4r ( n                                                                                                                                                                                                                                             £     • 1 I B &#x27; | Google
+p Most Visited J ? Getting Started                         Latest Headlines                LTT &lt; Operations &lt; TW...                !
+                                                                                                                                       Opsec - klsvn-Trac Q CCME/Opsec Systems Cj http://abelix/systemlrfo/
+
+ c    CCNE/Opsec WPIQ Alerts                         x          CCNE/Opsec WPÏD Alerts                         «     ,_, CCNE/Opsec WPJD Alerts                                   CCNE/Opsec Mondumppr... x
+
+CCNE/Opsec Monrtumpprtracker viewer
+.Vpir thai the zeare.k ii dem on the \*pict vmh a impie vfiiácard and a perl regexpfer she fo/Kmand lines...
+Example
+   • A &quot;valus of*1 Ln a wpitf uviiatsstívsc&quot;cLass&quot; is a wildesti.
+   • Single WPHX. 51.8.1.13
+   • Class B WTn&gt;: Í1.1.M
+   • Class C WEED: 51.3.1.*
+   • Ite —P.iïssp Is a pari raçu&#x27;Lai expression applied to its :crrjT_sr.d Ibis. Only comxnand lines satisfying its »pression will te displayed.
+   • The -Re»exp Is s pari reEU&#x27;lar expression applied to its coix-ir-sr-d lies. Only cosraaiand lines HOT satU^Hn§ its expression. will 1» displayed.
+[•WlUbB^aif-. 51.8.1.13
+ L&#x27;i1:: hn: - 2 .H1J ISO
+
+
+          proc                                                                                                                                             cudLin«                                                                                                                                           parait              npid       last Seen
+ |flisfadssyikr.BM! C:&#x27; .WNDOWStapstEmjïvniBfeftd&amp;syiic.e» syne                                                                                                                                                                                                                                 S: 11 ;miaion^i_cïwrwf&amp; » t :         201SW55-24 12:13
+ |dwlw?inti!,sxs ftqi»c;C: Pfosraar.. FiLsï S-ynmHsc&#x27; Synam-K Er.c-psir.t: Piwsetìoa&#x27;^D&#x27;^&#x27;ir^&#x27;iafì.sKS&amp;ipiM;                                                                                                                                                                                    •felntrJ-aic^r. OVT.ÎÎÊSI:            2010-0^-24 04:05
+ 1 lwllindkfnixy fequK.C: Presfair. Filas&#x27; S&gt;Biaasc&#x27; LivBUjxjta&#x27; 1-CUUadfflnsy.qtrn:; {mOMSE-l 040-40 ^ÏÏ&gt;DD-À4FAE64SFBDF}                                                                                                                                                                      £ li;Tiïkiewai_DWiMÎi äi ;            201MJ-24 04:05
+ 1 lTKillb*£tpro*y fiqrayrC: Pfo»faiy, Files&#x27;. SymutBt L IveUpcte .L »CilItadePnsy qrat : {E5A3EBEE-D5K0-421=-S6I&gt;F-54C0B37J9521}                                                                                                                                                               Ä H :T5tìaiowii_trofyj&amp; §t :          2(310-05-24 04:05
+ 1 IwìilHarlimarp ¡£&lt;p»t;C: P&#x27;ÍSHÍAR. Files&#x27; Symantec&#x27; LiveVpdati LuC^llbackPiQ^&#x27;.ae&amp;qTM; {Dj &quot;íOHí-OSE 7-4atíl-5,DCF-13D51EEE7HË3}                                                                                                                                                             &amp; 11 ;Taûa!imni_tmTï6rà^st ;          20100.5-24 04:05
+ 1 lwallb*£kpRnq? ¡feqi»6t;C:&#x27; PfCîray. Fllss&#x27;i Symantec&#x27;                                 qutt; {CífI&gt;C23 4-í• F5-H5T4-S4AEHS215SEFCA433}                                                                                                                                                       fi 11 ;iaiJaoTm_Q7:Tjér¡S »i ;        2010-05-24 04:05
+   i
+ |luooB»B~l,axa &amp;qum;C: PRCGRA-l&quot; Syitan.t^&#x27;IIVEVP-L&#x27;LVCOiiS-L.EXE&amp;atoi;                                                                                                                                                                                                                        S: h                      si ;        2010-OJ-24 04:05
+ |luill.ai.ê         fiqisot;C: Program FilesïSyiïttfttee&#x27;.LiveUpSate.Insti «cèfiquoi; -S                                                                                                                                                                                                       fili ;niüavcwii_c.7iTi^rÄi?t :        M10A5-24 04:05
+                                                           1
+ |sescln.atê         S&lt;pmt:C: Prapwt Files&#x27;. Symantec Symantec EndpouW Pietstti^.SsseLU.«ieárqTj«M:: -EMteddiiyg                                                                                                                                                                                filCTsrJíEOTT OTiTyj&amp;et:              2(510-05-24 04:04
+   vnn¿pfvsíi.aK Ct&#x27;^TbnXiiWS^^CEiJia^TbOT&#x27;TímLpívsé. ses -ürcrsd -Eflibsdidûig                                                                                                                                                                                                                 fi h iTaüaioTi^oTrTMJÄ »i ;           201005-24 02:10
+   telpàve.ere fiqiKK;C:WINDOWS&#x27;PCHsaltfi&quot;HelpCtfBifarisì&#x27; HalfSvc.ewftqww;,Efflteddiftg                                                                                                                                                                                                        fi 11 ;iHiJifiOTm_Q7¡Tj3iS »i ;       2010-05-24 02:10
+ 1 HZvffiH&quot;. Ctra.á. £&lt;p»t.C: MDhoihi&#x27;APP ActoiBïtPïiaK.ssa&amp;qiwt: .&lt;S=l .&#x27;S^&amp;quatiC; -MDaaEori-Legi CldLogs Logs-201 0-03-22-Sat-ö0-00-20,zlp&amp;qiwt.                         MDaanon1 Loa&gt;£&lt;pM¡; .i                                                                                              S: h ;iîk1îiîsïrîi_!îwtî3Â s t ;      2010-03-13 10:32
+                                                                                                                                                                                                                                                                                                                           ,
+ |¿*-1e*m.c9ce       Stqasr C&#x27;. AIDA^nTör/ SpifrLi^^li!.                        -tun —:ísr5^péth=!Sqi30C;C: MEtenKWi&#x27; APP                                sit«wâ^psth=&amp;4î30t;C: MDaeta&amp;r; SjarrAssâssLr iiilsi&amp;quöt: -ötr Äqts«:C ..\iD^r«wi\PUBLIC~l BAYBS]~l .IMA.fliaK-SP~l.IMA •.ms&#x27;ÄqiMM:; fili ;THil¿flown_TOTkaift£i :          2(310-05-23 19:30
+ |*x&lt;mftcpfis!is.i9i ftqiHH; C: AlDáeníon .^PP AccoueiPfiîtË.Mife^iiôl ; ¿                                                                                                                                                                                                                      fi 11:T.r_kr_CT¡Yí        =t:         2(310-05-23 19:30
+ 1 li-sCpnaH.eíí Äqii&amp;t; C: MEfeaïïw.&#x27;.!\PP ListPfiaa.íKífifltoc; s                                                                                                                                                                                                                             fi h ;L.rj-aicT,r._o&quot;TrffÄ |i ;       2010-05-23 19:30
+                                                                                                                     ,                                                                                                               :                                              1
+ |-a-teant.exe                            SpaniAí.&amp;s^úi&#x27;ía-Iim.-aíifeq&#x27;M&#x27;t; -spam -CKfi»patí:^&amp;^[WH:C:.&#x27;SII&gt;^6DHJE: J4PF.SpaniA3B«ste&#x27;itefii;Ii_nil53&amp;epHH;jiC5C&lt;Mifi3Mttb-Ä&#x27;qixM;C:&#x27;uvUteìman,SpanAssfcsm&#x27;ínleSiäqmM; -cii Äq-i»t;C:.liI&gt;aaKw;-PüBLlC~l&#x27;B.A1tESI~LaiA&#x27; SPAM~1 .IMA&#x27;msgftqucrt;
+                                                                                                                                                                                                                                                                                     .*         fi 11 ;iaiJaoTm_Q7:Tjér¡S »i ;        2010-05-23 19:30
+                     Âqiïfir; C: .MDj¿m&amp;n.&#x27;_cLPP . M D U p t ó r y :              ;MI&gt;*nKyn SavasS-quci: -&#x27;s                                                                                                                                                                                    fi li iisrJaiim^OTTJJife ? t :        2G10-05-23 19:30
+ |em&lt;J.«w            ftqisot; C: ,WIKDOWS&#x27;ä&gt;-stsm32 &#x27;cmd.ace&amp;4|tsot ; eftqiîM:C: JwlDaemw, APF-Lèarr. .tacSr&lt;pv31 ;                                                                                                                                                                             fili ;niüavcwii_c.7iTi^rÄi?i :        2010-05-23 19:30
+ |emd.«»                                                                                                                                                                                                                                                                                        filijnailaioTra                       2(310-05-23 19:30
+ Isvnijxíats.aw: &amp;qi&gt;&amp;t;C: MD-bür.w.&#x27;                                       qt                                                                                                                                                                                                                  fi h                       »i ;       2010-05-23 14:21
+Í|IHKÍL132.3JÍS      C :&#x27; WT&#x27;-.TXíWS&#x27;-óy ^rayJ I fiäid 113 2. îse C:                                                              SyîjiAppS.dlL UpdsteSyXrAfpS                                                                                                                                  fi 11 ;umJifiDTìa_oTHKffi sì ;        2010-05-23 04:05
+                                                         ,                                                              1                                                                       J
+ 1 iKontpnu. at ftqi»C;C:&#x27;lklDistmwi&#x27;AP P Arcw.ißtPnaie.es&amp;feqiioi; ,d=l z=Äqi»1:C:A                 &#x27; iDMirKWiXLags DlÄLoISM)5-2L-Ffi-00-00-03.r                     MDaenr-on&#x27;JjOj&amp;ftqiUöt; , r                                                                                               fili IIWjririCTÏ^O^THiÂ? 11           2010-05-22 19:32
+                                                                                                                                                                                                                                                                                                       ,       ,             ,
+   mgfadwyftc.aw                                                                                                                                                                                                                                                                                fi li :nrj-:r_cF:T._mTT.ArÄ?i t :     2010-05-22 03:16
+                                                                                                                                                                                                                                                                                                                     ,
+ 1 hieallhadqwcay ^qiart;C: Prosrsm F i l - i &quot; { B 1 2 C D 2 ï E - l C 4 &amp; - 4 - D 3 &amp; - 0 D D D - A 4 F . I Œ 6 4 9 F B . D F }                                                                                                                                                               fi H :irJiLC!Tï&quot;n_owrb&amp;r&amp; si :        M10-G5-22 04:05
+ 1 luaUbaäqxozy &amp;qi&gt;&amp;t;C: Piedras: FlLs.&amp;&gt;waiKXiv;U^i^LuCall&amp;ad^ösy.3LsÄqii!&gt;t; {E5.13EBEE-D5E.0-421s-B.6I&gt;F-54C0B373e&#x27;522J                                                                                                                                                                     fi li ;L.rj-aicT,r._o&quot;TrffÄ si ;      2010-05-22 04:05
+ 1 hxallbKtproxy &amp;qisw;:C: Pío arar. Files&quot; Syoaaßtec&#x27; LivsUpdaieXi&gt;C^ltMdí^iy.®L«&amp;qTíoi;: { D 3 7 6 S « 6 - Û 5 B &quot;-4ä11-^DCF-23&amp;51EEE&quot;S:E3 }                                                                                                                                                  fi&#x27;l i ;i¡TikiiQi«!_QisTserfi si :    201M5-22 04:05
+ 1 luolUartproTy               .Propra«. Files                                                 {C6ÖDC2]F9-+6T4-fl4,&#x27;Œ-S2L5BEFCA433}                                                                                                                                                             fi li iisrJaiim^OTTJJife ? t :        2010-05-22 04:05
+ |lUOQfliS~l.aCS Sqi»t;C: iPROGRA-l SyasaHK&#x27; LrVXUP- LLUCOM S - L .EXEÂqto i :                                                                                                                                                                                                                  &amp;1i;iHilaacTï3i                       2010-05-22 04:05
+                     feftbt^ PiDgim FilMVSyflisiitKXiv»lIpcïtti.tuall.«ce&amp;quot: -S                                                                                                                                                                                                              fi H :&quot;u.rJ-:r_OT5x_o&quot;T-«5: ? t :     2010-05-22 04:05
+
+
+                                                                  TOP SECRET II COMINT
+       Communications Security   Centre de la sécurité
+1*1    Establishment Canada      des télécommunications Canada
+
+
+       REPLICANTFARM generic modules
+      Cloaked                                                                    Kernel cloaking
+      Recycler                                                                   Schedule at
+      Rar password                                                               Ntuninstall execution
+      Tmp executable                                                             hidden
+      Packed
+      Peb modification
+      Privileges
+      MS pretender
+      System32 &quot;variables                                                  Other ideas....
+      Strange DLL
+      extensions
+
+ Safeguarding Canada&#x27;s security through information              superiority
+ Préserver la sécurité du Canada par la supériorité de           l&#x27;information
+
+
+                                                                        TOP SECRET II COMINT
+I   ^    I   Communications Security   Centre de la sécurité
+             Establishment Canada      des télécommunications Canada
+
+
+                           Generic modules : example
+        my @runningProcs = xml isProcessRunning( $xml, &#x27;svchost.{l,3}\\.exe&#x27;,
+                  &#x27;winlogon.{l,3}\\.exe&#x27;,
+                                       &#x27;services. {l,3}\\.exe&#x27;,
+                                       &#x27;lsass.{l,3}\\.exe&#x27;,
+                                       &#x27;spoolsv.{l,3}\\.exe&#x27;,
+                                       &#x27;autochk.{l,3}\\.exe&#x27;,
+                                               &#x27;logon.{l,3}\\.scr\
+                                               &#x27;rundll32.{l,3}\\.exe&#x27;,
+                                               &#x27;chkdsk.{l,3}\\.exe&#x27;,
+                                               &#x27;chkntfs.{l,3}\\.exe&#x27;,
+                                               logonui.{l,3}\\.exe&#x27;,
+                                               &#x27;ntoskrnl.{l,3}\\.exe&#x27;,
+                                               &#x27;ntvdm.{l,3}\\.exe&#x27;,
+                                               &#x27;rdpclip.{l,3}\\.exe&#x27;,
+                                               &#x27;taskmgr.il.SJW.exe&#x27;,
+                                               &#x27;userinit.{l,3}\\.exe&#x27;,
+                                               &#x27;wscntfy.{l,3}\\.exe&#x27;,
+                                               &#x27;tcpmon.{l,3}\\.dir);
+
+         foreach my SrunningProc (@runningProcs)
+         {
+             SalertText .= &quot;Suspicious process detected, legitimate exe named appended with string:&quot;. SrunningProc . &quot;An&quot;;
+         }
+
+
+    Safeguarding Canada&#x27;s security through information                 superiority                               / n
+    Préserver la sécurité du Canada par la supériorité de              l&#x27;information
+                                                                                                                 Canada
+
+
+                                                                       TOP SECRET II COMINT
+•   j*. •   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                                      RF specific signatures
+    • KNOWN actor filenames, processes, covert
+            -    MAKERSMARK / FANNER
+            -     SEEDSPHERE/BYZANTINE
+            -     ALOOFNESS
+            -     SNOWGLOBE
+            -    VOYEUR
+            -     SUPERDRAKE
+            -     GOSSIPGIRL
+    • Infrastructure
+            -    Known IP addresses
+            -    Known DNS queries
+    • Other tools
+
+    Safeguarding Canada&#x27;s security through information                superiority
+    Préserver la sécurité du Canada par la supériorité de             l&#x27;information
+
+
+                                                                          TOP SECRET II COMINT
+•   j*. •       Communications Security   Centre de la sécurité
+                Establishment Canada      des télécommunications Canada
+
+
+                          Specific signatures : example
+
+
+     # Check a known drivers present
+       my @driversPresent = xml_isDriverPresent( $xml, &#x27;usbdevW.sys&#x27;, &#x27;acpimem32\\.sys\
+        &#x27;usblink32iW.exe&#x27;, , \\$NtUninstallQ722833\\$&#x27;);
+
+            foreach my $driver (@driversPresent)
+            {
+
+                $alertText .= &quot;Possible MM CARBON driver detected: &quot; . $driver. &quot;An&quot;;
+            }
+
+
+                                                                       TOP SECRET II COMINT
+•   j*. •   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                                                      Operations
+    • Routine operations for CCNE investigations on current
+      targets
+            - Execution of OPSEC related plugins
+            - Collection of files
+            - Examination of network activity
+
+
+    • Blanket approvals for addition of selectors to level 4 OPs
+      against known actors: example WATERMARK operations
+      against MAKERSMARK
+
+    • Standard operating procedures for level 2 - level 4
+      operataions against foreign CCNE actor infrastructures
+
+    Safeguarding Canada&#x27;s security through information                superiority             / n
+    Préserver la sécurité du Canada par la supériorité de             l&#x27;information
+                                                                                              Canada
+
+
+                                                                          TOP SECRET II COMINT
+I   ^       I   Communications Security   Centre de la sécurité
+                Establishment Canada      des télécommunications Canada
+
+
+        CCNE I OPSEC page on 5-Eyes K1SVN
+                      Wiki
+        1
+                Contains reverse engineering reports for CNE / IO
+                consumption
+
+
+                Even logs and notes for several actors
+
+
+                                                                   TOP SECRET II COMINT
+        Communications Security   Centre de la sécurité                                           W&#x27;S1
+1*1     Establishment Canada      des télécommunications Canada
+                                                                                                y i j i - /Tis.
+
+
+                                                                                                « K
+CCNE operations - Covert Infrastructure                                                          ™
+
+ • Some fusion of the WP and CCNE infrastructures
+        - Dedicated ORB for CCNE
+        - Unattributed dialups to the ORB
+
+
+ • Philosophy: use low hanging fruits against the actors
+   (public exploits and tools if available)
+
+ • Discussions regarding repurpose of foreign toolkits
+
+
+ •     De-confliction
+
+ Safeguarding Canada&#x27;s security through information               superiority             / n
+ Préserver la sécurité du Canada par la supériorité de            l&#x27;information
+                                                                                          Canada
+
+
+                                                                       TOP SECRET II COMINT
+•   j*. •   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                                                 SNOWGLOBE
+
+    • Provide the historical account of the activity on
+      DOUR MAGNUM (Imam Hussein University)
+
+
+    • Implant identified while investigating another
+      unattributed actor
+
+
+    • rar archiving of emails on target
+
+
+    • Beaconing using HTTP to php-based listening post
+
+    Safeguarding Canada&#x27;s security through information                superiority
+    Préserver la sécurité du Canada par la supériorité de             l&#x27;information
+
+
+                                                                                                                                                                TOP SECRET II COMINT
+
+    l+l                    Communications Security
+                           Establishment Canada
+                                                                                       Centre de la sécurité
+                                                                                       des télécommunications Canada
+
+
+, 0 CCNE/Opsec WPID Alerts - Mozilla Finefox
+bile Edit View                 History          Bookmarks Tools                        Help
+
+®         ~ c                              ^          ^ ^ H ^ l H i H H B I I I H H B H H H i i ^ ^ C                                                                                                                                                                                                                             LJ               I Coogl
+                                                                                                                                                                       ?
+ • Most Visited                    Getting Started                   \ Latest Headlines i l LTT &lt; Operations &lt;TW.,,                                                         Opser - klsvn - Trac ,_j CCNE/Opsec Systems ,_j http://obelix/system[nfo/
+
+i L httpV/ötselix/                                                   C j CCNE/Opsec WPID Alerts                                   x j f j CCNE/Opsec WPID Alerts                                             x         - Opsec-klsvn                                  k        - Opsec - klsvin
+
+CCNE/Opsec WPID Alerts
+Note thai the search is done with the fields as perl regular                                           expressions..
+ f I M, li&#x27;
+                                            Current \     nl u V i
+       L&#x27;ct: {.J * j .: _:j                 ncdiooejsujiiçim.j..                       BMd_i I tfJ_¥ &#x27;J_bnp Lmk                                                                                            tedAjijiäf.aite. p i       l_iai_LUE:_WIMPACP.pl                    HKJÎ.   |gB&gt;JUMK3mOWKEÏ.|     ll         !_;ÏÏJ_£J_DDNT.pL          mod_:_!l«
+       Ti-ilifcirds                         Cf.afl_lffi)_ÏBl_SHEPHIKD.pl               n r a l _ l l _ d ö Ä e d pi                                                        l_2ßl_5D_MI2JPn\jiL        S  jot    _r.1               m«l_305_UNIt_U.5EJLpL                       aal      ?il_LT,,K_CI\,ErCATpl           l_5_trjiwitLpî pi          m«t_BW&gt;_&#x27;
+       E&#x27;ZT-jCLT • &quot;] T.&#x27;.i if&quot;: ! STi^     rad i « IM CMraCKjil                       mMJim_.4F_AljOOFI]B55.pl                                                                                  HD0_5iM_Lm._THÌPSEV;j pi              l_3M_nNi:_™roPQATK.pl                  raoc         11:11 111.                   !_HO_&amp;R_IlIFL.i.\T.pL      1T.-X_Ç-&gt;J_
+       11&#x27; ll ! of C&#x27;JUIllil-               mod_lKi_UÌOaGBACKUP .ft                    rr.BÖ_ 12_! E-y-siayj 2 v r p i   rji    l i _ p : :• i . i w . l t I [ : p I                                                               c-.rd_Jl) T _UNK_(jUI\&quot;EHIK&#x27;G5qU.lEpl mod » 0 _ E S _ W I I I B H E . p l         UJï!_51!l_GR_FL.ÎilE p i      m&gt;d._RFI_
+              OTHD: 5L ..E 1 13             c m d _ i e j _ M M _ D O G R a U S E pa        1 &quot; —.T.&#x27;ii&quot; il pi             möd_19_lMiie ¿iMfcrng -.1                                       pi n a y f J 5 J _ T I K &quot; ™ E B p i
+                                                                                                                                                                                                                   i
+                                                                                                                                                                                                                                       IJOItUNICTVKDOpl                  u s e +:i_55_SELHTST.pL                          S L &#x27; i i K T t K &#x27; pl
+       C H R C T T I U : 51YS .1            n u l _ l M M M _ W J I L K E H pi         iy.M_14_tEiir.zäMI sûicar.s ¡MIE.il n.M_l_i 11:1:1::.                                                  irDiJO^LWli.CYDLL-.pL                iy.«!_iW_UNlL_D!ZSELF.iTTLE.fl        HU9. « 2 _ 5 5 _ S l M p R . p l
+       irjiiiii-ifLii ~jb&#x27;
+
+
+                                                                                                                                                                                                                                                                                                                Tipt:
+                                           ttlODIifgocp:                                                                                                                                         MniiultStçiip: _700_SG_                                                                                       HLtla^c:
+                                                                                                                                                                                                                                                                                                                       •- 1
+                                                                                                                                                                                                                                                                                                                Lin:
+
+  Submil ÜLteiy
+
+ALERTS
+
+ VVI&#x27;fl): J                               MnduLe: mod 700 SG CHOCOPOP pl                                                       Date: 2O09-09-3Ori0:lS:4L906                                           Tag: SG             File name:    data5tore,^clm:e.,2009-,D9&#x27;3(},10&#x27;TXÎD[)[KX)074573 18 Y2009M09D30 H10M1
+ Details:
+ Possible SNOWGLOBE CHOCOPOP process detected: cmd.exe C &quot;&quot;c:\RECY CLER\S-1-5-21-10179666fr 4102346S 75 -22098 32 36-500&#x27;&#x27;rar.exe&quot; a -r -¡mil -hplockless -aprfeghlii -ttild temp-168.rar c^&#x27;MDAEMOX&#x27;Users&#x27;ihu.a
+ Possible SXOWGLOBE CHOCOPOP process detected: cmd.exe /C l,Mc: KECY CLERS-1-5-21-101796669 -4102346S 75-2209S 3236-5001&#x27;rar.exe&quot; a -r -inui -hplockless -aprfeglihi -mid temp-168.rar c:-iCDAEMOX-L&quot;sers&#x27;iliu.a
+ Possible SXOWGLOBE CHOCOPOP process detected: &quot;c:&#x27;RECYCLER&#x27;-.S-l-5- •21-101796669-4102346875- -220983236-500Var.ex.e&quot; a -r -iid -hplockless -apSXaiarian -tnld C:&#x27;.\VUgDOW£\TEMP\166.rar c:1EDAEMOK:Usi
+ Possible SXOWGLOBE CHOCOPOP process detected: &quot;c:\RECYCLEK.\S-l-5 •21-101796669-4102.346875- 220983236-500\rar.exe&quot; a -r -kail -hplockless -apSXaiarian -tnld C:\WINDOWS\TEMP\166xai cjMDAEMOH\Usi
+ Possible SXOWGLOBE CHOCOPOP process detected: cmd.exe C &quot;&quot;c:\RECY CLER&#x27; S-1-5-21-101796669--4102346B 75 -2209S 32 36-500&#x27;rar.exe&quot; a -r -¡mil -hplockless -apSXazarian-tnld temp,&#x27;166.rar c&#x27;MDAEMOITiUsers&#x27;jh
+                                                                                                                             1
+ Possible SXOWGLOBE CHOCOPOP process detected: cmd.exe Ç &quot;&quot;c&#x27;JRECY CLER&#x27;S-l -5-21-101796669--4102346S 75 -2209S 3236-500&#x27;rar.exe&quot;       a -r -¡mil -hplockless -apSXazariati-told temp\166.rar c:&#x27;-\EDAEMOX&#x27;Users ib
+ Possible SXOWGLOBE CHOCOPOP process detected: &quot;c:\RECYCLES\S-l-5. -21-101796669-4102346875- 220983236-500rar.ex.e&quot; a -r -itiul -hplockless -apkpnazari -mid C&#x27;WIXDOWS&#x27;TEMP&#x27; 166.rar c.&#x27;ivIDAEMON&#x27;JJaa:
+ Possible SXOWGLOBE CHOCOPOP process detected: &quot;c : &#x27;RECYCLER&#x27;-.S-l -3-21-101796669-4102346875- -220983236-500\rar.ex.e&quot; a -r -mill -hplockless -apkpnazari -told C:\WINDOWS\TEMPUSS.iaf c:\MDAEMOX.,Usei:
+ Possible SXOWGLOBE CHOCOPOP process detected: cmd.exe C &quot;&quot;c: RECY CLER S-1-3-21-101796669 -4102346S 75-2209S 32 36-500&#x27;rar.exe&quot; a -r -¡mil -hplockless -apkpnazari -tnld temp 166.rar giMDAEMON\Users 1 ibii.
+ Possible SXOWGLOBE CHOCOPOP process detected: cmd.exe C &quot;nc:&#x27;RECY CLER&#x27; S-l-5-21-101796669--4102346S 75 -220963236-5001rar.exe&quot; a-r-inul -hplockless-apkpnazari-tnld temp 166.rar c:&#x27;\tDAEMOX&#x27;L&quot;sers&#x27;.ihu.
+ Possible SXOWGLOBE CHOCOPOP process detected: &quot;c:&#x27;RECYCLER&#x27;-£-l-5- -21-101796669-4102346875- 220983236-500 rar.es.e&quot; a -r -mul -hplockless -apmsaadati -tnld C:\WINDOWS\TEMP\t66jar c: 1EDAEMOX User
+ Possible SXOWGLOBE CHOCOPOP process detected: V&#x27;KECYCLER&#x27;-S-l-;- •21-101796669-4102346875- -2209B3236-S00kai.exe&quot; a -r •mill -hplockless -apmsaadati -tnld C: WIKDOWS TEMP 166.rar c:&#x27;i^DAEMONJJsci
+ Possible SXOWGLOBE CHOCOPOP process detected: cmd.exe C &quot;&quot;c: RECY CLER S-1-5-21-101796669--4102346S 75-2209S 32 36-500&#x27;rar.exe&quot; a -r -¡mil -hplockless -apmsaadati -mid temp 166.rar c:\MDAEMON\Users\ihii
+ Possible SXOWGLOBE CHOCOPOP process detected: cmd.exe C &quot; V R E C Y CLER S-l-5-21-101796669--4102346S 75-2209S 32 36-5 Offrar.exe&quot; a -r -¡mil -hplockless -apmsaadati -mid temp&#x27; 166.rar ci-iED.AEMOX&#x27;Users-ihii
+
+  -=-D OT7RMAGNI.~M= - -
+
+       Safeguarding Canada&#x27;s security through information                                                                                                  superiority                                                                                                                                         / n
+       Préserver la sécurité du Canada par la supériorité de                                                                                               l&#x27;information
+                                                                                                                                                                                                                                                                 23                                            Canada
+
+
+                                                                   TOP SECRET II COMINT
+        Communications Security   Centre de la sécurité
+1*1     Establishment Canada      des télécommunications Canada
+
+
+                            SNOWGLOBE on target
+
+      Possible SNOWGLOBE CHOCOPOP process
+      detected:
+
+
+      cmd.exe /C &quot;&quot;c:\RECYCLER\S-l-5-21-101796669-
+      4102346875-220983236-500\rar.exe&quot; a -r -inul
+      -hplockless -aprfeghhi -tnld temp\168.rar
+      c:\MDAEMON\Users\ihu.ac.ir\rfeghhi\md5*. msg&quot;&gt;nul.
+
+
+ Safeguarding Canada&#x27;s security through information               superiority             / n
+ Préserver la sécurité du Canada par la supériorité de            l&#x27;information
+                                                                                          Canada
+
+
+                                                                       TOP SECRET II COMINT
+•   j*. •   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                                      SNOWGLOBE implant
+
+    • Injects itself in svchost.exe
+    • No cloaking / no hooking
+    • Bootstraps in service called MSDTC64 (distributed
+      transaction coordinator 64b
+    • Service entry is permanent
+    • Executable kept on disk in system32
+    • Crypto: 16 byte string XOR
+    • http beacons and tasking
+    • Actor observed upgrading on target
+
+    Safeguarding Canada&#x27;s security through information                superiority
+    Préserver la sécurité du Canada par la supériorité de             l&#x27;information
+
+
+                                                                    TOP SECRET II COMINT
+      •j*.•Communications Security   Centre de la sécurité
+       Establishment Canada        des télécommunications Canada
+
+
+    SNOWGLOBE activity and attribution                                                           &#x27;
+
+• Targeting is scarce but resembles CT / CP priorities
+• French localisation seen in exploit PDFs (GCHQ)
+• French commentary in the binary
+• French binary name / developer path
+• Observed in Iran, Norway, Greece, Belgium, Algeria,
+  France, US targets
+• Listening posts worldwide - several French legit sites
+
+
+• Now seen in passive collection, several reports
+
+Safeguarding Canada&#x27;s security through information                 superiority             / n       11*1
+Préserver la sécurité du Canada par la supériorité de              l&#x27;information
+                                                                                           Canada
+
+
+                                                                    TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité                                           W&#x27;S1
+l + l    Establishment Canada      des télécommunications Canada
+                                                                                                 y i j i - /Tis.
+
+
+        De-confliction : on CCNE operations
+
+  • State-sponsored landscape is very busy
+  • CCNE Targets are de-conflicted
+  • Actors on CCNE targets are not
+  • Covert nature of foreign (and friendly actors) make de-
+    confliction challenging
+  • Often need to refer to precise technology for identification
+  • CNE / CCNE from SIGINT + HUMINT need to get
+    together on this issue
+
+
+  Safeguarding Canada&#x27;s security through information               superiority             / n
+  Préserver la sécurité du Canada par la supériorité de            l&#x27;information
+                                                                                           Canada
+
+
+                                                                TOP SECRET II COMINT
+
+l+l   Communications Security
+      Establishment Canada
+                                Centre de la sécurité
+                                des télécommunications Canada
+
+
+                                  De-confliction FAIL
+
+      Actor discovered                                                                                                                   TS//SI//REL
+
+
+      5 eyes effort                                                             so              S1
+                                                                                                                               \
+                                                                                                                                     I     DEV
+
+                                                                                                                  unpack
+
+      Several cohabitations                                                                     driver
+                                                                                                               y                          !sl         -Decrypt
+
+      At CSEC: 400 man-hours:                                                                                                                              I
+                                                                                                                                                          File
+
+
+      - Over 20 CNE Operations
+                                                                                                                                           S2
+      - Passive Collection                                                                                                 \
+
+
+      - 4 Reports                                                                              wintogon
+                                                                                                                                         Implant
+
+                                                                                                                           Kernel
+
+      - Reverse engineering                                                            CMD I                   J HTTP
+
+
+      - Planning of active operations                                                           Internet
+                                                                                                           \
+                                                                                                                                         tfm
+                                                                                                                           User
+                                                                                                                                           Internet
+
+
+                                                                                                                               / n
+
+
+                                                                                               28                              Canada
+
+
+                                                                    TOP SECRET II COMINT
+         Communications Security   Centre de la sécurité
+1 * 1    Establishment Canada      des télécommunications Canada
+
+
+                                                  Conclusion
+
+  • CCNE effort essential to the national cyber mandate:
+         - CNE situational awareness
+         - New actor discovery
+         - Tracking known actors
+
+
+  • Several new actors discovered using this process
+
+
+  • De-confliction needs to be improved
+
+
+  Safeguarding Canada&#x27;s security through information               superiority             / n   11*1
+  Préserver la sécurité du Canada par la supériorité de            l&#x27;information
+                                                                                           Canada
+
+
+                                                                     TOP SECRET II COMINT
+• j*. •   Communications Security   Centre de la sécurité
+          Establishment Canada      des télécommunications Canada
+
+
+                                      MM CCNE contacts
+
+
+  Safeguarding Canada&#x27;s security through information                superiority
+  Préserver la sécurité du Canada par la supériorité de             l&#x27;information</pre></details>
+        <p class="graph-note">Text, markings and dates were extracted automatically and may contain errors. The PDF is the authoritative copy.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../../index.html">
+            <img src="../../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../../index.html#cover">What we cover</a>
+          <a href="../../index.html#latest">Latest</a>
+          <a href="../../index.html#about">About</a>
+          <a href="../../usaid-files-graph.html">USAID Files</a>
+          <a href="../../snowden-archive.html">Snowden Archive</a>
+          <a href="../../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+          <!-- PENDING counsel/terms confirmation: include this Grok credit only if counsel confirms SpaceXSI/Grok terms apply to these portraits. Exact tool, prompt, and commercial-use terms are currently UNCONFIRMED. -->
+          <!-- <p class="footer-meta">Team portraits created with Grok. These images are AI-generated and are not photographs of real people.</p> -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../snowden-archive/doc.js" defer></script>
+  <script src="../../js/follow-card.js?v=2" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

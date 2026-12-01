@@ -1,0 +1,351 @@
+                                                                                                                           Version 25 (Final)
+                                                                                                                           Updated 10/13/11
+                                                           tor    axRiriymiz/NOFORN
+                                                                                                                    Includes CAO fccdback changes
+COURSE: (TG//0l//Nr) OVSC1206 Special Training on FISA (Technical)
+Module 6: (U) The Technical Work Role
+
+DATE/PREPARER: SLS                                    Topic                      Page Classification                                 Screen Number
+                                                   (U) Module              •TOP SEGRET//COMINT//NOrORN—                                      1 of 20
+                                                   Introduction
+                                                      Home                Exit      I        Glossary          |         Back            |             Next
+FRAME ID 7010
+                                                (U) Module 6
+
+                                                (U) The Technical Work Role
+NEXT FRAME ID: 7020
+                                                (U) This module will enable you to:
+                                                    • -fTO//CI//Nr>ldentity the various technical roles that support the BR and PR/TT Bulk
+                                                       Metadata Programs
+BACK FRAME ID: n/a                                  • (U) Identify the r esponsibilities of each of the technical roles
+ALT TAG:                                            • (U) Recognize key points of the compliance certification process for mission
+GRAPH IC/AV:                                           systems and data flows
+(U) Image of Technical Character sitting at         • (TS//SI//NF) Practice applying BR and PR/TT authorities in real-life scenarios
+a desk                                                 applicable to technical personnel
+
+
+(TS//5I//MF-) (OGC Attorney): During this part of our trip, we discuss several topics of particular interest to those of you In technical roles, or supervising
+staff in a technical role, supporting the BR and PR/TT Bulk Metadata Programs. It is impoitant for you to remember that the essential support you provide
+enables all of the roles to perform their BR- and PR/TT-related work in compliance with applicable legal documents and relevant authorities As we
+discussed in Module 5. because of this great responsibility, technical personnel have been given tremendous access to touch the data in order to make it
+available and usable for the analysts.
+
+(TS//SI//NF) (Technical Character): In this module we are going to discuss the authorizations, roles, and responsibilities of the Technical Personnel. This
+module will enable you to:
+    •    (TG//CI//NI~) Identify the various technical roles that support the BR and PR/TT Bulk Metadata Programs
+
+                                                                                                                             Classified By: slsane2
+                                                                                                                   Derived From: NSA/CSSM 1-52
+                                                                                                                                  Dated: 20070108
+                                                                                                                          Declassify On: 20350501
+                                                           TOP SECRET//SI//NOFORN
+                                                                 Page l o f 3 0
+
+
+                                                        TOP SECRET//SI//NOFOR-N-
+•   (U) Identify the responsibilities of each of the technical roles
+•   (U) Recognize key points of the compliance certification process for mission systems and data flows
+•   (TO//GI//NF) Practice applying BR and PR/TT authorities in real-life scenarios applicable to technical personnel
+
+
+                                                        TOP SECRET//SI//NOFORW-
+                                                              Page 7 of 30
+
+
+                                                        TOP SECRET//SI//NOFORN
+
+DATE/PREPARER: SLS                                          Topic                       Page Classification                   Screen Number
+                                                (U) Two General Categories of                 TOP                                 2 of 20
+                                                   Technical Support Roles        -SE-GRET//COMINT//NOFORNt~
+                                                            Home                    Exit I Glossary          Back                 I         Next
+FRAME ID: 7020
+                                              (U) Two General Categories of Technical Support Roles
+
+
+NEXT FRAME ID: 7030
+                                                                         (U) Collection and MetadataH
+
+BACK FRAME ID: 7010
+                                                           (U) Storage, Presentation, and Maintenance of the Metadata
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Image of Technical Character sitting at
+a desk
+
+
+(TS//SI//Nff) (Technical Character): In Module 5, we explained there are two major areas where technical support is provided for the BR and PR/TT Bulk
+Metadata Programs. The first is the group of technical personnel who are responsible for the collection and metadata            process. The second is the
+group responsible for storage, presentation, and maintenance of the BR and PR/TT metadata. In the next few screens, we will describe in more detail these
+two main areas of responsibility.
+
+
+                                                        TOP SECKET//3L7NOFORN
+                                                              Page 3 of 30
+
+
+                                                              TOP SECI^T//SI//NOFORN
+
+DATE/PREPARER: SLS                                                 Topic                                 Page Classification                      Screen Number
+                                                       (U) Collection and Metadata                                                                    3 of 20
+                                                                      | lupport
+                                                                                              Exit   |   Glossary                Back                       Next
+FRAME ID: 7030
+                                                   (U) Collection and Metadata Extraction Support
+
+
+                                                                                 (U) Collection and Metadata
+NEXT FRAME ID: 7040
+
+
+BACK FRAME ID: 7020
+
+ALT TAG:
+
+GRAPHIC/AV:
+i _. Have the Collection and Metadc _ _
+                   sncy^gwsaUhs
+
+and Mission Capabilities boxes as shown
+
+
+(U//FQUQ)-(Technical Character): Let's examine more closely the work roles resQonsihli^QniB^QllecljQ^
+category of technical staff currently includes the technical professionals in N S A ' s ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ f l a n d Mission
+Capabilities staff within the Technology Directorate (TD) organizations. As we proceed through this module you will find out more about the roles in each of
+these three organizations.
+
+(TG//GI//NF) Note that in addition to these key roles, there are other technical roles that are important to the implementation of these programs. These roles
+include individuals involved in the acquisition, processing, presentation, storage, retention, and support to operations which are authorized under the BR
+and PR/TT Orders.
+
+
+                                                              •T9P SECIŒT//SI//NOFORN
+                                                                     Page 4 of 30
+
+
+                                                               TOF SECKET//3L7NOrORK-
+
+
+ DATE/PREPARER: SLS                                               Topic                      Page Classification                   Screen Number
+                                                        (S//SI/ZRgU£g|ection and        TOP QCeR€T#eeMINT//NOrORM                      4 of 20
+                                                      Metadata          Support from
+
+                                                                  Home                     Exit     |   Glossary   |   Back                Next
+ FRAME ID: 7040
+                                                     (U) Collection and MetadataM                 I ¡Support
+
+                                                                              (U) Collection and Metadata I
+ NEXT FRAME ID: 7050
+
+
+ BACK FRAME ID: 7030
+
+ALT TAG: ( U / / F O U O ) H [Logo
+                                                                                                                         s responsible for
+
+ GRAPHIC/A^
+ (U) Have the ^ ^ B o c i o and info box appear
+ and grey ou t
+ Mission Capabilities boxes while the
+ i n f ^ s isplayed.
+^^B_logo_sm.png
+
+                                                        (TS//SI//NF) Some of the rules that apply to I
+                                                           • Acquire data I                               authorized by the FISC
+                                                           • Identify all m
+                                                                                                 lis promptly destroyed
+                                                           • Changes to systems require approval by the Chief of S3
+
+
+_rrS//SI//Nn For BR. t h e l H r o l e is similar in that 11
+
+
+                                                               TOP SECRET//SI//NOFORN
+                                                                     Page 5 of 30
+
+
+                                                        TOP SECRET//SI//NOFORW-
+(TO//OI//Nr) Some i                                                       i assurance that:
+        NSA is only |                                                    I hat have been authorized by the FISC
+        All of the metadata is identifiable as BR or PR/TT data
+        Data which does not fall within FISC specified requirements regarding j                                              land must be
+        promptly destroyed
+        Changes to systems under^^Bpurview are approved by the Chief of S3 before implementation
+
+                  ! staff i     I rarely come in contact with human intelligible BR and/or PR/TT metadata. Scroll over the
+to find out more about |
+Scroll over text t
+    'SI//REL
+
+
+                                                        TCH SECRET//SI//N01'0RN
+                                                              Page 6 of 30
+
+
+                                                           TOP SECRET//SI//NOFOR-N-
+
+DATE/PREPARER: SLS                                                                          Page Classification                 Screen Number
+                                                                                      TOP S EC R ET//C O MIN T//N O F-ORN-          5 of 20
+
+                                                                                        Exit     I   Glossary   |     Back     [             Next
+FRAME ID: 7050
+                                                  (U) Collection and Metadatal]                [¡Support
+
+                                                                           (U) Collection and Metadata
+NEXT FRAME ID: 7060
+
+
+BACK FRAME ID 7040
+
+ALT TAG: ( U ) l H                 ^IlLogo
+
+GRAPHIC//
+(U) Have t h e ^ H                            _
+and grey out the |
+and Mission
+      while t h e ^ B i n f o is displayed.
+•   Logo.jpg          •
+                                                                Some of the roles that
+                                                       •   Provide reasonable assurance that all                                            ire ill
+                                                           compliance with FISC Orders
+                                                       •   Validate that only properly)
+
+
+             i- Some of the roles that
+         Provide reasonable assurance that all                                                                               re in compliance with the
+         FISC Orders.
+                                                                                                                                :
+         Validate that only properly        metadata is forwarded to the                                                            or analytic use.
+
+
+                                                           TOP SECRET//SI//NOFORW-
+                                                                 Page 7 of 30
+
+
+                                                             TOP SECRET//SI//NOFOR-N-
+              These individuals have d i r e c ^ n d continual access and interaction with both | |                    . Scroll over the
+             logo to find out more about ^ H
+
+Scroll over text b          Mlogo:
+Pop-up screen f o r ^ B l o g o : (G//GI//REL) Thel                   [Branch analyzes new digital communication!   land researches new digital
+network communications technologies to pro                             quired for their exploitation.
+
+
+                                                             TOP SECRET//SI//NOFORW-
+                                                                   Page 7 of 30
+
+
+                                                           TOP SECRET//SI//NOFORN
+
+DATE/PREPARER: SLS                                                      Topic                     Page Classification                Screen Number
+                                                    i U ^ ^ l l g c t i D n and Metadata                                                 6 of 20
+                                                    B ^ ^ ^ ^ B a u p p o r t from TP
+                                                      home                 |               Exit             I Glossary |     Back    |         Next
+FRAME ID: 7060
+                                                (U) Collection and Metadata I                         Support
+
+                                                                                 <U) Collection and Metadatal
+NEXT FRAME ID: 7070
+
+
+BACK FRAME ID: 7050
+                                                                                                        (TS//SI//NF) Mission CaßiJ
+ALT TAG: (U) Mission Capabilities Logo                                                                 staff integrates the PR/TTl
+GRAPHIC/AV:
+(U) (Have the TP logo and info box appear.
+and arev out thej                                          (U) Mission Capabilities
+and I
+TD n"
+td-logo-small.gif (or td-logo-med.gif)
+
+
+                                                       •    All metadata remains identifiable as PR/TT
+                                                                                               f s promptly destroyed
+
+
+(TS//SI//NF) (Technical Character): Finally the Mission Capabilities, or TD, staff support the collection and metadata l l     [processes byjntegrating the
+
+
+        All of the metadata remains identifiable as PR/TT data
+                                                                                                  m
+(TS//SI//NF) Some of the rules that apply to Mission Capabilities staff within the Technology Directorate (TD) are to provide reasonable assurance that:
+
+
+                                                           TOP SECRET/ZS ^ //NOFOR-N-
+                                                                 Page 9 of 30
+
+
+                                                          TOP SECRET//SI//NOFOR-N-
+
+
+(TG//GI//NO This staff will rarely come in contact with human intelligible PR/TT metadata. Scroll over the logo to find out more about Mission Capabilities.
+Scroll over text box for Mission
+
+
+                                                          TOP SECRET//SI//NOFORW-
+                                                                Page 7 of 30
+
+
+                                                            TOP SECRET//SI//NOFOR-N-
+
+DATE/PREPARER: SLS                                   Topic                         Page Classification                            Screen Number
+                                                          (U)                                                                         7 of 20
+                                                  Knowledge
+                                                   Check 1
+                                                    Home          Exit                     Glossary                    Back                    Next
+FRAME ID: 7070                                  (U) Knowledge Check 1
+
+                                                (U) Match the organization to its corresponding roles and responsibilities:
+
+                                                 1. (TS//SI//NF1) Staff in                    is responsible for developing the
+NEXT FRAME ID: 7080
+                                                     a)     (U) Mission Capabilities
+
+                                                     b)
+
+BACK FRAME ID: 7060                                  c)
+                                                     d)     (U) Homeland Mission Coordinators
+ALT TAG:
+
+GRAPHIC/AV:                                                                                   is responsible for integrating the P R / T T l |
+(U) NOTE: Use a matching format                                                              Tincluding conducting related testing prior to system
+
+(responsibilities listed on one                      a)     (U) Mission Capabilities
+side and the organizations listed
+                                                     b)
+on the other side) so that the
+user matches up the                                  c)
+organization to the appropriate                      d)     (U) Homeland Mission Coordinators
+responsibilities.
+                                                                                              is responsible for|
+
+
+                                                     a)     (U) Mission Capabilities
+
+                                                     b)
+                                                     c)
+                                                     d)     (U) Homeland Mission Coordinators
+
+(U) (Technical Character): Let's make a few notes in our travel journal and check to see what you remember from this topic!
+
+
+                                                            TOP SECRET//SI//NOFORW-
+                                                                  Page 7 of 30
+
+
+TOP SECRET//SI//NOFORN-
+      Page 12 of 30
+
+
+                                                           TOP SECRET//SI//NOFOR-N-
+
+DATE/PREPARER: SLS                                            Topic                            Page Classification               Screen Number
+                                                  (U) Storage, Presentation, and        -TOP-SE-GRE T//C O MIN Ttf N O F O R N       8 of 20
+                                                   Maintenance of the Metadata
+                                                              Home                       Exit   I   Glossary             Back           Next
+FRAME ID: 7080
+                                                (U) Storage, Presentation, and Maintenance of the Metadata
+
+
+                                                              (U) Storage, Presentation, and Maintenance of the Metadata
+NEXT FR

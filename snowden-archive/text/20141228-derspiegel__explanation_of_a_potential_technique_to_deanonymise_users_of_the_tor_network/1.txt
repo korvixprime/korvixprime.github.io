@@ -1,0 +1,64 @@
+                      The next step
+• We are collecting the required logs of packet
+  times with TOR guard nodes in SIGINT
+• GTE / JTRIG have adapted some TOR exit nodes
+  we own to collect the required exit node data
+  - We are keen to engage with others with exit nodes too
+• Then run the attack
+  - Expect to basically work
+  - Some extra work might be required to only allow
+    queries on sessions with enough structure
+     • Need the bulk data first to progress this question
+
+
+        This information is exempt from disclosure under the Freedom of lnformatiorW\ç^OO(^JTçhT^^
+        other UK information legislation. Refer disclosure requests to GCHQ
+
+       IGCHQ^ © Crown Copyright. All rights reserved.
+
+
+                  UK TOP SECRET STRAP1 COMINT
+                                            R package
+  An R packaae can be downloaded from
+
+
+  Includes algorithm and the collected web-browsing
+  data
+  Recommend R packages for sharing analytics, can
+  contain:
+   - R / C / Fortran code
+   - Example data
+   - Runnable examples and documentation
+   - Unit tests
+
+            This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+            other UK information legislation. Refer disclosure requests to GCHQ on|
+G C H Q^^
+        © Crown Copyright. All rights reserved.
+
+
+               UK TOP SECRET STRAP1 COMINT
+                                        Conclusion
+• Have shown a potential externals-based
+  deanonymisation attack for TOR
+   - Requires SIGINT collection of guard-to-client packet
+     times
+   - Requires TOR collection from exit nodes we own
+• Hope to get this running live at GCHQ soon
+
+• Full paper and software available from
+
+
+         This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+         other UK information legislation. Refer disclosure requests to GCHQ on |
+IGCHQ    © Crown Copyright. All rights reserved.
+
+
+               UK TOP SECRET STRAP1 COMINT
+
+
+         This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+         other UK information legislation. Refer disclosure requests to GCHQ on|
+IGCHQ^   © Crown Copyright. All rights reserved.
+
+

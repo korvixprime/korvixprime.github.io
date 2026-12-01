@@ -1,0 +1,427 @@
+      What is HACIENDA?
+• Data reconnaissance tool developed by
+  the CITD team in JTRIG
+• Port Scans entire countries
+  - Uses nmap as port scanning tool
+  - Uses GEOFUSION for IP Geolocation
+  - Randomly scans every IP identified for that
+    country
+
+
+                  UK TOP SECRET STRAP1
+               TOP SECRET//COMINT//REL FVEY
+
+
+              Countries
+Completed full scans of 27 countries
+includin
+
+
+Completed partial scans of 5 additional
+countries
+
+                UK TOP SECRET STRAP1
+             TOP SECRET//COMINT//REL FVEY
+
+
+               Tasking & Access
+  To task HACIENDA with a Country or Subnet
+
+     - CITD alias              gchq.gov.uk)
+
+
+  Access to the Data
+     - ^ ^ C H ^ g q u e s t a GLOBAL SURGE account from
+                                  go u
+     - At CSEC, contact
+     - At NSA, contact
+     - At DSD, contact
+
+
+ n
+nm » M J ^ I
+
+
+                         UK TOP SECRET STRAP1
+                      TOP SECRET//COMINT//REL FVEY
+
+
+                         Ports
+• Pulls back hostname, banners,
+  application names and port status
+• Gathers additional information for...
+  - 2 1 (ftp):       directory listing
+  - 80 (http):       content of main page
+  - 443 (https): content of main page
+  - 1 1 1 (rpc):     results of rpcinfo
+
+
+                      UK TOP SECRET STRAP1
+                   TOP SECRET//COMINT//REL FVEY
+
+
+        Host 1
+
+                      SYN
+
+
+0)                             r, ACK
+»   1
+                 SYN (SEQ
+H
+
+
+                        X -f
+
+
+        Host 1                                    Host 2
+
+                      SYN (SB Q
+                                    x)
+
+
+                              ack        x + 1)
+                 RST (SEQ   y
+O
+
+
+H
+
+
+    *
+
+
+         The Results
+All stored in JTRIG's internal database
+Available in GLOBAL SURGE
+- NAC's Network Knowledge Base Prototype
+Transferred by MAILORDER to
+
+-DSD
+- NSA NTOC
+
+
+               UK TOP SECRET STRAP1
+            TOP SECRET//COMINT//REL FVEY
+
+
+         How is it used?
+• CNE
+ - ORB Detection
+ -Vulnerability Assessments
+• SD
+ - Network Analysis
+ -Target Discovery
+
+
+ The Hacking Process
+
+
+ (R)econnaissance
+
+ (l)nfection
+
+ (C)ommand And Control
+
+ (E)xfiltration
+
+
+fOP SECBET//COMINT//BEL TO USA, AUS, CAM, GBR, NZL
+
+
+seçuRrr?
+
+
+                           Reconnaissance
+
+
+                          Publicly Available Information
+                          (Email Address, Location, Network Info, Passwords, etc.)
+
+
+           Hacker                          Enumerate (Network)
+                                                                                     Victim
+
+                                           Scan (Services)
+
+                                           Operating Systems
+
+                                           Versions
+
+                                           Domain Names
+
+
+                    Reconnaissance
+
+
+                                              TOP SE<
+
+
+     Ì'X'ÌVÌIHH'I'MT
+    T I            '.F   - .TF   I
+
+
+oiooiooioioòion
+
+
+     11«
+
+
+                                     Hacker
+
+
+                                              TOP SEI
+
+
+RET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+         Infection
+
+
+         Email with Attachment or Link
+
+
+           Use Login Credentials
+
+
+         Infection
+
+
+CRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+securtt?
+
+
+                    Command and Control
+
+
+                          Push Tools and Send Commands
+
+                             (Tasking, Survey, etc.)
+
+
+           Hacker                                        Victim
+
+
+                                   Command and Control
+
+
+securtt?
+
+
+           Exfiltration
+
+
+           Exfil using known and custom protocols
+
+           (Known: HTTP, SMTP, ICMP, FTP, etc)
+
+
+                                             Exfiltration
+
+
+                                                   TOP SECRET//C0Mirfl7/RELT0 USA, AUS, CAN, G B R , NZL
+seçurtt?
+
+
+                                                                         Reconnaissance
+                                                                                                             TW« «yitetn Is audied for HSSID 18 and Human Rltfrts Act comptance
+                                                                                                              CLASSIFICATION: TOP SCCREUSlflRO. TO USA. AUS. CAN. GOR. NZL
+                                                                                                                        X KCYSCORC C2C Session V i e w e r
+
+
+           0a:etirr3                         Case Notation                               From IP                                             ÏO JP                                   From Port   lo Port   Protocol
+           2012-05 i e 13:03:20              2CBABQQ0QOMQ210                                                                                                                         01701       01701     icrrp
+
+           Session        Header f3)      Meta <7) I GElESISCCotetts (1)
+
+                         SVLRCSII^RK
+                                                       ^   Î F C ' I I I I Ï ^ N I I V N ' I I V I ' I   F
+
+
+           Quick Clicks                                Internet Protocol, Src: 9 . 0 . 6 . 3                           (8.8.6.3),   Dst: 192.169.C.83         1192 .       . H.831
+                                                                 Version: 4
+                 I es sie n                              Header l e n g t h : 20 by t e r
+           a*    One-Click Searches                      D i f f e r e n t i a t e d S e r v i c e s ? i e l e : C X O C I I S C F 0x00: D e f a u l t ; E C B : 0x00)
+             J      I - ->«J          FTRWR'NT
+                                                                 0000 0 0 . - =           fcifierensiased        2 e r v i c e 3 Codepolût: D e l a u l t (0x001
+                                                                                0. = £€3(~ Capable T r a n s p o r t (SOT) : 0
+                          selector/cadence/task^                                  0 = ECX-CZ: 0
+                          ucp/tunnel/ipv*                T o t a l l e n g t h : 60
+                          netmar. agement/icmp/g         I d e n t i f i c a t i o n : 0x2d3c (11560
+                                                         F l o g s : 0x00
+             d      T- - " J T - A F F I S
+                                                                 0 . . . = Reserved b i t : Kot 3et
+                                                                  . 0 . . = Don't                          Net r e t
+             d      F.nd app.cation                               . . 0 . = x o r e fragments: Met s e t
+                          netmanagement/icmp             Fragment o f f s e t : 0
+                                                         T i n e to l i v e : 51
+                                                         P r o t o c o l : ICMP (0x01)
+                                                         Header c h e c k e r : 0x897a [ c o r r e c t ]
+                                                                  [Sood: True J
+                                                                  [Bed : P o i s e ]
+                                                         Source: 8 - 3 . 8 . 8 ( 8 . 3 . 8 . 8 1
+                                                         Bestiaatxon: 192.153.0.33 ! 1S2.16C.0.83)
+                                                 I n t e r n e t C o n t r o l Message P r o t o c o l
+                                                         Type: 0 lEcho [ping} r e p l y )
+                                                         Code: 0 II
+                                                                 Checksum: 0x52ec [ c o r r e r r ]
+                                                                 I d e n t i f i e r : 0x0001
+                                                                 Sequence nunbec: 623 (0x026f}
+                                                                 Hate |32 b y t e s )
+
+                                                       UQQU        61 62 63 64 65 65 67 6fc 69 6a 6b 6c 6d 6e 6t 70                                  ab c de f g b 1 j k iinn o ?
+                                                   >   0 0 1 0     7 1 7 2 72 7 4 7 5 7 5 7 7 C l G2 C j 64 G 5 CG G 7 G G C9                        qrstir/wabcdefc,'hi
+
+
+                                                   Reconnaissance
+
+
+                                                   TOP SECRET//C0MINT//REL TO USA, AUS, CAM, GBR, NZL
+
+
+ç&cu Rit?
+
+                          Password Guessing
+                   Administrator
+
+
+            USER   Administrator
+
+
+            USER   Administrator
+
+
+                                                Iraqi Ministry of Finance
+            USER   Administrator
+
+                   kalimero4cappy
+
+                   Administ rator
+
+
+                   Administ rator
+
+
+            USER   Administrator
+
+
+                                    Infection
+
+
+seçuRrr?
+
+
+                                         Windows cmd.exe
+            et C:\WINDOWS\system37\cmd.exe
+           Microsoft Windows XP CUersion 5.1.2600]
+           <C> C o p y r i g h t 1 9 8 5 - 2 0 0 1 M i c r o s o f t C o r p .
+
+
+                                                                            Command and Control
+
+
+                                                          TOP S E C R E T / / C O M I N T
+       Communications Security   Centre de la securite
+       Establishment             des telecommunications
+
+
+                                                   Presentation Outline
+
+
+* LANDMARK - automated tradecraft to further expand CNE
+     covert infrastructure
+4k
+
+
+                                                                TOP S E C R E T / / C O M I N T
+                                                                                                               N
+
+     Communications Security           Centre de la sécurité                                                 WJÉÉ
+     Establishment                     des télécommunications                                                 tT-s?.
+
+
+                                                                LANDMARK
+* CSEC's Operational Relay Box (ORB) covert
+  infrastructure used to provide an additional level of
+  non-attribution; subsequently used for exploits and
+  exfiltration
+* 2-3 times/year, 1 day focused effort to acquire as many
+  new ORBs as possible in as many non 5-Eyes countries
+  as possible
+                                       J j 3 »                       a    « » »9
+                       J   Y   Ä   F   C        *
+
+
+                                                 » <1 £ »
+                                                    T            *    4     4    I ; -   ê   *   y   i f c
+
+
+                     i A ± A JL *r J_ * ^ «y a^ $ <*, 9} %
+
+
+                                                     TOP S E C R E T / / C O M I N T
+  Communications Security   Centre de la securite
+  Establishment         "   des telecommunications
+
+
+                      LANDMARK - the recent past
+
+
+February 2010
+Operation encompassing the whole of LONGRUN solely
+using OLYMPIA (CSEC's network knowledge engine with
+automated tradecraft)
+8 teams of 3 network exploitation analysts busy for 5-8
+hours
+A list of 3000+ potential ORBs
+
+
+                                                                                       Canada
+
+
+                                                                                                                                          TOP S E C R E T / / C O M I N T
+
+        1*1                      Communications Security
+                                 Establishment
+                                                                           Centre de la sécurité
+                                                                           des télécommunications
+
+
+R       «J* O F W       < $ O N T U J SOJ 90:
+
+
+9 &t*t         al ioo       # / r « 31 soj co: sv Owìjy ¿-i                                                                                                                                                                                                                                                           SF   3     *   Di
+
+                                                                   SDUW     I>IUIRT                                                uaïUoi                                                                                   Port          Statu •           nt   iVadfl                                 Zut*     if    fortius       A !
+                         -rvia                                Vî   CCH;-                          ÄOA.'LBMÄTMÜ©                   TUAMJF M W : J L F C Ö Ä F         » »                                                   «                               o"                                tftMNI     irtown
+                        hr'va                                 V    GCH} njocrrte                                                  TgeHwtf«:n;(8<>iT>>»                                                                     ito                             0     vski C
+                                                                                                                                                                                                                                                                      «VT>
+    Cftrti                                                         c<H5 tiaeencto      TC*X«VI9M:LT'03I7*T20C*                                                                                                             111                             0     Lrtnc*n                                irtTCWI
+                      IÄÄJOW                                       K K -    H30ÏV»     TueN3v»<J3:IL:03OTÄ)W                      T^SKJ. 25W:llj03aff»»                                                                    lèi »                           0     wrce,n                      irtrcvn
+                                                                           KSTORFA     TVXNÔ, L 5 Ö 3 : L L 0 3 ( J ^ T 2 F L »   TII-MIF                                                                                   162          ttoeti            0     urine**                     iTirCrf»
+    ÎSaitOole;                                                     CCK»    NAÓTFKB     T U N * I 5 0 Î : 11:03017 M C *           TUJKJF ? Î Û 3 : J L : 0 3 C K R   » »                                                   itó tt)       tvrwtì            0     U'èlC**                     ift/ony
+                                                                   GOO     **»KJB                                                                                                                                          HC            «»ycf             0     trinca                      vrirçorn
+    êrdù-ca:          l»VWnr                                       KÌTJ     *W>5>*     TUEKSV 2 9 0 * 0 7 : 2 *         2009                                                                                               0     mtovfc«                   0     »xinewi                     irtjcw     irtwn
+                                                                   OCK'    HSORVÄ      TUEHSY»04:15!02OT2ÛW      TOeKjf                                              »»                                                    110 Î3                          0     Keroyc*SsvefK*3S«f\tr       6» 12
+                                                                   K H J    MÛÛ*»      Tug Nay ^ü4:iScOiOffr2üC6 TueNjf                                                                                                    M3            a»»               0     Kefû yeriàû'/ei •'Jrttfûi   61 3.2
+
+
+    • $>                                                           GCMv                                                           T^Kjf ? J 0 4 : N < O L < X T » »                                                        dO               TO1            0                                 6.0
+                                                                   K M J   n*>?rte     TCENAV 2 9 0 * 1 * 0 1 3 * ? 2009                                                                                                   21               W1             0     ^^CCÌOft 'l'I               irtrcwn    irtTC""^
+    0     J J SWATOYGRIPPE FCARIE E ^ W »                          OCK     HSOFFVÄ     TÜEKÖY»04JISL01(MT20»                                                                                                               22    »          CC^C           0     Lrtnwsn                     WC*ïi      Ji^rcvr
+                                                                                       TIXNÛYTFO+.LSOLLWTAW                       TOÎMIF A < M : L & Ö I Ö « T A »                                                         23    »          dMefl          û     L/àOCMI                     u*rco»n    irtrcvii
+    R     ¿FCSHWVOIOETRTSONN,*.
+                                                                   CCHQ                TUFIKIS 7 5 Û 4 : 1 & 0 : 0 1 T 3 Û O O    Tua Hi, ?504::&0l<XT                                                                     Ut                              0     Lfàs
+                                                                   GCHJ                                                           TVCHFF 39 0 4 : 3 ^ 0 1 W          » »                                                   tei              ewed           0     Kfto&ri
+    • r"' Sto* rcUo caitçu a&n rbrrYétai CTCTvi                    OENJ                TI*NÖYJ904:13CO3®TT»O?                                 »(M^OiG^T                                                                    1«               ctw5           0                                 irixiMi    irtjçw
+                                                                   ECH?                TUKAV2904:L?::ACTFT20W                     TWS                                                                                      21    »          cteed          0                                 -rtrcvn    ^vrc/rt
+    Q                                                                      RTSÛSXFE                                               TWÎKSF J 9 < H ; I ? . » < X T     » »                                                   22               CfcKd          0     Lftncmo                     irt/cwi    irtrtwi
+    •      %                      HI**CIFRI
+                                                                           - J Û N I                                              TuJNar         rt04:î^(WT»»                                                              22                              0     u/inc^
+                                                                   GCWJ    NSOOXFE     TUE H»V » 0 4 ; 17.25 O ^ T T M 0 9        TIJ-HJF                                                                                        KXJ                       0                                 iiircm
+    •     »    STO*          4 TR/ONATO                            GCM^                R ^ K F F T S O ^ F L ^ T F E *                                                                                                                      «Wn            0     wripc^n                     irirc^n
+                                                                   CCK'    •ISOFFVÄ    TUE NÔY » 0 4 1                   3319                                                                                              ILO »            ««C            0     uninc*.*                    JVKYH      «wcvn
+                                                                                                                                  Tue Kar                                                                                   III KP  

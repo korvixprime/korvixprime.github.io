@@ -1,0 +1,347 @@
+ency communications and coordination worked well.
+           (U//FOUO) There was no extant guidance for how to conduct intelligence
+            debriefings as part of JPRA's personnel recovery procedures.
+           (U/FOUO) The crew's pre-Easter release and subsequent 30-day leave period
+            did not allow for a timely and comprehensive debriefing.
+           (U/FOUO) The cryptologic assessment team was not established until 26 days
+            after the incident.
+           (U/FOUO) There were no guidance documents or directives for conducting an
+            intelligence compromise damage assessment.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     37
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+          (U//FOUO) In general, operating forces and field activities were more
+           web-enabled than national-level agencies and customers.
+
+7.2    (U) SIGINT Support
+
+       (S//SI) Overall, SIGINT support to the EP-3E mission was good. The EP-3E flew
+under NICKELBACK advisory procedures and was promptly notified by KRSOC of the
+PRC's initial tracking activities. Until the mission landed at Lingshui, advisory
+conditions were issued in accordance with procedures.
+
+       (S//SI) The CRITIC reporting process worked as designed, delivering the initial
+information on the EP-3E situation to customers worldwide and to the extended U.S.
+Cryptologic System. The National Security Operations Center (NSOC) orchestrated the
+dissemination and coordination of the CRITIC reporting series and convened a
+conference of senior intelligence officers at the White House, the Pentagon, the State
+Department, and CIA. This conferencing system, known as a NOIWON, enabled senior
+personnel to discuss and coordinate events throughout the early stages of the crisis.
+
+        (S//SI) The Pacific Tributary Network (PTN) played a key role in providing initial
+insight into the unfolding crisis. NSOC's Special Support Activity (SSA), KRSOC, as
+well as PACROC monitored the initial maydays via the PTN. During the crisis, watch
+centers monitored these live communications without any capability to record and
+retrieve them. Although this could have potentially caused problems in verifying events,
+it did not become an issue. Record and playback capabilities have since been installed on
+the SSA's PTN system.
+
+        (S//SI) NSA's ability to know at any specific time the totality of overall collection
+against a specific target is fragmented. In a crisis response situation, the result is that
+typically 24 hours or more can pass before there is an accurate accounting of all national
+and tactical systems arrayed against a target. Although NSA immediately began to
+augment or "surge" collection by working with the Intelligence Community to steer
+systems such as overhead satellites to increase coverage of the PRC, other collection
+assets were not tasked as rapidly. Such a delay can result in important collection
+opportunities being forfeited in the early, and perhaps most important, stages of a crisis.
+
+        (S//SI) NSA's lack of collection of the EP-3E's MAYDAYs was also cited by
+some as an issue. NSA assets collected one broadcast minutes before the EP-3E landed
+at Lingshui, but only because of the re-tasking of an overhead satellite in response to the
+CRITIC. Many customers were unaware that the U.S. Cryptologic System does not
+routinely monitor international distress frequencies during SRO missions due to resource
+constraints and competing priorities for other collection.
+
+
+7.3    (U) IA Crisis Response
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     38
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+        (S) Crisis procedures for NSA's Information Assurance Directorate (IAD) worked
+well. IAD headquarters personnel contacted representatives in Okinawa for assistance in
+identifying the EP-3E's COMSEC materials and equipments, and a message was sent to
+the appropriate Controlling Authorities on 1 April instructing the supersession of all
+affected COMSEC material. IAD personnel ensured that all required keying material
+was available in theater or could be expeditiously produced and distributed. Over-the-
+air-transfer of keying materials was accomplished where possible. Additionally, NSA's
+Joint COMSEC Monitoring Activity provided monitoring support to CINCPAC,
+CINCPACFLT, and COMSEVENTHFLT during the entire event.
+
+7.4    (U) Crisis Management
+
+        (S) NSA's National Security Operations Center (NSOC) served as the central
+clearinghouse for all EP-3E information with the Senior Operations Officer (SOO)
+handling requests from Defense, CIA, State, and White House officials. After two days,
+however, the deluge of calls began to impact the SOO's other duties. This led to a
+decision to establish an EP-3 desk to serve as the focal point for all EP-3E related
+matters. The EP-3 desk stood up officially on Tuesday, 3 April. Most customers praised
+NSOC's responsiveness and its twice-daily SIGINT updates. Although the EP-3 desk
+performed well, customer inquiries eventually consumed most of the desk officers' time.
+Some customers sought an EP-3 website where they could go for related data, but such a
+site was not established during this crisis. Crisis-related websites at JICPAC and KRSOC
+were praised for their usefulness. In general, the operating forces and field activities are
+more web-active than national-level organizations.
+
+        (U//FOUO) Crisis management procedures are under review in the Defense
+Department, specifically focusing on the roles, functions, and interaction of the numerous
+watch centers throughout the Pentagon. Similarly, NSA is studying how to optimize its
+new organizational structure for crisis management. Improvements not withstanding, the
+current structure provided effective crisis support during the incident.
+
+7.5    (U) Communications and Interagency Coordination
+
+        (S) Communications worked well throughout the incident. A number of those
+interviewed cited the State Department-chaired, daily video teleconferences as an
+excellent way to coordinate and share information. Similarly, watch officers cited
+"ZIRCON chat" –essentially an on-going secure chat room available over the Joint
+Worldwide Intelligence Communications System secure network– as an effective method
+for communicating and sharing information. A limitation inherent in this type of
+communication, though, is that information in the chat room is not authoritative and may
+be misleading.
+
+        (S) Interagency coordination involving the sharing of EP-3E operational
+information was described by several parties as problematic. Operational information
+that would have been useful outside of military channels was not disseminated. Non-
+military customers cite the fact that the EP-3E incident was more than just a military
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     39
+
+
+                        TOP SECRET//COMINT//NOFORN//X1
+
+operational issue; it was also a political, diplomatic, and intelligence issue. In particular,
+data sharing by military components during an incident such as this could have, and
+should have, been more robust.
+
+7.6    (U) SIGINT Policy Issues
+
+        (S//SI) During the incident, a number of customers asked to see the transcript of
+the conversation between the PRC fighter intercept controller and the surviving PRC
+F-8-II pilot. This transcript, defined by NSA as "raw" SIGINT, had served as the basis
+for a SIGINT product report already issued. Current NSA policy allows for release of
+raw SIGINT to customers, in accordance with written procedures.
+
+        (C) Uncertainty by NSA officials over whether or not to release the raw SIGINT
+ultimately led to a request for guidance from the Secretary of Defense on how NSA
+should handle the requests for this information. The guidance provided was to limit
+sharing of this information to select senior officials at the Pentagon and CIA, and only
+under strict handling procedures. Initially, the list did not include the JCS J2, State
+Department officials, or members of congressional oversight committees, though the
+Deputy Secretary of State and JCS J2 were added later. The Chairman of the House
+Permanent Select Committee on Intelligence, who had specifically requested the
+transcript, was not added. These actions frustrated customers and oversight officials, and
+fostered a perception that NSA was holding back key intelligence.
+
+        (C) NSA's Signals Intelligence Directorate is reviewing and revising its policy on
+raw SIGINT. This review was underway prior to the EP-3E incident. The EP-3E
+incident highlighted misunderstandings within the U.S. Cryptologic System regarding
+providing raw SIGINT to customers. For example, some managers had a false
+impression that the requests for raw SIGINT required legal review when in fact it is a
+policy, not a legal issue. Also, NSA officers in the field differed in their interpretations
+of their responsibilities to handle raw SIGINT.
+
+7.7    (U) Customer Views
+
+        (S//SI) Generally, SIGINT reporting during the incident received high marks.
+Specifically, the ADCI for Collection praised NSA's efforts against the PRC leadership
+target during negotiations for the EP-3E's crew release. Also, the CRITIC reporting
+series was valuable to customers.
+
+        (S//SI) Customer expectations during a crisis such as this are subject to change,
+usually without notice. Immediately following the collision, many customers adjusted
+their information threshold. Data previously deemed insignificant, e.g., routine PRC
+transport flights in and around Lingshui airfield, quickly became unique and critical to
+many customers. During this crisis customers expected to be informed of what the U.S.
+Cryptologic System knew, what it did not know, and any additional insight, even that
+which would not be reported. This was deemed critical by Intelligence Community
+analysts for policymaker support.
+
+                        TOP SECRET//COMINT//NOFORN//X1
+                                      40
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+7.8    (U) Crew Debriefing Procedures
+
+        (S) The Joint Personnel Recovery Agency (JPRA), part of the Joint Forces
+Command, is the lead organization chartered with the safe and efficient repatriation of
+U.S. military personnel, and in some cases, U.S. civilians and other individuals. JPRA
+conducted non-intelligence related debriefings of the crew and advised and trained the
+intelligence debriefing teams.
+
+       (S) Following their 11-day detention, the repatriated crew was immediately made
+available for JPRA and intelligence debriefings in Hawaii. Six three-person debriefing
+teams were formed to debrief the 24 crew members regarding intelligence loss and
+compromise. Each team consisted of a representative from either the Defense HUMINT
+Service or Naval Criminal Investigative Service, a Navy representative with EP-3E flight
+experience, and an NSA subject matter expert.
+
+       (S) The CINCPACFLT Director of Intelligence (N2) and Director for Cryptology
+(N3DC) were responsible for forming the intelligence debriefing teams and developing
+the methodology and questions required to assess the potential intelligence loss from this
+incident. CINCPACFLT N2 prepared a CONOP without benefit of written guidelines.
+
+        (S) The time allotted for the initial debriefings was too short and the period
+between the initial intelligence debriefings and follow-up re-interviews was too long.
+JPRA guidance recommended at least 72 hours to complete both the JPRA and
+intelligence debriefs. Due to the decision to release the crew for the Easter holiday, this
+time was reduced to 42 hours. Furthermore, the crew was not available for follow-up
+debriefings for over 30 days. During this time, the crew's recall of events was affected by
+numerous events and interactions. By the time of their Maryland re-interviews, accuracy
+of the individual accounts of events had degraded. While we assess that in this case the
+overall accuracy of our findings was not impacted, it easily could have been had the PRC
+not returned certain equipments (e.g., the MARTES laptop and SCARAB computer). In
+order to increase the accuracy of future damage assessments, the intelligence debriefing
+process must be allowed sufficient time and be completed as soon as possible after such a
+compromise.
+
+7.9    (U) Damage Assessment Procedures
+
+                (S) Although the potential damage to U.S. intelligence capabilities was an
+issue from the outset, the EP-3 Cryptologic Assessment Team was not established until
+26 days after the incident. In hindsight, it should have been formed immediately. The
+team did not identify any guidance documents or directives for conducting an intelligence
+compromise damage assessment.
+
+
+7.10   (U) Recommendations
+
+          (U//FOUO) Implement streamlined NSA policy regarding raw SIGINT.
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     41
+
+
+               TOP SECRET//COMINT//NOFORN//X1
+
+
+   (U//FOUO) The Secretary of Defense in coordination with the DCI should
+    charter a damage assessment team within 48 hours of a potential intelligence
+    compromise involving DoD assets. The team should serve as the lead for
+    producing findings, the damage assessment, and recommendations.
+   (U//FOUO) Implement procedures to increase the SIGINT system's
+    responsiveness during crisis events.
+   (C) Tie the monitoring of international distress frequencies to specific
+    NICKELBACK advisory conditions.
+   (U//FOUO) Acquire a record and playback capability immediately for all
+    Pacific Tributary Network (PTN) broadcasts at the KRSOC.
+   (U//FOUO) Allot sufficient time for intelligence debriefings in order to allow
+    a thorough determination of potentially compromised data.
+   (U//FOUO) Incorporate intelligence debriefing into JPRA personnel recovery
+    procedures if there is an Intelligence Community equity.
+   (U//FOUO) The Secretary of Defense and the DCI jointly prepare a damage
+    assessment "how to" guide for intelligence compromises.
+
+
+               TOP SECRET//COMINT//NOFORN//X1
+                             42
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+8.0     (U) Emergency Processes and Procedures
+8.1     (U) Key Findings
+
+           (U//FOUO) No specific guidance existed regarding Mission Commander or
+            aircrew actions should an SRO aircraft be forced or, through emergency, be
+            required to land in the PRC.
+           (C) A substantial amount of non-mission-essential classified information was
+            carried onboard the aircraft.
+           (C) Inventory procedures did not require sufficient detail to identify reliably
+            the content of classified equipments, computers, or hardcopy materials.
+           (C) Crew training for emergency destruction was minimal and did not meet
+            squadron requirements; this deficiency was the primary cause of the
+            compromise of classified material.
+           (C) There was sufficient time to jettison all sensitive materials from the
+            aircraft.
+
+8.1.1          (U) Introduction
+
+        (U) This section reviews emergency processes and procedures that applied to the
+EP-3E mission. It reviews policy, radio communications, internal communications,
+classification and material handling, emergency destruction policy, procedures, and
+training, and crew reaction. It also includes a discussion of procedures employed by other
+tactical SIGINT platforms. For reference, a schematic of the EP-3E with position
+identifications is included in Appendix F.
+
+8.2     (U) Policy
+
+8.2.1          (U) Findings
+
+           (U//FOUO) There was no policy guidance regarding actions to be taken in the
+            event of hazardous maneuvers by reacting PRC fighter aircraft.
+           (U//FOUO) Faced with hazardous PRC fighter maneuvers, several of the crew
+            remained out of their seats.
+           (C) The Mission Commander, although in communication with the Pacific
+            Reconnaissance Operations Center after landing at Lingshui Airfield, did not
+            request instructions or guidance from higher authority.
+           (U//FOUO) Peacetime detention training was optional for Navy aircrew; nine
+            of the EP-3E crew members had not received the training.
+
+8.2.2          (U) Discussion
+
+         (S) PRC fighter reactions to SRO missions in the South China Sea, specifically
+those by Lingshui-based fighters, had become increasingly aggressive in the months
+preceding the collision incident. Reacting aircraft frequently approached to within 100
+feet of the mission aircraft, and on four occasions, within 50 feet. The closest previous
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     43
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+approach was within ten feet. The U.S. government was aware of the potential hazards
+imposed by such activity and delivered a demarche on the topic to Beijing in December
+2000. However, neither the Pacific Command nor the JCS issued any new guidance
+regarding actions to be taken in the event of close encounters by reacting PRC fighter
+aircraft. At the time of the collision, several crew members were out of their seats.
+Though crew members were not injured, they could have been and this could have made
+a difficult situation far worse.
+
+        (S) SRO flight crews operating in the Pacific theater lacked specific guidance on
+divert airfields under emergency conditions. There were no written policies or
+procedures that specified countries to which the aircraft could or could not divert under
+emergency situations, crew actions to be taken in the event of emergency diverts,
+contingency statements for crew use, specific instructions regarding disposition of
+materials, or whether or not the aircraft should be destroyed, and if so, how.
+
+        (S) After the collision, the Mission Commander assessed his ability to fly the
+aircraft, the airworthiness of the aircraft, and the options available (i.e., bailout, ditch,
+land). The Mission Commander elected to divert to the closest airfield, at Lingshui on
+Hainan Island. Once the aircraft had landed, a cadre of PRC military, some of whom
+were armed with bolt-action rifles, almost immediately surrounded it, though none aimed
+weapons at the aircraft. Based on his assessment of growing PRC impatience, the
+Mission Commander ordered the plane powered down, thereby terminating
+communications with the Pacific Reconnaissance Operations Center, and ordered the
+crew to deplane.
+
+        (S) The PRC detained the crew for 11 days. Nine of the crew, including the
+Mission Commander, had not received peacetime detention training. This training
+addresses the legal rights and responsibilities of aircrews facing precisely the
+circumstances this crew encountered and provides methods and techniques for dealing
+with detention, interrogation, and isolation. A review of the crew's detention experience
+is contained in a separate report issued by the Joint Personnel Recovery Agency.
+
+       (S) A bilateral agreement with Russia establishes procedures for the peaceful
+handling and expeditious resolution of similar incidents between U.S. and Russian forces.
+The Agreement Between the United States and Russia on the Prevention of Dangerous
+Military Activities specifies procedures for both parties in the event of distress (force
+majeure) entry of U.S. forces into Russian territory. U.S. aircrews (including the incident
+EP-3E crew) carry specific guidance in their Flight Information Handbook covering the
+implementation of this agreement. This guidance includes frequencies, call signs,
+standard phraseology and a Russian language checklist for use after landing. No similar
+agr

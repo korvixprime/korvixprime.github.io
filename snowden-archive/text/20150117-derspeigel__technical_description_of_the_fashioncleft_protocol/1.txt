@@ -1,0 +1,307 @@
+2.1.    (U//FOUO) FASHIONCLEFT Session Announcement
+            (S//SI) FASHIONCLEFT session announcement metadata announces the initiation of
+            a session, describes the session, and conveys data packet reconstruction (and
+            association) information to enable data packets and sessions to be reconstructed after
+            collection.
+        2.1.1.   (U//FOUO) Session Announcement Description
+            (S//SI) FASHIONCLEFT adds two new fields in the FOGYNULL protocol
+            infrastructure header to proclaim that data packets containing streaming data are to be
+            sent using the FASHIONCLEFT protocol (Packet-IF-Selector, Packet-1F-Data); and
+            adds a new Opcode tag {0x09) plus new encryption mode tags in the FOGYNULL
+            protocol implant header to indicate that raw packets will be exfiltrated and the extent to
+            which they are being encrypted.
+            (S//SI) FASHIONCLEFT also adds new tags in the SHELLGREY protocol that fully
+            characterize the original source and original destination of streaming data packets that
+            follow. In addition, FASHIONCLEFT uses the SHELLGREY E X F I L _ T Y P E metadata tag to
+            indicate whether the target data will be exfiltrated as:
+                 •   "Packet data" (one exfil data packet per cloned target packet) or
+                 •   "Session data" (each exfil data packet contains target data payload that may
+                     have been captured prior to being encapsulated by the target source into
+                     multiple packets for transmission)
+                                      Example: Session Announcement
+
+                                                              IMF HDR
+                                                       Deployment-Id - 0x00
+                                                      Tatget-lcl - 0 x a l a 2 a 3 a 4
+                                                        Implant-Id = 0 x b l b 2
+                                                     Packet-IF-Selector - 0 x 0 1
+                                                        Packet-IF Data = ['"
+
+
+                                                             IMP HDR
+                                                          Opcode - 0x09
+                                                           Inst-lcl - 0x00
+                                                        Implant-Ver - O x d l
+                                                       Ertcrypt-Mode - 0x02
+
+
+                                                           EXF1L-BLK
+                                                        MetaData-Len - ML
+                                                           Data-Len = 0
+
+
+                                                         METADATA-BLK
+                                                       Extil-lcl - OxOOOOOOeZ
+                                                        Extil-Type = Packet
+                                                     Time-ot-lntercept = OxffOO
+                                                           Filter-Id - 0x12
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                                     DRV FM: NSA/CSSM 123-2
+                                                                                                                       Dated: 24 Feb 98
+                                                                                                                          DECLON: X I
+                                                                                          Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                        Page 6 Of 26                            Last Printed 6/15/2009 02:15:00 PM
+
+
+                                                Classification: Top Secret // COMINT // X I
+
+
+                 (S//SI) The structure of session announcement is comprised of the FOGYNULL
+                 Headers, both the Infrastructure and Implants headers; followed by SHELLGREY
+                 Meta-data, format within a FUNNELAPS protocol with no data. All multi-byte fields in
+                 the Infrastructure and Implant Headers are in network byte order (i.e. big endian).
+
+             2.1.2.   (U//FOUO) FOGYNULL Headers
+                 2.1.2.1.          (U//FOUO) Infrastructure Header
+                 (S//SI) The purpose of the following three elements of the infrastructure header (version 2
+                 and later of FOGYNULL) is to indicate the characteristics of the origination of the packet:
+                      •        Implant ID
+                      •        Target ID
+                      •        Deployment ID (allow different encryption keys for same {ImplantID, TargetID})
+                 (S//SI) The purpose of the next two elements of the infrastructure header
+                 (FAS HI ON CLEFT addition to FOGYNULL) is as follows:
+                                 Table 2.1.2.1-1: Format of Infrastructure Header Block
+                                      0                                                                            31
+
+                          +0                                 SHA-1 HASH (data bytes 0-19)
+                                                                     Of bytes 20-127
+                      +20                                                  Random
+
+
+                      +28          Infrastructure Header Version (0x02)                      Implant ID
+
+                      +32                                                   Lengfri
+
+                      +36                                                  Target ID
+
+                      +40                                           Timestamp (sec.)
+
+                      +44                                              Sequence #
+
+                      +48                                            Deployment ID
+
+                      +52          Packet l/F Selector (See Table 3.1-1)        +54
+
+                      +56                                       Packet l/F Data (32 bytes)
+
+                                                                                +86
+
+                      +86
+                                                                           Random
+
+                      +124                                  Random (special constraints RSA)
+
+
+                 (S//SI) In the FOGYNULL protocol, additional elements follow to complete the 128 bytes of
+                 the infrastructure header.
+                      •        Packet l/F Selector (This field directly supports FASHIONCLEFT exfiltration.)
+                      •        Packet l/F Data (This new field uses the first 32 bytes of a formerly "random" field.)
+                 (TS//SI) The purpose of the new Packet l/F Selector [OxOn] field is to allow selection of a
+                 choice of algorithm that will collate the data to the sessions. The following three choices
+                 are provided:
+                      •        No Data packets follow [0x00]
+       CLASSIFICATION: TOP SECRET // COMINT // X I                                                               DRV FM: NSA/CSSM 123-2
+                                                                                                                                           Dated: 24 Feb 98
+                                                                                                                                              DECLON: X I
+c.CLJ1„.in
+         ,_„ „ . „                                                    ~          7  r-c              Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                                             Page       7 Of 2 6          Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                         Classification: Top Secret // COMINT // X I
+
+
+                •      Generic Pattern Matching Selector
+                •      Fixed IP4 Field Matching Selector
+            (C//SI) The details of these selections are further discussed in Section 3. Because the
+            choice values are extensible, it could be possible to add additional choices in the future.
+            (C//SI) Contents of the packet l/F data field depend on the choice previously selected in
+            the Packet l/F Selector field.
+            2.1.2.2.         (C//SI) Implant Header
+            (TS//SI) The implant header (total of 128 bytes) is composed of five parts:
+                •      OpCode [0x09] (new value indicating Raw Packet exfil)
+                •      Instance-ID (implant generated; see SHELLGREY Exfil-ID below)
+                •      Implant-version (as defined by FOGYNULL)
+                •      Encrypt-Mode (new values for FOGYNULL encryption mode)
+                             Table 2.1.2.2-1 (S/SI) Generic Implant Header Block
+
+                              0                                                                               31
+                         0                             SHA-1 HASH (data bytes 0-19)
+                                                                Of bytes 20-127
+                       +20                                          Random
+
+
+                       +28        Implant Header Version (0x02)                     Implant Operation
+
+                       +32                                        Instance ID
+
+                       +36               Implant Version                        Encryption Mode (0x0001)
+                                                                                see Table 2.1.2.2-2, page 9
+                       +40                                    Data Length (0x00)
+
+                       +44                                          Random
+
+                       +52                                     RC6 Session Key
+
+                       +68                                          Random
+
+                       +76                                 RC6 Message Indicator (Ml)
+
+                       +92                                          Random
+
+                    +124                             Random (special constraints RSA)
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                                             D R V FM: N S A / C S S M 123-2
+                                                                                                                                   Dated: 24 Feb 98
+                                                                                                                                      DECLON: X I
+                                                                                                Last Saved 4/17/2013 09:08:00        PM
+FASHIONCLEFT_Protocol.doc                                        Page 8 Of 26                  Last Printed 6/15/2009 02:15:00      PM
+
+
+                                               Classification: Top Secret // COMINT // X I
+
+
+                   (S//SI) New encryption modes and options for encryption of data packets are added to the
+                   FOGYNULL authentication protocol, as shown in Table 2.1.2.2-2. The new values are
+                   italicized and their cells are highlighted:
+                                       Table 2.1.2.2-2 (S/SI) New Encryption Modes
+
+                                                                                              Packet                   Packet
+                         Value               Session                        Exfil
+                                                                                            (Proposed)             (Implemented)
+
+                          0x01            RC6/Session              RC6/Composite                  NA                     Default
+
+                          0x02            RC6/Session               RC6/Composite               None                        NA
+                          0x03            RC6/Session               RC6/Composite            "munge"                        NA
+                                                                                           RC6/Composit                     NA
+                          0x04            RC6/Session               RC6/Composite
+                                                                                                e
+
+                   (S//SI) FASHIONCLEFT allows a new Exfil-Type = Packet. It was originally proposed that
+                   three new encryption modes would be used for Packet exfil, using the values 0x02 through
+                   0x04; however, this proposed version was not actually implemented. Applying no
+                   encryption is just what it implies. The term "munge" implies that privacy scrambling will be
+                   applied to the data to make it a little less tractable to anyone trying to detect a third party
+                   presence in the target system. The RC6/Composite mode uses full 128-bit encryption as
+                   described in section 2.3.2.
+                   (S//SI) As implemented, FASHIONCLEFT Packet exfil should always use Encryption
+                   Mode = 0x01 = Default. The actual encryption mode used for Packet exfil is then specified
+                   within the Metadata Block using SHELLGREY tags, as described in section 2.3.2.
+               2.1.3.   (U//FOUO) Payload ( C o n t e n t I n f o r m a t i o n ) Blocks
+
+                   (C//SI) The payload (FUNNELAPS CNE protocol data) characterizing the contents of the
+                   data packets is composed of two blocks — a 16-byte Exfil Header and a variable length
+                   Metadata Block that conforms to the SHELLGREY CNE data protocol. There is no Exfil
+                   Data block in this payload, and the contained data length is therefore reflected with a zero
+                   length indicator in the Exfil Header.
+
+
+        CLASSIFICATION: TOP SECRET // COMINT // X I                                                      DRV FM: NSA/CSSM 123-2
+                                                                                                                                   Dated: 24 Feb 98
+                                                                                                                                      DECLON: X I
+r.eL,ir,,...
+         ,-,-,- „ . „ ..                                                                    Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                                           Page     9 Of 2 6      Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                        Classification: Top Secret // COMINT // X I
+
+
+            2.1.3.1.        (C//SI) Content of the Exfil Header
+            (S//SI) The Exfil Header is a 16-byte block that contains the following fields:
+                                       Table 2.1.3.1-1 (S/SI) Exfil Header
+           Byte:               0                       1           2                          3
+
+                0                   Version (0x0001)                          Checksum
+
+                4                                          Metadata Length
+
+                8                                  Data Length - 0x00000000
+
+            12                                              Authentication
+
+
+            •       Version: The version of this header.
+
+            •       Checksum: A two byte CRC-16 checksum of the encoded Metadata Block.
+
+            •       Metadata Length: A four byte unsigned integer in network byte order that represents the
+                    number of bytes in the encoded Metadata Block (including any padding).
+
+                    Data Length: A four byte unsigned integer in network-byte order that represents the number of
+                    bytes that comprises the Exfil Data block. The Data Length value used for FASHIONCLEFT
+                    must be 0 since there is no Exfil Data within the Session Announcement.
+
+            •       Authentication: A copy of bytes 48-51 of the Implant Header; a match validates the successful
+                    decryption of the Exfil Header.
+
+
+            2.1.3.2.        (U//FOUO) Content of the Metadata Block
+            (TS//SI) The metadata block, encoded according to the SHELLGREY metadata protocol
+            described in References [1 and 1.2], contains the collection-related information and packet
+            reconstruction information. The required collection-related items are:
+                    •   Exfil-ID [must be unique for {ImplantID, TargetID, DeploymentID, InstancelD}]
+                    •   Exfil-Type [Packet or Session]
+                    •   Time-of-lntercept
+                    •   Filter-ID
+            (TS//SI) The reconstruction-related metadata was originally contained in the following
+            seven tags that show the original source and routing of the packets that were exfiltrated.
+            These tags are now provided only for informational purposes and are not used to
+            reconstruct the original packet:
+                    •   Exfil-Sub-Type (optional field—OxOlindicates the data type is VoIP—type
+                        identifiers can be extended as necessary)
+                    •   IP4-Source-Addr
+                    •   IP4-Destination-Addr
+                    •   IP4-Source-Port
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                           DRV FM: NSA/CSSM 123-2
+                                                                                                              Dated: 24 Feb 98
+                                                                                                                 DECLON: X I
+                                                                                Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                                  Page   10 Of 2 6
+                                                                               Last Printed 6/15/2009 02:15:00 PM
+
+
+                                  Classification: Top Secret // COMINT // X I
+
+
+                •   IP4- Destination -Port
+                •   IP4-TTL
+                •   IP-Sub-Protocol (as defined by the IP protocol)
+            (TS//SI) Reconstruction is now explicitly specified using SHELLGREY reconstruction tags
+            such as (see reference [1.2] for a complete list):
+                •   PACKET_BIT_REPLACE
+                •   PACKET_BIT_REPLACE_IP4
+                •   PACKET_BYTE_REMOVE
+                •   PACKET_B YTE_REMOVE_l P4
+                •   PACKET_BYTE_REPLACE
+                •   PACKET_BYTE_REPLACE_IP4
+                •   PACKET_IP_ADDR
+            (TS//SI) SHELLGREY reconstruction and decryption tags (section 2.3.2) are processed in
+            the order in which they occur. The reconstruction result is therefore highly dependent on
+            the specific reconstruction tags used and the order in which they occur. This flexibility
+            allows the sender (the implant) to specify how to transform the exfiltrated data and the
+            receiver simply follows instructions without needing any knowledge of custom/proprietary
+            data formats.
+    2.2.    (U//FOUO) Encryption/Decryption/Validation
+        (TS//SI) All communication will be encrypted with the appropriate level of encryption for
+the information, transmission medium, and target system. RSA public keys are used to encrypt
+Session Announcement Infrastructure and Implant Headers; decryption is performed using RSA
+private keys. RC6 block ciphers are used to encrypt the Session Announcement Exfil Header
+and Metadata Block, and optionally Data Packets, using the RC6 Session Key and Message
+Indicators contained within the Session Announcement Implant Header.
+
+        (TS//SI) The FLASHHANDLE Mission Management (FMM) system is the database
+resource for generating/reta

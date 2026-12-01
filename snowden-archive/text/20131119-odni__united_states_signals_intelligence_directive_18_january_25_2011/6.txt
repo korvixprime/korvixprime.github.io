@@ -1,0 +1,385 @@
+nd erstand or assess the
+ fo reign intelligence in fo rmation contained therein. (S COO)
+
+     (d) Foreig n enciphered or encoded communi cations may be shared with Second Pa1i ies without such prior
+ review, provid ed that at least amlllally a representative sampling of those shared communications that can be
+ deciphered or decoded is reviewed by the NSA to ensure that any references therein to United States perso ns are
+ necessary to understand or assess the fo reign intelligence info rmation being di sseminated. Corrective measures
+ with respect to each target or line shall be undetiaken as necessary to maintain compliance with the above
+ di ssemination standard. The results of each review shall be made available to the Attorney General or a
+ designee. (S COO)
+
+ Approved by Attorney General Janet Reno on 1 July 1997
+
+
+                                       SECRET//81//REL TO USA, 'F V£Y
+
+
+DOCID: 4086222
+                                      SECRE'f//31//i\:EL 'fO USA FV:EY
+
+                                        USSID SPOOlS
+         ANNEX B- (U) OPERATIONAL ASSISTANCE TO THE
+             FEDERAL BUREAU OF INVESTIGATION
+
+
+                                      SECTION 1- (U) GENERAL
+
+
+ (U) Operational    Bl.l. (U) In accordance with the provisions of Section 2.6 of E.O. 12333, and
+ Assistance         the NSA/FBI Memorandu m ofUnderstanding of25 November 1980, the
+                    National Securi ty Agency may provide specialized equipment and technical
+                    knowledge to the FBI to assist the FBI in the condu ct of its lawfu l functions.
+                    W hen requesting such assistance, the FBI will ceti ify to the General Counsel of
+                    NSNCSS that such equipment or technical knowledge is necessary to the
+                    accompli shment of o ne or more of the FBI's lawfu l fu nctions.
+
+                    Bl. 2. (U) NSA/CSS may also provid e expeti personnel to assist FBI perso nnel
+                    in the operation or install ation of specialized equipment when that equipment is
+                    to be employed to collect foreig n intelligence. W hen requesting the assistance
+                    of expert personnel, the FBI will certify to the Genera l Cou nsel that such
+                    assistance is necessary to coll ect fo reign intelligence and that the approval of
+                    the Attorney General (and, when necessary, a warrant from a cou1i of competent
+                    jurisdiction) has been obtained.
+
+
+                                      SECTION 2 - (U) CONTROL
+
+
+ (U) Operationa I   B2. 1. (U) No operational assistance as discussed in Section 1 shall be provided
+ Contt·ol           without the express permission ofthe DIRNSNCHCSS, Deputy Director,
+                    NSA/CSS, the SIGINT Director, or the D eputy Director fo r Technology and
+                    Systems. The SIGINT Directo r and the Director of the Technology Directorate
+                    may approve requ ests for such assistance only with the concurrence of the
+                    General Counsel.
+
+
+                                        USSID SPOOlS
+    ANNEX C - (U) SIGNALS INTELLIGENCE SUPPORT TO ·u.s.
+        AND ALLIED l\1ILITARY EXERCISE COMl\1AND
+                        AUTHORITIES
+                                      SECRET//81//REL TO US,\:, 'f \'E' l
+
+
+DOCID: 4086222
+                                     SECRET//SI//REL TO USA, FVEY
+
+
+                                       SECTION 1 - (U) POLICY
+
+
+ (U) SIGINT         Cl.l. (U//FOUO) Signals Intelligence support to U.S. and Allied military
+ Sur> port          exercise command authorities is provided for in USSID CR1221 and DoD
+                    Directive 5200.17 (M-2). Joint Chiefs ofStaffMemorandum MJCSlll-88, 18
+                    August 1988, and USSTD CR.1 200, 16 December 1988, establish doctrine and
+                    procedures for providing signals intelligence support to military commanders.
+                    The procedures in this Annex provide policy guidelines for safeguarding the
+                    rights ofU.S. persons in the conduct of exercise SIGINT support activities.
+
+
+                                   SECTION 2- (U) DEFINITIONS
+
+
+ (U) Military    C2.1. (U) United States and Allied military exercise communications, within the
+ Tactical        United States and abroad, that are necessary for the production of simulated
+ Communi-cations foreign intelligence and counterintelligence or to permit an analysis of
+                 communications security.
+
+
+                                  SECTION 3- (U) PROCEDURES
+
+
+ (U) Handling of   C3.l. (U//FOUO) The USSS may collect, process, store, and disseminate
+ Military Tactical military tactical communications that are also communications of, or
+ Communi-cations concerning, U.S. persons.
+
+                           a. (U/IFOUO) Coll ection efforts will be conducted in such a manner as
+                           to avoid, to the extent feasib le, the intercept of non-exercise-related
+                           communications.
+
+                           b. (U//TOUO) Military tactical communications may be stored and
+                           processed without deletion ofreferences to U.S. persons ifthe names
+                           and communications ofthe U.S. persons who are exercise participants,
+                           whether militaty, government, or contractor, are contained in, or such
+                           communications constitute, exercise-related communications or
+                           fictitious communications or information prepared for the exercise.
+
+                           c. (U//fOUO) Communications of U.S. persons not participating in the
+                           exercise that are inadvertently intercepted during the exercise shall be
+                           destroyed as soon as feasible, provided that a record describing the
+                           signal or frequency user in teclmical and generic terms may be retained
+                           for signal identification and Collection -avoidance purposes.
+
+                                     SECRET//81//REL TO US,\:, 'f \'E'l
+
+
+DOCID:   4086222
+                             SECRE'f//SI//REL 'fO USA FV"T?f
+                   Inadvertently intercepted communi cations that contain anomalies in
+                   enciphered communicatioins that reveal a potential vu lnerability to
+                   United States communications security should be forwarded to the
+                   Information Assurance Director.
+
+                   d. (U//fOUO) Di ssemination ofmilita1y exercise communications,
+                   exercise reports, or info rmation fil es derived fro m such communications
+                   shall be limited to those authorities and persons patiicipating in the
+                   exercise or conducting reviews and critiqu es thereof
+
+
+                             SECRET//Sf//REL TO USA, 'F VEY
+
+
+DOCID: 4086222
+                                    S:ECFrn'f//3I/tREL TO USA; FVEY
+
+
+                                      USSID SPOOlS
+       ANNEX D - (U) TESTING OF ELECTRONIC EQUIPMENT
+
+
+                     SECTION 1 - (U) PURPOSE AND APPLICABILITY
+
+
+ (U) Testing of   D 1.1. (U) This Atmex applies to the testing of electronic equipment that has the
+ Electronic       capability to intercept communications and other non-publi c info rmation.
+ Equipment        Testing includes development, calibrat ion, and evaluation of such equipment,
+                  and will be co nducted, to the maxi mum extent practi cal, without interception or
+                  monitoring ofUS. persons.
+
+
+                                 SECTION 2- (U) PROCEDURES
+
+
+ (U) Testing      D2. l. (U) The USSS may test electronic equipment that has the capability to
+ Limitations      intercept communications and other info rmation subj ect to the following
+                  limitations:
+
+                         a. (U) To the maxi mum extent practi cal, the fo llowing should be used:
+
+                                 (1 ) (0) Laboratory -generated signals;
+
+                                 (2) (U) Communi cations transmitted between terminals located
+                                 outsid e the U nited States not used by any known US. person;
+
+                                 (3) (U) Official government agency communications with the
+                                 consent of an appropriate official of that agency, or an
+                                 individual's communications with the consent of that indi vidual;
+
+                                 (4) (0) Pu bli c broadcast signals; or
+
+                                 (5) (U) Other communi catio ns in which there is no reasonable
+                                 expectation of privacy (as approved in each instance by the
+                                 NSNCSS General Counsel).
+
+                         b. (U) W here it is not practical to test electronic equipment so lely
+                         against signals described in parag raph D2. l. a., above, testing may be
+                         condu cted, provid ed :
+
+
+                                    £!;CR~T//£1//R);L TO U£A, ·~V');Y
+
+
+DOCID:   4086222
+                              SECR:E'f//81/t~L 'fO USA F\fEY
+                            (1) (U) The proposed test is coordinated with the
+                            NSA/CSS General Cou nsel;
+
+                            (2) (U) The test is limited in scope and duration to
+                            that necessary to determine the capability ofthe
+                            equipment;
+
+                            (3) (U) No particular person is targeted without consent
+                            and it is not reasonable to obtain the consent of the
+                            persons incidentally subjected to the surveillance; and
+
+                            (4) (U) The test does not exceed 90 calendar days.
+
+                    c. (U) Where the test involves communications other than those
+                    identified in parag raph D2.l.a. and a test period longer than 90
+                    days is required, the Foreign Intelligence Surveillance Act
+                    requires that the test be approved by the Attorney GeneraL Such
+                    proposals and plans shall be submitted by USSS elements
+                    throug h the General Cou nsel, NSA/CSS, to the
+                    DIRNSA/CH CSS for transmission to the Attorney General. The
+                    test proposal shall state the requirement for an extended test
+                    involving such communications, the nature of the test, the
+                    organization that will conduct the test, and the proposed
+                    disposition of any signals or communications acquired during the
+                    test.
+
+             D2.2. (U) The content of any communication other than communications
+             between non-US. persons outside the United States which are acquired during a
+             test and evaluation shall be:
+
+                    a. (U) Retained and used only for the purpose of determining the
+                    capability ofthe electronic equipment;
+
+                    b. (U) Disclosed only to persons conducting or evaluating the test; and
+
+                    c. (U) Destroyed before or immediately upon completion ofthe testing.
+
+             D2. 3. (U) The technical parameters of a communication, such as fi·equency,
+             modulation, and time of activity of acquired electronic signals, may be retained
+             and used for test reporting or col lection -avo idance purposes. Such parameters
+             may be disseminated to other DoD intelligence components and other entities
+             authorized to conduct electronic surveillance, provided such dissemination and
+             use are limited to testing, evaluation, or collection -avoidance purposes.
+
+
+                                 USSID SPOOlS
+
+                              SEGRET/t'SI//REL TO US,\:, 'f \'E'l
+
+
+DOCID: 4086222
+
+   ANNEX E- (U) SEARCH AND DEVELOPMENT OPERATIONS
+
+
+                                    SECTION 1- (U) PROCEDURES
+
+
+ (U) Procedures     El.l. (U) Thi s Annex provides the procedures fo r safeguarding the rights ofU.S.
+ for Safeguarding persons when condu cting SIGINT search and development activities.
+ the Rights of U.S.
+ Person s           E 1.2. (U/fl."OUO) The USSS may condu ct search and development activities with
+                     respect to signals throughout the radio spectrum under the following limitations:
+
+                            a. (U) Signals may be collected only fo r the purpose of id entify ing those signals
+                            that:
+
+                                    (1 ) (U) May contain information related to the production of fo reign
+                                    intelligence or counterintelligence;
+
+                                    (2) U) Are enciphered or appear to contain secret meaning ;
+
+                                    (3) (U) Are necessary to assure efficient signal s intelligence collection or
+                                    to avoid the coll ection ofunwanted signals; o r
+
+                                    (4) (SffSI-ffREL) Reveal vulnerabiliti es of U nited States communi cations
+                                    security.
+
+                            b. (S//SI-fl R:EL) Communi cations orig inated or intended fo r receipt in the U nited
+                            States or o riginated or intend ed fo r receipt by U.S. persons shall be processed in
+                            accord ance with Section 5 ofUSSID SPOO 18, provided that information
+                            necessary for cataloging the constituent elements of the signal environment may
+                            be processed and retained if such information does not identify a U.S. person.
+                            Info rmation revealing a U nited States communi cations security vulnerability may
+                            be retained.
+
+                            c. (S//Sf/IREL) Info rmation necessary for cataloging the constituent
+                            elements of the signal environment may be disseminated to the extent
+                            such information does not identify U.S. persons. Communications
+                            equipment nomenclature may be disseminated. Information that reveals a
+                            vulnerability to U nited States communications securi ty may be
+                            di sseminated to the appropriate communications security authoriti es.
+
+                            d. (0) All info rmati on obtained in the process of search and development
+                            that appears to be of foreign intelligence value may be forwarded to the
+                            proper analytic offi ce within NSNCSS fo r processing and dissemination
+                            in accordance with relevant portio ns ofthis USSID.
+
+
+                                      SECRET//Sfh'REL TO USA, F~Y
+
+
+DOCID: 4086222
+
+                                        USSID SPOOlS
+                ANNEX F - (U) ILLICIT COMMUNICATIONS
+
+
+                                   SECTION 1- (U) PROCEDURES
+
+
+ (U) Handling of     F 1.1 . (U) The U SSS may collect, retain, process, and disseminate illicit
+ Illicit Communi-    communications without reference to the requirements concerning US. persons.
+ cations
+                     FL2. (U/fFOUOj The term "illicit communications" means a communication
+                     transmitted in violation of either the Communicatio ns Act of 1934 and regulations
+                     issued thereunder or international agreements, whi ch because of its explicit content,
+                     message characteristics, or method oftransmission, is reasonably believed to be a
+                     communication to or from an agent or agents of foreign powers, whether or not US.
+                     persons.
+
+
+                                        USSID SPOOlS
+      ANNEX G - (U) TRAINING OF PERSONNEL IN THE
+  OPERATION AND USE OF SIGINT COLLECTION AND OTHER
+              SURVEILLANCE EQUIPMENT
+
+
+                                 SECTION 1 - (U) APPLICABILITY
+
+
+ (U) Purpose        GL L (0) This Annex applies to all USSS use of SIGINT collection and other su rveillance
+                    equipment for training purposes.
+
+
+                                       SECTION 2 - (U) POLICY
+
+
+ (U) Training       G2.1. (U) Training ofUSSS personnel in the operation and use ofSIGINT collection
+                    equipment shall be conducted, to the maximum extent that is practi cal, without
+                    interception of the communications ofUS. persons or persons in the United States who
+                    have not given consent to such interception. Communications and information protected by
+
+                                     SECRET//81//REL TO USA, FVEY
+
+
+DOCID: 4086222
+                                  S~CitE'f//SI/i'itl':L 'fO USA FV"EY
+                the Foreign Intelligence Surveill ance Act (FISA) (see Annex A) will not be coll ected for
+                training purposes.
+
+
+                               SECTION 3- (U) PROCEDURES
+
+
+ (U) Training   G3. l. (U) The training of USSS personnel in the operation and use of SIGINT collection
+ G uidan ce     and other surveillance equipment shall include guidance concerning the requirements and
+                restri ctions of the FISA, Executive Order !2333, and thi s USSID.
+
+                G3.2. (U) The use ofSIGINT collection and other su rveillance equipment for training
+                purposes is subj ect to the fo llowing limitations:
+
+                       a. (U) To the maximum extent practical, use of such equipment for training
+                       purposes shall be directed against otherwise authorized intelligence targets;
+
+                       b. (U) The contents of private communications ofnonconsenting US. persons may
+                       not be acquired unl ess the perso n is an authorized target of electronic surveill ance;
+                       and
+
+                       c. (U) The electronic surveillance will be limited in extent and duration to that
+                       necessary to train personnel in the use of the equipment.
+
+                G3.3. (U) The limitations in paragraph G3.2. do not apply in the following instances:
+
+                       a. (U) Pu blic broadcasts, distress signals, or official United States Government
+                       communications may be monitored, provid ed that, where government agency
+                       communi cations are monitored, the co nsent of an appropri ate official is obtained;
+                       and
+
+                       b. (U) Minimal acquisition of information is permitt ed as required for calibration
+                       purposes.
+
+                G3.4. (U) Information collected during training that involves authorized intelligence
+                targets may be retained in accord ance with Section 6 of thi s USSID and disseminated in
+                accordance with Section 7 ofthis USSID. Information other than distress signals collected
+                during training that does not involve authorized intelligence targets or that is acquired
+                inadvertently shall be destroyed as soo n as practical or upon completion of the training and
+                may not be di sseminated outsid e the USSS fo r any purpose. Distress signals should be
+                referred to the SIGINT Director.
+
+
+                                  SECRET//Sf//REL TO USA, FVEY
+
+
+DOCID: 4086222
+                                 SECRE'f//SI//i\:EL 'fO USA FV:EY
+
+                                    USSID SPOOlS
+                      ANNEX H - (U) CONSENT FORMS
+
+
+                                  SECTIO

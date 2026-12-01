@@ -1,0 +1,296 @@
+) This analytic uses IP geolocation of active user/presence events as travel
+indication.
+
+(TS//SI/REL TO USA, FVEY) The DNI analytic operates in one of two modes. The first mode accepts a list
+of tasked targets via UTT, and attempts to identify co-travelers for those targets that have been deemed
+to have travelled during a specified time window (typically 30 days). The analytic only considers targets
+that traveled between at least 2 countries in a given month. For these traveling targets, candidate co-
+travelers are scored based on how many times they were seen in the same locations during the same
+times as the target. Target locations are given by DNI selector IP geolocation, provided by ASDF enriched
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                           14
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+with GEO reference data (or geo-tagging where available). Because this data provides city-level location
+resolution, co-traveler candidates are assigned scores based on the extent to which they were seen in
+the same cities and on the same days as targets.
+
+(TS//SI/REL TO USA, FVEY) The second mode accepts a pattern representing target travel across
+spanning countries of interest (e.g.,                   and optionally, the days on which the countries
+were visited. In this mode, the TAC/Cafe/TMAC DNI Co-travel analytic in this mode identifies travelers
+that (at minimum) match the pattern. All candidates that match the pattern are regarded as possible
+co-travelers.
+
+(S//REL TO USA, FVEY) The result of these analytics is a QFD monthly roll-up that can be queried.
+
+Status and Summary
+Status                                  Source Data                        Caveats
+Available to developers with            - Tasked DNI selectors (UTT)       - Tasked targets or travel
+access to Ghostmachine (GM-             - Geotagged ASDF data              patterns provided as input;
+PLACE)                                  - User-provided travel patterns    results include tasked and
+                                                                           untasked targets
+
+                                                                          - Analytic operates at the
+                                                                          country level to determine
+                                                                          travel/city level for co-traveler
+                                                                          determination, and designed to
+                                                                          provide monthly QFD roll-up
+
+                                                                           - Proxies and other shared IP
+                                                                           settings can render IP
+                                                                           geolocation susceptible
+
+
+Future Work
+(S//SI/REL TO USA, FVEY) The TAC/Cafe/TMAC DNI Co-traveler team also considered capabilities to
+enable follow-on queries utilizing CHALKFUN for convergence efforts to identify roaming handsets as
+possible DNI target co-travelers.
+
+Other resources
+https://ncmd-satc01.ncmd.nsa.ic.gov/gambit/public/q7dni travel analytic cloud version
+
+https://wiki.nsa.ic.gov/wiki/Cafetravel dni co-travelers
+
+
+TAC/Café/TMAC DNR Co-Traveler Analytic
+Café Spin 2 (January - July 2012)
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                           15
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Background
+(TS//SI/REL TO USA, FVEY) The Café project involved TMAC, SSG, T1212, and S2I5 working in concert to
+develop both DNI and DNR cloud-based travel analytics. The absence of a cloud-based solution that
+could run over bulk data motivated this initiative. The Café objective was to merge the DNI and DNR
+analytics to create one complete co-travel analytic; however the DNR co-traveler analytic, described
+below, is currently still under development.
+
+(TS//SI/REL TO USA, FVEY) The DNR cloud-based analytic considers all known targets (tasked in OCTAVE)
+that have traveled within a given date range (e.g., monthly roll-up to five month range), and attempts to
+find their co-travelers. Co-travelers are defined as individuals that were seen in the same area (currently
+defined by VLRs) around the same time as the targets. The output includes both tasked and untasked
+selectors as possible co-travelers with the tasked seeds. Each possible co-traveler is assigned a score
+that indicates the probability of co-travel with the seed. Higher scores are assigned to co-travelers that
+are seen at more of the same locations and closer in time (pairs are given one point if seen within one
+hour, and a half point if seen within two hours of each other).
+
+Status and Summary
+Status                              Source Data                          Caveats
+Analytic has been tested on         - FASCIA data on GM-PLACE            - Analytic only considers tasked
+FASCIA data on GM-PLACE             - ~40B rows in the GM PLACE          selectors as seeds
+                                    CLOUDBASE table                      - Source data provided by VLRs
+Command line interface              - CHALKFUN Enrichment (VLR           - Co-travel events are rolled-up
+available to developers             Country mapping)                     by the hour
+                                    - CLOUDBASE Events (IMSI,IMEI)
+                                    rounded to nearest hour
+
+
+Future Work
+(S//SI/REL TO USA, FVEY) Follow-on analysis could take advantage of FASTSCOPE reservation number
+feature which will return all co-travelers that travel on the same reservation number within a given time
+period (because reservation numbers are reused, a specific timeframe must be provided).
+
+Other Resources
+https://wiki.nsa.ic.gov/wiki/DNR Traveler
+
+https://wiki.nsa.ic.gov/wiki/DNR Co-Traveler
+
+https://wiki.nsa.ic.gov/wiki/DNR Travel Pattern
+
+
+DNR Co-Traveler Manual Analysis
+Taken from: https://ncmd-
+satc01.ncmd.nsa.ic.gov/gambit/public/q/dnr co travel based on similiar cell ids over a time frame
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                          16
+
+
+                                  TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+    1. Start with a target selector (e.g. IMSI)
+        2. Query the target selector for PCS events to identify cell towers this target his hitting off of and
+        at what date/time.
+        3. Note the cell towers, location of the cell towers, and the date/times
+        4. Query those cell towers (and other cell towers in the area) for those dates and times to
+        identify other users who are hitting off of those towers
+        5. Compare the results of the users hitting off of the cell towers.
+        6. Rank the selectors as being possible candidates for co-travelers based on what cell towers
+        they hit on at the right times.
+        7. Selectors that are reliably seen to be hitting off of the same towers at the same times more
+        than others should get a higher rank.
+
+
+Summary
+(S//SI/REL TO USA, FVEY) At the beginning of this paper, we presented a number of key issues and
+questions. Many of the analytics define themselves by (1) the key issues they address in novel ways and
+(2) the types of source data on which they operate.
+
+(S//SI/REL TO USA, FVEY) The key issues section highlights capabilities that might improve the accuracy
+of the analytic results. For example, analytics that have knowledge about the locations of GCIDs and
+VLRs and can augment their procedures with non-SIGINT data such as geographic and terrestrial data.
+This information contains knowledge about the locations of highways and roads. Analytics that can
+geographically validate routes between meeting points can then use this information to constrain the
+possible co-travel routes and candidate co-travel selectors along those routes.
+
+(S//SI/REL TO USA, FVEY) Analytics that can operate on a variety of different source data formats,
+including both DNI and DNR, benefit from the ability to exploit divergent data sources to develop more
+complete pictures of target travel behavior.
+
+(S//SI/REL TO USA, FVEY) The co-travel analytics in this study are at various stages of development,
+testing, and deployment. One possible way forward could be to have an independent organization2
+perform a formal evaluation of these analytics using a common test dataset. This would enable a fair
+comparison and assessment of the analytics' processing time, efficiency, and accuracy. Understanding
+the advantages and challenges of each analytic against a common test dataset with ground truth may
+facilitate planning for future work.
+
+
+2
+ An independent organization is one that is not involved in the development of any of these analytics and that
+does not have a stake in the outcome.
+
+                                  TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                                 17
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Acknowledgments
+(U//FOUO) Thanks to all of the participants in this study, listed as POCs under the individual analytics.
+These individuals participated in face-to-face meetings and phone interviews, and provided the details
+of their analytics to this study through briefings and write-ups. This compilation would not have been
+possible without the cooperation of these contributors. Special thanks also to the Geospatial Analysis
+Support Center for their contributions to the section on Issues and Questions.
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                            18
+
+
+                                                 TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Summary Table of Co-Travel Analytics
+Name of Analytic    Summary                            Source Data         Architecture    Status              Caveats
+                    Analytic computes the date,        - All FASCIA data   - Cloud-        - Operational;      - Current version is not cloud-
+                    time, and network location of      containing VLR      based           Available at        based and can have long
+                    any (tasked or untasked)           and GCID            version could   analysts desktops   processing times, however
+                    mobile phone over some time        information         be available                        cloud-based solution is
+                    period, and then looks for                             as early as                         imminent.
+                    other mobile phones that                               September                           - Analytic will only return co-
+                    were seen in the same                                  2012.                               travelers on the same provider
+                    network locations around a                                                                 network
+CHALKFUN            one hour time window. When
+                    a selector was seen at the
+                    same location (e.g., VLR)
+                    during the time window, the
+                    algorithm will reduce
+                    processing time by choosing a
+                    few events to match over the
+                    time period. Chalkfun is
+                    SPCMA enabled.
+                    Predicts target locations and      -Mobile CDRs        - Netezza       - Implemented and   - Requires Netezza (current
+                    co-travelers by calculating                            - Could be      tested at DSD       implementation)
+                    time-based travel trajectories                         implemented                         - Requires Renoir
+                    and identifying likely path                            in Cloud-
+DSD Co-Travel       intersections between                                  based
+Analytic            observed locations. The                                architecture
+                    analytic calculates travel times                       (Hadoop/
+                    at waypoints similar to that                           MapReduce
+                    used in turn-by-turn                                   or Accumulo)
+                    navigation systems.
+Geospatial          Determines whether two             - Geohashes of      Cloud-based     Prototype service   - Requires event locations and
+Analysis            entities (e.g. devices) could      GPS point event                     implemented on      times for every selector.
+Tradecraft Center   have been co-located by            data.                               NGANet. Not yet     - Designed for 1 km grid-based
+
+
+                                                 TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                                  TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Name of Analytic     Summary                            Source Data        Architecture   Status                Caveats
+(GATC)               considering the possibility of                                       ported to NSANet.     locations and 15 minute time
+Opportunity          their travel paths intersecting.                                                           intervals.
+Volume Analytic      Computes possible travel                                                                   - Co-travel capability would
+                     routes for each entity                                                                     require analyst to define a
+                     between specified events,                                                                  series of meetings at specified
+                     considering terrain, land                                                                  locations.
+                     cover, and road network data.
+                     The analytic computes event        - Sortinglead      Cloud-based    Initial development   - This cloud analytic is
+                     sequences of LAT, LONG, and        summaries of                      completed.            oriented to work on 7 to 30
+                     time for each tasked selector.     FASCIA data on                    In testing phase,     days worth of regional
+                     These are called "tracks". Each    GM-PLACE and                      not yet operational   collection.
+                     selector's tracks are pairwise-    GM-^^B
+                     compared to the others and a       - RT-RG regional                                        - Analytic only considers
+                     measure of similarity in time      GSM collection                                          tasked selectors as seeds.
+                     and space is computed.                                                                     - Analytic does not consider
+Analytic             The analytic works cross-                                                                  targets that do not travel
+                     network by computing target                                                                outside a 20 to 50 km radius.
+                     "closeness" based on the GCID                                                              - Track dataset must be
+                     Lat/LongGEO information and                                                                repopulated for each data
+                     time.                                                                                      update
+
+                     - T h e Fast Follower (FF)         - Smartphone       Cloud-based    The MGSC analytics    - Analytic designed for precise
+                     analytic considers non-SIGINT      data from          Implemented    has been tested on    geolocation data (e.g., from
+                     reference paths for station        ELKPRINTS          in Java and    real ELKPRINTS        smartphones)
+                     personnel based on detailed        - Reference-       ported to      data, but results     - MGSC analytic would require
+                     knowledge of the entity's          path data (FF)     MapReduce      have not been         the analyst to define a series
+       Co-           location. Candidate followers      - List of                         validated by          of meetings
+Traveler Analytics   are determined by identifying      selectors                         operational
+                     other individuals whose path       (MGSC)                            analysts.
+                     matches the reference path in                                        The FF analytic has
+                     space and time.                                                      been tested on
+                     - T h e Meet&GreetSpatial                                            made-up data.
+                     Chaining (MGSC) analytic
+
+
+                                                  TOP SECRET//COMINT//REL TO USA, FVEY
+                                                                                                                                              20
+
+
+                                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Name of Analytic   Summary                           Source Data        Architecture   Status               Caveats
+                   applies a maximum velocity
+                   movement parameter to
+                   approximate the time that an
+                   individual was at each
+                   location. Co-travelers are
+                   identified by discovering pairs
+                   of selectors that meet
+                   duration and distance
+                   thresholds set by the analyst.
+
+                   Identifies clusters of            - ^ ^ ^ ^ data     Cloud-based    Tested on ^ ^ ^ ^    - Analytic designed for
+                   waypoints for each target         from               Hadoop         data from            ^ ^ ^ ^ point data
+                   handset. Identifies which pairs   CULTWEAVE via      MapReduce      CULTWEAVE.
+                   of handsets contain similar       ICReach (e.g.      framework      Patterns stored in
+PACT NGA-NSA
+                   waypoint clusters. Pairs are      ~5M locations                     QFD.
+GATC Analytic
+                   scored based on the number        over 6 years for                  In process of
+                   of waypoint clusters that                 200K                      transitioning PACT
+                   match.                            locations per                     to NSA/S2.
+                                                     day)
+                   Analytic accepts a tasked or      - In testing       Cloud-based    - FASCIA PCS         - Analytic cannot recover
+                   untasked selector and             phase to be        MapReduce      Sortinglead          cross-network co-travelers
+                   timeframe as input, and then      replacement                       Summaries            - Analytic will not be effective
+                   derives an itinerary for the      back-end for the                                       against stationary (non-
+                   selector that includes the CELL   current                                                traveling) targets
+R6 SORTINGLEAD     IDs an

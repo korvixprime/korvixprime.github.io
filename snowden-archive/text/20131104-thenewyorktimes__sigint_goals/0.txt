@@ -1,0 +1,334 @@
+                              SECRET//COMINT//REL TO USA. AUS. CAN. GBR//20291123
+
+
+                             United States S1GINT System
+                          Janu ary 2007 Strategic M ission List
+
+
+Introduction - Director’s Intent
+(S//SI) T he SIG IN T Strategic M ission List represents the intent o f the Director, National Security Agency
+in regard to m ission priorities and risks for the U nited States S1G1NT System (USSS) over the next 12-18
+m onths The list is derived from review o f the Intelligence C om m unity National Intelligence Priorities
+Fram ework, DC1/DNI Guidance, the Strategic W arning List, N ational SIG IN T Requirem ents Process
+(NSRP) and other strategic planning docum ents T he m issions included on the list are in relative priority
+order and represent the m ost urgent tasks for the USSS The list is not intended to be all encom passing, but
+is intended to set forth guidance on the highest priorities.
+
+T opical M issions and Enduring Targets
+(S//S1) T he SIG IN T Strategic M ission List is divided into tw o parts. It includes 16 critical topical m issions
+in Part I o f the list, which represent m issions discerned to be areas o f highest priority for the USSS, w here
+SIG IN T can m ake key contributions. In addition to the 16 critical topical m issions, Part U o f the SIG IN T
+Strategic M ission List includes 6 enduring targets that are included due to the need to work these targets
+holistically because o f their strategic importance. In addition to their long-term strategic importance, the
+enduring targets can potentially "trum p" the highest priority topical m issions on the list at any tim e, based
+upon evolving world events. Elem ents o f these targets are also represented throughout the topical target
+sets. For each o f the 16 topical m issions and each o f the 6 enduring targets the Strategic M ission List
+includes:
+1) Focus Areas - critically important targets against which the SIG IN T enterprise is placing emphasis.
+DIRNSA designation o f a target as a focus area constitutes his guidance to the SIG IN T System that it is a
+"m ust do” target for that mission
+2) Accepted Risks strategically significant targets against w hich the USSS is not placing em phasis and
+for w hich SIG IN T should not be relied upon as a prim ary source. D IR N SA 's reasons for accepting these
+risks include high difficulty and lack o f resources or a s an “ Econom y o f Force M easure,” in order to
+achieve focus on the m ost critical targets
+
+A Strategic Investm ent Tool for SIG INT Resources
+(S//S1) G iven a finite level o f resources available in all m ission areas, the Strategic M ission List provides
+high-level strategic direction to the global SIG IN T system to focus resources on the m ost important/highest
+priority areas. “ Risks” identify targets that cannot be resourced to the level o f a Focus A rea, thereby
+acknow ledging that shortfalls will exist. A s w orld circum stances change, these o r other targets can be
+added to the list as needed, targets no longer o f critical im portance can also be rem oved from the Focus
+Area category. In addition, other targets, not listed as focus or risk areas, can also b e wrorked by the USSS
+to a lesser degree to meet other custom er requirements. The Strategic M ission List will be review ed bi-
+annually by the USSS Signals Intelligence lea d ersh ip Team M issions. Focus areas, and Accepted Risks
+will be adjusted as a m eans o f providing high-level steerage to the N ation’s agile SIG IN T System.
+
+
+                                                                               Derived From: NSA/CSSM 1-52
+                                                                                              Dated: 20041123
+                                                                                      Declassify On: 20291123
+                              SECRET//COMINT//REL TO USA. AUS. CAN. G B R//20291123
+
+
+                       SECRET//CO M IN T//REL TO USA, A U S, CA N , G B R //20291123
+
+
+(S//SI) C hanges to Strategic M ission List - Note: Neither the num ber o f m issions nor focus areas are
+fixed
+
+  1. Additions to the list or changes in text are highlighted in bold text for easy identification These
+      changes are carried as bold for one cycle o f the list and then changed to norm al text
+  2. Deletions from the list are highlighted in bold double parentheses (( )) for easy identification
+    These changes arc carried for one cycle o f the list and then removed.
+  3. The S1GINT Leadership Team will revise the M ission List, ad hoc, w hen required.
+
+
+                       SECRET//CO M IN T//REL TO USA. A U S, CA N , G B R /2 0 2 9 1 123
+
+
+                          S E C R E T //C O M IN T //R E L T O U S A , A U S , C A N , G B R //2 0 2 9 1 123
+
+
+         U n ited S ta te s S I G I N T S y stem S tr a teg ic M ission L i s t -
+                                     Janu ary 2007
+
+                 (U ) I. S tr a te g ic M ission List - T o p ic a l M issio n s
+(S//S1) A . M ISS IO N : T errorism : W in n in g th e G lobal W ar on T errorism .
+F ocu s A reas:
+   a. A ll Interagency Intelligence C om m ittee on T errorism (I1CT) T ie r 0 and 1 terro rist gro u p s w ith
+        capabilities and intentions to attack th e U S, its interests o r allies, o r g ro u p s actively p lanning or
+        carrying out a terrorist attack against U.S. persons, facilities, o r interests
+   b . Key individuals a n d Terrorist S upport E n tities (T S E ) involved in the facilitation, financing, and
+        recru itm en t o r radical ization o f all IIC T Tier 0 and 1 terrorist g ro u p netw o rk s globally.
+A ccepted R isks: All IIC T T ier 2 ,3 , and 4 terrorist groups, and TSEs.
+
+
+(S//S1) B. M ISS IO N : H om eland Security: P rotecting th e U .S. H om eland from terrorist attack and
+oth er tran sn ation al th reats to safegu ard U .S. p erson s, freed om s, critical in form ation , in frastru ctu re,
+p rop erty and econ om y.
+F ocu s A reas:
+   a B order Security (lan d , air, sea).
+   b. D irect d efen se against terrorist attack.
+   c. D iseases, epidem ics, and pandem ics.
+   d. E x ecutive P rotect ion/U .S .-B ased N S S E s
+   e. Illicit F acilitation a s it relates to special interest a lien s and C B R N m aterials and technology
+A ccep ted Risks:
+   a A ccepted risk s a s stated in th e “ T erro rism ” m ission.
+   b. G lobal c o v erag e o f all illicit activities o f potential co n cern to th e H om eland.
+
+
+(S //S I//R E L U S A , A U S , C A N , G B R ) C . M IS S IO N: W M P an d C B R N P rogram s and P roliferation :
+C o m b atin g th e T h r e a t o f D evelopm ent and P roliferation o f W ea p o n s o f M ass D estruction , C B R N ,
+a n d D elivery M eth ods (p articu larly b allistic and nu clear-cap ab le cru ise m issiles).
+F ocus Areas:
+  a. Dev elop m en t, A cq u isition , o r U se o f C B R N .
+  b .S ta te W 'M D and b allistic and cru ise m issile p rogram s of:
+     C h in a (b iological, ch em ical, n u clear, ballistic and cru ise m issiles)
+     India (n u clear, b allistic m issiles)
+     Iran (b io lo g ica l, ch em ical, n u clear, and b allistic m issiles)
+     N orth K orea (b iological, ch em ical, n u clear, b allistic m issiles)
+     Pakistan (n u clear, b allistic m issiles)
+     R ussia (b iological, ch em ical, nu clear, ballistic and cru ise m issiles)
+     S yria (ch em ical, n u clear, ballistic m issiles).
+  c .W M D and m issile proliferation a ctivities by states:
+     C h in a (n u clear, ballistic m issiles), Israel (c ru ise m issiles)
+     N orth K orea (n u clear, b allistic m issiles)
+
+
+                          S E C R E T //C O M IN T //R E L T O U S A . A U S . C A N , G B R /2 0 2 9 1 123
+
+
+                        SECRET//CO M IN T//REL TO USA, A U S, CA N , G B R //20291123
+
+    Pakistan (nuclear, ballistic m issiles)
+    Russia (ballistic missile).
+ d.W .M D and missile acquisition activities by states:
+    China (cruise missiles)
+    India (cruise m issiles)
+    Iran (nuclear, ballistic m issiles)
+    Pakistan (cruise m issiles)
+    Saudi Arabia (nuclear, ballistic missiles).
+ e. Safety and Security o f W M D:
+    Pakistan (nuclear)
+    Russia (nuclear).
+Accepted Risks:
+    State W M D and ballistic and cruise m issile program s of:
+    Egypt (ballistic m issiles)
+    Libya (ballistic m issiles)
+    Taiwan (ballistic missiles).
+
+
+(S//S1) D. M ISSION: U.S. Forces at Risk (M ilitary Support): Protecting U.S. M ilitary Forces
+Deployed O verseas and Enabling their Operations.
+Focus Areas:
+   a. U.S. forces deployed in: Iraq. Afghanistan. M ideast Region. Korea, and Philippines.
+   b. Support to m ilitary planning and operations: Support to OPLAN 5027 (Korea).
+   c. Intentions o f foreign and indigenous anti-coalition forces, com m and and control. O O B, and
+       operational support in Iraq and Afghanistan.
+   d. Support to U.S. forces in identification o f H V Ts in A fghanistan/ Pakistan and Iraq
+A ccepted Risks:
+   a Protection o f U S forces deployed in: Balkans (Kosovo),
+   b South Korea leadership intentions in OPLAN 5027.
+   c Routine m ilitary support to U.S. forces deployed in non-com bat situations.
+
+
+(S//S1) E. M ISSIO N: State/Political Stability: Providing W arning o f Im pending State Instability.
+Focus Areas:
+   a. Internal political activities that could threaten the survivability o f leadership in countries w here US
+       has interest in regim e continuity Iraq, Afghanistan, Pakistan, and Saudi Arabia.
+   b. Internal political activities that could result in crisis in. North Korea, Sudan/D afur hum anitarian crisis.
+       Cuba, Kosovo, Turkey, Nigeria, Lebanon, Venezuela, Syria, Bolivia, Latin A m erican Bolivarian
+       Developm ents, and Palestinian Authority.
+A ccepted Risks: Internal political stability of: Egypt, Zim babw e, C ote d'Ivoire, Liberia, DROC,
+Bangladesh, Georgia, Jordan, and Haiti.
+
+
+(S//SI) F. M ISSION: W arning o f Strategic Nuclear M issile T hreats: Providing W arning o f a
+Strategic Nuclear M issile Attack on the territory o f the 50 United States.
+Focus A reas: Areas covered under a peacetim e SIG IN T strategy m aintaining full capabilities with
+reasonably sufficient coverage for the provision o f w arning include: Russia's Nuclear C3 , M obile
+
+
+                        SECRET//CO M IN T//REL TO USA. A U S, CA N , G B R /2 0 2 9 1 123
+
+
+                       SECRET//CO M IN T//REL TO USA. A U S, CA N , G B R //20291123
+
+IC BM s, strategic navy m issiles, and Bom bers; C hina's Nuclear C 3, M obile ICBM s, and SSBNs; and
+North K orea's Nuclear C3 and potential ICBM (TD -2) Threat.
+Accepted Risks: Strategic T argets w here SIG IN T is not a primary intelligence source in providing
+warning: Russia's Silo-based ICBM s; China's Silo-based ICBM s.
+
+
+(S//SI) G . M ISSION: Regional Conflict and C risis/Flashpoints to W ar: M onitoring Regional
+T ensions that Could Escalate to Conflict/C risis.
+Focus A reas: Regional flashpoints that could pose a significant threat to U.S. strategic interests:
+Arab,Iran-Israel conflict, Korean Peninsula, China-Taiwan, India-Pakistan, Venezuela (im pact on
+surrounding region), and Russia/Georgia.
+A ccepted Risks: Regional flashpoints in: Ethiopia-Eritrea and Africa G reat Lakes Region
+
+
+(S//REL USA. A U S. CAN, GBR. NZL) H. M ISSION: Information O perations: M astering
+Cyberspace and Preventing an Attack on U.S. Critical Information System s.
+Focus Areas:
+   a (S//SI) Enabling C om puter N etwork Defense (CND): Provide cyber threat warning, detection,
+       characterization, and m itigation services for U.S. and allied com puter netw ork operators: Nam ed
+       Intrusion Sets (Including, but not lim ited to G adget Hiss. Seed Sphere/Byzantine T race. M akers
+       Mark. Byzantine Candor), N ew intrusions.
+   b. (S//REL USA, AUS, CA N . GBR, N ZL) Enabling C om puter Network Attack (CNA): Deliver
+       intelligence, access, and dual-use capabilities in support o f U.S. com puter netw ork attack objectives.
+   c. (S//SI) Foreign Intelligence Serv ices' Cyber Threat Activities: Deliver intelligence on the capabilities.
+       vulnerabilities, plans and intentions o f foreign actors to conduct C N O against USG netw orks and
+       those o f interest to the USG. Identify what Foreign Intel Services know about USG capabilities,
+       vulnerabilities, plans and intentions to conduct CNO: China, Russia, Iran, and al-Q a'ida
+   d (S//SI) Enabling Electronic W arfare (EW ): Provide cognizance o f the EM environm ent, signal
+       detection/geolocation, and characterization through intelligence (ELINT. CO M INT, Tech SIG INT)
+       and other technical m eans to U.S. EW planners and operators: China. Russia, Iran, Iraq/Afghanistan
+       (IE D 's) and N orth Korea.
+   e. (S//SI) Enabling Influence Operations: Support U.S. m ilitary deception (M IL D E C ) and psychological
+       operations (PSYOP), and inter-agency Strategic Com m unication objectives to influence target
+       behavior and activities: Terrorist groups. China. North Korea. Iran, and Venezuela.
+A ccepted Risks:
+   a. Enabling CND: Isolated m alicious activity that could pose a serious threat.
+   b. Enabling CNA.
+   c. FIS Cyber Threat: France, Israel, Cuba, India, and North Korea.
+   d. Enabling EW: (producers.'’prolifcrators): Sw eden, Japan. Germ any, Israel, and France,
+   e Enabling Influence Operations: Pakistan and Russia.
+
+
+(S//SI) I. M ISSION: M ilitary M odernization: Providing Early Detection o f Critical Developm ents in
+Foreign M ilitary Program s.
+Focus Areas:
+  a. T hreat posed by continued m odernization as it involves the forces and w eapons of: China, North
+       Korea, Russia, Iran, and Syria.
+
+
+                       SECRET//CO M IN T//REL TO USA. A U S, CA N , G B R /2 0 2 9 1 123
+
+
+                       SECRET//CO M IN T//REL TO USA, A U S, CA N , G B R //20291123
+
+   b. Activities o f state and non-state actors (gray arm s dealers) in supplying advanced conventional
+       weapons.
+   c. Threats posed by foreign space and counter-space systems: C hina and Russia
+A ccepted Risks:
+   a W eapons and force developm ents in: Saudi Arabia, and India
+   b Threats posed by foreign space and counter-space system s India and France
+
+
+(S//SI) J. M ISSION: Em erging Strategic T echnologies: Preventing Technological Surprise.
+Focus A reas: Critical technologies that could provide a strategic m ilitary, econom ic, or political
+advantage: high energy lasers, low energy lasers, advances in com puting and inform ation technology,
+directed energy weapons, stealth and counter-stealth, electronic w arfare technologies, space and remote
+sensing, electro-optics, nanotechnologies, energetic m aterials The em erging strategic technology threat is
+expected to com e m ainly from Russia. China. India, Japan. Germ any, France. Korea. Israel, Singapore, and
+Sweden.
+Accepted Risks: Technological advances and/or basic S& T developm ent on a global basis elsewhere.
+
+
+(S//S1) K. M ISSION: Foreign Policy ((includes Intention o f N ations and M ultinational Orgs)):
+Ensuring Diplom atic Advantage for the US.
+Focus A reas: Positions, objectives, program s, and actions on the part o f governm ents or m ultilateral
+organizations that could significantly impact U.S. national security interests: China, Russia, France,
+Germ any, Japan. Iran. Israel. Saudi Arabia, North Korea, Afghanistan. Iraq. UN, V enezuela, Syria.
+Turkey, M exico, South Korea, In d ia and Pakistan.
+Accepted Risks: Positions, objectives, program s, and actions on the part o f governm ents o r m ultilateral
+organizations that could impact U.S. foreign policy or security interests: Taiwran.
+
+
+(S//SI) l ~ M ISSION: Energy Security: Ensuring a Steady and Reliable Energy Supply for the US.
+Focus A reas: Threats to the production and global distribution/transportation o f energy supplies of: Iraq,
+Saudi Arabia, V enezuela, Iran, Russia and Nigeria. Accepted Risks: Global im pact o f the state o f energy
+industries in: M exico and China.
+
+
+(S//SI) M. M ISSION: Foreign Intelligence, C ounterintelligence; Denial & Deception Activities:
+C ountering Foreign Intelligence Threats.
+Focus A reas: Espionage/intelligence collection operations and m anipulation/influence operations
+conducted by foreign intelligence services directed against U.S. governm ent, military', science &
+technology and Intelligence C om m unity from: China, Russia, Cuba, Israel, Iran, Pakistan, North Korea.
+France. Venezuela, and South Korea
+A ccepted Risks: Espionage'intelligence collection operations against U.S. governm ent, m ilitary, science
+& technology and Intelligence Com m unity from: Taiw an and Saudi Arabia
+
+
+                       SECRET//CO M IN T//REL TO USA. A U S, CA N , G B R /2 0 2 9 1 123
+
+
+                         SE C R E T //C O M IN T //R E L T O U S A , A U S , C A N , G B R /720291123
+
+(S//S1) N . M ISS IO N : N arcotics and T ran sn ation al C rim in al S yn d icates and N etw orks: M itigating
+th e im pact on U .S. n ation al in terests from d ru g traffick in g organ ization s (D T O s) and tran sn ation al
+crim in al syn d icates and netw orks (T C S N s).
+F ocu s Areas:
+   a. D T O s and associated en a b lin g a ctivities in A fgh an istan , M exico and C olom b ia th at threaten
+        U .S .in ter e sts.
+   b .T C S N s based in (o r orig in a tin g in) R ussia that threaten U .S. or allied interests.
+   c. M oney lau n d erin g that b en efits T C S N s w ithin, into, and o u t o f C o lo m b ia and M exico.
+   d . C rim in al facilitators actin g as a nexus betw een crim e/n arcotics and terrorism .
+   e. State-sp on sored m oney lau n d erin g by Iran and N orth K orea.
+A ccep ted Risks:
+   a D ru g productio n /traffick in g w ithin th e G o ld en T riangle, C hina, and N orth K orea
+   b. T C S N s o p e ratin g in C entral A sia, fo rm er E astern E urope, and Asia,
+   c C rim inal a sso ciated m o n ey lau n d erin g in A fghanistan, and Iraq.
+S tate-sponsored m oney laundering by Syria.
+
+
+(S//S1) O . M ISS IO N : E con om ic S tab ility/In flu en ce: E nsuring U .S. E con om ic A d v a n ta g e and Policy
+Strategies.
+Focus A reas: E conom ic stability, financial vulnerability, and econom ic influence o f states o f strategic
+interest to the US: C hina, Ja p a n , Iraq, and Brazil.
+A ccepted R isks: E conom ic stability, financial vulnerability, a n d econom ic influence o f states o f strategic
+interest to the US: T u rk ey and India.
+
+
+(S//S1) P. M ission: G lob al S ign als C ogn izance: T h e core com m u n ication s in frastru ctu re and global
+netw ork inform ation needed to a ch iev e an d m aintain b aselin e k n ow led ge. C apture know ledge o f
+location, characterization, use, and status o f m ilitary a n d civil co m m u n icatio n s infrastructure, including
+com m and, control, co m m u n icatio n s and com puter netw orks: intelligence, surveillance, reco n n aissan ce and
+targ etin g sy stem s; and a sso ciated structures incidental to p ursuing S trategic M ission L ist priorities. Focus
+o f m ission is creating know ledge datab ases that enable S IG IN T e ffo rts against future unanticipated threats
+and allo w continuity o n econom y o f force targ e ts n o t currently included on th e S trategic M ission List.
+Focus A reas:
+       G lobal E nvironm ent know ledge
+        S ignals know ledge.
+
+      N etw ork know ledge.
+
+      T arget know ledge.
+
+A ccep ted R isks: D egree o f m aturity m ay g reatly vary by target
+
+
+                         SEC RET.7COM IN T //R E L T O U S A . A U S , C A N , G B R 7 2 0 2 9 1 123
+
+
+                        SECRET//CO M IN T//REL TO USA, A U S, CA N , G B R //20291123
+
+
+            (U ) II.        Strategic IVlission List - E nduring Targets
+
+
+(S//S1) A. M ISSION: China: Enabling U.S. policy and avoiding strategic surprise. Focus Areas:
+Provide U .S. decision m akers w ith a holistic SIGINT perspective o f trends and developm ents in China,
+assessing and/or predicting 

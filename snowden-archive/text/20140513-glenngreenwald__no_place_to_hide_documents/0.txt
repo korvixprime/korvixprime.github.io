@@ -1,0 +1,739 @@
+Glenn Greenwald’s No Place to Hide includes the following documents from the Snowden archive.
+For discussion of these documents, please see the book at the page numbers indicated.
+
+NO PLACE.
+
+Edward Snowden,
+
+TO aed DE
+GCENN
+
+Surveillance State
+
+GREENWALD
+
+Author of With Liberty and Justice for Some and How Would a Patriot Act?
+
+he |
+BUY THE BOOK:
+amazon.com BARNES NOBLE INDIEBOUND’ 3 @a&macmillan
+E-BOOK
+amazon \WJiBooks kobo MOO
+
+GLENNGREENWALD. NET
+
+
+OVERVIEW
+
+UST 20 DAYS)
+
+TOTAL DNI
+97,111,188,358
+TOTAL DNR
+124,808,692,959
+SIGADS
+504
+CASE NOTATIONS
+27,798
+PROCESSING SYSTEMS
+2,431
+
+BOUNDLESSINFORMANT
+{sic
+
+Page 93
+
+TOP SECRETI/SUTRUNOFOR
+
+ERIV
+
+ED FROME NSAICSSM 1-52, DATED 08 JAN 2007 DECLASSIFY: ON 2032010
+
+United States:
+
+3,095,533,478
+
+@ AGGREGATE © DNI
+
+OOoNR
+
+| [country view
+
+
+Page 93
+
+IT IS HEREBY ORDERED that, the Custodian of Records shall produce to the
+National Security Agency (NSA) upon service of this Order, and continue production
+on an ongoing daily basis thereafter for the duration of this Order, unless otherwise
+ordered by the Court, an electronic copy of the following tangible things: all call detail
+records or “telephony metadata” created by Verizon for communications (i) between
+the United States and abroad; or (ii) wholly within the United States, including local
+
+telephone calls.
+
+(Continued)
+
+
+Page 94
+
+Telephony metadata includes comprehensive communications routing information,
+including but not limited to session identifying information (e.g., originating and
+terminating telephone number, International Mobile Subscriber Identity (IMSI) number,
+International Mobile station Equipment Identity (IMEI) number, etc.), trunk identifier,
+
+telephone calling card numbers, and time and duration of call.
+
+
+Page 97
+
+SECRETI//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+New Collection Posture
+
+Torus increases
+physical access
+
+. Sniff it All
+Work with GCHQ, share
+with Misawa
+
+Partner it All Know it All
+
+Automated FORNSAT
+survey - DARKQUEST
+
+Analysis of data at scale:
+LEGANTCHAOS
+
+Exploit it All Collect it All
+
+Increase volume of signals:
+ASPHALT/A-PLU
+
+Process it All
+
+Scale XKS and use
+MVR techniques
+
+SECRET//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+
+Page 97
+
+é TOP SECRET//COMINT/REL TO USA, FVEY
+
+ae
+Se
+
+¢ MHS has a growing FORNSAT mission.
+
+— SHAREDVISION mission.
+
+— SigDev (“Difficult Signals collection’).
+
+— ASPHALT (“Collect it All” proof-of-concept system).
+
+
+Page 98
+
+Future Plans (U)
+
+(TS//SI//REL) In the future, MSOC hopes to expand the number of WORDGOPHER platforms to
+enable demodulation of thousands of additional low-rate carriers.
+
+These
+targets are ideally suited for software demodulation. Additionally, MSOC has developed a
+capability to automatically scan and demodulate signals as they activate on the satellites. There are
+a multitude of possibilities, bringing our enterprise one step closer to "collecting it all."
+
+
+Page 98
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+Example of Current Volumes and Limits
+
+25,000,000,000
+@ Total
+| P| MetaDNI
+20,000,000,000 Records
+Deleted
+@ Total Records
+Transferred
+5,000,000,000 + to MARINA
+Records in
+DPS FIVE
+Backlog
+10,000,000,000 Hi
+@ Total DNR
+Records
+Received by
+FASCIA
+5,000,000,000
+0
+Cs rs es er a, a, er, rr, rr
+SY oY or or or oS oY or Sr LS oY or or oe or So oY sr
+A aT CMEC (EY CR UE (A ICA AEC. gS (RENE (CS A CEA
+EN S\N Sa CCIE SN cI aE ES (CC Cc
+2)
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Page 99
+
+POLAND - Last 30 Days Dx Ne
+5,000,000 5
+4,000,000 4 318 wal 1208
+3,000,000 +
+= 1?
+2,000,000 + 1201 oe
+1,000,000 4 1229 |
+a sees wt oie ome ios it ove
+Dec31 Jan
+© Signal Profile ¥ Most Volume US-916A: ¥ Top 5 Techs
+mares 71,819,443 Records
+] VSAT
+™] HPCP
+
+
+Page 100
+
+Knowing what we have - Guiding Light
+
+= GCHQ has massive access to international
+internet communications
+
+= We receive upwards of 50 Billion events per day
+(...and growing)
+
+
+Page 100
+
+(S//SI//REL TO USA, FVEY) SHELLTRUMPET Processes it|’s One Trillionth
+Metadata Record
+
+By} NAmMEREDACTED | ON 2012-12-31 0738
+
+(S//SI//REL TO USA, FVEY) On December 21, 2012 SHELLTRUMPET processed its
+One Trillionth metadata record. SHELLTRUMPET began as a near-real-time
+metadata analyzer on Dec 8, 2007 for a CLASSIC collection system. In its
+five year history, numerous other systems from across the Agency have come
+to use SHELLTRUMPET’s processing capabilities for performance monitoring,
+direct E-Mail tip alerting, TRAFFICTHIEF tipping, and Real-Time Regional
+Gateway (RTRG) filtering and ingest. Though it took five years to get to
+the one trillion mark, almost half of this volume was processed in this
+calendar year, and half of that volume was from SSO’s DANCINGOASIS.
+SHELLTRUMPET is currently processing Two Billion call events/day from
+select SSO (Ram-M, OAKSTAR, MYSTIC and NCSC enabled systems), MUSKETEER,
+and Second Party systems. We will be expanding its reach into other SSO
+systems over the course of 2013. The Trillion records processed have
+resulted in over 35 Million tips to TRAFFICTHIEF.
+
+
+Page 102
+
+NSA Strategic Partnerships
+
+Alliances with over 80 Major Global Corporations
+
+Supporting both Missions
+- Qwest
+Telecommunications & =
+Network Service Providers
+
+Network Infrastructure
+
+Hardware Platforms
+Desktops/Servers Oracle
+
+Operating Systems IBM Intel
+Applications Software ¢ a i Ve
+Security Hardware & Software <>7_ Microsoft
+
+System Integrators Verizon ra
+
+TOP SECRET / /COMINT/ /X1
+
+
+Page 103
+
+Special Source Operations
+Corporate Partner Access
+
+Briefed by:| NAME REDACTED
+
+eLARNy §—-Selgay
+
+
+Page 103
+
+TOP SECRET // COMINT /// NOFORN//20291130
+
+Relationships & Authorities
+
+¢ Leverage unique key corporate partnerships to gain access to
+high-capacity international fiber-optic cables, switches and/or
+routers throughout the world
+
+
+Page 104
+
+TOP SECRET//COMINT//NOFORN
+
+Unique Aspects
+
+O
+
+Access to massive amounts of data
+
+Controlled by variety of legal authorities
+
+Most accesses are controlled by partner
+
+
+Page 104
+
+TOP SECRET//COMINT//NOFORN
+
+US-990 FAIRVIEW
+
+(TS//SI) US-990 (PDDG-UY) - key corporate partner with
+access to international cables, routers, and switches.
+
+(TS//SI) Key Targets: Global
+
+
+Page 105
+
+FAIRVIEW - Corp partner since 1985 with access to int. cables, routers,
+Switches. The partner operates in the U.S., but has access to information
+that transits the nation and through its |corporate relationships provide
+unique accesses to other telecoms and ISPs. Aggressively involved in
+shaping traffic to run signals of interest past our monitors.
+
+
+Page 105
+
+FAIRVIEW - Last 30 Days ont ONR
+300,000,000
+1228 1225
+an Om es oven ny
+we te
+250,000,000 +
+123 me WS ohld
+1240 121 1216 hace
+200,000,000 4 wake saan
+cy
+150,000,000 + t 7 — _—
+100,000,000 +4
+50,000,000 4 + T 1 out
+bee ee) Pe Be es) ee oe ey el 9228 | 4209) 4991280 1251|  oygy |) O12) owes ove ow
+o4
+Dec 10 Dec 17 Dec 24 Dec31 Jan
+® Signal Profile ¥ Most Volume US-990 Top 5 Techs
+6,142,932,557 Records
+Pcs
+INMAR
+ose eee)
+{@ HPCP
+™] VSAT
+© PSTN Pfesison 176,718,447 Records
+ONE
+
+SCISSORS: 2,614,234 Records
+
+
+Page 106
+
+(TS//SI//NF) ORANGECRUSH, part of the OAKSTAR program under SSO’s
+corporate portfolio, began forwarding metadata from a third party partner
+site (Poland) to NSA repositories as of 3 March and content as of 25 March,
+This program is a collaborative effort between SSO, NCSC, ETC, FAD, an NSA
+Corporate Partner and a division of the Polish Government. ORANGECRUSH is
+only known to the Poles as BUFFALOGREEN. This multi-group partnership
+began in May 2009 and will incorporate the OAKSTAR project of ORANGEBLOSSOM
+and its DNR capability. The new access will provide SIGINT from commercial
+links managed by the NSA Corporate Partner and is anticipated to include
+Afghan National Army, Middle East, limited African continent, and European
+communications. A notification has been posted to SPRINGRAY and this
+collection is available to Second Parties via TICKETWINDOW.
+
+
+Page 106
+
+SILVERZEPHYR FAA DNI Access Initiated at NSAW (TS//SI//NF)
+
+By NAME REDACTED | ON 2009-11-06 0918
+
+(TS//SI//NF) On Thursday, 11/5/09, the SSO-OAKSTAR
+SILVERZEPHYR (SZ) access began forwarding FAA DNI records
+to NSAW via the FAA WealthyCluster2/Tellurian system
+installed at the partner's site. SSO coordinated with the
+Data Flow Office and forwarded numerous sample files to a
+test partition for validation, which was completely
+successful. SSO will continue to monitor the flow and
+collection to ensure a ny anomalies are identified and
+corrected as required. SILVERZEPHYR will continue to
+provide customers with authorized, transit DNR collection.
+SSO is working with the partner to gain access to an
+additional 8@Gbs of DNI data on their peering network,
+bundled in 10 Gbs increments. The OAKSTAR team, along with
+support from NSAT and GNDA, just completed a 12 day SIGINT
+survey at site, which identified over 200 new Links. During
+the survey, GNDA worked with the partner to test the output
+of their ACS system. OAKSTAR is also working with NSAT to
+examine snapshots taken by the partner in Brazil and
+Colombia, both of which may contain internal communications
+for those countries.
+
+
+Page 107
+
+TOP SECRET // COMINT // NOFORN//20291130
+
+STORMBREW At a Glance
+
+* Transit/FISA/FAA
+
+* DNI/DNR (content & metadata)
+
+* Domestic infrastructure only
+
+* Cable Station/Switches/Routers (IP
+Backbone)
+
+* Close partnership w/FBI & NCSC
+
+‘TOP SECRET // COMINT /// NOFORN//20291130
+
+
+Page 108
+
+Go gle ref evap talk™.. You)
+
+| TOP SECRET//SI//ORCON//NOFORN + Hotmail
+wa qy,e SF
+
+Gmail facebook YAHOO! é ae AOL & mail &
+(TS//SU/NF) FAA702 Operations
+
+Two Types of Collection
+
+Upstream
+
+* Collection of communications on fiber cables
+and infrastructure as data flows past.
+(FAIRVIEW, STORMBREW, BLARNEY, OAKSTAR)
+
+* Collection directly from the servers of these U.S.
+Service Providers: Microsoft, Yahoo, Google
+Facebook, PalTalk, AOL, Skype, YouTube
+Apple.
+
+TOP SECRET//SI//ORCON//NOFORN
+
+
+Page 110
+
+TOP SECRET//SW/ORCON//NOFORS tomar — Google Deyrne talk™.. youl
+-" OIMETIE facebook YAHOO! G 7 AOL © mail &
+
+(TS//SI//NF) FAA702 Operations
+
+Why Use Both: PRISM vs. Upstream
+
+PRISM Upstream
+INI Selectors 9US. based service Worldwide
+
+providers Sf sources
+DNR Selectors ) Coming soon Worew
+
+Access to Stored
+
+Communications SW )
+(Search)
+
+Real-Time Collection
+
+(Surveillance) Vv Jv
+“Abouts” Collection ) S/S
+Voice Collection WA Voice over IP S
+Direct Relationship with
+
+Comms Providers Qony through IR JV
+
+TOP SECRET//SI//ORCON//NOFORN
+
+
+Page 110
+
+TOP SECRET//SV/ORCON//NOFORS Moma” — Google a eymycy paltalk rou
+™ Gmail eieamall ~=“YAHOO! é AOL & mail &
+
+Current Providers
+
+« Microsoft (Hotmail, etc.)
+* Google
+* Yahoo!
+
+¢ Facebook
+¢ PalTalk
+* YouTube
+« Skype
+
+« AOL
+
+¢ Apple
+
+What Will You Receive in Collection
+(Surveillance and Stored Comms)?
+It varies by provider. In general:
+
+* E-mail
+
+* Chat — video, voice
+
+* Videos
+
+Photos
+
+Stored data
+
+VoIP
+
+File transfers
+
+Video Conferencing
+
+* Notifications of target activity — logins, etc.
+* Online Social Networking details
+Special Requests
+
+Complete list and details on PRISM web page:
+
+Go PRISMFAA TOP SECRET//SI//ORCON//NOFORN
+
+
+Page 111
+
+TOP SECRET//SU//ORCON//NOFORN ME Hotmai! = Gor gle lene talk™.. youl
+OIET|E facebook “YAHOO! é , AOL or
+
+crsisvr) Unique Selectors Tasked to
+PRISM (US-984XN) in FY2012
+
+50000
+
+40000 I
+
+35000 > Over 45,000 Selectors on
+wwe Task at End of FY12
+
+25000 ] Total Selectors
+2000 Strong Growth in FY12 Tasking:
+
+> Skype up 248% | New Selectors
+> Facebook up 131%
+> Google up 63%
+
+15000
+
+10000 +
+
+5000
+
+TOP SECRET//SI/(ORCON//NOFORN
+
+
+Page 111
+
+(TS//SI//NF) PRISM (US-984XN) expanded its impact on NSA’s reporting
+mission in FY12 through increased tasking, collection and operational
+improvements. Here are some highlights of the FY12 PRISM program:
+
+PRISM is the most cited collection source in NSA 1st Party end-product
+reporting. More NSA product reports were based on PRISM than on any other
+single SIGAD for all of NSA’s 1st Party reporting during FY12: cited in
+15.1% of all reports (up from 14% in FY11). PRISM was cited in 13.4% of all
+1st, 2nd, and 3rd Party NSA reporting (up from 11.9% in FY11), and is also
+the top cited SIGAD overall
+
+Number of PRISM—based end-product reports issued in FY12: 24,096, up
+27% from FY11
+
+Single-source reporting percentage in FY12 and FY11: 74%
+
+Number of product reports derived from PRISM collection and cited as
+sources in articles in the President's Daily Brief in FY12: 1,477 (18% of
+all SIGINT reports cited as sources in PDB articles - highest single SIGAD
+for NSA); In FY11: 1,152 (15% of all SIGINT reports cited as sources in PDB
+articles - highest single SIGAD for NSA)
+
+Number of Essential Elements of Information contributed to in FY12:
+4,186 (32% of all EEIs for all Information Needs); 220 EEIs addressed
+solely by PRISM
+
+Tasking: The number of tasked selectors rose 32% in FY12 to 45,406 as
+of Sept 2012
+
+Great success in Skype collection and processing; unique, high value
+
+targets acquired
+Expanded PRISM taskable e-mail domains from only 4@, to 22,000
+
+
+Page 113
+
+(TS//SI//NF) SSO HIGHLIGHT — Microsoft Skydrive Collection Now Part of
+PRISM Standard Stored Communications Collection
+
+By NAME REDACTED | on 2013-03-08 1500
+
+(TS//SI//NF) Beginning on 7 March 2013, PRISM now collects Microsoft
+Skydrive data as part of PRISM’s standard Stored Communications collection
+package for a tasked FISA Amendments Act Section 702 (FAA7@2) selector.
+This means that analysts will no longer have to make a special request to
+SSO for this — a process step that many analysts may not have known about.
+This new capability will result in a much more complete and timely
+collection response from SSO for our Enterprise customers. This success is
+the result of the FBI working for many months with Microsoft to get this
+tasking and collection solution established. “SkyDrive is a cloud service
+that allows users to store and access their files on a variety of devices.
+The utility also includes free web app support for Microsoft Office
+programs, so the user is able to create, edit, and view Word, PowerPoint,
+Excel files without having MS Office actually installed on their device,”
+(source: $314 wiki)
+
+
+Page 114
+
+(TS//SI//NF) New Skype Stored Comms Capability For PRISM
+
+By | NAMEREDACTED | On 2013-04-03 0631
+
+(TS//SI//NF) PRISM has a new collection capability: Skype stored
+communications. Skype stored communications will contain unique data which
+is not collected via normal real-time surveillance collection. SSO expects
+to receive buddy lists, credit card info, call data records, user account
+info, and other material. On 29 March 2013, SSO forwarded approximately 2000
+Skype selectors for stored communications to be adjudicated in SV41 and the
+Electronic Communications Surveillance Unit (ECSU) at FBI. SV41 had been
+working on adjudication for the highest priority selectors ahead of time and
+had about 100 ready for ECSU to evaluate. It could take several weeks for
+S$V41 to work through all 2000 selectors to get them approved, and ECSU will
+likely take longer to grant the approvals. As of 2 April, ESCU had approved
+over 3@ selectors to be sent to Skype for collection. PRISM Skype collection
+has carved out a vital niche in NSA reporting in less than two years with
+terrorism, Syrian opposition and regime, and exec/special series reports
+being the top topics. Over 280@ reports have been issued since April 2011
+based on PRISM Skype collection, with 76% of them being single source.
+
+
+Page 114
+
+(TS//SI//NF) SSO Expands PRISM Skype Targeting Capability
+
+By | NAME REDACTED | on 2013-04-03 0629
+
+(TS//SI//NF) On 15 March 2013, SSO’s PRISM program began tasking all
+Microsoft PRISM selectors to Skype because Skype allows users to log in
+using account identifiers in addition to Skype usernames. Until now, PRISM
+would not collect any Skype data when a user logged in using anything other
+than the Skype username which resulted in missing collection; this action
+will mitigate that. In fact, a user can create a Skype account using any
+e-mail address with any domain in the world. UTT does not currently allow
+analysts to task these non-Microsoft e-mail addresses to PRISM, however,
+SSO intends to fix that this summer. In the meantime, NSA, FBI and Dept of
+Justice coordinated over the last six months to gain approval for PRINTAURA
+to send all current and future Microsoft PRISM selectors to Skype. This
+resulted in about 9800 selectors being sent to Skype and successful
+collection has been received which otherwise would have been missed.
+
+
+Page 115
+
+(TS//SI//NF) Microsoft releases new service, affects FAA 702 collection
+
+By | NAME REDACTED on 2012-12-26 0811
+
+(TS//SI//NF) On 31 July, Microsoft (MS) began encrypting web-based chat
+with the introduction of the new outlook.com service. This new Secure
+Socket Layer (SSL) encryption effectively cut off collection of the new
+service for FAA 7@2 and likely 12333 (to some degree) for the Intelligence
+Community (IC). MS, working with the FBI, developed a surveillance
+capability to deal with the new SSL. These solutions were successfully
+tested and went live 12 Dec 2012. The SSL solution was applied to all
+current FISA and 702/PRISM requirements — no changes to UTT tasking
+procedures were required. The SSL solution does not collect server-based
+voice/video or file transfers. The MS legacy collection system will remain
+in place to collect voice/video and file transfers. As a result there will
+be some duplicate collection of text-based chat from the new and legacy
+systems which will be addressed at a later date. An increase in collection
+volume as a result of this solution has already been noted by CES.
+
+
+Page 116
+
+(TS//SI//NF) Expanding PRISM Sharing With FBI and CIA
+
+By | NAME REDACTED J on 2012-08-31 0947
+|
+
+(TS//SI//NF) Special Source Operations (SSO) has recently
+expanded sharing with the Federal Bureau of Investigations
+(FBI) and the Central Intelligence Agency (CIA) on PRISM
+operations via two projects. Through these efforts, SSO has
+created an environment of sharing and teaming across the
+Intelligence Community on PRISM operations. First, SSO's
+PRINTAURA team solved a problem for the Signals
+Intelligence Directorate (SID) by writing software which
+would automatically gather a list of tasked PRISM selectors
+every two weeks to provide to the FBI and CIA. This enables
+our partners to see which selectors the National Security
+Agency (NSA) has tasked to PRISM. The FBI and CIA then can
+request a copy of PRISM collection from any selector, as
+allowed under the 2008 Foreign Intelligence Surveillance
+Act (FISA) Amendments Act law. Prior to PRINTAURA’s work,
+SID had been providing the FBI and CIA with incomplete and
+inaccurate lists, preventing our partners from making full
+use of the PRISM program. PRINTAURA volunteered to gather
+the detailed data related to each selector from multiple
+locations and assemble it in a usable form. In the second
+project, the PRISM Mission Program Manager (MPM) recently
+began sending operational PRISM news and guidance to the
+FBI and CIA so that their analysts could task the PRISM
+system properly, be aware of outages and changes, and
+optimize their use of PRISM. The MPM coordinated an
+agreement from the SID Foreign Intelligence Surveillance
+Act Amendments Act (FAA) Team to share this information
+weekly, which has been well-received and appreciated. These
+two activities underscore the point that PRISM is a team
+sport!
+
+
+Page 117
+EL TO FVEY
+
+Driver 1: Worldwide SIGINT/Defense Cryptologic
+Platform
+
+@
+MMMM Caracas © Havana [NNNE.-Kinshasa Sofia GE Berlin : STELLAR INDRA
+GRE Tegucigalpa Panama City} «Lusaka ME) «Bangkok irana CE RESC SOUNDER IRONSAND
+Geneva Bogota i i SS GE New Deh Phoom Peoh i McK JACKKNIFE:
+Athens Mexico City «EE Budapest] «MEME Frankfurt Sarajevo [Milan MOONPEN CARBOY
+Rome Brasilia ME Proguc SR Paris ee ee | yy TIMBERLIN
+Quito Managua [EMM Lagos Vienna Rangoon i SE [Po MMMM angley || anyoye
+
+San Jose A a a Zecrcd §= Ge Vienna Annex Reston
+
+= 3
+
+20 Access Programs
+Worldwide
+
+hy Classes of Accesses
+
+> 3rd PARTY/LIAISON
+. 30 Countri:

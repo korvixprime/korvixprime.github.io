@@ -1,0 +1,449 @@
+(U) Transnational DNI Training
+         (U) PINWALE
+
+
+(U)                                                LE?
+
+
+ TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   2
+
+
+• (C) Supports SIGINT production by providing
+  storage and retrieval of intercept
+• (TS//SI) Special partition for FBI FISA data
+• (C) As a reposito1y, it accounts for a significant
+  portion of SIGINT production
+• (C//SI) Archives documents for approx. 5 years
+  from the data of collection
+• (S//SI) Several search engines that provide
+  retroactive , interactive , and dissemination type
+  searches
+
+
+      TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   3
+
+
+• (S//SI) LIONROAR searches
+  documents beyond 13 months and up to
+  a 5-year range of the archive
+• (S//SI) LIONHEART Fusion searches
+  a document index of the most recent 13
+  months in the archive
+• (S//SI) PINWALE Dissemination
+  searches documents daily based on a
+  query
+
+    TOP SECRET//COMINTIREL TO USA, AUS, CAN, GBR, NZU/20291123   4
+
+
+• For a refresher on query syntax, use the
+  PINWALE Syntax Quick Reference Card
+  (http: //rosato.do .nsa: 9087 /userweb /nexus /
+  ref.card.030505.doc) or the course guide for
+  TOOL2201
+• For additional help creating queries, contact
+  PINW ALE Help Desk
+
+
+      TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   5
+
+
+• (C) NEXUS is interface where you can conduct
+  searches in UIS
+• (C//SI) User Interface Service (UIS) integrates
+  search and retrieval systems and presents data
+  queried through NEXUS like the intended user
+  would see (UIS Text Presenter).
+• (S//SI) AGILITY is an alternative document
+  viewer to the UIS Text Presenter ideal for
+  viewing Microsoft Windows applications (MS
+  Office, Adobe PDFs) in their native format
+
+
+     TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   6
+
+
+  (S//SI) example: PWYA2006298115456 0001151730
+(S//SI) PWID Dissected: PW YA 2006 298 115456 0001151730
+     (SI/SI)
+
+                    P 'vV             PfN\VALE
+
+                    YA                 Processor ID internal to PINWALE
+                                      (values AA -ZZ)
+                   2006               Year loaded into PW
+
+                    298               October 251h on the Julian calendar
+
+                  115456              Time (HHMMSS)
+
+               0001151730             IO dig it document number for the
+                                      docu1nents loaded at this time.
+                                                                              (SI/SI)
+
+
+               TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123             7
+
+
+          • (U//FOUO) Deconstructthis
+            PINWALE ID (PWID)
+                                                                6:34.42pn1; the
+           PIN\.VALE                                           tin1e loaded into
+(SI/SI)                                                               PW
+
+
+           \_    .-----------,
+                       Pr ocessor         October 3'" on th e
+                                                                         \_    .-----------,
+                                                                                     1,155•11
+                       (AA -ZZ )           Juli an Calendar                        document
+                                                                                 loaded at this
+                                                                                 dat e and ti11e
+
+
+                                                                                               (SI/SI)
+
+
+                TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                             8
+
+
+• (S//SI//REL) Repository for all the traffic we collect a11d
+  includes 1netadata and co11tent, with a focus on the
+  content
+• (S//SI//REL ) Helps you answer important questions:
+   > What personal information is available my target?
+   > Who are his contacts (bud dy lists, address books)
+   > What are my target's alternate accounts (e-mail accounts,
+     chat accounts, usernames)
+   > Where is my target located and where does he log on
+     fron1?
+   > What can I learn about my target's computer (MAC
+     addresses , cookies)
+
+
+       TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   9
+
+
+• (U) Search for an e-mail account
+• (U) Search for an IP address
+• (C) Search for a PINWALE document
+  using a PINWALE ID (PWID)
+• (C) Search for a Universally Unique ID
+  (UUID)
+
+
+     TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   10
+
+
+  , tM , ... .,.~,     t ~ld+I••                                                                                            •• re 'x ,
+
+ c11, ..........
+                     .,            i'*rch                                                                                       ...
+   - '-· -" - - -- - -
+   ig
+ r:>0:1\......,..,
+                   Q                               §                               ~   ~
+
+
+ ·r--
+   =·-              --
+   -·~.......... ~ - . .....
+  tli!Of.'"'" -\
+                             ::=l' C-C- 1"11_
+
+                                 ' uoM4RT
+                                        F~
+                                           }1•••tt" '" -~ ••••
+
+                                   Fla Sore~                .
+                                                            .
+                                                                 •                         ,.....!!!!'
+                                                                                              ffMlt','t
+                                                                                                                 '"     I
+                                                                                                                        I
+                                                                                                                                   d
+
+                                                                                       ~
+                                                            .
+         ~11-l'
+          "°"" ,,~
+                         t
+                                   ....                  ·-
+                                                            .            g; w,I
+          11 •
+                                                             ' '
+                                                         ·-DM-m ••
+I t "".'!!~                                              >
+        .......· 1Lv
+   111,monfl
+                                 c.-.11•
+                                               .
+           '
+                             •t,;C'Oliliii:l       ..                                       -°'"IY"- lf.:"°""'aI
+ .. ...,..._.....,,
+                                                                         "' " fl
+  '*" H·J»•TOf' IKRST
+                CfMMo1''OIi'
+                      6"CGM"1"f<t0fll l'IJ
+                                                                               •
+  Oot<..-:
+             •
+    '   ..
+   (1" ¥"u00H
+   "'
+                     \1': \ C· - ·•+>c I \! ff)
+                     ~ ~1l        1W'l<Uo
+                                       33> C11t(ry-
+          l) OIi ( .............. ) OIi (tor,111<~ ) OIi
+                                                        I)   ~
+
+                                                                     -
+                                                                               ~
+
+   (l»l,-,..   ul llfl} <lfl ( l1t t1•f Hnllh l l>!J I )
+    tauu --,Cl .., , I' ' \             ~
+                                                                         OIi
+                                                                               .
+ ~·~'(~~1-d~                                                                           a ""               18°'*" ,. 1        _:J
+TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                                                                             11
+
+
+• (S//SI) You can use DECODEORDAIN when
+  querying on an e-mail account
+• (C//SI) DECODEORDAIN prepares the
+  pe1mutations for you in the query language's
+  native form
+• (S//SI) Query PINWALE directly from
+  DECODEORDAIN results page
+
+            Go DECODEORDAIN
+
+
+     TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   12
+
+
+                                    ·J5-   J   •o!3
+
+
+                                           @
+   - -----·--
+  .,........_ ..-~ ....
+,....
+                     -=
+                                                .. ...
+                                           .........  _ __
+    - '- - •
+     ,_
+........
+                                               Q,OOQ             ot1 --~-•WWW
+
+
+           --·.·--, _ --
+                   ---·
+            ., .......
+           --,-·.-·
+                                                      '
+                                                      ------------
+
+                                                      -·--
+                                                      -·---
+                                                                       ·-.. ...
+                                                                           -•T - ___-
+                                                                                 -----
+                                                                                ___
+                                                                                       ...- ··· -------------,
+           ,~ .....
+           .,'"., ..
+                                                      -·--
+                                                      -·----
+                                                       ..:.•-          -
+                                                                       -   _
+                                                                           -·T---,
+                                                                       -- ·-              --
+                                                                               _..,_,..,.....
+        - -..,~-
+        __.._-·_...,·-_
+            ...
+            ... ...
+                       .....(II(;
+        ..... 1'1,,.10,...,..._,
+                                                      -·-
+                                                      -·-
+                                                      -
+
+
+                                                      -T--
+                                                          -•T __
+                                                              .. T__
+
+
+                                                              -·---
+                                                                        ·-
+                                                                        -
+                                                                        -
+                                                                        ·-
+                                                                           _
+
+                                                                           ~-"
+                                                                           -·-
+                                                                           _
+
+
+                                                                           --..
+                                                                                               -~-
+                                                                                   ...,.,_. •.•=·
+                                                      -·"" ..
+                                                      -.o..--- --_..,._
+                                                      -·,co..--         -  ···----···}·  ~·    T+I~_..   ••
+
+                                                      ,,,,__1),o
+
+
+                                                      -·.-..--
+                                                      -·,)-
+                                                               __
+
+                                                                        -
+                                                                        ·- -~ ·,·~ ·           ~ ~1 · 1-         -.
+
+
+                                                       ___
+                                                      -'""'"--
+                                                      ,,_
+                                                      ...
+                                                      ....a.• _      ___
+                                                          ,.wT-- "-•'1111--
+                                                             ..
+                                                              ....
+                                                                •"'"'-  _- n,-
+                                                                        ·· ......
+                                                                        ---·
+                                                                           ·-"*
+                                                                                --
+                                                                                 --i.
+                                                               :..
+                                                                         -,·-     -
+                                                      -                                    -   ••lm"l'ffffll'
+                                                                                                       •
+                                                          ....
+                                                          ... . o..--
+                                                                .;o..___       w   _
+
+
+                                                                                                                      ..
+   TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                                                        13
+
+
+Objectives
+• (U) Configure and use the UIS Metadata Viewer
+  to process and view Pinwale search results and
+  metadata
+• (U) Create a query for viewing the FISA data
+
+
+     TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   14
+
+
+•   (U) Search lnfonnation
+     > In this area you have the Name field which is used as an identifier
+     > The Description field \Yhichjust provide s any additional infonnation.
+
+
+      • UIS U.• 11• s.-,,,d, 111,101 !ll•o111f•d)                                                                            ~fi::_1
+                                                                                                                                   1l<)
+
+      ...... ....            au•ry l•arc h
+                                                                                          -·~                                   tf•lp
+
+
+        - ,m*1!
+         Jg
+      r'·~tw
+               ~1
+            -· I~;~.!J
+      ~UkJl.t ,OWIS~ol
+                      - -·
+                      ~ f!.:l
+                                                        QM(....                                                                         I
+                                                                             -
+                                                                   ~ I UIIOC.l•lo   In $1!'.A
+                                                                                                                                    1
+     ' 0~) lw.lt••~                                                                        Ol,lftJ'.,,.Wt,1l>Of\
+
+             t,r(ll[f91't              : UONHRT_tUS ION •                             l                    ••w        U!i
+                                       • Full Sear~t,      . •MN-, ~                                     K4"1M
+                                                                                                             ....
+                                                           . "'"''""-
+               $H •U!~                                                                                                L.Hd
+                                                                   w.HOI.E&&NOfO
+            ~ l:"!M'lilfflelac.l
+
+            t,ooRffimTo
+                                        °"
+                                       , ' Ck~ likt        •       """""'
+              #:OcltCTOU
+                       ..              :,...".             •       ~~~.
+                                                                               "
+                                                                                     •f
+
+                   '                                           '
+       ~~
+                  •
+                         -         ,..,•~•~       I
+                                                        ·-                   To       l
+
+                                   ~-- £w ,-,.o~                                                      NW0...o'(IUM•
+
+      ..
+
+               TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123                                                                 15
+
+
+• (U) Data Selection
+      -  (U) Search Engine - Allows the user to select the search
+         engine of their choice.
+      **** Select PIN\\/ALE DI SSEM
+      - (U) Search Type - Used to select whether documents are
+         actually retrieved or just counted.
+      **** Usually - Full Search
+      - (U) Retri eve Metadata - Can be used to disable metadata.
+         This is not available when the selected Search Type is Hit s
+         Only.
+      - (U) Send Resu lts To - Sets the folder location to return the
+         sea rch results; defaults to your SID.
+      **** Leaye your sid for thi s field.
+      - (U) Visibility Group List - Allo\VSyou to select one or all
+         of the Visibility Groups . Be sure to cl.ick on Add so it can
+         be added to your search.
+      **** Select/Highlight SQF partition
+
+
+      TOP SECRET// COMINTIREL TO USA, AUS , CAN, GBR, NZU/20291123   16
+
+
+" UIS: Ne.111 Scvth       t d1to1.{mod1f1cd)                                                                                                   r;:)§ @
+                                                               ,~\"F       ••   =,-·          "c,ll
+
+[ Ue     Edit      .Query        j e arch                                                                                                        J::l
+                                                                                                                                                   elp
+
+
+ ~ ~ ~ ~....·~ _!j_!J ~
+sea,,11rmorm;itlOn                                                                                                                                   -
+            ...
+N;1m• ~So, 1sApr1 1                                               IJI1USOt UlU                                                                     J
+                                                                                                                     ..,,
+                                               r c.$$(: llp)O O                      1n Sf A
+
+Oa1a Seiewonc                                                                                         t rt AU~l~on
+
+        Seard 1Enfp'le:
+
+         Se~Tw,     e---
+                                PI.NWALE
+                                       _DISSEM •
+                                Full Search                •
+                                                                           "'
+                                                                       PSC,Teld           •
+                                                                                          ~
+                                                                         

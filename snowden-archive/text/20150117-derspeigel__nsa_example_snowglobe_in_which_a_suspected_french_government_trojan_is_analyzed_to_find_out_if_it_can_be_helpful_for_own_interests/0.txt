@@ -1,0 +1,419 @@
+                      Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+Communications Security   Centre de la sécurité
+Establishment Canada      des télécommunications Canada
+
+
+                                                          SNOWGLOBE:
+                                              From Discovery to Attribution
+
+
+                C S E C C N T / C y b e r Cl
+                SIGDEV 2011 Cyber Thread
+              Safeguarding Canada's security through information superiority
+              Préserver la sécurité du Canada par la supériorité de l'information                      v v d i IclQcl
+                                                           UNCLASSIFIED                                            1
+
+
+                              Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+        Communications Security   Centre de la sécurité
+l + l   Establishment Canada      des télécommunications Canada
+
+
+                                                                  OVERVIEW
+
+
+                      Safeguarding Canada's security through information superiority                           / n   11*1
+                      Préserver la sécurité du Canada par la supériorité de l'information
+
+                                                                  UNCLASSIFIED
+                                                                                                               Canada  2
+
+
+                              Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+        Communications Security   Centre de la sécurité
+1 * 1   Establishment Canada      des télécommunications Canada
+
+
+                                                     Overview
+
+  •     Discovery
+  •     Development
+  • Victimology
+  • Attribution
+  •     SNOWGLOBE.
+  • Questions and Comments
+
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canada oar la supériorité de l'information                                          Canada
+             UNCLASSIFIED
+
+
+                                     Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+               Communications Security   Centre de la sécurité
+    l + l      Establishment Canada      des télécommunications Canada
+
+
+                                                                         DISCOVERY
+I Discovery
+ Development
+ Victimology
+ Attribution
+ SNOWGLOBE
+ Questions
+
+
+                              Safeguarding Canada's security through information superiority
+                              Préserver la sécurité du Canada par la supériorité de l'information                     Canada
+      •                                                                  UNCLASSIFIED
+
+
+                                  Overall Classification: TOP SECRET II COMINTII REL TO CAN, AUS, GBR, NZL, USA
+I   ^   I   Communications Security    Centre de la sécurité
+            Establishment Canada       des télécommunications Canada
+
+
+                                                         Discovery
+
+    •       Discovered in November 2009
+    •       Existing CNE Access
+    •       WARRIORPRIDE as a sensor
+            -     REPLICANTFARM for anomaly detection
+                     • XML info from implant
+                     • Signature-based detection of anomalous activity and known techniques
+                     • Noticed: Command-line to create password protected RAR
+                              -       Always the same password
+    •       Retrieved files associated with activity
+            -     Identified unknown malware through reverse engineering
+                     •    Collecting email from specific, targeted accounts
+                     •    "Felt like" a Fl-collecting tool
+                     •    Pointed to first discovered LP
+                     •    Provided intial comms analysis to allow signature deployment in passive
+                          collection
+    Safeguarding Canada's security through information superiority
+    Préserver la sécurité du Canadapar la supériorité de l'informatioi                                            v d l   IdQcl
+
+                TOP SECRET // COMINT // REL TO CAN^AUS, GBR, NZL, L
+
+
+                                     Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+   •   ^   •   Communications Security   Centre de la sécurité
+               Establishment Canada      des télécommunications Canada
+
+
+                                                                     DEVELOPMENT
+Discovery
+Development
+Victimology
+Attribution
+SNOWGLOBE
+Questions
+
+
+                             Safeguarding Canada's security through information superiority
+                             Préserver la sécurité du Canada par la supériorité de l'information                      Canada
+                                                                         UNCLASSIFIED 6
+
+
+                                  Overall Classification: TOP SECRET II COMINTII REL TO CAN, AUS, GBR, NZL, USA
+I   ^   I   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                                                            Implant
+
+            SNOWBALLS
+            - Found and identified wmimgmt.exe and wmimgmt.dll (later
+              called the SNOWBALL implant).
+            - Creates a service -> loads wmimgmt.exe -> injects
+              wmimgmt.dll into IE.
+            - Later upgraded SNOWBALL to SNOWBALL 2
+                     • Very similar beaconing.
+
+            SNOWMAN
+            - More sophisticated implant, discovered mid-2010
+            - Less is known about SNOWMAN, but efforts against it
+              continue.
+
+    Safeguarding Canada's security through information superiority
+    Préserver la sécurité du Canadapar la supériorité de I'informatioi                                            v d l   IdQcl
+                TOP SECRET // COMINT // REL TO CAN,LAUS, GBR, NZL, L
+
+
+                                     Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+               Communications Security   Centre de la sécurité
+l + l          Establishment Canada      des télécommunications Canada
+
+
+                                         SNOWBALL Beacons
+                                    Content                                                                       Meaning/decrypt
+        crc= 491ffa 2e746f245 26085 78761f6fbe02                                   a 32-byte checksum
+        4293                                                                       b e a c o n size in b y t e s
+        flag                                                                       Description field, Values can be: flag, s e g m e n t , len
+        qKrnP2arnaqYHdl7GE99nZrY qjrnpn9lb6346Kdp%2Fiw44
+        6rlKHkgpWjupDerZrnyg5%2 FX7oWH3bfArnYvClraLupS
+        M%2BqGeuP%2BV4eDk%2 F4S%2Fi7rnYzLuQr4fe5520
+        gcWYrJiu2Iz6x06uwqbbjou Z%2B9KlhNHAv5algd%2B                               L o g i n / D o m a i n ( o w n e r ) : S Y S T E M / A U T O R I T E NT ( u s e r )
+        plcW94N7o2FiyuLfh%2FrMl Y3Csdy Oi5CrnuYrri80YXz7                           C o m p u t e r n a m e : EXPORT O r g a n i z a t i o n ( c o u n t r y ) :
+        oKNlqbAgZqQlKqFoILTqN 7rngdW%2FxYGBwpP2j6                                  ( F r a n c e ) OS v e r s i o n ( S P ) : 5 . 1 ( S e r v i c e Pack 3) D e f a u l t
+        %2BUu9Ctg8jGoseeh9% 2BY4sqansyziKqJn%2FO                                   b r o w s e r : i e x p l o r e . e x e IE v e r s i o n : M o z i l l a / 4 . 0
+        b3c6YlbeHp5DCs4aqjYvn %2BL6n9dbuxOfKlo2NqN                                 ( c o m p a t i b l e ; MSIE 6,0; W i n 3 2 ) T i m e o u t :
+        uC7rjnutmbvYWihYz61% 2FDYgO%2FYhICZ%2F%                                    3 6 0 G ( n n i n ) 4 8 0 C i ( m a x ) First l a u n c h : 0 7 \ 3 0 \ 2 0 0 9 1 2 : 2 9 : 3 7
+        2BzS58Get4W%2Bwb3N 84Scw4L4hraE2LrnM%2F                                    Last launch : 1 1 \ 2 0 \ 2 0 G 9 1 0 : 3 2 : 4 2 Mode: S e r v i c e |
+        MiASOne3uzE6NruOYfo3v T R i v S C 4 0 T 8 l 6 u e 9 5 3 X r 4 q l          Rights: A d m i n | UAC: N/A I D : 0 8 1 8 4
+        gJD9ldzf7MTotuXBhuPE99 ¡K9IfX2oL70qe4ldPgxJWN
+        wrHcjouQlqTK96PfvYyyrri 4rn9IrnD2Zj4yqvRlo%2Blh
+        dKQiZqs47q%2FnND3wY 7r3PLIkOeV
+
+
+          User-Agent: Mozilla/4.0 (compatible; MSI 6.0; Windows NT 5.1; .NET CLR 1.0.3705; .NET CLR 1.1.4322)
+
+
+  Safeguarding Canada's security through information superiority                                                                                                    /n               ii*i
+  Préserver la sécurité du Canadapar la supériorité de l'informatioi
+                   TOP SECRET // COMINT                                                                                                                             Canada
+                                                                                             TO CANßAUS, GBR, NZL, L
+
+
+                               Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+         Communications Security   Centre de la sécurité
+l + l    Establishment Canada      des télécommunications Canada
+
+
+                                      Passive Collection
+
+  •     EONBLUE
+         - Global Access capability deployed across collection programs,
+           including SPECIALSOURCE and CANDLEGLOW (FORNSAT).
+         - Provides passive cyber-threat detection.
+         - Allowed us to find additional infrastructure by using signatures
+           for known SNOWGLOBE beacons
+  • Traditional
+         - As always, a huge asset
+         - With passive access, we were able to see an operator log in to
+           an LP
+                  • Single-token authentication + weak hash = breakthrough.
+                  • Seeing the operator log in provided enough to get into the LPs for
+                    ourselves.
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canadapar la supériorité de I'informatioi                                            v d l   IdUcl
+
+             TOP SECRET // COMINT // REL TO CAN,1AUS, GBR, NZL, L
+
+
+                               Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+         Communications Security   Centre de la sécurité
+l + l    Establishment Canada      des télécommunications Canada
+
+
+                                               Infrastructure
+
+  • Most infrastructure hosted in FVEY nations
+  • US, Canada, UK, Czech Republic, Poland, Norway
+  • Two types of infrastructure:
+         -      Parasitic
+                  • outbase.php or register.php LP nested in a directory under root
+                    domain
+                  • Unsure if this infrastructure is acquired via exploitation, some sort
+                    of special-source access, or some combination of the two
+                  • This type seems to be found primarily, but not exclusively, on
+                    French-language sites
+         - Free hosting
+                  • outbase.php or register.php LP directly under root
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canadapar la supériorité de I'informatioi                                            v d l   IdUcl
+
+             TOP SECRET // COMINT // REL TO CAN,1AUS, GBR, NZL, L
+
+
+                               Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+         Communications Security   Centre de la sécurité
+l + l    Establishment Canada      des télécommunications Canada
+
+
+                                               Infrastructure
+
+  • Most infrastructure hosted in FVEY nations
+  • US, Canada, UK, Czech Republic, Poland, Norway
+  • Two types of infrastructure:
+         -      Parasitic
+                  • outbase.php or register.php LP nested in a directory under root
+                    domain
+                  • Unsure if this infrastructure is acquired via exploitation, some sort
+                    of special-source access, or some combination of the two
+                  • This type seems to be found primarily, but not exclusively, on
+                    French-language sites
+         - Free hosting
+                  • outbase.php or register.php LP directly under root
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canadapar la supériorité de I'informatioi                                            v d l   IdUcl
+
+             TOP SECRET // COMINT // REL TO CAN,1AUS, GBR, NZL, L
+
+
+                               Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+         Communications Security   Centre de la sécurité
+l + l    Establishment Canada      des télécommunications Canada
+
+
+                                        Infrastructure: C2
+
+
+  Safeguarding Canada's security through information superiority                                                / H      li*i
+  Préserver laa sécurité du canadapar
+                            Canadapar la supériorité de l'inrormatioi
+                                                         l'informatioi                                          v d l   IdQcl
+             TOP SECRET // COMINT // REL TO CANJAUS, GBR, NZL, L
+
+
+                                                                    Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+                      Communications Security                            Centre de la sécurité
+l + l                 Establishment Canada                               des télécommunications Canada
+
+
+                                                                                   Infrastructure: C2
+
+
+                      pvaacpjiit!                 IH
+
+
+ R e p o s i t o r y 1.3,1 £
+ mfjc ! pdi :°j.„i ff^'j.f x&f                             mhi                  F-- v M    FrM
+
+ wfys i l l . f a ^        is* bHxjA b}                    Omtif                 rj>
+ • hr       .11 n t n u .      .                .-. I     HHMNPI                M P
+
+  La§ f i J. & Kc<) I tw ,11                I H Ésrtù ry ¿"TÉ                   u..                                                             SfAHHaWf
+                                                                                                                                                     id.
+
+  [ + 1 Till I W H t iUH iJ I C*My
+  < > » KïM«l( 3 W - 4 K 4
+  - •- I . • - [ aeie/et/a* -                           ff.njn      I- •-
+
+
+             i k i i T D M W U .pK /C /U
+  —                     -                                        u J--Ì-—
+  ill l'BT-Bd_iu.t'««l Lïk t 1 yi>jr par La 1
+ -d-L la n i - r m U r rwaiogi. _,         p t r U La m d — 1 Ç*-> 23f4 butani
+  C>» t-L g «TEHP^aLL pdE
+        I     *   I    I    3IHIB/M/»       " OT AT :CTf
+
+
+  HAP. 3 . W               CToprrL-pht    lai       I f U r J W I    JU-cwd«           Haihal    lffi Jbiiq 7IJG3
+  5tuTmr* nTHiw                                         T n u EAE -7 fur twlp
+  Enludtlaa copf
+ Cuuut TUif OM-tMitj af C • \                                     r.fc-« Aivd                               \AftaLn.i«-fc w «.-tw3-r\ •   pdF
+       TUil aantH.tfl of C'Y                                        Lb jom3 Sùr.c.3 rrfiB'iJtT l lfaarr«\ AEah L . i * m i » V a i r
+
+                                                TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+
+   Safeguarding Canada's security through information superiority                                                                                          / H     11*1
+   Préserver laa sécurité du canadapar
+                             Canadapar la supériorité de rinrormatioi
+                                                          l'informatioi                                                                                    v d l   IdQcl
+                                   TOP SECRET // COMINT // REL TO CANJAUS, GBR, NZL, L
+
+
+                                          Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+       I   ^   I   Communications Securityy   Centre de la sécurité
+                   Establishment Canada       des télécommunications Canada
+
+
+                                                                              VICTIMOLOGY
+
+
+I
+    Discovery
+
+
+    Development
+    Victimology
+    Attribution
+    SNOWGLOBE
+    Questions
+
+
+                                  Safeguarding Canada's security through information superiority                                   r i n r l o
+                                  Préserver la sécurité du Canada par la supériorité de l'information                      VyCLi       ìfXKAfX.
+                                                                               UNCLASSIFIED                                                14
+
+
+                                  Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+•   j*. •   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+                                           Victimology: Iran
+
+    • Iranian MFA
+    • Iran University of Science and Technology
+    #
+            Atomic Energy Organization of Iran
+I   • Data Communications of Iran
+    • Iranian Research Organization for Science Technology,
+      Imam Hussein University
+    • Malek-E-Ashtar University
+
+
+    Safeguarding Canada's security through information superiority
+    Préserver la sécurité du Canadapar la supériorité de I'informatioi                                             v d l   I d Q c l
+                TOP SECRET // COMINT // REL TO C A N ^ U S , GBR, NZL, L
+
+
+                              Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+        Communications Security   Centre de la sécurité
+1 * 1   Establishment Canada      des télécommunications Canada
+
+
+                                   Victimology: Global
+
+        Five Eyes
+         - Possible targeting of a French-language Canadian media
+           organization
+        Europe
+         - Greece
+                 • Possibly associated with European Financial Association
+         - France
+         - Norway
+         - Spain
+        Africa
+         - Ivory Coast
+         - Algeria
+
+  Safeguarding Canada's security through information superiority
+  Préserver la sécurité du Canadapar la supériorité de l'informatioi                                           Canada
+                                                                                                                   „_   _ .
+                                    j i — H C O M I N T h R E L T 0 CAN.1AUS, GBR, NZL, L
+
+
+                                    Overall Classification: TOP SECRET II COMINT II REL TO CAN, AUS, GBR, NZL, USA
+              Communications Security   Centre de la sécurité
+   l + l      Establishment Canada      des télécommunications Canada
+
+
+                                                                        ATTRIBUTION
+Discovery
+Development
+Victimology
+Attribution
+SNOWGLOBE
+Questions
+
+
+                            Safeguarding Canada's security through information superiority
+                            Préserver la sécurité du Canada par la supériorité de l'information
+                                                                         UNCLASSIFIED 17
+
+
+                                  Overall Classification: TOP SECRET II COMINTII REL TO CAN, AUS, GBR, NZL, USA
+•   j*. •   Communications Security   Centre de la sécurité
+            Establishment Canada      des télécommunications Canada
+
+
+    •       ntrass.exe
+            - DLL Loader uploaded to a victim as
+              part of tasking seen in collection
+            - Internal Name: Baba

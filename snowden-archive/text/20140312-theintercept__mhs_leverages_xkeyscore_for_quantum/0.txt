@@ -1,0 +1,22 @@
+(U) MHS Leverages XKS for QUANTUM Against Yahoo and Hotmail
+                                                                                                     TOP SECRET//SI//REL TO USA, FVEY
+(TS//SI//REL) MHS L e v e r a g e s XKEYSCORE Deep-Dive P a c k e t Analysis to Identify Feasibility of QUANTUM A g a i n s t Y a h o o a n d H o t m a i l
+
+( T S / / S I / / R E L ) A u t o m a t e d d e e p p a c k e t a n a l y s i s of Y a h o o and Hotmail providers gives keen insight into the potential s u c c e s s of Q U A N T U M T H E O R Y exploitation against t h e s e services.
+
+( T S / / S I / / R E L ) Q U A N T U M T H E O R Y is a set of C N O man-on-the-side capabilities that involves real-time p a c k e t inject in response to passive collection of target c o m m u n i c a t i o n s . Q U A N T U M T H E O R Y
+i n s p e c t s each p a c k e t , one at a t i m e , for a set of k e y w o r d s that determine if the p a c k e t originated from a C N E target and if a modified response to that p a c k e t might result in exploitation of the client
+computer      B e c a u s e each p a c k e t is i n s p e c t e d individually, if k e y w o r d s occur a c r o s s p a c k e t boundaries the Q U A N T U M T H E O R Y t e c h n i q u e will not t i p the SIGINT s y s t e m to attempt exploitation of a
+client. A s HTTP headers and the size of c o o k i e s g r o w s , the likelihood of all k e y w o r d s occurring within a single p a c k e t r e d u c e s . M H S a n a l y s t s , in collaboration with X K E Y S C O R E and the R O C ,
+p r o d u c t i z e d D R A G G A B L E K I T T E N , an X K E Y S C O R E M a p / R e d u c e analytic that leverages the p a c k e t s c o l l e c t e d and made a c c e s s i b l e to analytics by X K E Y S C O R E D E E P D I V E s y s t e m s .
+D R A G G A B L E K I T T E N identifies the Q U A N T U M T H E O R Y k e y w o r d s in a p a c k e t capture and generates s t a t i s t i c s for each service (currently Hotmail and Y a h o o ) to determine how often all of the
+k e y w o r d s occur within a single p a c k e t . This would not have been possible without X K E Y S C O R E providing a platform for analysis to m a s s - d e p l o y packet-level p r o c e s s i n g . A p p r o x i m a t e l y 5 0 % of
+Hotmail and 9 0 % of Y a h o o s e s s i o n s contain the k e y w o r d s n e c e s s a r y within a single packet to be targeted by Q U A N T U M T H E O R Y
+
+C o l l a b o r a t i o n : ( U Z / F O U O J ^ ^ ^ E E ^ ^ ^ M A c c e s s Operations Division,                                                         X K E Y S C O R E . R1
+
+POC: (U//FOUO)|          name redacted             I INDEX Division, M H S j         phone n u m b e r redacted
+
+                                                                                                     TOP SECRET//SI//REL TO USA, FVEY
+
+

@@ -1,0 +1,126 @@
+j I ELndssra^irichlend eist
+
+                              Bundesnachrichtendienst
+                                 Structure of the BND
+
+
+                                                                         FA -•>.:•*« of {Juration /
+                                                                         t n Li 11
+
+                                      PRESIDENT
+
+                                      VKTF WtESIDENT
+                                      (Pn^ danttal Oirnjty]
+
+                                      VJCE PRÎS1MMT TOR
+                                      MILITARY AFfAIRS
+
+                                      VICE PRESIDENT FOR
+                                      CENTRAI TASKi AND
+                                      MCDERNI5ATJÖH
+
+
+                                                                             TU TwhwcW Suppôt
+
+                                                                         -r if lKhi»'<*l
+                                                                          I ™> Dtfdoünwr:
+
+                                                                   ZY C"cil SanîcH
+
+                                                              UM    Pelecitkin
+
+
+4P   BuntEtnsdiriíJucrdlínH
+
+                              Abteilung Technische Aufklärung
+
+                                   Bundesnachrichtendienst
+
+
+                                                        the BND
+                                       m     -   >
+
+
+                Vice President                                    r
+                         u u h h
+
+       Production Support             Analysis and Production              Central Tasks and
+                                                                            Modernisation
+
+     Situation Center (BND)           • HUMINT                        +   Security
+
+     Foreign Affairs                  • Proliferation                     IT Support
+
+     SIGINT Directorate               • Terrorism                     »   Technical R & D
+
+     OSINT i [MINT                                                        Administration
+
+                                                                  L                            w
+
+                                             Confidential
+
+
+  Fm
+   i rJn ini : tini.!'[r id ::nsL
+
+                                    Abteilung Technische Aufklärung
+
+                                                      SIGINT Directorate
+
+
+                                    Legal Issues                  SIGINT                 Admin. Support
+
+
+                                                                  fc   A                   k      A
+    Collection                                                             Cryptanalysis                 Cyber
+                                                                                                      Intelligence
+Strategic Collection                      • Language Support           Cryptanalysis               * Production
+Mobile Collection                         * Selection & Tasking        Signal Analysis             - Cyber Technology
+Warranted Interception                    * IT Service and Support     IT Support                  • Cyber Operations
+Project Support                           * Analysis / Production      Project»
+
+
+                                                                  w    \                   W *
+
+                                                             Confidential
+
+
+G i i n d e s H i d i ric hu B f r i i i n ( |
+
+
+                                                 Abteilung Technische Aufklärung
+
+                                                    SIGINT Directorate / Branches
+
+
+                                                                                    Stanrt Feh. 2G13
+
+                                                             Confidential
+
+
+    I bin   ili ; i i.l'iicl r- 'li! ciisf
+
+
+                                             SIG INT-Synergy
+
+
+1                                                SECRET        07.03.2013
+
+
+  I                                 DOI
+
+                 Co-operation Model for Germany
+
+
+           Modus operandi,
+           new exploits,                        Identify victims,
+           C&C /botnets,                         assess impact
+           hop points,
+           SSCD
+
+
+         BND            Attribution, discover new
+                              actors, doctrine
+2 SECRET RELDEU, DNK, ESP, FRA, ITA, GBR, NLD, NOR, SWE, USA 03.10.2012
+
+

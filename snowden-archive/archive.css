@@ -1,0 +1,29 @@
+/* Snowden Archive. Uses the site palette from css/styles.css and chip/muted/graph-note from the USAID page. */
+.chip{display:inline-flex;align-items:center;gap:.4rem;background:transparent;color:var(--text-dim);border:1px solid var(--line-strong);border-radius:999px;padding:.25rem .75rem;font:inherit;font-size:.85rem;cursor:pointer}
+.chip.on{color:var(--text);border-color:var(--cyan-line);background:rgba(44,180,214,.08)}
+.muted{color:var(--text-muted)}
+.lnk{background:none;border:0;color:var(--ion-cyan-hi);padding:0;font:inherit;cursor:pointer;text-align:left;margin-top:1rem}
+.graph-note{margin-top:1.25rem;color:var(--text-muted);font-size:.9rem}
+.arc-search{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:1rem}
+.arc-search input,.arc-search select{background:var(--void-1);color:var(--text);border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:.6rem .8rem;font:inherit}
+.arc-search input{flex:1;min-width:240px}
+.arc-help{font-size:.85rem;margin:.5rem 0 0}.arc-help code{font-family:var(--font-mono);font-size:.8rem}
+.arc-wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:1.5rem;margin-top:1.25rem}
+@media(max-width:900px){.arc-wrap{grid-template-columns:1fr}}
+.arc-filters{background:var(--void-2);border:1px solid var(--line-strong);border-radius:var(--radius);padding:1rem 1.1rem;align-self:start;max-height:80vh;overflow:auto}
+.arc-filters h4{margin:.6rem 0 .4rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted)}
+.arc-chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.arc-count{margin-top:0}
+.arc-results{list-style:none;padding:0;margin:0}
+.arc-hit{background:var(--void-2);border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:.85rem 1.1rem;margin:0 0 .6rem}
+.arc-title{font-weight:600;color:var(--ion-cyan-hi);text-decoration:none}.arc-title:hover{text-decoration:underline}
+.arc-sub{font-size:.82rem;color:var(--text-muted);margin-top:.15rem}
+.arc-cls{color:var(--signal-orange-hi);font-family:var(--font-mono);font-size:.75rem}
+.arc-snip{margin:.45rem 0 0;font-size:.9rem;color:var(--text)}.arc-snip:empty{display:none}
+mark{background:rgba(245,87,2,.35);color:var(--white);border-radius:3px;padding:0 .1em}
+.arc-pager{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1rem}
+.arc-meta{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1.25rem;background:var(--void-2);border:1px solid var(--line-strong);border-radius:var(--radius);padding:1rem 1.25rem;font-size:.92rem}
+.arc-meta dt{color:var(--text-muted)}.arc-meta dd{margin:0;word-break:break-word}
+.arc-nav{display:flex;justify-content:space-between;margin-top:1rem;font-size:.9rem}
+.arc-text{margin-top:1rem}.arc-text summary{cursor:pointer;color:var(--text-muted)}
+.arc-text pre{white-space:pre-wrap;word-break:break-word;font-family:var(--font-mono);font-size:.78rem;line-height:1.5;background:var(--void-1);border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:1rem;max-height:80vh;overflow:auto}

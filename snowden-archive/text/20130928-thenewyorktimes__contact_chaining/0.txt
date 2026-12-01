@@ -1,0 +1,101 @@
+(S//SI//REL) New Contact-Chaining Procedures to Allow Better,
+Faster Analysis
+
+FROM: -
+
+
+-
+R un Date: 01/ 03/ 2011
+
+
+(U//FOUO) Editor's note: A briefing will be held on 7 January from 1000-1130
+in the Friedman Auditorium at NSAW regarding the new procedures described
+below. All SID employees are welcome to attend.
+
+
+(S/ / SI/ / REL) Analysts and Mission Managers: On 29 November, SIGINT
+-            signed SID Management Directive (SMD) 424, which changes
+procedures regarding metadata analysis. Specifically, these new procedures
+pennit contact chaining, and other analysis, from and through
+any selector, irrespective ofnationality or location, in order to
+follow or discover validforeign intelligence targets. (Formerly
+analysts were required to determine whether or not selectors were associated
+v.>ith US communicants.)
+
+(U) The Impact
+
+(S/ / SI/ / REL) These new procedures allow NSA to fully exploit
+communications metadata (which is strictly defined in the procedures), for
+foreign intelligence purposes, without the restrictions associated with selection
+of communications content. The impact of the new procedures is two-fold. In
+the first place it allows NSA to discover and track connections between foreign
+intelligence targets and possible 2nd Party or US communicants. In the second
+place it enables large-scale graph analysis on very large sets of
+communications metadata v.>ithout having to check foreignness of every node
+or address in the graph. Analysts in S2 have used this to great benefit over the
+past year and a half under a pilot program.
+
+
+(U) Compliance Issues
+
+(S/ / SI/ / REL) SIGINT Management Directive 424 ("SIGINT Development--
+Communications Metadata Analysis") provides guidance on the NSA/ CSS
+implementation of the "Department of Defense Supplemental Procedures
+Governing Communications Metadata Analysis" (SPCMA), as approved by the
+U.S. Attorney General and the Secretary of Defense. The SPCMA covers
+communications metadata collected under Executive Order 12333 authorities.
+
+(S/ / SI/ / REL) As does any new authority or capability, the Supplemental
+Procedures (SPCMA) come with a cost in terms of additional care that we must
+take '~ith respect to compliance responsibilities and obligations. The
+primary new responsibility is the requirement:
+
+• to enter a foreign intelligence (FI) justification for making a query
+or starting a chain,
+
+and
+
+• to perform spot-checks of user qu eries.
+
+Additionally, the analyst must remain cognizant of minimization procedures
+associated with retention and dissemination of US person information.
+SPCMA covers analytic procedures and does not affect existing procedures
+for collection, retention or dissemination of US person information.
+
+(S/ SI/ / REL) SPCMA obligations also include the need for additional training
+on what the procedures do and do not cover, advisory banners on SPCMA
+enabled metadata databases, query auditing, and annual reports to the
+Department of Justice. Details on this implementation are included in
+SMD-424.
+
+(U) Next Steps
+
+(S/ / SI/ / REL) In order to take advantage of the Supplemental Procedures
+(SPCMA), analysts v.>ill need to be identified for use of SPCMA through their
+mission-management chain and complete the online informational briefing.
+This will be managed through GATEKEEPER and/ or the Account Admin
+processes. In addition to the required online informational briefmg, a series of
+live information briefmgs are being planned. The first of these v.>ill be held in
+the Friedman Auditorium on 7 January from 1000-1130, and is open to all SID
+employees.
+
+
+(C/ / REL) POCs: TheA&P Product lines have identified the follm¥ing
+individuals to be SPCMA POCs for their respective organizations. We
+anticipate that they \vill be conducting small group SPCMA sessions more
+tailored to their particular missions.
+
+
+--
+ --
+  --
+   --
+    --
+     --
+      --
+       --
+        --
+(U/ / FOUO) Please consult with your local POCs above, or (in the absence of
+one), you may contact- · for information.
+
+

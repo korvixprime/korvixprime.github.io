@@ -1,0 +1,197 @@
+                                  (TS//SI//NF) In order to assist in
+                                                                                                                     determining when a selector has satisfied
+                                                                                                                     the RAS standard, the Office of General
+                                                                                                                     Counsel (OGC) has issued a RAS Memo
+                                                                                                                     to help Signals Intelligence Directorate
+                                                                                                                     (SID) personnel make RAS determinations
+                                                                                                                     on telephone identifiers. The memo
+                                                                                                                     contains guidelines that apply to both the
+                                                                                                                     BR and Pen Register and Trap and Trace
+                                                                                                                     (PR/TT) FISA Orders.
+
+
+                                                                                                               J \
+                                                                                gWf/MMMIflflIglllMtìliM
+
+
+                                                            2: Reasonable Articulable Suspicion (RAS)
+                                                                                                 (TG//GI//NI-) In order to query the BR FISA
+                                                                                                 metadata, BRF authorized individuals may only
+                                                                                                 query selectors that have been RAS approved
+                                                                                                 by a Homeland Mission Coordinator (HMC) (or
+                                                                                                 other named officials in the FISA Order). A
+                                                                                                                                                     r
+                                                                                                 HMC determines, based on the factual and
+                                                                                                 practical considerations of everyday life,
+                                                                                                 reasonable and prudent persons act, whether
+                                                                                                 or not there is a reasonable articulable
+                                                                                                 s^jiciorUhaUh
+RAS Standard Definition                                                                          There must be at least one qualifying fact giving
+                                                                                                 rise to a reasonable articulable suspicion that
+                                                                                                 the identifier is associated with one of the
+RAS standard requirements                                                                        terrorist groups listed in the BR FISA Order.f.31
+
+                                                                                                 (TO//OI//NI~) The RAS must be approved
+• fastis) thai cause suspicion the number Ss associated                                          BEFORE you can L4] use an identifier to query
+                                                                                                 the BR metadata. Analysts are not allowed to
+                                                                                                 use a hunch or a guess to nominate selectors
+                                                                                                 for RAS. RAS nominations or requests
+                                                                                                 nominations must specify facts that would
+                                                                                                 cause a reasonable person to form that
+                                                                                                 suspicion.
+• must be approved by the a Homeland Mission Coordinator or other named official in fie
+ FISC Order before you use a telephone number Identifier to query the database of records        (U//rOUO) The RAS standard is far less than
+                                                                                                 proof by "probable cause" or "a preponderance
+• no hunches or guesses to justify targeting                                                     of evidence" - it merely requires one fact that
+                                                                                                 can be articulated which would cause a
+                                                                                                 reasonable person to form a suspicion.
+
+
+                                                                                            J\
+                                                 agallisi    iPJ&Hj
+
+
+                                                                                                    (TO//GI//ND Searching the Business Records
+                                                                                                        metadata is targeting, not analysis.
+                                                                                                      • Therefore to make a RAS determination,          H
+                                                                                                        other information sources must be used
+                                                                                                                                                                  •
+                                                                                                                                                        9MH| •
+                                                                                                                                                        ••111
+L a s s e n 2 Slice 4   Sources   cï¡nrormaiìorf'    ( - n e i . 3)                                     for research and analysis. Remember             M
+                                                                                                                                                        « H •
+                                                                                                                                                                  1
+                                                                                                        that the RAS standard is merely a reason
+                                                                                                        for suspicion through one or more stated
+                                                                                                        facts, so the standard is not as high as
+                                                                                                                                                        —
+                                                                                                                                                        •HH 8
+                                                                                                                                                             I I I
+                                                                                                                                                         •fllilil
+                                                                                                                                                                  ¡gl
+                                                                                                        most FISC content surveillance
+                                                                                                                                                                   •
+                                                                                                        authorities.
+
+                                                                                                    (TS//SI//NF) Information used as a basis to
+                                                                                                        satisfy the standard often comes from one
+                                                                                                        of the following in-house resourcesf.21:
+                                                    A published NS Ài"© pert
+                                                                                                      1. A published NSA report
+                                                    Unpublished SIGINT collection                     2. Unpublished SIGINT collection where
+                                                                                                           new accounts have been revealed (and
+                                                                                                           can be documented)
+                                                    Content analysis
+                                                    SJGDEVwork
+                                                    Arty content analysis where a targeted person          Content analysis thaUgference^Tevv
+                                                                                                           identifiers in phone |
+                                                                                                                     collection
+                                                                                                           SIGDEV work tied to published
+                                                    Direct communication
+                                                                                                           information or part of a target
+                                                    NSA target knowledge databases                         development effort
+                                                                                                           Any conten^nalvsi^whei^^araeted
+                                                                                                           person
+                                                                                                           Direct electronic communication with a
+                                                                                                           identifier that is already known to be
+                                                                                                           associated with the Foreign Powers
+                                                                                                           through prior BR / PRTT or other
+                                                                                                           SIGINT resources
+                                                                                                           Information from NSA target knowledge
+
+
+                                                                                                      9.   Information obtained f r o m ^ ^ ^ ^ ^ ^ l
+                                                                                                           belonging to one of the Foreign Powers
+
+
+                                              »äSMiii
+
+
+      Lesson 2 Slide 5 "Sources of Information" (End. 3)
+                                                           •
+
+
+                                                                                                      (TS//SI//NF) The RAS memo also lists other
+                                                                                                      sources of information available for researching
+                                                                                                      a RAS: These include but are not limited to:
+                                                                                                      Published reports such as:
+isQ10 r C © S O f   IflforUKlflOll              SIGINT reports                                           • SIGINT reports
+                                                                                                         • Investigations by the CIA or FBI
+                                                Investigations by the CIA or FBI                         • FISA surveillance data derived from other
+                                                                                                           authorized targets
+                                                FJSA surveillance data derived from oilier
+                                                                                                         • SIGDEV work tied to published information
+                                                authorized targets                                       • Other transcripts
+                                                                                                      (TG//CI//NO Looking at the IC and public sector
+                                                SIGDEV work tied to published information             (open source) j\2] sources we use, these
+                                                                                                      include:
+                                                Other transcripts                                        • The Federal Bureau of Investigation
+                                                                                                         • The Central Intelligence Agency
+                                                                                                         • The National Counterterrorism Center
+                                             £JR^9BHMBp'         'Published reports
+                                                                 Preliminary investigations
+                                                                                                           Public records available on the internet,
+                                                JgijjjdriHHB     Fuii field investigations
+                                                                                                           news papers or other public resources!.31
+                                                               I FISA surveillance
+                                                                 SIGDEV work tied to pu&üshed infor
+                                                                 Tran scripts
+
+
+                                       u r o c ^ r s c ; i //^*m/ivhim i   ttwururiN.
+
+                                               sson 2: Reasonable Articulable Suspicion (RAS)
+
+
+         Lesson 2 Slide 6 "Summary"
+
+
+                                                                                        (U//rOUO) You have completed the lesson
+                                                                                        summarizing the RAS standard
+
+                                                                                        (TG//OI//NO You should now be able to:
+
+                                                                                                 Define the Reasonable Articulable
+You should now be able to                                                                        Standard (RAS) used to justify a BR
+                                                                                                 FISA metadata search
+                                                                                                 Identify prohibitions against instinct
+            •Define the Reasonable Articulable Standard (RAS) used to                            and hunches in contrast to facts
+                                                                                                 Identify common sources of
+            justify a BR FISA metadata search
+                                                                                                 information used for justifying a RAS
+            •Identify prohibitions against instinct and hunches in contrast to                   List the common sources of
+            facts                                                                                information on which analysts rely in
+                                                                                                 making RAS determinations
+            •Identify common sources of information used for justifying a
+             RAS
+            •List the common sources of information on which analysts
+            rely in making RAS determinations
+
+
+                                                J1VI V I 111
+
+
+                                 Lesson 3: First Amendment Considerations
+
+
+                                                                  (TS//SI//NF) RAS determinations are
+                                                                  approved by a HMC (or an official
+                                                                  named in the Order) BEFORE queries
+                                                                  can be made using a particular
+                                                                  selector within the BR metadata.
+                                                                  Another restriction associated with
+provided by the First Amendment of the US                         RAS is the prohibition of making a
+                                                                  RAS determination based solely on
+                                                                  activities protected by the First
+                                                                  Amendment.
+
+
+                                                                  (TS//SI//Nr) At the conclusion of this
+                                                                  lesson, you should be able to:
+                                                                    • List some basic protections for US
+                                                                      persons provided by the First
+                                                                      Amendment of the US
+                                                                      Constitution.
+                                                                    • Describe the prohibition against
+                                                                      using First Amendment protected
+                                                                      a

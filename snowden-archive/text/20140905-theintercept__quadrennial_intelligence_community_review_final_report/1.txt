@@ -1,0 +1,276 @@
+CRET//REL TO USA, FVEY
+
+
+SECRET//REL TO USA, FVEY
+
+
+                                               SECRET//REL TO USA, FVEY
+
+
+(U) CONCEPTS FOR INTELLIGENCE IN 2025
+(U) To cope with the challenging missions emerging from the four scenarios summarized in the figure on page 2,
+QICR developed six concepts (see figure below) that point to a need for further exploration and potential investment.
+Some of these concepts will be critical across the full spectrum of possible futures and thus are termed “safe bets”
+because they merit the most urgent attention for further development and investment. Other concepts will be highly
+relevant in a narrower range of future operating environments, although aspects of the concept may have wider ap-
+plication. These concepts are termed “strategic hedges,” and merit further exploration for investment in the event
+that future developments point toward their increasing importance. Together, these concepts and their associated
+sample key capabilities highlight how the management, organization, and practice of intelligence must evolve to
+cope with the range of alternative futures the IC may confront. The IC will need to develop innovative approaches,
+potentially including some adaptation of the legal and/or policy framework under which the IC operates.
+
+
+                        (U) Sentient Enterprise
+
+
+                        (U) Segmented Customers, Differentiated Services
+
+
+                        (U) Responsive Presence
+
+
+                        (U) Technology Acquisition by All Means
+
+
+                        (U) Human Terrain in the Virtual World
+
+
+                        (U) Money Mastery
+
+
+                                                                       Quadrennial Intelligence Community Review Final Report 2009
+
+                                               SECRET//REL TO USA, FVEY                                                          5
+
+
+                                                 SECRET//REL TO USA, FVEY
+
+
+                          (U) Safe Bet:
+                          Sentient Enterprise
+
+    (U) In 2025, electronic data will have increased ex-         (U//FOUO) The Sentient Enterprise will have the ad-
+    ponentially as massive amounts of stored data have           ditional benefit of freeing intelligence professionals
+    accumulated and access to mobile communications              from mundane tasks so that they can focus on activi-
+    and networked sensors have become ubiquitous.                ties reliant on human judgment. Analysts will be able
+    The volume, velocity, and variability of data will pose      to allocate much more of their time to the front and
+    enormous search and knowledge-management chal-               back ends of the intelligence cycle, focusing much
+    lenges, driving the IC toward non-linear processing          more energy on scoping problems with customers,
+    and autonomous organization of critical information.         driving collection, and helping customers understand
+    Virtual interactions will be integral to daily communica-    the implications of different courses of action. More
+    tions for millions of benign purposes, but hostile actors    seasoned officers will be able to more ably mentor
+    will also use this medium as a means to build ideologi-      novices, collaborate with other experts, and influence
+    cal and financial support and for planning and execu-        decision-makers.
+    tion of operations. In addition, signals of threats may
+    be few, weak, or conflicting because of the ability to       (U) Sample Key Capabilities
+    shelter activity from domains that require a signature.        • (C//REL) Automation. The IC would emplace
+                                                                      sensors and monitor applications that run autono-
+    (C//REL) The concept of Sentient Enterprise postures the          mous collection of the most relevant data, trigger
+    IC for this circumstance, creating a sensing and learn-           pattern recognition sequences, and process raw
+    ing environment capable of identifying and respond-               feeds. This would require supercomputer-like
+    ing to voluminous, simultaneous, and continuous                   capabilities at every “computational point-of-pres-
+    inputs. The Sentient Enterprise will track and manage             ence,” from computer terminal to digital handheld
+    thousands of exabytes of data every day (1 exabyte is             device. Automation (e.g., in language translation,
+    the equivalent of 100,000 times the Library of Con-               gisting, relational analysis, and trend assessment)
+    gress, which holds 19 million books), enabling iterative          would allow verification and validation of the ac-
+    assessments in real time, not days or weeks. The data             curacy of information.
+    it manages will be universally discoverable, accessible,
+                                                                   • (U) Artificial Intelligence (AI). Application of
+    and usable by humans and machines equally. Indeed,
+                                                                      advanced AI techniques would make it possible to
+    the human-machine interface will allow the individual
+                                                                      continuously improve understanding of complex
+    to interact directly with a unified information architec-
+                                                                      threat environments, discern the relative impor-
+    ture. The enterprise will be able to continuously and
+                                                                      tance of data, and adapt quickly to changes indi-
+    autonomously process, evaluate, and act on new data
+                                                                      cated by sensor data and automated analysis (thus
+    without regard to structure or format. The enterprise
+                                                                      providing indication and warning). This would
+    will log expert users’ interactions with the data, while
+                                                                      allow the experts to focus on translating critical
+    gleaning new insights from more generalist users. By
+                                                                      information to decision-makers in an effective and
+    so doing, the entire enterprise will create, share, and
+                                                                      time-efficient manner.
+    advance corporate knowledge in a rich and seamless
+    interplay where machines and humans learn together.
+
+
+6                                               SECRET//REL TO USA, FVEY
+
+
+                                                             SECRET//REL TO USA, FVEY
+
+
+ • (S//REL) Self-Learning. The institutional knowl-                                  • (U) Collaborative Features. The Sentient Enter-
+    edge of the Sentient Enterprise would increase the                                  prise would employ social-networking tools and
+    user’s ability to recall events and significant facts                               virtual models of the real world to monitor the
+    to build relational awareness. Simultaneously, the                                  threat environment, enable collaboration, and
+    human-machine interface would enable the user                                       test alternative hypotheses. This would include
+    to continuously refine the “algorithms” that trans-                                 social-networking tools that allow outside experts
+    late human judgments into machine language so                                       to be tapped quickly so they could make contribu-
+    that the system actively learns.                                                    tions in a crisis and provide input into the analytic
+                                                                                        process.
+ • (U) Human Interface. The Sentient Enterprise
+    would employ dashboards and similar interfaces                                   • (S//REL) Protection. The continuously updated,
+    to provide continuous, real-time visualization of                                   multilayered, and changing boundaries of Sentient
+    the operational environment. Interfaces would in-                                   Enterprise would be selectively permeable, requir-
+    clude interactive touch-screen mapping of a large                                   ing innovative system or data-specific protection
+    variety of data types that enables zoom and pan                                     capabilities for flow of data into and out of the
+    capabilities to scan the physical, virtual, and social                              data stream.
+    environments.
+
+
+Illustrative Example
+(U) Sentient Enterprise
+
+
+                                                  2.   (S//REL) The reporting, when combined with
+                                                       flight schedules, passenger manifests, and
+                                                       public health data, yields near-real-time under-
+                                                       standing of the likely transmission vectors to
+                                                       the United States. The sensitivity of environ-
+                                                       mental sensors at U.S. ports of entry adjusts
+                                                       accordingly, allowing the quarantine of infected
+                                                       travelers.
+
+
+                                                                                                                    (S//REL) Immunologists access the reporting and
+1.                                                                                                             3.   analysis to determine that the strain of influenza,
+     (S//REL) Through pervasive sensors, the
+                                                                                                                    while dangerous, is controllable. This informa-
+     Sentient Enterprise discovers an anomalous
+                                                                                                                    tion is broadcast to international public health
+     pattern of influenza in a remote Chinese
+                                                                                                                    organizations. Underlying models, algorithms,
+     province. Analysts’ queries automatically
+                                                                                                                    and collection strategies self-update to anticipate
+     trigger human collection in Hong Kong and
+                                                                                                                    future outbreaks.
+     Bangkok and remote technical collection in
+     less permissive environments.
+
+
+                                                                                                 Quadrennial Intelligence Community Review Final Report 2009
+
+                                                             SECRET//REL TO USA, FVEY                                                                                     7
+
+
+                                                 SECRET//REL TO USA, FVEY
+
+
+                          (U) Safe Bet:
+                          Segmented Customers, Differentiated Services
+
+
+    (U) The expectations of digitally native users and a         derlying data and models, frequently in collaboration
+    much more diverse set of partners will drive a differ-       with the IC. At the other end of the customer spectrum
+    ent conceptualization of the customer. First, the IC will    are users who will turn to analysts for tailored analy-
+    engage its customers with greater responsiveness,            sis and products that they can apply without further
+    employing highly iterative customer segmentation,            refinement or context.
+    requirements, and satisfaction analyses to understand
+    their working styles and decision-making needs.              (U) Sample Key Capabilities
+    Second, the IC will focus its efforts on more tailored
+    services (e.g., visualization techniques and tabletop          • (C//REL) Interactive Visualization. The IC would
+    role-play exercises), vice products, to meet the full             deploy dashboards, datastreams, and other
+    spectrum of customer needs. Third, the IC will provide            interfaces that allow customers to continuously
+    data and analyses anywhere (in U.S.-based offices or              monitor the operational environment, rather than
+                                                                      rely on static judgments.
+    in the field), in more dynamic ways (from interactive
+    streams available via wireless devices to immersive,           • (C//REL) Interactive Tools. Interactive decision-
+    three-dimensional presentations), and at multiple clas-           support tools would allow customers to conduct
+    sifications.                                                      their own sensitivity analyses, test hypotheses, and
+                                                                      discover new insights from underlying data, either
+    (U) The concept of Segmented Customers, Differentiated            with or without an intelligence officer assisting.
+    Services synthesizes these conclusions with a construct        • (C//REL) Customization. Customer interfaces
+    of three categories of customers. These categories are            would enable users to enter specific requirements,
+    not dissimilar to today, but their needs will be met with         update them dynamically, and build tailored prod-
+    different capabilities. At one end of the spectrum, “do-          ucts in various forms and for various media.
+    it-yourself” customers will want data and analytic tools
+    from the IC so they can answer their own questions. In
+    the middle of the spectrum are users of analytic prod-
+    ucts who will expect to see—and work with—the un-
+
+
+8                                                SECRET//REL TO USA, FVEY
+
+
+                                                            SECRET//REL TO USA, FVEY
+
+
+Illustrative Example
+(U) Segmented Customers, Differentiated Services
+
+
+ 1.    (C//REL) With global tensions on the rise
+       as a Middle Eastern state says it will “go
+       nuclear” absent United Nations (UN)
+       concessions, a senior weapons of mass
+       destruction (WMD) intelligence analyst
+       maintains robust and differentiated support to
+       three key customers.
+
+
+                                                        A                                                                                    a
+
+
+                                                        B                                                                                b
+
+
+                                                        C                                                                            c
+
+
+                                                                   2.    (C//REL) The National Security Council director for
+                                                                         counterproliferation (A) looks to the analyst to ensure
+                                                                         the latest operational data goes directly to his secure
+                                                                         laptop (a). The State Department’s top arms-control
+                                                                         negotiator (B) calls on the analyst to help her prepare
+                                                                         for an upcoming session by walking her through an im-
+                                                                         mersive simulation using the latest intelligence (b). The
+                                                                         commander of a multi-national task force in the Indian
+                                                                         Ocean (C) asks the analyst for a tailored, releaseable
+                                                                         intelligence product (c).
+
+
+                                                                                       Quadrennial Intelligence Community Review Final Report 2009
+
+                                                            SECRET//REL TO USA, FVEY                                                             9
+
+
+                                                  SECRET//REL TO USA, FVEY
+
+
+                           (U) Safe Bet:
+                           Responsive Presence
+
+
+     (C//REL) In 2025, the United States will face much           tions capability. Similarly, the intelligence enterprise
+     greater difficulty penetrating key states that suddenly      will need a cyber architecture that can rapidly move
+     emerge as areas of national security interest. It may        into IT network “clouds” undetected and maintain that
+     have neither an extensive forward military presence          presence with few additional resources.
+     nor much of a physical diplomatic and intelligence
+     presence, depriving it of an understanding of the            (U) Sample Key Capabilities
+     socio-cultural environment. Adding to the challenge,           • (S//REL) Data Exfiltration and Covert Communi-
+     despite the transformation in the information environ-            cations. Exfiltrating intelligence from non-permis-
+     ment, nation-states in some scenarios may try to cor-             sive environments will be crucial. A critical enabler
+     don off their information infrastructures into national           would be covert communications with a negligible
+     intranets. In such a world, the IC will need a way to             forward footprint. U.S. intelligence officers and
+     rapidly deploy suites of intelligence capability (collec-         sensitive sources will need to move data in an
+     tion, analysis, security, communications, etc.) over the          unattributable and undetected way, sometimes
+     horizon to theaters of political-military competition             from within commercial entities possessing great
+     where U.S. Government presence and infrastructure                 technical prowess and robust cyber and electronic
+     are minimal or have been withdrawn. In addition, the              security protective procedures. Although the likely
+                                                                       advent of transnational, high-bandwidth wireless
+     IC will need to be prepared to deploy its resources in
+                                                                       communications services will offer an environ-
+     cyberspace to meet quickly emerging challenges.
+                                                                       ment with “lots to hide behind,” it will also contain
+                                                                       many highly competent, and potentially antago-
+     (C//REL) Responsive Presence addresses this challenge
+                                                                       nistic, actors.
+     by applying the expeditionary model developed in the
+     military context, bringing the capability of an overseas       • (S//REL) Expanded Reachback. Deployed units
+                                                                       would have ready reachback to a heterogeneous
+     

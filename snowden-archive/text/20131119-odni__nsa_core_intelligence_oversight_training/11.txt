@@ -1,0 +1,282 @@
+/
+Policy 1-23                                                        Dated: 11 March 2004
+       Managers shall keep records of training for all employees. The training must cover: E.O.
+       12333 (Reference c); Procedures 1-4, 14 and 15 of DoD Regulation 5240.1-R (Reference
+       e); other Procedures of the Regulation that apply to the assigned mission; and this Policy.
+       Employees involved in the SIGINT process must be familiar with U.S. Signals
+       Intelligence Directive SP0018 (USSID SP0018) (Reference n), and employees involved
+       in COMSEC monitoring must be familiar with NTISSD 600 (Reference j).
+               c. (U) Apply the provisions of this Policy to all activities under their cognizance
+       and ensure that all publications (U.S. Signals Intelligence Directives, National COMSEC
+       Instructions, NSA/CSS Management and Administrative Publications, etc.) and
+       instructions for which they are responsible are in compliance with this Policy;
+               d. (U) Conduct a periodic review of the activities and practices conducted in or
+       under the cognizance of their respective organizations to ensure consistency with the laws
+       and authorities listed in the References section of this Policy;
+               e. (U) Ensure that all new major requirements levied on NSA/CSS and the U.S.
+       Cryptologic System or internally generated NSA/CSS activities are considered for review
+       and approval by the General Counsel. All activities that may raise a question of law or
+       regulation must be reviewed by the General Counsel prior to acceptance or execution;
+               f. (U) Ensure that necessary special security clearances and access authorizations
+       are provided to the General Counsel and Inspector General to enable them to meet their
+       assigned responsibilities;
+               g. (U) Report as required and otherwise assist the Inspector General and General
+       Counsel in carrying out their responsibilities, to include providing input to the Inspector
+       General for preparing the joint Inspector General/General Counsel/Director, NSA/ CSS
+       quarterly report to the Assistant to the Secretary of Defense (Intelligence Oversight) and
+       the IOB; and
+               h. (U) Develop, in coordination with the General Counsel and Inspector General
+       as required, such specific guidelines and working aids as are necessary to ensure
+       compliance with this Policy. These guidelines and working aids should be available to
+       employees at all times and must be reviewed by management with employees at least
+       annually.
+                                      (U) REFERENCES
+
+       8. (U) References:
+              a. (U) DoD Directive 5240.01, "DoD Intelligence Activities," dated August 27,
+       2007.
+
+                                                 6
+     SECRETV/COMINT/Y^^^H
+
+
+     SECRET//COMINT//
+Policy 1-23                                                      Dated: 11 March 2004
+               b. (U) "Foreign Intelligence Surveillance Act of 1978." as amended, 50 U.S.C.
+       1801 et seq.
+               c. (U) Executive Order 12333, "United States Intelligence Activities," as
+       amended.
+               d. (U) Executive Order 12863, "President's Foreign Intelligence Advisory
+       Board," dated 13 September 1993.
+               e. (U) DoD Regulation 5240.1-R, "Procedures Governing the Activities of DoD
+       Intelligence Components that Affect United States Persons," dated 7 December 1982.
+               f. (U) Classified Annex to Department of Defense Procedures Under Executive
+       Order 12333.
+               g. (U) National Security Directive (NSD) 42, "National Policy for the Security
+       of National Security Telecommunications and Information Systems," dated 5 July 1990.
+              h. (U) "Information Technology Reform Act of 1996," Division E of Public Law
+       104-106, as codified at 40 U.S.C. 1401 et seq. [Intelink]
+              i. (U) "Federal Information Security Management Act of 2002," Public Law
+       107-347, date 17 December 2002.
+             j. (U) National Télécommunications and Information Systems Security Directive
+       No. 600, "Communications Security (COMSEC) Monitoring," dated 10 April 1990.
+              k. (U) "Homeland Security Act of 2002, Title II," Public Law 107-296.
+              1. (U) NSA/CSS Policy 1-2, "(U) Mission and Functions Statements with
+       Service Level Agreements," dated 12 May 2003.
+              m. (U) NSA/CSS Mission and Functions Statement for Information Assurance
+       Directorate, dated 23 April 2003.
+              n. (U) United States Signals Intelligence Directive (USSID) SP0018, "Legal
+       Compliance and Minimization Procedures,'' dated 27 July 1993.
+               o. (U//FOUO) Memorandum from the Assistant to the Secretary of Defense to
+       the Director, National Security Agency, "Exemption from Specified Training
+       Requirements Required by Department of Defense (DoD) Regulation 5240.1-R,"
+       dated 3 December 2008.
+               p. (U) National Security Council Intelligence Directive (NSCID) No. 6, "Signals
+       Intelligence," dated 17 February 1972.
+                                                7
+
+
+     SECRET7/COMINT7
+Policy 1-23                                                       Dated: 11 March 2004
+                                      (U) DEFINITIONS
+
+        9. (UZ/FOUQ) Contractor Personnel Excluded from Core Training Requirements -
+Refer to the Secret//Not Releasable to Foreign Nationals memorandum from the Assistant to the
+Secretary of Defense, dated 3 December 2008 (Reference o"), for contractor personnel in this
+category.
+        10. (U) Employee - A person employed by, assigned to, or acting for an agency within
+the intelligence community, including contractors and persons otherwise acting at the direction
+of such an agency. DoD Regulation 5240.1-R (Reference e), Appendix A, Definitions.
+         11. (U) SIGINT - SIGINT comprises communications intelligence, electronics
+intelligence, and foreign instrumentation signals intelligence, either individually or in
+combination. Communications intelligence (COMINT) is defined as "technical and
+intelligence information derived from foreign communications by other than the intended
+recipients . .." and " . . . the collection and processing of foreign communications passed
+by radio, wire, or other electromagnetic means." NSCID 6 (Reference p), Sec. 4(b). Electronics
+intelligence (ELINT) consists of foreign electromagnetic radiations such as emissions from a
+radar system. Foreign instrumentation signals intelligence (FISINT) includes signals from
+telemetry, beaconry, etc.
+         12. fCZ/RED U.S. Person -
+               a. (U) A citizen of the United States;
+               b. (U) An alien lawfully admitted for permanent residence in the United States;
+               c. (U) Unincorporated groups and associations a substantial number of the
+               members of which constitute a or b above, or
+              d. (U) Corporations incorporated in the United States, including U.S. flag non-
+       governmental aircraft or vessels, but not including those entities which are openly
+       acknowledged by a foreign government or governments to be directed and controlled
+       by them. USSID SP0018 (Reference n), Section 9.18.
+
+
+      SECRET//COMINT/Y^^^|
+
+
+                                            (U) ANNEX
+
+
+               (U) CLASSIFIED ANNEX TO DEPARTMENT OF DEFENSE
+                   PROCEDURES UNDER EXECUTIVE ORDER 12333
+
+Sec. 1: Applicability and Scope (U)
+         (3//3I) These procedures implement sections 2.3, 2.4, and 2.6 (c) of Executive Order
+12333 and supplement Procedure 5 of DoD Regulation 5240.1-R, previously approved by the
+Secretary of Defense and the Attorney General. They govern the conduct by the United States
+Signals Intelligence System of signals intelligence activities that involve the collection, retention
+and dissemination of communications originated or intended for receipt in the United States, and
+signals intelligence activities that are directed intentionally against the communications of a
+United States person who is outside the United States. These procedures also govern the
+collection, retention and dissemination of information concerning United States persons that is
+collecte^^h^nite^tate^ignals Intelligence System including such activities undertaken
+by                                           procedures do not apply to signals intelligence
+activities that are not required under Executive Order 12333 to be conducted pursuant to
+procedures approved by the Attorney General. Further, these procedures do not apply to signals
+intelligence activities directed against the radio communications of air and sea vessels for the
+purpose of collecting foreign intelligence regarding international narcotics trafficking or in
+support of federal law enforcement efforts to interdict such trafficking. Such signals intelligence
+activities are subject to a separate classified annex approved earlier by the Attorney General (See
+Annex J to United States Signals Intelligence Directive 18). Except for matters expressly
+authorized herein, the limitations contained in Department of Defense Regulation 5240.1-R also
+apply to the United States Signals Intelligence System. Reference should be made to those
+procedures with respect to matters of applicability and scope, definitions, policy and operational
+procedures not covered herein.
+Sec. 2: Definitions (U)
+        (U) The following additional definitions or supplements to definitions in DoD Regulation
+5240.1-R apply solely to this Classified Annex:
+        (D//SI) Agent of a Foreign Power. For purposes of signals intelligence activities which
+are not regulated by the Foreign Intelligence Surveillance Act (FISA), the term "agent
+of a foreign power" means:
+                 (a) a person who, for or on behalf of a foreign power, is engaged in clandestine
+        intelligence activities, sabotage, or international terrorist activities, or activities in
+        preparation for international terrorist activities, or who conspires with, or knowingly
+                                                                                   Annex to Policy 1-23
+                                                  A-l
+                                                                        Derived From: NSA/CSSM 1-52
+                                                                                       Dated: 20070108
+                                                                               Declassify On: 20291123
+      SECRET//COMINT/Y^^^|
+
+
+     SECRET//COMINTA
+
+       aids and abets such a person engaging in such activities;
+                  (b) a person who is an officer or employee of a foreign power;
+                 (c) a person unlawfully acting for, or pursuant to the direction of, a foreign power.
+        The mere fact that a person's activities may benefit or further the aims of a foreign power
+        is not enough to bring that person under this subsection, absent evidence that the person
+        is taking direction from, or acting in knowing concert with, the foreign power;
+                 (d) a person in contact with or acting in collaboration with an intelligence or
+        security service of a foreign power for the purpose of providing access to information or
+        material classified by the United States to which such person has or has had access; or
+                 (e) a corporation or other entity that is owned or controlled directly or indirectly
+        by a foreign power.
+         (U) Communicant. The term "communicant" means a sender or intended recipient of a
+communication.
+         (U) Consent. For the purposes of signals intelligence activities, an agreement by an
+organization with the National Security Agency to permit collection of information shall be
+deemed valid consent if given on behalf of such organization by an official or governing body
+determined by the General Counsel, National Security Agency, to have actual or apparent
+authority to make such an agreement.
+                  Foreign Communication. The term "foreign communication" means a
+communication that involves a sender or an intended recipient who is outside the United States
+or that is entirely among foreign powers or between a foreign power and officials of a foreign
+power. Electronic surveillance within the United States targeted against communications
+entirely among foreign powers or between a foreign power and officials of a foreign power will
+be coordinated with the Federal Bureau of Investigation, including surveillances targeted against
+telephone communications or telecommunications that serve residential or non-official premises
+of a foreign power or foreign officials within the United States. This coordination is intended to
+satisfy the National Security Agency and the Federal Bureau of Investigation intelligence
+requirements, preclude duplication of effort, and ensure that appropriate minimization practices
+are developed and applied.
+        (U) Foreign Intelligence. The term "foreign intelligence" includes both positive foreign
+intelligence and counterintelligence.
+       -ffi4Jllicit Communication. The term "illicit communication" means a communication
+transmitted in violation of the Communications Act of 1934 and regulations thereunder or of
+international agreements which because of its explicit content, message characteristics, or
+                                                                              Annex to Policy 1-23
+                                                                             Dated: 11 March 2004
+                       A-2
+      S K R I i r U M I M ^ ^ ^ ^ ^ H
+
+
+      SECRET//COMINTA
+
+method of transmission is reasonably believed to be a communication to or from an agent or
+agents of foreign powers, whether or not United States persons.
+         (U) Interception. The term "interception" means the acquisition by the United States
+Signals Intelligence System through electronic means of a nonpublic communication to which it
+is not an intended party, and the processing of the contents of that communication into an
+intelligence form but not including the display of signals on visual display devices intended to
+permit the examination of the technical characteristics of the signal without reference to the
+information content carried by the signal.
+       —^-International Commercial Communications. The term "international commercial
+Communications" means foreign communications transmitted internationally in whole or in part
+by one or mor^ommercia^^foreigi^overnment communications carriers, and includes, but is
+not limited to,                                International commercial communications may be
+wire, telephone or radio communications transmitted by high frequency, microwave, satellite or
+other mode of transmission.
+        (C) National Diplomatic Communications. The term "national diplomatic
+communications" includes all communications, regardless of the mode of transmission,
+transmitted by or to a foreign power and to which no United States person is a communicant.
+The official communications of an international organization composed of foreign governments
+are included in the meaning of this term, provided, however that the communications of official
+representatives of the United States are not included.
+         (C) Selection. The term "selection," as applied to manual and mechanical processing
+activities, means the intentional insertion of a name, cable, TELEX, or other address and answer
+back or other alpha-numeric device into a computer scan dictionary or manual scan guide for the
+purpose of identifying messages of interest and isolating them for further processing.
+       -4G4-Selection Term. The term "selection term" means the composite of individual terms
+used to effect or defeat selection of particular communications for the purpose of interception. It
+comprises the entire term or series of terms so used, but not any segregable term contained
+herein. It applies to both mechanical and manual processing.
+        (U) Technical Data Base. The term "technical data base" means information retained
+for cryptanalytic or traffic analytic purposes.
+
+
+        (C) United States Person. For purposes of intentionally collecting the communications
+of a particular person, the term "United States person," in addition to the meaning in the
+Appendix to DoD Regulation 5240.1-R, includes any alien known to be presently in the United
+States; any unincorporated association of such aliens or American citizens; the United States
+                                                                              Annex to Policy 1-23
+                                                                            Dated: 11 March 2004
+                                                A-3
+      S EC RET//COMI NT/]
+
+
+      SECRET//COMINTA
+
+operations, office, branch, or representative of a corporation incorporated abroad; any
+corporation or corporate subsidiary incorporated in the United States; and any U.S. flag non-
+governmental aircraft or vessel: Provided, however, that the term "U.S. person" shall not include
+(i) non-permanent resident aliens and entities in the United States that have diplomatic immunity
+as determined in accordance with Subsection 4.B; or (ii) a foreign power or powers as defined in
+Section 101 (a)(l)-(3) of FISA.
+Sec. 3: Policy (U)
+        (U) The Director, National Security Agency, is assigned responsibility for signals
+intelligence collection and processing activities and communications security activities. In order
+to assure that these activities are conducted in accordance with the provisions of Executive Order
+12333, the Director, or his designee, will issue appropriate directives and instructions
+implementing these procedures and governing the conduct of the United States Signals
+Intelligence System and the activities of communications security entities.
+      ~(C)-ft is the policy of the United States Signals Intelligence System to collect, retain, and
+disseminate foreign communications and military tactical communications. It is recognized,
+however, that the United States Signals Intelligence System may incidentally intercept non-
+foreign communications, including those of or concerning United States persons, in the course of
+authorized collection of foreign communications. The United States Signals Intelligence System
+makes every reasonable effort, through surveys and technical means, to reduce to the maximum
+extent possible the number of such incidental intercepts acquired in the conduct of its operations.
+Information derived from these incidentally intercepted non-foreign communications may be
+disseminated to the Federal Bureau of Investigation when the information is foreign intelligence
+or counterintelligence or indicates a threat to the physical safety of any person. Dissemination
+of such information is also governed by these procedures and applicable minimization
+procedures approved in accordance with FISA. Specific communications sent from or intended
+for receipt by the United States persons are not intercepted deliberately by the United States
+Signals Intelligence System unless specific authorization for such interception has been obtained
+in accordance with these procedures.
+       (0//SI) The President has authorized, and the Attorney General hereby specifically
+approves, interception by the United States Signals Intelligence System of:
+   * National Diplomatic Communications;
+   * International Commercial Communications;
+   * Illicit Communications;
+   * United States and Allied Military exercise communications;
+
+                                                                             Annex to Policy 1-23
+                                                                            Dated:

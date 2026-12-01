@@ -1,0 +1,127 @@
+                |                                                                 |           |
+     -+-+-+- + -+- + -+-+-+-+-+-+- + -+- + -+- + -+- + -+-+- + -+- + -+- + -+- + -+-+-+-1
+                        Identification                              |3 b i t |         Fragment o f f s e t                           |          |
+                                                                    I flag|                                                           |          |
+                                                                    10 D M |                                                              |     IP
+                                                                    I     F F|                                                        I          I
+            Time                  |         Next                    |                 Header        checksum
+      to l i v e (TTL)            |       protocol                  j                                                                 j          |
+     .+- + •+• + •+- + '+-+- + -+- + •+- + •+- + -+- + •+- + -+-+• + •+- + -+• + •+- + -+-+•+-1
+                                    source IP address
+     -+-+-+- + -+- + -+-+-+-+-+-+-     + -+- + -+- + -+- + -+-+- + -+- + -+- + -+- + -+-+-+-j
+                            d e s t i n a t i o n IP address
+     -+-+-+- + -+- + -+-+-+-+-+-+-     + -+- + -+- + -+- + -+-+- + -+- + -+- + -+- + -+-+-+-j
+                                                  options           (if    any)                                                       \          v
+     -+-+-+- + -+- + -+-+-+-+-+-+- + -+- + -+- + -+- + -+-+- + -+- + -+- + -+- + -+-+.+.j                                                             —
+                                                                                                                                                 A
+                        Source Port                                 |       Destination             Port                              \
+     -+-+-+- + -+- + -+-+-+-+-+-+- + -+- + -+- + -+- + -+-+- + -+- + -+- + -+- + -+-+-+-j
+                                                    Sequence Number                                                                   |          |
+     .+.+.+.+.+. + .+.+ .+.+ .+.+ . + .+ . + .+. + .+. + .+.+. + .+ . + .+ . + .+. + .+ .+.+. j
+                                           A c k n o w l e d g e m e n t Number                                |                                 |
+     - + - + - + - + -+- + - + - + - + - + - + - + - + -+- + -+- + -+- + - + - + - + -+- + -+- + -+- + -+-+-+-1                                 TCP
+       Data        | Reserved            |U A P R S F|                          Window                         |                                 |
+     Offset j                            | R | C| S | S| Y111
+                   I                      |G|K|H|t|N|N|                                                        |                                 I
+     .+. + .+-+.+. + .+-+-+.+ . + -+-+-+. + -+-+.+. + .+.+.+-+. + .+ -+.+. + .+.+.+. I                                                                I
+                          Checksum                                  |              Urgent         Pointer
+     -+-+-+- + -+- + -+-+-+-+-+-+- + -+- + -+- + -+- + -+-+- + -+- + -+- + -+- + -+-+-+-1
+               options          (if     any)                        |              Padding                                            |         v
+
+                                                               NULLS
+
+                                                                                                                                                 A
+                                                           Initiator                                                           |
+                                                             Cookie                                                            |                 |
+      + . + . + . + . + . + . + . + . + . + . + . + . + .+ . + . + . + . + . + . + . + . + .+ . + .+ . + . + . + . + . + . + . |                 |
+                                                           Responder
+                                                             Cookie
+      + . + • + - + •+- + - + - + • + - + - + • + • + •+- + - + • + •+- + - + - + • + •+- + - + • + •+- + - + - + • + - !                     ISAKMP
+       N e x t P a y l o a d | M j v e r | Mnver | Exchange Type |                                         Flags               |                  |
+      + - + - + - + - + - + - + - + - + - + - + - + -   + - + - + - + - + - + - + - + - + - + - + - + - + - + - + - + - + - + - + .   |
+
+                                                           Message          ID
+
+                                                               Length                                                                 |          v
+
+
+                                       PAGE 16 OF 18
+                TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+               TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+4.0      (U) SUMMARY
+The FIP currently recognizes UDP, TCP, and ESP as valid Network Layer protocols, and currently
+sessionizes those packet types. The new requirement for IP/AH/ESP will require changes to the FIP to
+recognize AH as a valid layer, and will also require changes to the DFCE to allow those packets through.
+
+
+There has been talk of having application-specific demuxes developed and inserted into the TE to
+perform any required sessionization beyond the Transport Layer. For example, the ESP demux would be
+responsible for sessionizing on Spi value.
+
+
+The Table below summarizes the various protocol stacks, the parts of the stacks that are used in PPF
+keyword detection, and how the associated packets should be sessionized.
+
+
+Protocol Stack                      Keyword Detection Layers           Sessionization Requirements
+
+
+IP/ESP                              IP, ESP                            IP Next Protocol = 50
+                                                                       IP Source Address
+                                                                       IP Destination Address
+                                                                       ESP Spi
+
+
+IP/AH/ESP                           IP, AH, ESP                        IP Next Protocol = 5 1
+                                                                       IP Source Address
+                                                                       IP Destination Address
+                                                                       AH Next Header = 50
+                                                                       AH Spi
+                                                                       ESP Spi
+
+
+IP/UDP/I SAKMP                      IP, UDP, ISAKMP                    IP Next Protocol = 17
+                                                                       IP Source Address
+                                                                       IP Destination Address
+* we have separate keywords for
+                                                                       UDP Source Port
+ISAKMP Versions 1.0 and 9.9
+                                                                       UDP Destination Port
+
+
+IP/UDP/nulls/l SAKMP                IP, UDP, ISAKMP                    IP Next Protocol = 17
+                                                                       IP Source Address
+                                                                       IP Destination Address
+* we have separate keywords for                                        UDP Source Port
+ISAKMP Versions 1.0 and 9.9                                            UDP Destination Port
+
+
+                                      PAGE 17 OF 18
+               TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+              TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+
+IP/TCP/I SAKMP                    IP, TCP, ISAKMP           IP Next Protocol = 6
+                                                            IP Source Address
+                                                            IP Destination Address
+* we have separate keywords for                             TCP Source Port
+ISAKMP Versions 1.0 and 9.9                                 TCP Destination Port
+
+
+IP/TCP/nulls/l SAKMP              IP, TCP, ISAKMP           IP Next Protocol = 6
+                                                            IP Source Address
+                                                            IP Destination Address
+* we have separate keywords for                             TCP Source Port
+ISAKMP Versions 1.0 and 9.9                                 TCP Destination Port
+
+
+                                     PAGE 18 OF 18
+               TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20291123
+
+

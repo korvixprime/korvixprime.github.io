@@ -1,0 +1,342 @@
+DOCID: 4086222
+                                       SECRET//Sl//REL TO USA F¥EY
+
+
+                                                            {JNITED
+                                                            ~TA'FES ?
+                                                            S I-GNALS
+                                                               ""   '-- .....   ~   .o.....Jt.....-
+
+
+                                         USSID SP0018
+   (U) LEGAL C0~1PLIANCE AND U.S. PERSONS ~1INIMIZATION
+                       PROCEDURES
+                                      ISSUE DATE: 25 January 2011
+
+                                              REVISED DATE:
+
+
+                                (U) OFFICE OF PRIMARY CONCERN (OPC)
+
+                    National Security Agency/Central Security Service (NSA/CSS),
+                   Signals Intelligence Directorate (SID), Office of General Counsel
+
+
+      (U) LETTER OF PROMULGATION, ADMINISTRATION, AND AUTHORIZATION
+
+
+        (U) Topic of       (0) USSID SPOOI8 prescribes policies and procedures and assigns
+        Promulgation       responsibilities to ensure that the mi ssions and functions ofthe United States
+                           SIGINT System (USSS) are conducted in a manner that safeguard s the
+                           constitutional rights ofU. S. persons. Tllis US SID delineates and promulgates
+                           the USSS minimization policy and procedu res required to protect the privacy
+P.,pproved for release by the                                                                         Derived From: NSA/CSSM 1-52
+National Security Agency on                                                                                          Dated: 20070108
+H3 November 20 13. FOIA                                                                                      Declassify On: 20370601
+rase #71241
+                                       SECRET//81//REL TO USA, 'P rnY
+
+
+DOCID: 4086222
+                                   S:ECRE'f//31/;'i\:EL 'fO USA FVT:Y
+                      rig hts of U.S. person s.
+
+
+    (U) USSID         (0) Thi s OSSID supersedes OSSID SPOO I 8, dated 27 July 1993, which mu st
+    Edition           now be destroyed.
+
+
+    (U) Legal         (U/!FOUO) Tllis U SSID contains sensitive information that is legally protected
+    Protection of     fi·om publi c di sclosure and is to be used onl y for offi cial purposes of National
+    Sen sitive        Security Agency/Central Security Setv ices (NSA/CSS).
+    Information
+
+    (U) Handling of   (U/~OUO) Users must strictly adhere to all classification and handling
+    US SID            restrictions (see NSA/CSS Classification Manual 1-52) when:
+
+                          •   (U) storing hard or soft copi es ofthi s USSID, or
+                          •   (0) hyperlinking to thi s USSID.
+
+                      (0) Users are responsibl e fo r the upd ate and management ofthi s USSID when it
+                      is stored locally.
+
+
+    (U) Location of   (U/ffOUO) The SIGINT Policy System Manager will maintain and upd ate the
+    Official USSID    current offi cial USSID on NSANet. As warranted, the USSID will be avail able
+                      on INTELINK.
+
+
+    (U) Access by     (U) For NSA elements to include the SIGINT E xtended E nterprise:
+    Contractors and
+    Consultants       (U//FOUO) USSS co ntractors or consultants assigned to NSA/CSS
+                      H eadqu arters or to other eleme nts of the SIGINT Extend ed Ente rpri se are pre-
+                      authorized for access to USSIDs via NSANet, Intelink, or in hard -copy formats
+                      as needed to perform their jobs. However, for those sensitive USSIDs for wllich
+                      access is password -contro lled, all users, to include contractors, must undergo
+                      add iti onal security and mission vetting .
+
+                      (U) Outside NSA elements:
+
+                      (U//:FOUO) Non-USSS contractors or consu ltants working at external facilities
+                      are pre-authorized for soft-copy access to USSIDs via NSANet or in selected
+                      cases, via INTELINK, if connectivity to those systems is allowed by the
+                      contractor's NSA/CSS sponso r. Where such connectivity is not establi shed, any
+                      hard -copy provision ofUSSIDs mu st be authorized by the SIGINT Policy
+                      System Manager (NSTS: 966-54 87, STE:I                   I··..QSN: '-1_ _____..
+                                                                                     ····..··.....
+                                                                                           ,       :
+
+                                                                                               ···.··...•..                 :
+                                                                                                              ··... ....:
+    (U) Access by     (0) T his USSID is not releasabl e to any Third P arty patiner.                                  (b)(3)-P.L. 86-36
+    Third Party
+                                   ~E::CitET//~1//ltE::t TO U~A, f?V'E:i '
+
+
+DOCID: 4086222
+                                   Sf:CftE'f//Sl/ll\:EL 'fO USA FVEY
+    Partners          (0) If a shareabl e version of this US SID is requested:
+
+                          •   (0) refer to USSTD SP0002. Annex B, and
+                          •   (lJ) contact the appropriate Counhy Desk Officer in the Foreign Affairs
+                              Directorate.
+
+
+    (U) Executive     (0) The Executive Agent for this USSID is:
+    Agent
+
+
+                                                              /Is//
+                                                  KEITH B. ALEXANDER
+                                                     General, U. S. Army
+                                                  Director, NSA/Chief, CSS
+
+
+                                   (U) TABLE OF CONTENTS
+
+
+    (U) Section s     SECTION 1 - (U) PREFACE
+
+                      SECTION 2- (U) REFERENCES
+
+                      SECTION 3- (U) POLICY
+
+                      SECTION 4 - (U) COLLECTION
+
+                      SECTION 5- (U) PROCESSING
+
+                      SECTION 6 - (U) RETENTION
+
+                      SECTION 7 - (U) DISSEMINATION
+
+                      SECTION 8- (U) RESPONSIBILITIES
+
+                      SECTION 9 - (U) DEFINITIONS
+
+    (U) Annexes and   ANNEX A- (U) PROCEDURES IMPLEMENTING TITLE I OF THE
+    Ar>pendices       FOREIGN INTELLIGENCE SURVEILLANCE ACT
+
+                              APPENDIX 1- (U//FOUO) STANDARD MINIMIZATION
+                              PROCEDURES FOR ELECTRONIC SURVEILLANCE
+                              CONDUCTED BY THE NATIONAL SECURITY AGENCY (NSA)
+
+                      ANNEX B- (U) OPERATIONAL ASSISTANCE TO THE FEDERAL
+                      BUREAU OF INVESTIGATION
+
+                                  SECRET//81//REL TO USA, FVEY
+
+
+DOCID: 4086222
+                                    Sf:C1trff7'/SI/I'IU~L 'fO USA FVT:Y
+                        ANNEX C - (U) SIGNALS INTELLIGENCE SUPPORT TO U.S. AND
+                        ALLIED MILITARY EXERCISE COMMAND AUTHORITIES
+
+                        ANNEX D- (U) TESTING OF ELECTRONIC EQUIPMENT
+
+                        ANNEX E- (U) SEARCH AND DEVELOPMENT OPERATIONS
+
+                        ANNEX F- (U) ILLICIT COMMUNICATIONS
+
+                        ANNEX G- (U) TRAI.NING OF PERSONNEL IN THE OPERATION
+                        AND USE OF SIGINT COLLECTION AND OTHER SURVEILLANCE
+                        EQUIPMENT
+
+                        ANNEX H- (U) CONSENT FORMS
+
+                        ANNEX I - (U) FORM FOR CERTIFICATION OF OPENLY
+                        ACKNOWLE.DGED ENTITIES
+
+                        ANNEX J- (SffREL} PROCEDURES FOR MONITORING RADIO
+                        COMMUNICATIONS OF SUSPECTED INTERNATIONAL
+                        NARCOTICS TRAFFICKERS (Issued Separately)
+
+
+                        IANNEX K - (8j:~l_ - - - - - - - - - - - - - - - - - /                           .... ····1
+
+                                                                                               (b)(1)
+ ----------------------------------------------------------~(~~~~0-30
+                                                                                               (b)(3)-50 usc 3024(i)
+                                    SECTION 1- (U) PREFACE                                     (b)(3)-18 usc 798
+
+
+    (U) Fourth          1.1. (U) The Fou rth Amendment to the U nited States Constitution protects all
+    Amendment           U.S. persons anywhere in the world and all persons within the U nited States
+    Protections         from unreasonable searches and seizures by any person or agency acting on
+                        behalf of the U.S. Government. The Supreme Court has ruled that the
+                        interception of electronic communicatio ns is a search and seizure within the
+                        meaning oft he Fourth Amendment. It is therefore mandatory that signals
+                        intelligence (SIGINT) operations be conducted pursuant to procedures which
+                        meet the reasonableness requirements ofthe FoUI1h Amendment.
+
+
+    (U) Balancing       1.2. (0) In determining whether United States SIGINT System (OSSS)
+    Foreign             operations are "reasonable," it is necessa1y to balance the US. Government's
+    Intelligence Need   need for foreign intelligence information and the privacy interests ofpersons
+    and Privacy         protected by the FoUI1h Amendment. Striking that balance has consumed much
+    Interest            time and effort by all branches of the U nited States Government. The results of
+                        that eff011 are reflected in the references li sted in Section 2 below. Together,
+                        these references require the minimization ofU. S. person information collected,
+                        processed , retained or disseminated by the USSS. The purpose of this document
+
+
+                                    SECRET//Sf//REL TO USA, FVEY
+
+
+DOCID: 4086222
+                                   SECR:E'f//SINREL 'fO USA F¥EY
+                       is to implement these minimization requirements.
+
+                       1.3. (0) Several themes mn throughout this USSID. The most important is that
+                       intelligence operations and the protection of constitutional rights are not
+                       incompatible. It is not necessary to deny legitimate foreign intelligence
+                       collection or suppress legitimate foreign intelligence information to protect the
+                       Fot11ih Amendment rights ofU.S. persons.
+
+
+    (U) Minimization   1.4. (0) These minimization procedures implement the constitutional principle
+    of U.S. Person     of"reasonableness" by giving different categories of individuals and entities
+    Information        different levels of protection. These levels range from the stringent protection
+                       accorded U.S. citizens and permanent resident aliens in the United States to
+                       provisions relating to foreign dip lomats in the U.S. These differences reflect yet
+                       another main theme of these procedures, that is, that the focus of all foreign
+                       intelligence operations is on foreig n entities and persons.
+
+
+    (U) Oversight      1.5. (0) Nothing in these procedures shall restrict the performance oflawful
+    Functions          compliance or oversight functions over the USSS.
+
+
+                                 SECTION 2 - (U) REFERENCES
+
+
+    (U) References     2. 1 (U) The following documents are references to this USSID:
+
+                          •   (U) 50 U.S. C. 1801 , et seq. , Foreign Intelligence Surveillance Act
+                              (FISA) of 1978, as amended .
+                          •   (U) Executive Order 12333, "United States Intelligence Activities," as
+                              amended 30 July 2008.
+                          •   (U) (U) DoD Directive 5240.01 , "DoD Intelligence Activities," dated 27
+                              August 2007.
+                          •   (0) NSA/CSS Policy No. 1-23 , "Procedu res Governing NSA/CSS
+                              Activities that affect U.S. Persons," as revised 29 May 2009.
+                          •   (lJ) DoD Regulation 5240.1 -R, "Procedures Governing the Activities of
+                              DoD Intelligence Components that Affect United States Person," dated
+                              December 1982.
+
+
+                                     SECTION 3- (U) POLICY
+
+
+    (UUS)SPSolicy ~nd the 3.1. (U) The policy of the USSS is to T ARGET or COLLECT only FOREIGN
+             Fore•gn      COMMUNICATIONS.* The USSS will not intentionally COLLECT
+                                   ~E::CitET//~1//Mt TO U~A, f?V'E:i'
+
+
+DOCID: 4086222
+                                 SECR:E'f//Slh'REL 'fO USA FVEY
+    Communications   communications to, from or about U.S. PERSONS or persons or entities in the
+    Mission          U.S. except as set forth in thi s USSID. Ifthe USSS inadvertently COLLECT S
+                     such communications, it will process, retain and disseminate them only in
+                     accordance with this USSID.
+
+                     * (U) Capitalized words in Sections 3 throug h 9 are defined terms in Section 9.
+
+
+                              SECTION 4- (U) COLLECTION
+
+
+    (U) Collection       +"<r+~~'i+-i Communicati ons which are known to be to .. fi·om or about a
+                                                                                            1ot be ..........   (6)(1)
+                                   L-----~--~--~~~~----~~~~~~
+                     intentionally intercepted, or selected through the use of a SELECTION TERM,
+                     except in the fo ll owing instances:
+
+                            a. (U//FOU01 With the approval oft he U nited States Foreig n
+                            Intelligence Surveillance Cotlli either under the conditions outlined in
+                            Annex A ofthis USSID or as permitted by other FISA authorities.
+
+                            b. (U) With the approval of the Attorney General of the United States, if:
+
+                                    {1) (U) The COLLECTION is directed against the following:
+
+                                           (a) (U/IFOUO~ Communications to or from U.S.
+                                           PERSONS outside the UNITED STATES if such persons
+                                           have been approved for targeting in accordance with the
+                                           terms of FISA (e.g., the targeted U.S. PERSON is the
+                                           subj ect of an order or authorization issued pursuant to
+                                           Sections 105 , 703 , 704, or 705(b) of FISA), or
+
+
+                                           I
+                                           (b) (S//SINREL1 Internatio nal communi cations to, from,
+                                                                                                         I/        1
+                                                                                                                (6)( )
+
+                                           (c) (U/ffOUO) Conununications which are not to or fi·om
+                                           but merely about U.S. PERSONS (wherever located).
+
+                                    {2) (U) The person is an AGENT OF A FOREIGN POWER, and
+
+                                    (3) (0) The purpose of the COLLECTION is to acquire
+                                    significant FOREIGN INTELLIGENCE information.
+
+                            c. (UNFOUO) With the approval ofthe Director, National Security
+                            Agency/Chief, Central Security Service {DIRNSNCH CSS), so long as
+                            the COLLECTION need not be approved by the Foreign Intelligence
+                            St11veillance Court or the Attorney General, and
+
+
+                                SECRET//Sf//REL TO USA, 'P rnY
+
+
+DOCID:          4086222
+                                                                                                       S:ECRE'f//Slh'REL TO USA FV-EY
+                                                                                                          (1) (U//fOUOj The person has CONSENTED to the
+                                                                                                          COLLECTION by executing one ofthe CONSENT forms
+                                                                                                          contained in Annex H, or
+
+                                                                                                           {2) (U/hFOUO} The person is reasonably believed to be held
+                                                                                                           captive by a FOREIGN POWER or group engaged in
+                                                                                                           INTERNATIONAL TERRORISM, or
+
+                                                                                                           (3) (SffREL) The T ARGETED I
+                                                                                                           ~~~..........____                                   __                                     ..............~
+                                                                                                                                                                          .............................
+                                                                                                                                                                                                                    ...............
+                                                                                                                                                                                                                                     ·'''''''''"":::::::(6)(1)
+
+                                                                                                                                                                                                                                    ..·
+                                                                                                                                                                                                                                        ......···
+
+
+                                                                                                                                                       tand the DIRNSA/CHCSS
+                                                                                                           ~----------------------~
+                                                                                                           has approved the COLLECTION in accordance with Annex I, or
+
+
+                                                                                                ...·...·
+                                                                                    ...·...·..··           UNITED TATE an a foreign entity outside the UNITED
+                                                                                ....·
+                                                                        ...·...·                           STATES, the TARGET is the foreign entity, and the
+                                                               .....····
+              

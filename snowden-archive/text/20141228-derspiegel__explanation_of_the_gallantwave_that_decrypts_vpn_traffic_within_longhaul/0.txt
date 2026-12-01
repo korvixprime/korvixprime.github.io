@@ -1,0 +1,79 @@
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+ GALLANTWAVE@scale
+GALLANTWAVE @ volume
+
+
+                                          Derived From: NSA/CSSM 1-52
+                                                      Dated: 20070108
+                                               Declassify On: 20351201
+
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                      Requirements
+
+     Deploy more widely
+     Leverage peering with partner
+§
+    ©Volume
+     Increased system size: 10G -> 40G -> 100G
+     Increased target volumes: CORNERKICK ++
+
+
+                                @Scale
+Need
+§ Peer to forward " 'missing' attack-events to LONGHAUL", to LONGHAUL, so
+  LONGHAUL can use them to complete single-sided processing.
+§ LONGHAUL to reciprocate.
+Approach
+§ LONGHAUL to become aware of which 'Events' are not pairing local to agency
+  and to request peer to send (copy) of such events to LONGHAUL
+§ Minimise bandwidth required to communicate requests
+§ Peering is a back-end (KPS <-> LONGHAUL)
+§ Peers process independently
+
+
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+Single-sided A->B using peering
+
+                    need[B'->A']
+
+
+                    event[B->A]
+
+
+      event[B->A]           request[A->B]
+                                                  rdsponseFound[A->B]
+
+
+  TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+               TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                                                         eFound[B->A]
+Filtered pairing
+                                     GW-2
+ event[B->A]                                      requedt[B->A]
+ event[E->F]
+
+
+          need[A'->B']
+          need[F'->E']
+
+
+          need[B'->A']
+          need[D'->C']
+                                                               responseFound[A->B]
+ event[A->B]
+ event[C->D]                                       request[A->B]
+
+
+                                                      ponseFound[A->B]
+
+

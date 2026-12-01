@@ -1,0 +1,30 @@
+http://www.theguardian.com/world/2014/feb/27/gchq-nsa-webcam-images-internet-yahoo
+27 February 2014
+
+GCHQ OPTIC NERVE
+
+Britain's surveillance agency GCHQ, with aid from the US National Security Agency, intercepted and stored
+the webcam images of millions of internet users not suspected of wrongdoing, secret documents reveal.
+
+GCHQ files dating between 2008 and 2010 explicitly state that a surveillance program codenamed Optic
+Nerve collected still images of Yahoo webcam chats in bulk and saved them to agency databases,
+regardless of whether individual users were an intelligence target or not.
+
+In one six-month period in 2008 alone, the agency collected webcam imagery – including substantial
+quantities of sexually explicit communications – from more than 1.8 million Yahoo user accounts globally.
+
+
+The Optic Nerve documentation shows legalities were being considered as new capabilities were being
+developed. Discussing adding automated facial matching, for example, analysts agreed to test a system
+before firming up its legal status for everyday use.
+
+"It was agreed that the legalities of such a capability would be considered once it had been developed, but
+that the general principle applied would be that if the accuracy of the algorithm was such that it was useful to
+the analyst (ie, the number of spurious results was low, then it was likely to be proportionate)," the 2008
+document reads.
+
+The document continues: "This is allowed for research purposes but at the point where the results are
+shown to analysts for operational use, the proportionality and legality questions must be more carefully
+considered."
+
+

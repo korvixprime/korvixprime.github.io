@@ -1,0 +1,106 @@
+he correct answer is b) FALSE. Technical personnel have authority to make the metadata usable for intelligence analysis, while
+analytical personnel can only touch the bulk metadata for intelligence analysis purposes using RAS-approved identifiers within the authorized number of
+hops.
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page10of 10
+
+
+                                                        TOP SECRET//SI//NOFORN
+Question 2. (TS//SI//NF) Correct! The correct answer is c). The Analytical Work Role includes analysts and Homeland Mission Coordinators (HMC).
+(TS//SI//NF) Incorrect. The correct answer is c). The Analytical Work Role includes analysts and Homeland Mission Coordinators (HMC).
+
+Question 3. (TS//SI//NF) Right! The correct answer is d). The Technical Work Roles are comprised of two general areas of support including collection and
+metadata ^ ^ M a s well as storage, presentation, and maintenance of the metadata.
+(TS//SI//NF) Incorrect. The correct answer is d). The Technical Work Roles are comprised of two general areas of support including collection and
+metadata ^ ^ ^ ^ J a s well as storage, presentation, and maintenance of the metadata.
+
+
+                                                        TOP SECRET//SI//NOFORN
+                                                              Page10of 10
+
+
+                                                            TOP SECRET//SI//NOFORN
+DATE/PREPARER: SLS                                  Topic                  Page Classification                                    Screen Number
+                                                (U) Knowledge           TOP-SEGRET//SI//N O FORN                                       7 of 8
+                                                    Check
+                                                    Home           Exit            Glossary                            Back                     Next
+FRAME ID: 5070                                 (U) Knowledge Check
+
+                                               4. (TS//SI//NF)                   staff have access to the bulk metadata in order to prepare the metadata for
+                                               the analysts to use.
+                                                       a)
+                                                       b) Mission Capabilities (TD)
+NEXT FRAME ID: 5080
+                                                       c) Analytical
+                                                       d) Office of General Counsel (OGC)
+
+                                               5. (TS//SI//NF) If an intelligence analyst seeks assistance from technical personnel, technical personnel
+BACK FRAME ID: 5060
+
+ALT TAG:                                               a)    can query the metadata to confirm the analyst's results and point out potentially noteworthy
+                                                             contacts at the third or fourth hop
+GRAPHIC/AV:                                            b)    should explain that they are unable to assist in any way, except to identify||
+                                                             identifiers
+                                                       c)    may offer assistance, but must be cautious that any results shared or discussed are
+                                                             based on a RAS-approved identifiers and those results that fall within the number of hops
+                                                             authorized for intelligence analysis purposes
+                                                       d)    should provide whatever assistance is needed, but make a note of it in case anyone in
+                                                             management has questions later
+                                                       e)    should decline to assist because technical personnel should not assist intelligence analysts
+(No audio or transcript on this page)
+
+
+Question 4. (TS//SI//NF) Correct! Mission Capabilities staff has access to the bulk metadata in order to prepare the metadata for the analysts to use.
+(TS//SI//NF) Incorrect. The correct answer is b). Mission Capabilities staff has access to the bulk metadata in order to prepare the metadata for the analysts
+to use.
+
+Question 5. (TS//SI//NF) Correct! If an intelligence analyst seeks assistance from technical personnel, technical personnel may offer assistance, but
+must be cautious that any results shared or discussed are based on RAS-approved identifiers and those results that fall within the number of hops
+authorized for intelligence analysis purposes.
+(TS//SI//NF) Incorrect. The correct answer is c). If an intelligence analyst seeks assistance from technical personnel, technical personnel may offer
+assistance, but must be cautious that any results shared or discussed are based on RAS-approved identifiers and those results that fall within the
+number of hops authorized for intelligence analysis purposes.
+
+
+                                                            TOP SECRET//SI//NOFORN
+                                                                  Page10of 10
+
+
+                                                         TOP SECRET//SI//NOFORN
+
+DATE/PREPARER: SLS                                  Topic                        Page Classification                          Screen Number
+                                                (U) Summary                   TOP SECRET//SI//NOFORN                              8 of 8
+
+                                                    Home               Exit               Glossary                 Back                     Next
+FRAME ID: 5080
+                                              (U) Summary
+
+                                              (U) Now that you have completed this module you should be able to:
+                                                  • (U) Compare and contrast the analytical and technical work roles
+NEXT FRAME ID: 5090
+                                                  • (U) Identify analytical and technical personnel's authorization to touch the data
+                                                  • (U) Identify how the authorities impact interactions with other roles and the data
+
+BACK FRAME ID: 5070
+
+ALT TAG:
+
+GRAPHIC/AV:
+(U) Insert image of HMC Character and
+Technical Character sitting at a table
+
+
+(U) (Technical Character): Now that we have completed this part of our road trip, you should be able to:
+    •   (U) Compare and contrast the analytical and technical work roles
+    •   (U) Identify analytical and technical personnel's authorization to touch the data
+    •   (U) Identify how the authorities impact interactions with other roles and the data
+
+(TS//SI//NF) (Technical Character): Now that you are aware of the various roles that support the BR and PR/TT Programs you will move on to your role-
+specific module that will go into additional detail on topics relevant to your responsibilities.
+
+
+                                                         TOP SECRET//SI//NOFORN
+                                                               Page 10 of 10
+
+

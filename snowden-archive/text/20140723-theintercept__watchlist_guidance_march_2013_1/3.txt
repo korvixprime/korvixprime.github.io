@@ -1,0 +1,315 @@
+practicable
+                 concerning the K N O W N or S U S P E C T E D T E R R O R I S T who is being nominated.
+
+          1.43.2 Provide Guidance and Training. Each N O M I N A T I N G A G E N C Y will provide guidance
+                on the T E R R O R I S T watchlisting nomination process and ensure that analysts involved in
+                the nomination process arc trained on a periodic basis.
+
+          1.43.3 Require Quality Assurance Review. Each N O M I N A T I N G A G E N C Y will use a quality
+               assurance process to review nominations for accuracy prior to forwarding the
+                information to NCTC.
+
+          1.43.4          Heightened Review for U . S . P E R S O N S . The nominations of U . S . P E R S O N S require
+
+
+23
+    See A p p e n d i x 3 , TSC                MOU.
+34
+    PURELY DOMESTIC TERRORISM INFORMATION is p r o v i d e d d i r c c t l y t o T S C b y t h e F B I a n d is s u b j e c t t o t h e s a m e
+c o n d i t i o n s a p p l i c a b l e t o t h e n o m i n a t i o n p r o c e d u r e s f o r t h o s e a s s o c i a t e d with i n t e r n a t i o n a l TERRORISM.
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 18
+
+
+ UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+               special considerations and procedures.2^ See Paragraph 3.15.
+
+         1.43.5     U.S. PERSON Determinations. NOMINATORS m u s t take r e a s o n a b l e s t e p s t o d e t e r m i n e
+               w h e t h e r an i n d i v i d u a l is a U.S. PERSON.
+
+
+         1.43.6 U.S. PERSON Review and Confirmation. Nominations of U.S. PERSONS to the
+               Terrorist Watchlist shall be reviewed by the NOMINATING AGENCY'S legal counsel or a
+               designated reviewer to confirm that the REASONABLE SUSPICION standard has been met
+               or that the nomination meets an exception to the REASONABLE SUSPICION standard, and
+               to ensure that the nomination conforms to Agency specific U.S. PERSON authorities and
+               guidelines.
+
+         1.43.7 Reliability and Accuracy Limitations. Nominations will includc any limitations on
+               the reliability or accuracy of the information.
+
+         1.43.8 Periodic Reviews. The NOMINATING AGENCY will conduct periodic reviews of their
+               nominations of U.S. PERSONS to the Terrorist Watchlist, at minimum on an annual basis,
+               when there is no corresponding FBI investigation to ensure that the U.S. PERSON
+               continues to meet watchlisting criteria.
+
+         1.43.9 Redress Procedures. As per the establishment of a formal watchlist redress process
+               (see Chapter 1, Section XI), entities involved in the watchlisting proccss shall establish
+               internal reviews and redress procedures.
+
+1.44 Each NOMINATING AGENCY will have procedures that facilitate the prevention, identification,
+     and correction of any errors in information that is shared as part of the watchlisting process.
+     Procedures will include the review of retractions and/or corrections of information that may
+     have been used to support a nomination. In cases where a retraction or other information has
+     become available, the NOMINATING AGENCY will promptly send a watchlist removal request or
+     modification, as appropriate, to NCTC. Each NOMINATING AGENCY must provide notice of
+     any errors or outdated information to NCTC immediately unless there is an articulated reason
+     why such notification could not be made immediately. NCTC will process and transmit to
+     TSC such corrections upon receipt.
+
+1.45 NCTC Review. In addition to review by NCTC analysts, NCTC will employ a quality
+     control proccss to ensure that all standards and appropriate procedures have been employed,
+     the data is accurate, and the presentation of the material is clear, concise, and complies with
+     established definitions and conventions. NCTC must also have processes and procedures in
+     place to ensure the information documented in TIDE and provided to the TSC is accurately
+     transcribed. NCTC shall ensure there is a process in place for review and/or auditing of TIDE
+     records.
+
+
+25
+     See Executive Order 12333, as amended, and 5 U.S.C. 552a(cX7).
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                 Page| 19
+
+
+       UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+      1.46 TSC Review. TSC personnel will review the nominations received as described in Paragraph
+           1.56. TSC personnel evaluate whether nominations meet watchlisting standards and weigh, as
+           appropriate, all-source analysis before accepting or rejecting a nomination. The TSC has a
+           critical role to play in quality control, as the I SC review is the last step before any record
+           (including a biometric nomination where no name is available) is sent to various screening
+           systems. As with NCTC, the TSC should ensure there is a process in placc for review and/or
+           auditing of TSC nominations and TSC records.
+
+IX.          NOMINATION PROCEDURES
+
+      1.47     Distinctions between U.S. P E R S O N S under Executive Order 12333 and Aliens under the
+               Immigration and Nationality Act. This Watchlisting Guidance generally adopts the
+               definition of U.S. PERSON from Executive Order 1 2 3 3 3 (as amended) for nomination
+               procedures. Executive Order 1 2 3 3 3 defines a U . S . PERSON as "A United States citizen, an alien
+               known by the intelligence element concerned to be a permanent resident alien, an
+               unincorporated association substantially composed of United States citizens or permanent
+               resident aliens, or a corporation incorporated in the United States, except for a corporation
+               directed or controlled by a foreign government or governments." The Watchlisting Guidance
+               also contains certain exceptions to the minimum substantive derogatory standards for
+               TERRORIST watchlisting that support immigration and visa screening activities by the DHS and
+               DOS to determine whether ineligibilities exist for admission to the United States or visa
+               adjudication pursuant to the Immigration and Nationality Act (INA). Because the INA
+               defines "aliens" as any person not a citizen or national of the United States, the INA
+               admissibility provisions also apply to Lawful Permanent Residents (LPRs), in certain
+               circumstances, who are considered U . S . PERSONS under Executive Order 1 2 3 3 3 .
+               Consequently, NCTC developed a mechanism in TIDE to identify and distinguish U.S.
+               citizens from non-U.S. citizens in order to further distinguish between "aliens" under the INA
+               and U . S . PERSONS under Executive Order 1 2 3 3 3 . 2 6
+
+      1.48 O R I G I N A T O R ' S Nominations Procedures. As mentioned in Paragraph 1.26, when an
+           ORIGINATOR becomes a NOMINATOR, it prepares a nomination document and forwards it to
+           NCTC through the NOMINATOR tool.
+
+               1.48.1 As a general rule, NCTC will attach all disseminated communications (cablcs or
+                     forms) to the TERRORIST identities rccord as a "source" document, which will b e
+                     available on NCTC Current or the Joint Worldwide Intelligence Communications
+                     System (JWICS) to individuals who have been granted access to TIDE.
+
+                1.48.2 Because NCTC is the conduit for passing international TERRORISM INFORMATION to
+                      TSC for TERRORISM screening purposes, there is no longer a need to send watchlist
+                      requests to multiple Government Agencies. By sending a Terrorist Watchlist
+                      nomination cable to NCTC, all potential U.S. Government TERRORISM screening
+
+      26
+           See I N A § 101(a)(3) [8 U.S.C. 1101(a)(3)],
+
+
+           UNCLASS1FIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+      Page I 20
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                      responsibilities should be accounted for.
+
+            1.48.3       The DOJ has approved a Protocol to govern TERRORIST nominations for its non-FBI
+                  components, which requires components to provide the FBI with all TERRORISM
+                  I N F O R M A T I O N . 2 7 The FBI is responsible for submitting watchlisting nominations based
+                  on information received from other DOJ components pursuant to the FBI's nomination
+                  procedures.
+
+            1.48.4 DHS has designated the Under Secretary for I&A as the Executive Agent for DHS'
+                  centralized TERRORIST watchlisting process and he/she shall be responsible for providing
+                  a DHS wide-mechanism for nominating all identifying or D E R O G A T O R Y INFORMATION
+                  about K N O W N or S U S P E C T E D TERRORISTS to TIDE. DHS I&A is also responsible for
+                  providing training/certification programs to the components.
+
+1.49 In providing information to NCTC for inclusion into TIDE, the ORIGINATOR i s responsible for
+     determining whether it may, by law, provide the information to NCTC, in accordancc with
+     section 1021(d)(6) of IRTPA. This information shall be provided with any applicable caveats
+     or dissemination controls, which will be reflected in TIDE. The biographic and biometric
+     identifiers derived from this information will be deemed U//FOUO for passage to TSDB
+     unless the ORIGINATOR designates them as "TIDE Restricted," as outlined in Addendum B to
+     the TSC MOU.
+
+1.50 NCTC Actions and Processes. NCTC reviews TERRORIST nominations from Federal
+     Departments or Agencies ( N O M I N A T O R S ) as described in Paragraph 1.28.
+
+1.51        In determining whether an individual is a K N O W N or S U S P E C T E D TERRORIST, NCTC will rely
+            on the designation of " K N O W N TERRORIST" provided by the N O M I N A T O R as presumptively
+            valid. This presumption can be overcome if NCTC has specific and credible information
+            within its possession that such designation is not appropriate, at which point NCTC will
+            provide such information to the N O M I N A T O R .
+
+1.52 In reviewing whether to include the TERRORISM INFORMATION about the K N O W N or S U S P E C T E D
+     TERRORIST in TIDE, NCTC reviews the totality of information. The totality of information is
+     evaluated based on the experience of the reviewer, and the facts and rational inferences that
+     may be drawn from those facts, including past conduct, current actions, and credible
+     intelligence conccrning future conduct. As part of this review, NCTC will determine if the
+     information pertains to, or is related to, TERRORISM. TIDE includes TERRORISM INFORMATION
+     on K N O W N or S U S P E C T E D TERRORISTS and may include additional TERRORISM INFORMA TION
+     beyond what meets the minimum substantive derogatory and identifying criteria required for
+     nominations to the TSDB, as described in Paragraph 1.24. Upon conclusion of NCTC's
+     review, NCTC will either accept or reject the nomination:
+
+
+21
+     See A p p e n d i x 7 , D O J P r o t o c o l o n T e r r o r i s t N o m i n a t i o n s .
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                          Page I 21
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+        1.52.1 Accept Nomination. If a nomination contains TERRORISM INFORMATION, NCTC
+              will create or enhance the associated TIDE record with the data contained in the
+              nomination. If the minimum substantive derogatory and identifying criteria are met,
+              NCTC will forward the TERRORIST IDENTIFIERS to the TSC for placement in TSDB with
+              the NOMINATOR'S watchlist recommendation.
+
+        1.52.2 Reject Nomination. If a nomination does not contain TERRORISM INFORMATION,
+             NCTC may reject the nomination. NCTC will review rejected nominations and search
+              holdings for additional data that may support a TERRORISM INFORMATION finding. If no
+              information is found to support the nomination, NCTC will notify the NOMINATING
+              AGENCY of the rejection.
+
+
+1.53 Types of records in TIDE. There are two types of records in TIDE:
+
+        1.53.1      TERRORIST Records. The vast majority of records in TIDE are for KNOWN or
+              SUSPECTED international TERRORISTS.  These records arc labeled "TERRORISTS." Only a
+              small percentage of TERRORIST records in TIDE concern U.S. PERSONS.
+
+        1.53.2 N o n - T E R R O R I S T Records. A small percentage of records in TIDE are identified and
+              labeled "Non-TERRORISTS." 2 8 These records are generally of familial family members
+              or associates of KNOWN or SUSPECTED TERRORISTS and assist DOS and DHS in, for
+              example, adjudicating visas and immigration processing, or assist the IC in tracking
+              KNOWN TERRORISTS. These "Non-TERRORISTS" include:
+
+
+              1.53.2.1   Alien Spouses and Children of TERRORISTS. Based on section
+                    212(a)(3)(B)(i)(IX) of the INA, alien spouses and children of TERRORISTS may be
+                    inadmissible to the United States. 29 TIDE exports records pertaining to alien
+                    spouses and children of alien international TERRORISTS (also known as TIDE
+                    Category Code 17) to support immigration and visa screening activities by DOS
+                    and DHS;
+                 1.53.2.2 Other Relatives. TIDE also includes "non- TERRORIST" records of
+                       individuals who have a close relationship to a KNOWN or SUSPECTED international
+
+28
+   TIDE records for non-U.S. citizens, including LPRs, with insufficient DEROGATORY INFORMATION to meet the
+REASONABLE SUSPICION standard (TIDE Category Code 99) and records relating to an individual who has a defined
+relationship with the KNOWN or SUSPECTED TERRORIST, but whose involvement with the KNOWN or SUSPECTED
+TERRORIST'S activities is unknown (TIDE Category Code 50) are exported to the TSDB as TSDB exceptions to the
+REASONABLE SUSPICION standard. Additionally, individuals described by sources as "TERRORISTS", "extremists",
+"jihadists", "militants", "mujahideen" or "insurgents" (TIDE Category Code 03, also referred to as a "labels plus"
+nomination) will be accepted into the TSDB as exceptions for export to DHS and DOS for immigration and border
+processing. See Paragraph 3.14.6. A complete list of TIDE Category Codes can found under the "Watchlisting Criteria
+Guidance" section on the Intelink website at http://www.intelink.gov/tsc/leizal.htm.
+2>
+   "Any alien w h o . . . . is the spouse or child of an alien who is inadmissible under this subparagraph, if the activity
+causing the alien to be found inadmissible occurred within the last 5 years, is inadmissible." See INA §
+212(a)(3)(B)(i)(IX)|8 U.S.C. 1182(a)(3)(B)(i)(lX)].
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+Page I 22
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+
+                          TERRORIST but are not alien spouses or children of a TERRORIST.   For instance, the
+                          father or brother of a TERRORIST could have a record in TIDE (also known as TIDE
+                          Category Code 160). Thus, these "other relatives" could be U.S. PERSONS or non-
+                          U.S. PERSONS. Identifiers for these other relations reside in TIDE but are not
+                          exported to the TSC for watchlisting, absent independent DEROGATORY
+                          INFORMATION. Instead, these records may be retained in TIDE for analytic
+                          purposes;
+                 1.53.2.3          Passports. Unrecovered lost or stolen passports in the hands of international
+                          TERRORISTS (also known as TIDE Category Code 89);
+
+                 1.53.2.4          Associates. Individuals who have a defined relationship with the KNOWN or
+                          SUSPECTED TERRORIST, but whose involvement with the KNOWN or SUSPECTED
+                          TERRORIST'S activities is unknown (also known as TIDE Category Code 50);
+
+                  1.53.2.5    Individuals with a Possible Nexus to T E R R O R I S M . Individuals with a
+                        possible nexus to TERRORISM and/or TERRORIST ACTIVITY but for whom additional
+                        DEROGATORY INFORMA TION is needed to meet the REASONABLE SUSPICION standard
+                        (also known as TIDE Category Code 99).
+
+1.54 Identification of U . S . P E R S O N Status in TIDE. NCTC analysts will review the totality of
+     information available on a subject to discern U . S . PERSON status prior to creating or
+     enhancing a record in TIDE, whenever possible. For existing TIDE records, this status is
+     available to the analyst in the first field of the TIDE record. In case of external
+     nominations or E N H A N C E M E N T S from the IC, the standard nomination template provides a
+     means for N O M I N A T O R S to identify U.S. PERSON status pursuant to Executive Order 12333
+     and the Agency's specific guidelines. The U.S. PERSON status field on the standard
+     nomination template is a required field and it is the responsibility of each N O M I N A T I N G
+     A G E N C Y to ensure the field is properly annotated in accordance with established policy.
+
+
+1.55 Types of Records in TIDE and the TSDB. Not all records in TIDE are included in the
+     TSDB. For example, records with FRAGMENTARY INFORMATION that do not meet the
+     minimum derogatory standard or records that do not meet identifying information criteria
+     remain in TIDE and are not included in the TSDB, absent direction for temporary, threat
+     based categories pursuant to Paragraph 1.59. 30 The nominations process for TIDE records
+     that will be considered for entry in the TSDB begins with an automated data transfer process
+     that moves an individual TIDE record containing the identity of a KNOWN or SUSPECTED
+     TERRORIST or other exportable category or record nominated for watchlisting to the TSDB.
+
+
+1.56 TSC Actions and Processes. The TSC's Single Review Queue (SR.Q) enables the TSC's
+     Nominations and Data Integrity Unit (NDIU) to review each KNOWN or SUSPECTED TERRORIST
+
+
+30
+   Certain c a t e g o r i e s o f non-TERRORJST r e c o r d s (see Paragraph 1.53.2) o r n o m i n a t i o n s to the N o Fly a n d S e l e c t e e List
+based on an e x p e d i t e d w a i v e r o f " f u l l date o f birth" r e q u i r e m e n t (see Paragraph 4 . 1 8 ) m a y also be eligible f o r inclusion
+in the T S D B .
+
+
+     UNCLASSIFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                                                                                                                                Page I 23
+
+
+ UNCLASSJFIED//FOR OFFICIAL USE ONLY/SENSITIVE SECURITY INFORMATION
+
+                                 •                               •                                  •    •                      ^1
+           record nomination to ensure it meets the watchlisting standard. The SRQ also helps ensure
+           that all qualified records are made available to the appropriate SCRF.ENERS for use in
+           TERRORISM screening

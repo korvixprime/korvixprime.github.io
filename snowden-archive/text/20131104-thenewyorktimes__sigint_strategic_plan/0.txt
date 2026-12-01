@@ -1,0 +1,280 @@
+            TO P S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+ £TAns<y*
+
+
+(U) SIGINT Mission Strategic
+           Plan
+        FY2008-2013
+                              3 O ctober 2007 Release
+
+
+                                   ISignals Intelligence
+
+
+                                                           D erived From : NSA/CSSM 1-52
+                                                                          D ated: 20070108
+                                                                  D eclassify O n: 20320108
+            TOP SECRET//COMINT//REL TO USA, FVEY//20320108
+
+
+                         TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+   (U) BACKGROUND
+
+(U //FO U O ) Am erica invests in intelligence program s to detect, and to provide full and tim ely
+answ ers to questions about, the hidden pursuits o f persons, states, or organizations. In the case
+o f signals intelligence (SIG IN T ). the expectation is that surveillance o f targeted electronic
+signals and system s will yield insight th at’s worth the costly capabilities and operations needed
+to obtain it. For over 50 years, from W orld W ar II through the global w ar on terrorism , this
+investm ent has been justified, but the m ission is still rightly judged by the answ ers it delivers.
+The im plied business model is to position the m ission to cover enough priority targets to ensure a
+steady stream o f valued products and services for decision m akers and other SIG IN T consum ers.
+(U ) T his strategic plan seeks to m aintain or enhance the m ission’s value in light o f the challenges
+  and opportunities o f the unfolding network age. It fram es and establishes several key aim s
+and assigns responsibility' for actions needed to attain them. At the highest level, success is
+defined as stable o r im proved responsiveness to custom er needs, while doing best against the
+targets that m atter m ost and avoiding strategic surprise.1
+(U ) The plan w as developed through the on-line collaboration o f over 250 SIG IN T practitioners
+and partners, w orking within a fram ework created by the c h ie f SIG IN T strategist. It focuses on a
+small set o f acts that should pay large dividends, and introduces data-driven processes to track
+progress, spot problem s, and prom pt adjustm ents. It’s how w e’ll continue to m odernize the way
+w e prepare for, perform , and appraise SIG IN T operations in a w orld in transform ation.
+
+
+   (U) DRIVERS
+(S//R E L ) Since 2003 the intelligence community' has been guided by a national intelligence
+priorities fram ew ork (N IPF) that m aps custom er needs into bands (A . B. and C ) o f successively
+low er concern. “Band A” topics include those str ategic, asym m etric, and other threats that have
+the potential to greatly harm the U.S. o r its interests W ithin each topic, a 1-5 priority is assigned
+to specific geopolitical or non-state entities o f interest, w ith I being the highest. O f course, not
+all intelligence questions are necessarily best, or even reasonably, probed by SIG IN T means.
+Potential custom ers are asked to request SIG IN T only w hen they can characterize its expected
+contribution as supplementary , substantial, key. or extraordinary.
+(S/7REL) Since O ctober o f 2005, a national intelligence strategy' has provided additional
+direction. Its five overarching m ission objectives are to defeat terrorism , prevent and counter the
+spread o f w eapons o f m ass destruction, bolster the grow th o f dem ocracy, penetrate hard targets,
+and anticipate developm ents o f strategic concern. O f course, neither these nor the roster o f
+“Band A ” topics represent a radical shift from prior thinking. For several years, the SIG IN T
+system has pursued these issues, intensifying efforts to harvest data from com puters. Internet
+traffic, and other packetized com m unications in the process. As the chart show s, there has in
+
+
+            (U ) A s ou tlin ed in A p p en d ix A . e n d -to -en d perform ance w ill b e ju d g e d b y q u an titativ e an d q u alita tiv e
+an aly sis o f cu sto m er requests a n d m issio n deliverables, a n d by au thoritative c u sto m er surveys.
+
+
+                       TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                                                                 2
+
+
+                        TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+fact been significant grow th in the percentage o f custom er questions, and especially high priority
+ones, that are being at least partially answ ered by serialized SIG IN T reporting.'
+
+
+                                                                                                            'Band A" Requests
+
+                                                                                                            quests
+
+                                                                                                            'Band B" Requests
+
+                                                                                                            'Band C “ Requests
+
+
+                                                                                                             U//FOUO
+      0 3 FY 04 FY Q1 FY 02 FY 03 FY Q4 FY Q1 FY Q2FY Q3 FY Q4 FY Q1 FY Q2 FY Q3FY
+      2004 2004 2006 2005 2005 2006 2006 2006 2006 2006 2007 2007 2007                                            ,
+                                                                              insular regim es often
+rem ains at a prem ium , as is inform ation about asym m etric threats such as w eapons o f mass
+destruction, hostile cybcr activities, and som e terrorist organizations. M oreover, past gains arc
+alw ays under pressure from the relentless evolution o f targets and technology.
+(TS//SI//R E L) For instance, as Internet routing and sendee nodes becom e m ore dispersed, som e
+lucrative SIG IN T chokepoints vanish and it takes m ore access points o r ovcr-the-nct operations
+to m aintain the sam e coverage. As strong cryptography is applied to identity m anagem ent,
+software attestation, protecting data at rest, and securing netw ork m etadata, w e m ust com parably
+expand cryptographic enabling, sensitive com m ercial partnerships, and cryptanalytic processing
+capabilities. As users becom e m ore m obile and m ore anonym ous, we m ust introduce new
+association and pattern detection technology, lest targets o f interest be lost o r overlooked.
+(S//SLVREL) At the sam e tim e, global m odernization m akes intelligence on econom ic, political,
+and other civil issues m ore valuable, and relevant targets tend to favor netw orks. Internet-centric
+activities such as e-com m erce, e-voting, and on-net industrial and utility control beg to be m ined,
+even as we expand existing operations against both public and private nets. M ounting interest in
+cyber security and the on-line aspects o f crim e and extrem ism also spur dem and for network
+surveillance, as well as m ore interaction w ith atypical custom ers such as state and local
+governm ents, and tighter partnerships w ith consum ers whose own target know ledge can help
+steer and interpret collection or whose operations can be “cued” by SIGINT.
+(S//R EL ) Som e efforts to recruit, train, and direct Islamic and other extrem ists are already
+entrusted to netw orks, and so will be m any plans and acts o f the PRC as it rises to be a near-peer
+com petitor. R uling institutions o f even rogue states m ake som e use o f Internet technology, as do
+the scientists and proliferators with which they w ork. In fact, few er and few er targets o f any
+stripe o r location are far rem oved from a colleague, confidant, or confederate that’s in the know'
+and on the net.
+
+
+            (U ) "Q u estio n s” a rc d efin ed here a s d esired essential elem en ts o f in fo rm atio n sp ecified in stan d in g
+C O M I N T o r F IS IN T requirem ents. T h e y 're co n sid e red "ad d ressed ” w hen cited in serialized rep o rtin g issu ed d u rin g
+th e q uarter.
+
+
+                     TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                                                       3
+
+
+                  TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+    (U) VISION, VECTORS, & VALUES
+
+(U ) O ur m ission is to answ er questions about threatening activities that others m ean to keep
+hidden. This is the essence o f w hat we accom plish for the Am erican people, w hether w e 're
+supporting the global w ar on terrorism , infiltrating the leadership circles o f strategic rivals or
+rogue states, o r anticipating geopolitical and target technology trends.
+(U //FO U O ) O u r vision, or aspiration, is to utterly m aster the foreign intelligence im plications o f
+netw orks and netw ork technology. Even conservative people and institutions find them selves
+having to entrust their plans and operations to netw orks or else so limit their ability to acquire
+inform ation, issue instructions, and m ove people, m oney, m ateriel, and ideas as to risk
+irrelevance. The m ission m ust be planned, equipped, and executed for best effect, against the
+objectives that m atter m ost, in this brave new digital world.
+(U ) At the heart o f the task is the need to sense, and m ake sense of, system s, traffic, users, and
+various ty pes and levels o f organizations. This is a circular and fast m oving process. New
+insight leads to better sensing, which leads to still greater insight, and so on - som etim es in
+m onths, but som etim es in m inutes.
+(S//SI//R E L ) Today, m ost o f what we access goes unexplored or unexploited. Hum ans can
+neither follow netw ork flow s in real-tim e nor forge intelligence gold from an accum ulation o f
+isolated data points w hose w orth is only apparent w hen com bined with one another and with
+what others may know. O ur global sensors need to be able to think for them selves and talk to
+one another instantaneously. O ur processing system s need to autom atically find m eaning in and
+across vast and dispersed data sets. O u r analysts need new skills and new tools, and need to
+apply them in new w ays, often in concert with custom ers. O ur business processes need to
+prom ote data-driven decision-m aking and m ore disciplined end-to-end planning.
+(U ) T his will not happen w ithout leadership and the courage to ask i f the practices and structures
+that serve us well today will continue to do so in the future. At the sam e tim e, som e im m utable
+values m ust continue to influence our daily choices and behavior. All military' and civilian
+em ployees are called to com m it to law fulness, honesty, integrity, fairness, accountability,
+loyalty, collaboration, innovation, and learning. As wre in the SIG IN T m ission grapple w ith the
+peculiar risks and rew ards o f the tim es and tasks at hand, a few im plications o f these
+com m itm ents w arrant special comm ent:
+r   (U ) SIG IN T professionals m ust hold the m oral high ground, even as terrorists or dictators
+    seek to exploit our freedom s. Som e o f our adversaries w ill say or do any thing to advance
+    their cause; w e will not. All em ployees m ust have uncom prom ising devotion to personal and
+    institutional integrity doing the right thing, every tim e, regardless o f how difficult it is.
+r   (U ) SIG IN T professionals m ust be honest w ith them selves, colleagues, superiors, and
+    overseers. W hen som ething w o n 't w ork, isn 't w orking, h a sn 't worked, o r went wrong, we
+    need to say so, w ith respect, but also w ith unm istakable clarity. W e then find a different way
+    forward.
+'r (U ) SIG IN T professionals need to grow and prosper as m ission assets and as individuals.
+    W e encourage career-long learning, periodic stretch assignm ents, and a balance between
+    w ork and hom e life that honors duty to family, com m unity, and s e lf as well as to country.
+
+
+                TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                             4
+
+
+                        TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+  (U) KEY AIMS & ACTIONS
+
+(U ) W e seek to m axim ize the SIG IN T m issio n 's value to the nation in the context o f the
+intelligence priorities and technological realities o f the netw ork age. Fortunately, no m atter w hat
+stream s o f operational and engineering initiatives - from the increm ental to the transform ational
+- are running their course at a particular tim e, a few core structures can channel them for best
+effect. The follow ing goals are intended to do ju st that. A s im plem entation o f the plan proceeds,
+the responsibilities described below w ill be further decom posed into subtasks for various m ission
+elem ents and levels. U ltim ately, m uch o f the daily w ork o f the SIG IN T enterprise will benefit,
+including the im m ediate m ission im peratives presented in Appendix B.
+(U //FO U O ) Goal 1: A nnually im prove SIG IN T on NIPF ‘‘priority I” tasks and ‘Band A” topics
+in general, as m easured by m ore even perform ance across topics and rising perform ance overall. *
+A. (U ) R esponsibility and Accountability: Beginning in O ctober 2007. the m ission’s Deputy
+   D irector for C ustom er R elationships (D D C R ) will assess SIG IN T m ission perform ance
+   against NIPF “Band A ” tasks using m ethods outlined in Appendix A. The DDCR will
+   provide the m ission’s senior leaders with quarterly “Hand A ” performance reports and
+     quarterly identification o f un- or under-satisfied "Hand A " tasks.
+B. (U //FO U O ) Responsibility- and Accountability: B eginning in FY08, the DDCR will lead the
+   m issions Deputy' D irectors for A nalysis and Production (D D A P) and Data Acquisition
+   (D D D A ), and Associate Deputy D irector for SIG IN T Developm ent (A D D SIG D E V ) through
+   jo in t review s o f un- o r under-satisfied “ Band A” tasks to find and address problem s. The
+     D IX R w ill provide the SIGINT Director with quarterly improvement plans and progress
+     reports, including concurrence, analysis, and commitments from the DDAP, DDDA, and
+     ADD SIGDEV.
+C. (U //FO U O ) Responsibility and Accountability: By April 2008, the D D DA will begin
+     tracking the current and expected purpose and (using docum ented business rules)
+     productivity o f Is*, 2nd, and 3fd party' SIG IN T accesses.1 The DDDA will provide the SIGINT
+     Director with quarterly comparisons o f the "Rand A " tasks given to, and the disposition and
+     use o f the resultant collection from, each access, highlighting un- or under-satisfied tasks.
+D. (U //FO U O ) Responsibility and Accountability: B eginning in FY 09, the D D DA will
+   system atically reengineer, retire, o r replace (directly or though a partner) chronically
+
+
+             (U //F O U O ) W h ile perform ance ag a in st "B and A “ to p ics is o u r benchm ark , w e w ill co n tin u e to w ork all
+h ig h prio rity tasks, a n d le sser "B an d B " a n d “B and C issu es w h en it 's affo rd ab le a n d p lay s to o u r strengths.
+
+             (U //F O U O ) “A ccess” a s used h ere refers to d a ta s o u rces that an; at least p artially fu n d ed via th e co llectio n
+and o p eratio n s investm ent portfolio. T h e purpose o r p roductivity o f a n ac cess m ay relate to tip p in g , steering, o r
+o th e rw ise en a b lin g o th e r collectors, as o pposed to collecting targeted inform atio n d ire ctly . U n iq u en ess an d
+un tap p ed p o ten tial are also factors to c o n s id e r as is the expected co ntribution o f an ac cess in th e ev e n t o f a
+reaso n ab ly likely and sig n ifican t future crisis o r concern.
+
+
+                     TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                                                         5
+
+
+                   TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+   underperform ing accesses. The DDDA will annually provide the SIG INT Director with a
+   multiyear "access enhancement" plan as part o f the program build cycle.
+E. (U ) Responsibility and Accountability: Beginning in FY 08. the A gency’s C h ief Technology
+   O fficer (C IO ) - w ith the full support o f relevant collection, analysis, and custom er
+   engagem ent elem ents      will start to system atically instrum ent SIG IN T tasking, ingestion,
+   processing, analysis, and delivery system s to autom atically tag data so that its source and
+   subsequent processing and handling can be associated with som e categorization o f its
+   ultim ate use or intelligence value. The CTO will provide the Agency's Senior Leadership
+   with semi-annual reports on the percentage o f data accessed that can he so associated.
+
+(U //FO U O ) G o a l 2: Field an analytic w orkforce that prom ptly and m ethodically discovers and
+exploits priority secrets entrusted to netw orks w orldw ide and helps custom ers turn this insight
+into significant national outcom es.
+A. (U //FO U O ) Responsibility and Accountability: B eginning with FY08. the CTO will enable
+   im proved inform ation discovery by orchestrating annual increases in the proportion o f newly
+   acquired and archived data and m etadata that can be readily searched and retrieved by
+   analysts across the enterprise using standard workstations. The ( 'TO will develop baseline
+   measures o f accessible data . query times, and query difficulty, and provide the SIGINT
+   Director with annua / improvement reports. beginning at the end o f FY08.
+B. (U //FO U O ) Responsibility and Accountability: In FY 08 and out. the N SA /CSS Senior
+   Language and N SA /CSS Senior Intelligence A uthorities will m aintain a global training
+   requirem ent for all cryptologic language and intelligence analysts perform ing various classes
+   o f m issions and functions; will identify the types o f learning activities that m eet the
+   requirem ent, based on current and projected needs and w orkforce statistics; and will provide
+   data on organizational com pliance to SIG IN T m ission and Agency leadership. The NSA/CSS
+   Senior language and Intelligence Authorities and line managers o f relevant organizations
+   will ensure that at least 80% o f all cryptologic intelligence a n d language analysts will
+   engage in 160 hours o f prescribed approved professional development every two years, and
+   that a t least 10% o f language and intelligence analysts working the counterterrorism mission
+   will be engaged in advanced or specialized training at any given time?
+C . (U //FO U O ) Responsibility and Accountability: B eginning in FY 08, the DDCR and the
+    D D A P will cultivate client-consultant relationships with m ore custom ers to facilitate new
+    and m ore productive tasking and consum ption o f SIG IN T products and services. The DDAP
+   w ill provide the SIGINT Director with an annual report on the number, disposition, and
+   documented impact o f analysts sew ing in full-tim e consultancy assignments.
+D. (C //R E L ) Responsibility' and Accountability': Beginning in FY08. the D D A P will increase
+   the practice o f forward deploying analysts into custom er w orkspaces to facilitate real-tim e
+   analysis and iterative consultation w here needed. The DDAP will provide the SIGINT
+   Director with quarterly summaries o f the number and location o f forw ard deployed analysts
+   and their operational impact as assessed by customer surveys.
+E. (U //FO U O ) Responsibility' and Accountability: B eginning in FY08. the D D A P will
+   system atically hand off' m ature analytic tasks to qualified partners when doing so increases
+
+        (U ) T he latter is a lready a requirem ent o f the N ational C ounterterrorism Intelligence Plan
+
+
+                TO P SEC R E T//C O M IN T//R E L TO U S A , FVEY//20320108                                 6
+
+
+                         TOP S E C R E T//C O M IN T//R E L TO USA, FVEY//20320108
+
+
+     the effectiveness o r efficiency o f the resources available to the U.S g

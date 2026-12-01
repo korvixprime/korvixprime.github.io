@@ -1,0 +1,181 @@
+ ify O n: 20320108
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                               TOP SECRET//COMINT//REL TO USA. FVEY
+     s tC U # /
+
+                                                  COTTONMOUTH-II
+                                                                           ANT Product Data
+
+  (TS//SI//REL) COTTONMOUTH-II (CM-II) is a Universal Serial Bus (USB) hardware Host
+  Tap. which will provide a coven link over USB link into a targets network. CM-II is intended
+  to be operate with a long haul relay subsystem, which is co-located within the target                        08/05/08
+  equipment. Further integration is needed to turn this capability into a deployable system.
+
+
+  (TS//SI//REL) CM-II will provide software persistence capability, "in-field" re-programmability,
+  and covert communications with a host software implant over the USB. CM-II will also
+  communicate with Data Network Technologies (DNT) software (STRAITBIZARRE) through a
+  covert channel implemented on the USB. using this communication channel to pass
+  commands and data between hardware and software implants. CM-II will be a GENIE-
+  compliant implant based on CHIMNEYPOOL.
+  (TS//SI//REL) CM-II consists of the CM-I digital hardware and the long haul relay concealed
+  somewhere within the target chassis. A USB 2.0 HS hub with switches is concealed in a
+  dual stacked USB connector, and the two parts are hard wired, providing a intra-chassis link.
+  The long haul relay provides the wireless bridge into the target's network.
+                                  COTTONMOUTH • H (CMMI) CONOP
+                                    ANT Covert Networt Scenario                                                              I
+                                                                                                                             I
+
+
+                                                          U nit Cost: 50 units: $200K
+Status: Availability - September 2008
+
+P O C :|^ ^ H              S3223. ■ ■ ■ |.              ic.gov                      D e rive d Prom : NSA/CSSM 1-52
+                                                                                                         Oafod 20070108
+ALT P O C : ^ H          S3223.         I  B S /nsajcciov                                   D e c la s s ify O n: 20320108
+
+
+                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                COTTONMOUTH-III
+                                                                                 ANT Product Data
+
+(TS//SI//REL) COTTONMOUTH-I (CM-I) is a Universal Serial Bus (USB) hardware implant,
+                                                                                                                    08/05/08
+which will provide a wireless bridge into a target network as well as the ability to load exploit
+software onto target PCs.
+
+
+ (TS//SI//REL) CM-III will provide air-gap bridging, software persistence capability. *in-field"
+ re-programmability, and covert communications with a host software implant over the USB.
+ The RF link will enable command and data infiltration and exfiltration. CM-III will also
+ communicate with Data Network Technologies (DNT) software (STRAITBIZARRE) through a
+ covert channel implemented on the USB. using this communication channel to pass
+
+
+                                                                                                                                   I
+ commands and data between hardware and software implants. CM-III will be a GENIE-
+ compliant implant based on CHIMNEYPOOL.
+ (TS//SI//REL) CM -lll conceals digital components (TRINITY), a USB 2.0 HS hub. switches,
+ and HOWLERMONKEY (HM) RF Transceiver within a RJ45 Dual Stacked USB connector.
+ CM-I has the ability to communicate to other CM devices over the RF link using an over-the-
+
+
+                                                                                                                                   I
+ air protocol called SPECULATION. CM-III can provide a short range inter-chassis link to
+ other CM devices or an intra-chassis RF link to a long haul relay subsystem.
+                                               C O TTO N M O U TM COM OP
+                                                  IN TE R N E T S c e n a rio
+
+
+Status: Availability - May 2009                                    U nit Cost: 50 units: S1.248K
+                                                                                         D e rive d F ro m : NSA/CSSM 1-52
+POC:                        S3223,                                                                            O aled: 20070108
+ALT POC: |            ■ . S3223,                                                                 D e c la s s ify O n : 20320108
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                             TOP SECRET//COMINT//REL FVEY
+
+
+                                                                                                         FIREWALK
+                                                                                                         ANT Product Data
+
+(TS//SI//REL) FIREWALK is a bidirectional network implant, capable ot passively collecting
+Gigabit Ethernet network traffic, and actively injecting Ethernet packets onto the same                                                08/05/08
+target network.
+
+
+                                                         __
+
+
+(TS//SI//REL) FIREWALK is a bi-directional lQ/lOO/lOOObT (Gigabit) Ethernet network
+implant residing within a dual stacked RJ45 / USB connector. FIREWALK is capable of
+filtering and egressmg network traflic over a custom RF link and injecting traffic as
+commanded; this allows a ethernet tunnel (VPN) to be created between target network and
+the ROC (or an intermediate redirector node such as DNT's DANDERSPRITZ tool.)
+
+
+                                                                                                                                                     I
+FIREWALK allows active exploitation of a target network with a firewall or air gap protection.
+(TS//SI//REL) FIREWALK uses the HOWLERMONKEY transceiver for back-end
+communications. It can communicate with an LP or other compatible HOWLERMONKEY
+based ANT products to increase RF range through multiple hops.
+
+
+                                                                                                                                                     I
+                                                                (Internet
+                                                                     • o r*
+                                                                       FWIdNet)
+
+
+     • o c - D A N D c n c e n r T . - .p o o f* . i f 4 m a c a a n *
+       H U m H O W L C R M O fK R Y
+       I HR - L o r v j H a u l VWiay
+
+
+S tatus: Prototype Available - August 2008                                           U nit C ost: 50 Units S537K
+
+                                                                                                            D e rive d F ro m : NSA/CSSM 1-52
+POC:                                        . S3223,                                   (a n s a ic.gov                           Oafod 20070108
+ALT POC:                                   S3223,                                 ® n sa. ic.gov                    D e c la s s ify O n: 20320108
+
+
+                                                             TOP SECRET//COMINT//REL FVEY
+
+
+                           TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                        RAGEMASTER
+                                                                    ANT Product Data
+ (TS//SI//REL TO USA.FVEY) RF retro-reflector that provides an enhanced radar
+ cross-section for VAGRANT collection. It's concealed in a standard computer video
+                                                                                                  24 Jul 2008
+ graphics array (VGA) cable between the video card and video monitor. It's typically
+ installed in the ferrite on the video cable.
+(U ) C a p a b ilitie s
+(TS //S I//R E L TO U S A .FV E Y ) R A G EM AS TER provides a target for RF flooding
+and allow s for easier collection of the V A G R A N T vide o signal. The current
+R A G EM AS TER unit taps the red video line on the V G A cable. It w as found that,
+em pirically, this provides the best video return and cleanest readout of the
+m onitor contents.
+
+
+                                                                                                                 I
+(U) C o n c e p t o f O p e ra tio n
+(TS//SI//R EL TO U SA.FVEY) The R A G EM AS TER taps the red video line
+                                                                                                                 I
+betw een the video card w ithin the desktop unit and the com puter m onitor,
+typically an LCD. W hen the R A G EM AS TER is illum inated by a radar unit, the
+illum inating signal is m odulated w ith the red vide o inform ation. T h is inform ation
+is re-radiated, w here it is picked up at the radar, dem odulated, and passed
+onto the processing unit, such as a LFS-2 and an external m onitor.
+N IG H TW A TC H . G O TH AM , or (in the future) V IE W P LA TE . The processor
+recreates the horizontal and vertical sync o f the targeted m onitor, thus allow ing
+TA O personnel to see w ha t is displayed on the targeted m onitor.
+
+
+U nit Cost: S 30
+
+Status: Operational. Manufactured on an as-needed basis. Contact POC for
+availability information.
+POC: ■        H . S32243. ■ ■ ■ . I            l@ nsa.ic.aov
+                                                                                 Denved From: NSA/CSSM 1-S2
+                                                                                             Dated: 20070108
+                                                                                      O e c la * s .fy O iv 20320108
+
+
+                           TOP SECRET//COMINT//REL TO USA. FVEY
+
+

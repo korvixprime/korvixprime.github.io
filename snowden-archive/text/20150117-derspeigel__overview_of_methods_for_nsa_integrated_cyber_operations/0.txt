@@ -1,0 +1,428 @@
+        T O P SECRET//COMINT//REL USA, F VE Y
+
+
+Case Studies of Integrated Cyber
+     Operation Techniques
+
+
+        T O P SECRET//COMINT//REL USA, FVEY
+
+
+ (U//FOUO)
+Inbound ThreatsNeutered                                                Adversary
+Interactive Threatsontrolled
+Outbound ThreatCorrupted
+
+                      Neuter
+  i   »»»•__
+
+Exfiltrate
+  Data
+
+                                  Corrupt
+
+
+                 Victim
+                                                                    Adversary
+                                                                    Web Server
+
+               NIPRNET
+                                                    NSA Web
+                                                     Server
+
+                           T O P SECRET//COMINT//REL USA, FVEY 18
+
+
+                    T O P SECRET//COMINT//REL USA, F VE Y
+
+(S//REL) Foreign Intelligence in Support of Dynamic Defe
+                                                        Foreign Intelligence
+
+
+                                                   • Access to their tools
+                                                     - so t h a t we can
+                                                   d'tf&H1 other U.S.
+                                                   victims
+
+
+                    T O P SECRET//COMINT//REL USA, FVEY
+
+
+5//REL) Use CNE to penetrate the operations of foreign cyber actors
+U) Two major classes of CNE techniques
+ • (U) Man-in-the-middle
+ • (U) Man-on-the-side
+U//FOUO) Steal their tools, tradecraft, targets and take
+
+
+                     Foreign Infrastructure                     Adversary Home
+                                                                M o t u u f t f l f
+                       T O P SECRET//COMINT//REL USA, FVEY 18
+
+
+                      5      //,
+(U) Man-in-the MiiîfëHe tTa5'Multiple
+
+    Active Exploitation
+
+
+                   Implant
+                      ed
+                    Router
+
+
+                                   5        //
+   (U) Man-in-the Mii^e lTa5'Multiple
+
+          Active Exploitation                       Network Defense
+
+                                                                      Good Guys
+
+
+                                                          CLOUDSHIE
+
+
+                                                                           PANDORASMAYH
+
+                         Implant
+                            ed
+                          Router
+
+
+                                       AnySite.co
+
+
+S//REL) TUTELAGE is a man-in-the-middle technique
+
+    (U//FOUO) Using TUTELAGE to enable active exploitation is integrated
+                           cyber operations.
+
+
+   (S//REL) Q U A N T U M T R ? ^ T ^ ™ ^ h ^ i F ^ Y A c t i v e
+   Exploitation                                                 ^
+
+
+Concerted Use of both Passive +
+ Active SIGINT
+
+
+                                                                               »
+• Implant targets based on 'selectors' and/or
+  behavior
+    - e.g. users of al-Mehrab ISP (Mosul)
+      who visit al-Hezbah extremist website
+• Requires target webserver responses be visible
+  to passive SIGINT                                                    E
+• Requires sufficient delay in target web
+  connection for the hook to "beat" the response
+  back to the target (typically means at least one   «
+                                                                   il                       •Target web connection/
+                                                                                              request via SATCOM or Fiber
+
+
+  satellite hop)    *                                -
+• Requires target's client to be vulnerable U
+
+
+                               © SIGINT                     O Insert hook in
+                               cue                          addition to requested
+                                                            data           ™
+
+
+Cycle © O must get to the target before ©      , (<
+occurs                                              •to..
+                                                                                    © Hook calls to Covert Listening Post
+Once 'hooked,' the target is exploited with no                     O                (LP):                             _
+time constraints                                                                     upload robust implant for sustained
+Different QUANTUM effects have different t i m e                                    access
+
+                                     T O P SECRET//COMINT//REL USA, FVEY 18
+
+
+                     TOP SECRET//COMINT//REL USA, F VE Y
+
+(U//FOUO) BOXINGRUMBLE Case Stud
+
+                                                 (S//REL) DNS requests
+                                                 entering NIPRnet domain
+                                                  -   (S//REL) Destination IP not a
+                                                      NIPRnet DNS server
+                                                  -   (S//REL) Domain name not
+                                                      within NIPRnet
+                                                 (S//REL) DNS behavior of host is
+                                                 suspicious but not dangerous
+                                                 (TS//SI//REL) TAO uses
+                                                 QUANTUMDNS to redirect the
+                                                 requesting host
+
+
+                                                                       NSA and
+                                                                       TAO
+                                                                       Covert
+                                                                       Infrastructu
+       NIPRNET
+                                                                       re
+
+     I C t       B
+
+                     TOP SECRET//COMINT//REL USA, FVEY
+
+
+                                  T O P SECRET//COMINT//REL USA, F VE Y
+
+(S//REL) QUANTUMDNS: An Integrated Cyber Oper
+                                                                                   Root
+                                                                                   DNS
+                                        DNS                                                           IP is 1.2.3.4
+                                                         Where's , ,              Serve
+                                       Serve
+                                                       Anysite.mi I?
+                                                                                                      TAO Server
+                                                        Root DNS Server,                              mirrors Anysite.mil
+                          Where's
+           1   DNS qii°i-Anysite.mJI               ~ C o n n e â é f i / è P ' p t o this DN^
+
+
+     m
+                                        Talk to the root                           Server
+                                          DNS Server
+
+                   jiVticnow, 1                                         1 know how to g e y
+                   l'Hack.   "                                            to Anysite.mil
+                                                                                                [Sí   TAO Shooter
+
+                                                                   query
+TARGET SPACE                                                   NIPRNET
+                                                              Anysite.mil?
+
+
+         Blocked      If DNS
+                      Server
+                      Found
+
+
+          NIPRNET
+
+                                      Anysite.mi
+                                  I g I Server
+                                           y                                                               Implant
+                                                                                                           Comman
+                                                                                                             d &
+                                                                                                           Control
+
+                                  T O P SECRET//COMINT//REL USA, FVEY
+
+
+                 TOP SECRET//COMINT//REL USA, F VE Y
+
+(S//REL) QUANTUMDNS: As Used Against BOXING
+                                                                IP is 1.2.3.4
+
+                                                                TAO C2
+                                                           m a l mirrors Anysite.mil C2
+
+
+                                                                TAO Shooter
+
+
+                                                        Command Sent
+
+
+                                                                       Implan
+
+
+                                                               "     I Implant
+                                                                   _ Comman
+                                                                    J d&
+                                                                       Control
+
+                 TOP SECRET//COMINT//REL USA, FVEY 18
+
+
+                              TOP SECRET//COMINT//REL USA, FVEY
+
+(U//FOUO) BOXINGRUMBLE Case Stud
+                                                        (TS//SI//REL) TAO establishes itself
+                                                        as a trusted C2 node
+                                                        (U//FOUO) Captured traffic indicates
+                                                        the existence of a bot net
+                                                         -   (S//REL) Command and control split
+                                                             into two layers (C2 and C4)
+                                                         -   (S//REL) C2 layer has a peer-to-peer
+                                                             mesh network topology with direct
+                                                             connection to a C4 node
+
+
+ m m
+                                                        (S//REL) C2 nodes connect directly
+                                                        to victims as well as through open
+                                                        web proxies
+
+      Open W e b
+      Proxies
+
+
+                                                                                NSA and
+  Victims (Bots                                                                 TAO
+                                                                                Covert
+  )                                                                             Infrastructu
+                                                                                re
+
+
+                          m
+                              --
+
+
+                   TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+            TOP SECRET//COMINT//REL USA, F VE Y
+
+(U//FOUO) BOXINGRUMBLE Case Stud
+
+                                        (TS//SI//REL)TAO C2 server can
+                                        see all bot tasking
+                                        (TS//SI//REL) TAO C2 server can
+                                        push tasking
+                                        (S//REL) BOXINGRUMBLE bots
+                                         -   (S//REL) - 45% Vietnamese dissidents
+                                         -   (S//REL) - 4 5 % Chinese dissidents
+                                         -   (S//REL) - 1 0 % Other
+                                        (TS//SI//REL) Adding
+                                        BOXINGRUMBLE bots to
+                                        DEFIANTWARRIOR
+
+
+                                                                  NSA and
+                                                                  TAO
+                                                                  Covert
+                                                                  Infrastructu
+                                                                  re
+
+
+            TOP SECRET//COMINT//REL USA, FVEY
+
+
+      (U) There is MmfgETh«ifriO'ffëuWSiy to
+      I
+TS//SI//REL
+              Name                      Description                       Inceptio    Status            Operational
+                                                                             n                           Success
+                                                                            Date
+                                                              CNE
+    QUANTUM INSERT    • Man-on-the-Side technique                         2005       Operatio   Highly Successful
+                      • Briefly hi-jacks connections to a terrorist                  nal        (In 2010, 300 TAO implants
+                      website                                                                   were d e p l o y e d via
+                                                                                                QUANTUMINSERT to targets that
+                      • Re-directs the target to a TA0 server (F0XACID)
+                                                                                                were un-exploitable by any
+                      for implantation                                                          other means)
+
+
+    QUANTUMBOT        • Takes control of idle IRC bots                    Aug 2007   Operatio   Highly Successful
+                      • Finds computers belonging to botnets, and                    nal        (over 1 4 0 , 0 0 0 bots co-opted)
+                      hijacks the command and control channel
+
+    QUANTUM BISCUIT   • Enhances QUANTUMINSERT's man-on-the-side          Dec 2007   Operatio   Limited success at
+                      technique of exploitation                                      nal        NSAW due to high
+                      • Motivated by the need to Ql targets that are                            latency on passive
+                      behind large proxies, lack predictable source                             access
+                      addresses, and have insufficient unique web                               (GCHQ uses technique for 8 0 %
+                      activity.                                                                 of CNE accesses)
+
+
+    QUANTUMDNS        • DNS injection/redirection based off of A Record   Dec 2008   Operatio   Successful
+                      queries.                                                       nal        (High priority CCI t a r g e t
+                      • Targets single hosts or caching name servers.                           exploited)
+
+
+    QUANTUMHAND       Exploits the computer of a target who uses          Oct 2010   Operatio   Successful
+                      Facebook                                                       nal
+    QUANTUMPHANTO     Hijacks any IP on QUANTUMable passive coverage to   Oct 2010   Live       N/A
+                      use as covert infrastructure.
+    M                                                                                Tested
+
+                                                             CNA
+    QUANTUMSKY        Denies access to a webpage through RST packet       2004       Operatio   Successful
+                      spoofing.
+                                                                                     nal                                   TS//SI//REL
+ I QUANTUMCOPPER      File download/upload disruption and corruption.     Dec 2008   Live       N/A
+
+
+              TOP SECRET//COMINT//REL US
+
+(U//FOUO) QUANTUMSMA
+        Internet
+
+
+       NIPRNET
+              TOP SECRET//COMINT//RELUSA,FVEY18
+
+
+A, F VE Y
+
+LCKDOW
+                          NSA Space
+                                                                                             sir.o Systen.ColJ
+                           0020h;    es «    t9 CT i                       «S 7i 59 i3       cet ions.Oerer i c i
+                           0030h: OD Oi 75 73 «s e                             « 5P 2E « ..131DJ Si'JtBP, c
+                           0040h: 4r « 70 sr ée t                          «5 6C 3B Ol. OJl o K D M n t S > d ( l : . .
+                                                                       «S «• 2t 41 i l 74
+                           OOSik: 7 i "»S f?
+                                             (£ <7 2        78 73
+                                                                                             4. , i U1B9 S y s t »
+                           0070A:                                                            . D c a i i n j : . .usine
+                           0080&: so s : t î ta n es           Î4 <S 78 71 î> 35 OJl 75        S*i - 3:«a.Texc:..
+                           orsoi>:                          73 74 <5 SD S I S~> M St (¡4 aie.0                     BÏIUS
+                                          ? ?3 i c «   er   il 73 3B OD 0(L 7S ?3 Ï9 iE
+                                                            73 5r j « 74 ZZ 37 SS i t <4 v S i i i o s u S t - T i m ;
+                           OOCOh: &r 77 73 1                M      it 43 Sf St 6« 69 »7 öäillöBl le. COMIC
+                           OOMb:  75 72 51 1                3t OD QA 75 7) fi? SE i t ¡0
+                           KXOfc; 4'-< 19 «3 1              «< 74 -T 57 5Ü Äf 33 1? "B
+                           MrOü: 0> OA »5 1                      i "S ' 1 '       fit iE 14
+                                                                 > ' i i l Of
+                                                                            ( 0 * 75 73 <9
+                           ClllOb:                               1 Î! 15 1 •*r 3» at ça •'s
+                           a siati                               4 ¿5 ÉP i E2 52 6! 73 «F
+                           OlJOhi                                                 ÎO SÏ •>»
+                           i l « t , 73 74 65 4D : t :                               i êt *r
+                           OJSOh; GS 7 ; 6F 70 S3 t                      S 73 J
+                           3160h:           61£? 30 SÎ      ?j 74 SS Ét> 2t Si i t iC 3B
+                           OnOhr oi> m i n
+
+                                             60 eo F0 3F    00 00 00 £0
+                                             75 ct> m 3F    M 86     2F
+                             F3 94 3S
+                             65 23 39 30     3© ee ee 99
+                                                       i 9 73 50 72
+                                             FF FF 47 41
+                                             65 61 74 75    72 65 SO 72
+                                             4B 45 52 4c.       4C 33 S2
+                             31 23 5L 4E     41 4E 60 03    31 23     ¿E
+                             31 23 49 «      44 09 60 09    31 23 53 •£
+                             52 53 44 53     91 62 FE 94    23 AB E5 <2
+                             CS 04 69 98      10 00 00 09   66 3fi 5C AI
+                             61 5F 53 72     53 5C I i 75   72 6F TZ e i
+                                7F. 63 SC    s? f s sr h*   g l 73 65
+                             70 64 62 00     9A 4D S3 10
+                             FF FF FF FF     30 B0 00 Bö
+                                     bJ
+
+
+         TURBIN
+
+
+        A client requests connection to malicious server.
+       Request is detected by TURMOIL CLOUDSHIELD
+       terminates client-side connection.
+   L    The malicious server's response is blocked by
+       CLOUDSHIELD.
+   L    TURMOIL tips TURBINE, which then tasks a shooter to
+       send the acknowledgement to the malicious server.
+   . Malicious server assumes connection and forwards
+A, FVEY
+
+
+               T O P SECRET//COMINT//REL USA, F VE Y
+
+(U//FOUO) Future Capability: QUANTUMS

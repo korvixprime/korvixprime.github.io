@@ -1,0 +1,376 @@
+ober 2001, the President delegated authority
+                through the Secretary of Defense to the Director of N S A to conduct
+                specified electronic surveillance on targets related to Afghanistan and
+                international terrorism for 30 days. Because the surveillance included wire
+                and cable communications carried into or out of the United States, it would
+                otherwise have required FISC authority.
+
+                (TS//SI//STLW//NF) The Authorization allowed NSA to conduct four types
+                of collection activity:
+
+                    [k] Telephony content
+
+                    @ Internet content
+
+
+                TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                           7
+
+
+                 TOP SECRET//STL            W//COMINT/ORCON/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                    0   Telephony metadata
+
+                    (¥) Internet metadata
+
+                (TS//SI//NF) N S A could collect the content and associated metadata of
+                telephony and Internet communications for which there was probable cause
+                to believe that one of the communicants was in Afghanistan or that one
+                communicant was engaged in or preparing for acts of international
+                terrorism. In addition, N S A was authorized to acquire telephony and
+                Internet metadata for communications with at least one communicant
+                outside the United States or for which no communicant was known to be a
+                citizen of the United States. N S A was also allowed to retain, process,
+                analyze and disseminate intelligence from the communications acquired
+                under the authority.
+
+
+  (U//FOUO) Subsequent Changes to the Authorization
+
+                (TS//SI//NF) After the first Presidential authorization, the specific terms,
+                wording, or interpretation of the renewals periodically changed. (See
+                Appendix B for a completed listing of changes.)
+
+                (TS//SI//NF) Domestic Collection. The wording of the first
+                authorization could have been interpreted to allow domestic content
+                collection where both communicants were located in the U.S. or were U.S.
+                persons. General Hayden recalled that when the Counsel to the Vice
+                President pointed this out, General Hayden told him that NSA would not
+                collect domestic communications because 1) N S A was a foreign intelligence
+                agency, 2) N S A infrastructure did not support domestic collection, and 3) his
+                personal standard was so high that there would be no problem getting a
+                FISC order for domestic collection.
+
+
+                (TS//SI//NF) Afghanistan. In January 2002, after the Taliban was forced
+                out of power, Afghanistan was no longer specifically identified in the
+                Authorization.
+
+                (TS//SI//NF) Iraqi Intelligence Service. For a limited period of time
+                surrounding the 2003 invasion of Iraq, the President authorized the use of
+                PSP authority against the Iraqi Intelligence Service. On 28 March 2003,
+                the DCI determined that, based on then current intelligence, the Iraqi
+                Intelligence service was engaged in terrorist activities and presented a
+                threat to U.S. interests in the United States and abroad. Through the
+                Deputy DCI, Mr. Tenet received the President's concurrence that PSP
+                authorities could be used against the Iraqi Intelligence Service. N S A
+                ceased using the Authority for this purpose in March 2004.
+                TOP       SECRET//STLW//COMINT/ORCON/NOFORN
+
+
+                                          8
+
+
+                  TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                 WORKING DRAFT
+
+
+   (U) TWO: IMPLEMENTATION OF T H E A U T H O R I T Y A N D
+              RESULTING S I G I N T PRODUCT
+
+    (TS//SI//NF) General Hayden said that although he felt comfortable
+    exercising the Presidential authorization and believed it to be legal, he
+    recognized that it was politically sensitive and controversial and would be
+    subjected to scrutiny at some point in time. He and NSA leadership strove
+    to ensure that NSA personnel executed the terms of the Authorization with
+    care and diligence and that they not go beyond that which was authorized.
+    PSP-related operations began on 6 October. Early on, personnel worked
+    under the assumption that the Authorization was temporary and that
+    operations would stop in the near future. After it became evident that the
+    Authority would be continuously renewed, management focused on
+    designing processes and procedures for Program activity.
+
+
+(U//FOUO) Stand Up of Operations
+
+                 (TS//SI//NF) On 4 October 2001, after receiving the Authorization, General
+                 Hayden informed the SIGINT Director and other key personnel of NSA's
+                 new authorities and asked the N S A General Counsel if the Authorization
+                 was legal. The General Counsel said that the next day, 5 October, he told
+                 General Hayden that he believed it was legal (see Appendix D).
+
+                 (TS//SI//OC/NF) Under General Hayden's direction, immediate steps were
+                 taken to implement the temporary authority.
+
+                     0   A 24-hour watch operation, the Metadata Analysis Center (MAC),
+                         was created in the Signals Intelligence Directorate (SID).
+
+                     0   The first Program Manager was identified and informed of his new
+                         responsibilities.
+
+                     QjO A cadre of experienced operational personnel was chosen to
+                         implement the Program.
+
+                     (¥] Office space was identified to accommodate newly assigned
+                         personnel.
+
+
+                 TOP SECRET//S TL W//COMINT/OR             CON/NOFORN
+
+
+                                         9
+
+
+                          TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                               [x] A new security compartment with the temporary cover term
+                                   S T A R B U R S T was established. 3
+
+                               [k) Fifty computer servers to store and process data acquired under the
+                                   new authority were ordered. 4
+
+                               @   Initial funding of $25 million for PSP operations was obtained from
+                                   the DCI.
+
+                          (TS//SI//NF) On Saturday and Sunday, 6 and 7 October, small groups of
+                          operational personnel were called at h o m e and asked to report to work for
+                          special PSP clearance briefings.
+
+                          (TS//SI//OR/NF) On Monday, 8 October 2001, Columbus Day, General
+                          Hayden briefed the analysts, programmers, and mathematicians that had
+                          been selected to implement the Authorization. At that briefing, General
+                          Hayden said he did not share the specific content of the Authorization with
+                          attendees but relayed key information such as:
+
+                              [w] The Authorization came from the President.
+
+                              [w] The Authorization was temporary.
+
+                               [x] The Authorization w a s intended to be an early warning system of
+                                   impending terrorist attacks in the United States.
+
+                              0    The N S A General Counsel had reviewed the Authorization and
+                                   concluded that it was legal.
+
+                               0   N S A would do exactly what the Authorization stated and "not one
+                                   electron or photon more."
+
+                              (¥] The Authorization should be kept secret and it required strict
+                                  compartmentation. Attendees had to sign a non-disclosure
+                                  agreement.
+
+                          (TS//SI//NF) General Hayden stated that after he briefed the attendees, he
+                          turned the briefing over to the General Counsel to discuss the terms of the
+                          Authorization.
+3
+  (TS//SI//NF) A permanent cover term, STELLARWIND, was assigned to Program information on 31 October
+2001.
+4
+  (TS//SI//NF) Because of the heightened terrorist threat, at NSA's request, a vendor diverted a shipment of
+servers intended for other recipients to NSA, where they arrived under police escort on 13 October 2001.
+                          TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                                    10
+
+
+                TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                 WORKING DRAFT
+
+(U) Early Operations
+
+                (TS//SI//NF) Within one week, approximately 90 NSA employees were
+                cleared for access to the PSP. On 11 October 2001, the Associate General
+                Counsel for Operations and the N S A Deputy General Counsel were cleared
+                for the Program and agreed with the NSA General Counsel's determination
+                that the Authorization was legal. N S A OGC did not formally document its
+                opinions or legal rationale (see Appendix D).
+
+                (TS//SI-STLW//NF) The M A C was created to analyze metadata obtained
+                under PSP authorization. By 7 October 2001, it was a 24-hour 7-day a
+                week watch center with 20 analysts, reporters, and software developers
+                working in three shifts. Many M A C employees were former Russian traffic
+                analysts with manual call chaining analysis experience. Initially, the M A C
+                reported directly to General Hayden and the Deputy Director. The M A C
+                Chief briefed the Director eveiy week, and the Deputy Director visited
+                M A C spaces for a briefing each evening.
+
+                (TS//SI//NF) While the M A C was setting up to analyze PSP metadata, the
+                Counterterrorism (CT) Product Line was realigning to conduct PSP content
+                tasking and analysis. The M A C and the CT Product Line worked closely
+                together to coordinate efforts and share information. The CT Product Line
+                was growing rapidly as handpicked employees were moved to support the
+                new mission.
+
+                (TS//SI//NF) Within 30 days, the PSP was fully operational. While
+                awaiting delivery of requested computer servers, the FBI and CIA gave
+                N S A lead telephone numbers, and the M A C was able to immediately chain
+                within the United States with SIGINT collected overseas. Private sector
+                partners began to send telephony and Internet content to NSA in October
+                2001. They began to send telephony and Internet metadata to N S A as early
+                as November 2001.
+
+
+(U//FOUO) On-Going Operations
+
+                (TS//SI//NF) After operations began and it became evident that the
+                Authorization was likely to be renewed indefinitely, NSA management
+                became increasingly focused on designing processes and procedures to
+                implement the Program effectively and to ensure compliance with the
+                Authorization.
+
+
+                TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                         11
+
+
+                             TOP SECRET//STL            W//COMINT/ORCON/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+       (U) Organizational         Structure
+
+                             (TS//SI//NF) N S A conducted all PSP analysis and reporting at its
+                             headquarters at Ft. Meade, Maiyland, within the S I G I N T Directorate.
+                             Specifically, tasking approvals, analysis, and reporting were conducted in
+                             the C T Product Line within SID, Analysis and Production. Collection of
+                             data w a s managed in SID, Directorate for Acquisition. N o PSP activities
+                             were managed at N S A field sites.
+
+
+                             [OIG will insert high level SID org chart from 2001 here]
+
+                             (TS//SI//NF) Although the formal chain of c o m m a n d for SIGINT
+                             operations w a s through SID, in practice, the Director and Deputy Director
+                             of N S A / C S S managed the Program while keeping the S I G I N T Director
+                             informed. Over time, the SIGINT Director became more involved, but the
+                             Director and Deputy Director always maintained direct operational control.
+
+
+                            (TS//SI//NF) P r o g r a m Manager. Five officials held the Program
+                            Manager position over the life of the PSP. 5 Initially, the Program Manager
+                            reported to the Chief of the C T Product Line. In 2004, the Program
+                            Manager position was restructured as the SID Program Manager for CT
+                            Special Projects and elevated to report to the S I G I N T Director. This
+                            allowed the Program Manager jurisdiction of PSP elements across SID, not
+                            j u s t those within the Directorate for Analysis and Production. At that time,
+                            the position was also formally designated as a senior level civilian position.
+                            A small staff w a s added to form the Program M a n a g e m e n t Office.
+
+
+                             (TS//SI//NF) SID Analysis and Production. Initially, the MAC
+                             analyzed PSP metadata (data that describes the content, events, or networks
+                             associated with SIGINT targets), while S I G I N T Development in the C T
+                             Product Line analyzed non-PSP metadata. The C T Product Line performed
+                             PSP content analysis. SIGINT Development, a separate organization
+                             within the SID, managed approvals for content tasking. In 2004, the
+                             analysis and production of metadata and content were consolidated into a
+                             n e w organization called the Advanced Analysis Division (AAD). A A D
+                             w a s divided into three teams: internet metadata, telephony metadata, and
+                             content.
+
+
+                             (TS//SI//NF) Coordination with FBI and CIA. By 2004, four FBI
+                             integrees and two CIA integrees, operating under S I G I N T authorities in
+                             accordance with written agreements, were co-located with N S A PSP-
+
+
+5
+    (TS//SI//NF) The Chief of the CT Product Line was Acting Program Manager for a brief time in 2004.
+                             TOP SECRET//STL            W//COMINT/ORCON/NOFORN
+
+
+                                                       12
+
+
+                           TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+                                             WORKING DRAFT
+
+                          cleared analysts. The purpose of co-locating these individuals w a s to
+                          improve collaborative analytic efforts.
+
+                          (TS//SI//NF) SID Data Acquisition. Through the life of the Program,
+                          data collection was managed by Special Source Operations in SID, Data
+                          Acquisition Directorate. Collection managers were responsible for putting
+                          telephone numbers and email selectors on PSP-authorized collection by
+                          private sector companies and taking them off collection.
+
+
+    (U) Metadata
+
+                          (TS//SI//NF) The authority to collect bulk telephony and Internet metadata
+                          significantly enhanced N S A ' s ability to identify activity that may have been
+                          terrorist-related. Contact chaining is the process of building a network
+                          graph that models the communication (e-mail, telephony, etc.) patterns of
+                          targeted entities (people, organizations, etc) and their associates from the
+                          communications sent or received by the targets. 6 Metadata is data that
+                          describes other data, specifically information that describes the content,
+                          events or networks associated with S I G I N T targets. For example, for an
+                          email message, it would include the sender and recipient email addresses.
+                          It does not contain the subject line or the text of the email; they are
+                          considered to be content. Likewise, for a telephone conversation, metadata
+                          would include the called number and the calling number as well as the
+                          duration of the call.
+
+
+                          (TS//SI//NF) Although N S A had the capability to collect bulk telephony
+                          and Internet metadata prior to the PSP, its application w a s limited because
+                          N S A did not have the authority to collect communications in which one
+                          end (the number being called or the recipient address of an e-mail) was in
+                          the United States. PSP significantly increased the data available to N S A
+                          analysts and allowed them to create more thorough contact chaining. This
+                          gave N S A the key to an early warning system—the ability to identify
+                          individuals in the United States or individuals outside the U.S. using U.S.
+                          telecommunications structures in contact with a foreign target, a terrorist.
+
+
+                          (TS//SI//NF) Because metadata was not constitutionally protected, N S A
+                          did not consider it to be as sensitive as content collection. Nevertheless,
+                          processes were set up to document requests for metadata analysis and
+                          justifications for conducting such analysis under Program authority. The
+
+6
+  (TS//SI//OC/NF) Additional chaining can be performed on the associates' contacts to determine patterns in
+the way a network of targets may communicate. Additional degrees of separation from the initial target are
+referred to as "hops." For example a direct contact is one hop away from the target. A contact of the direct
+contact would be described as being 2 hops away from the target. The resulting contact-graph is subsequently
+analyzed for intelligence and to develop potential investigative leads.
+
+
+                          TOP SECRET//S TL W//COMINT/OR CON/NOFORN
+
+
+                                                     13
+
+
+                TOP SECRET//S TL W//COMINT/OR CO N/NOFORN
+
+
+ST-09-0002
+WORKING DRAFT
+
+                following describes the process used to obtain requests, conduct analysis,
+                and report results under the PSP. (See Appendix E for a flowchart of the
+                end-to-end process.)
+
+                (TS//SI//NF) Reque

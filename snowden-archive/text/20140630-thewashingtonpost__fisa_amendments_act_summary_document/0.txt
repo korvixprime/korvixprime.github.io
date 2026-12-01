@@ -1,0 +1,275 @@
+              TOP SECRET//COMINT//NOFORN//20320108
+
+
+           FISA Amendments Act of 2008
+                  Section 702
+
+                     Summary Document
+
+
+           Prepared by the Office of General Counsel (OGC)
+Formatting, Section Titles, and the Outline in the left margin added by ADET
+
+
+                            23 December 2008
+
+
+                                           Derived From: NSA/CSSM 1-52
+                                                          Dated: 20070108
+                                                  Declassify On: 20320108
+              TOP SECRET//COMINT//NOFORN//20320108
+
+
+                                       TOP SECRET//COMINT//NOFORN//20320108
+
+
+                                                   Table of Contents:
+Introduction to FAA section 702 .........................................................................................................3
+      Compel Providers...................................................................................................................... 3
+      FISC orders for US persons or persons located inside the United States ................................. 3
+        Time sensitive targets and high volume of targets................................................................ 3
+      The means used:........................................................................................................................ 3
+        Certification details............................................................................................................... 3
+        Day to day Analysts’ attention.............................................................................................. 4
+
+Certification 2008-A: Targeting Directed at Foreign Governments and Similar Entities ...................5
+       DIRNSA’s affidavit .................................................................................................................. 5
+       Targeting Procedures (Exhibit A)............................................................................................. 6
+         Part 1 – Location................................................................................................................... 6
+         Part 2 – Detecting target location or status changes ............................................................. 7
+         Part 3 – Identifying the foreign power.................................................................................. 7
+         Part 4 – Oversight and reporting........................................................................................... 7
+       Minimization Procedures (Exhibit B)....................................................................................... 8
+         The definitions section.......................................................................................................... 8
+         Section 3 – Acquisition and processing ................................................................................ 9
+         Section 4 – Attorney-Client communications....................................................................... 9
+         Section 5 – Domestic communications................................................................................. 9
+         Section 6 – Foreign communications of US persons .......................................................... 10
+         Section 7 – Foreign communications of US persons .......................................................... 11
+         Section 8 – FAA and collaboration with other governments.............................................. 11
+       The foreign government groups that are the subject of Certification 2008-A (Exhibit F) ..... 12
+
+FAA Certification 2008-B - Counterterrorism ..................................................................................13
+    DIRNSA’s affidavit ................................................................................................................ 13
+    Targeting Procedures (Exhibit A)........................................................................................... 13
+    Minimization Procedures (Exhibit B)..................................................................................... 13
+    The foreign terrorist groups that are the subject of Certification 2008-B (Exhibit F)............ 13
+
+FAA Certification 2009-C – WMD/Proliferation..............................................................................14
+    DIRNSA’s affidavit ................................................................................................................ 14
+    Targeting Procedures (Exhibit A)........................................................................................... 14
+    Minimization Procedures (Exhibit B)..................................................................................... 15
+
+FAA Certification 2009-A Certification - Foreign Governments……………………..……………16
+
+FAA Certification 2009-B - Counterterrorism ..................................................................................17
+
+
+                                    TOP SECRET//COMINT//NOFORN//20320108                                                                     2
+
+
+                                TOP SECRET//COMINT//NOFORN//20320108
+
+
+I. Introduction to              Introduction to FAA section 702
+FAA section 702                 Compel Providers
+1. Compel Providers             As described in the briefing accompanying this training, in July 2008,
+   a. Non-US persons            Congress enacted the “Foreign Intelligence Surveillance Act of 1978
+                                Amendments Act of 2008” (FAA.) One of the primary purposes in
+                                enacting the FAA was the creation of a new way for the US
+   b. Outside the United        Government to compel providers of electronic communications
+      States                    services to assist the Government in acquiring foreign intelligence
+                                information concerning non-US persons located outside the United
+   c. FAA 702 = an              States. This process is described in Section 702 of FAA. Almost all of
+      exception                 the 1978 law remained intact, and Section 702 of FAA is best
+                                understood as an exception to FISA for such targets.
+
+2. Court Orders                 FISC orders for US persons or persons located
+   a. FISA section F1-F4        inside the United States
+      did not change            The definitions of “electronic surveillance” in FISA were not changed,
+   b. Non-US persons &          so any collection that uses methods that fall within them and is directed
+      persons inside the        at anyone inside the United States or at US persons abroad still requires
+      United States need a      a court order. The Government must give the court probable cause to
+      FISC order                believe that each target is a foreign power or agent of a foreign power
+   c. FISC orders need a        before the court will issue an order compelling a communications
+      probable cause case.      service provider to assist with the targeting.
+
+3. FAA 702 – for:               Time sensitive targets and high volume of targets
+   a. fast targeting and        Under section 702 of FAA, however, the Government may compel the
+   b. a high volume of          same type of assistance in a way that is much more time-sensitive and
+      targets                   more suitable for collection directed at a higher volume of targets.
+
+4. The means:                   The means used:
+   a. AG/DNI
+                                The means used by the Government to compel this assistance is in the
+      certifications (certs)
+                                form of “certifications” issued jointly by the Attorney General and the
+      approved by FISC
+                                Director of National Intelligence that are approved by the Foreign
+   b. Directives to
+                                Intelligence Surveillance Court (FISC) and “directives” to the
+      providers
+                                providers ordering them to assist the government.
+5. Certs
+                                Certification details
+    a. DNI & AG approve
+    b. At NSA – DIRNSA          In a “certification”, the DNI and AG certify that specific requirements
+        approves                of the law have been met, and describe how this has been done. When
+                                the collection is being done by NSA, DIRNSA also makes
+                                representations to support the certification. If the court determines that
+                                the statutory requirements for a certification have been met, it issues an
+                                order to this effect, and the collection may begin.
+
+
+                               TOP SECRET//COMINT//NOFORN//20320108                                       3
+
+
+                              TOP SECRET//COMINT//NOFORN//20320108
+
+
+I. Introduction to FAA        For this reason, NSA personnel who are going to be involved in the
+section 702 cont’d            collection, processing or dissemination of data gathered pursuant to
+                              Section 702 of FAA must understand the requirements and
+    c.   Individual certs     responsibilities associated with a certification to ensure they are acting
+         have unique          in accordance with the representations made to the FISC by the DNI,
+         handling rules.      AG and DIRNSA. In other words, the various parts of a certification lay
+                              out the rules of the road for collection and handling of data pursuant to
+                              FAA, and this training is designed to assist you in becoming familiar
+                              with their terms. (A certification may also contain representations made
+                              by other federal agencies that assist in the collection and/or are
+   d. AG/DNI have             authorized to receive the proceeds of what NSA is collecting pursuant to
+      issued topical certs    FAA. Their terms are only of peripheral interest to most NSA personnel,
+                              so they will not be discussed in great detail.)
+      i. 2008-A = Foreign
+         Gov’t (FG)           Although Section 702 of the FAA provides a framework of requirements
+                              for issuance of a certification, it does not say how that framework must
+     ii. 2008-B =             be used. To date, the AG and DNI have issued certifications that are
+         Counterterrorism     topically based: a certification that authorizes targeting directed at
+         (CT)                 foreign governments, factions, entities and foreign based political
+                              organizations (Certification 2008-A) and a certification that authorizes
+                              targeting directed at groups engaged in international terrorism or
+                              activities in preparation therefore (Certification 2008-B). Each will be
+6. Analysts concern:              discussed in turn.
+                                                              Since this video was recorded in December 2008, a FAA
+                                                              Certification 2009-C – WMD/Proliferation certification
+                                                              has been approved. Refer to pg. 14 of this document.
+   a. Authorized targets      Day to day Analysts’
+      (Exhibit F)             attention
+                              As described in the briefing, on a day-to-day basis, most analysts will
+                              need to be particularly concerned with:
+   b. Foreignness                            - the portions of the certifications that describe which
+      procedures                                 foreign intelligence targets have been authorized for
+      (Exhibit A)                                collection in general terms by the Attorney General
+                                                 and DNI (typically, “Exhibit F” to a certification),
+                                             - the procedures for determining that there is a
+   c. Minimization                               reasonable belief that a particular target is a non-US
+      procedures                                 person located outside the United States (typically
+      (Exhibit B)                                “Exhibit A” to a certification) and
+                                             - the minimization procedures that govern handling of
+                                                 US person (USP) information acquired in the course
+   d. Trained to know                            of collection directed at non-US persons reasonably
+      when a target fits                         believed to be located outside the US who fit within
+      the cert                                   the terms of the authorization (typically “Exhibit B”
+                                                 to a certification.)
+                              Thus, at the end of this training, NSA personnel should know how to
+                              find out whether a proposed target fits within the terms of a certification,
+
+
+                             TOP SECRET//COMINT//NOFORN//20320108                                                4
+
+
+                        TOP SECRET//COMINT//NOFORN//20320108
+
+
+                        know where to find the rules for targeting, and know where to find the
+                        rules for handling the US person information they acquire. Because the
+                        certifications and the associated rules are subject to change,
+                        understanding where to find NSA’s responsibilities and restrictions is
+                        every bit as important as becoming familiar with the specifics of their
+                        terms at the current time.
+
+II. Cert 2008-A         Certification 2008-A: Targeting Directed at
+Foreign Gov’ts          Foreign Governments and Similar Entities
+ 1. DIRNSA’s
+  Affidavit             DIRNSA’s affidavit
+    2008-A Affidavit
+                        DIRNSA’s affidavit to Certification 2008-A states the following:
+
+  a. Non-US person      NSA has adopted procedures that are reasonably designed to ensure that
+  b. Outside of the     all targeting is directed at non-US persons reasonably believed to be
+     United States      outside the United States (“Exhibit A”, described below)
+
+  c. Using US           This collection will be accomplished by a variety of means at switches
+     electronic         and other parts of the infrastructure of companies that provide electronic
+     communications     communications services to people abroad from within the United
+     carriers           States.
+
+  d. Purpose            The collection will seek to acquire foreign intelligence information
+   i. Foreign           concerning foreign governments, factions thereof and similar types of
+       intelligence     entities, and also states that a list of the entities that will be targeted is
+  ii. Concerning        included as “Exhibit F” (described below.) It also states that if NSA
+       Foreign Gov’t    wants to target a foreign government or other similar entity that is not on
+                        this list, it may do so, but it has to notify the AG and DNI within 5 days
+                        of implementing the targeting.
+
+  e. Minimize US        When NSA personnel come across information concerning US persons,
+     person info        they will follow minimization procedures attached to the certification
+                        (“Exhibit B”, described below)
+
+  f. CIA/FBI sharing    NSA may disseminate to CIA unevaluated data that comes from
+                        collection pursuant to this certification and that CIA requests in order to
+                        carry out its clandestine espionage and counterintelligence activities
+                        abroad.
+
+                        NSA may also disseminate to FBI, at FBI’s request, unevaluated data
+                        that comes from collection pursuant to this certification.
+
+
+                       TOP SECRET//COMINT//NOFORN//20320108                                         5
+
+
+                              TOP SECRET//COMINT//NOFORN//20320108
+
+
+2. Targeting Procedures         Targeting Procedures (Exhibit A)
+ (Exhibit A)
+    2008-A Exhibit A            These procedures address one of the central requirements of the FAA:
+                                determination that the targeting is limited to non-United States
+                                persons outside the United States. It does so in four parts.
+
+ a. Part I – Location           Part 1 – Location
+    i. Located outside of       Part 1 discusses how NSA will make a determination that a person
+        the United States       being targeted is located outside the United States. It notes that the
+   ii. Totality of              determination is made in light of the totality of the circumstances.
+        circumstances
+                                NSA analysts look at lead information they have received on the
+     1. Lead information        target; they conduct research in NSA databases available reports and
+                                collateral information, and they conduct technical analyses of the
+                                email addresses or other facilities to be targeted. They can use
+                                information from any one or a combination of these categories of
+                                information to determine that the potential target is outside the United
+                                States. Part 1 addresses each of these categories in greater detail,
+                                with examples of how they are applied to targeting of phone numbers
+                                and email addresses.
+
+     2. Seeking info            It also notes that when NSA is seeking to acquire communications
+        “about” a target        about the target that are not to or from the target, it will employ IP
+        – requires filters      filters or similar technology to ensure that the collection is directed at
+                                a party to communications reasonably believed to be outside the
+                                United States.
+
+     3. Presumption of          Part 1 also provides similar guidance on assessment of a potential
+        status based on         target’s status as a non-US person. It notes that information on a
+        location                potential target’s location is frequently useful in determining his
+                                status as well. It notes that in the absence of specific information
+                                regarding a potential target’s status, if a person is reasonably believed
+                                to be located outside the United States, he will also be presumed to be
+                                a non-US person, unless/until he can be positively identified as a US
+                                person or the nature or circumstances of his communication give rise
+                                to a reasonable belief to the contrary.
+
+     4. Target possesses        Because one of the things certified by the AG and DNI is that the
+        and is likely to        purpose of the collection is to gather foreign intelligence, part 1 also
+        communicate             addresses how NSA will assess whether the target possesses and/or is
+        foreign                 likely to communicate information of foreign intelligence value
+        intelligence            concerning a foreign power or foreign territory. NSA can not target

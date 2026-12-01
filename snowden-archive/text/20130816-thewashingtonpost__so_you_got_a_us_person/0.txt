@@ -1,0 +1,42 @@
+                                                     UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                                 (U) Lesson 4: So you got U.S. Person Information?
+      (U//FOUO)
+          How?                  What did you do?                              What do you do now?                                         Comment
+      Intentional     You deliberately targeted U.S. Person      x Stop collection immediately!                         You may not target, collect, or disseminate
+                      communications without authority.          x Cancel reports based on that collect.                U.S. person information without additional
+                                                                 x Notify your supervisor or auditor.                   authority.
+                                                                 x Write up an incident report immediately.             If collect on U.S. Person is needed, seek
+                                                                 x Submit the incident write-up for inclusion in your   additional authority if eligible and a valid
+                                                                   organization’s IG Quarterly input.                   foreign intelligence requirement.
+
+      Inadvertent You tasked/queried in raw SIGINT on a x Stop collection immediately!                                  If collect on U.S. Person is needed, seek
+                      target you believed to be foreign. You    x Cancel reports based on that collect.                 additional authority if eligible and a valid
+                      then learned the target is a U.S. Person. x Notify your supervisor or auditor.                    foreign intelligence requirement.
+
+                                                                 x Write up an incident report immediately.
+                                                                 x Submit the incident write-up for inclusion in your
+                                                                   organization’s IG Quarterly input.
+
+      Incidental      You targeted a legitimate foreign entity   x Apply USSID SP0018 minimization procedures. This does not constitute a USSID SP0018
+                      and acquired information/                  x Focus your report on the foreign end of the       violation, so it does not have to be reported
+                      communications to/from/about a U.S.          communication.                                    in the IG quarterly.
+                      Person in your results.                    x Obtain dissemination authority if you know your
+                                                                   customer set requires the U.S. Person identity up
+                                                                   front.
+
+      Reverse         You targeted a foreign entity who you  x Stop collection immediately!                             You may not reverse target.
+                      know communicates with a U.S. Person x Cancel reports based on that collect.                      If collect on U.S. Person is needed, seek
+                      on a regular basis just so you can get x Notify your supervisor or auditor.                       additional authority if eligible and a valid
+                      the communications of the U.S. Person.                                                            foreign intelligence requirement.
+                                                             x Write up an incident report immediately.
+                                                             x Submit the incident write-up for inclusion in your
+                                                               organization’s IG Quarterly input.
+                                                                                                                                                            (U//FOUO)
+
+
+OVSC1400, Dual Authorities (SIGINT/IA) Online Training Job Aid                                                                    Revised: 11.01.2011
+                                                     UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+

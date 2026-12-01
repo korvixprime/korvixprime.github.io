@@ -1,0 +1,219 @@
+      can target individuals reasonably believed to be non-US
+                             persons located outside the United States to acquire
+                             information concerning these entities. If NSA wants to
+                             target an individual who is reasonably believed to be a non-
+                             United States person located outside the United States in
+                             order to obtain information concerning a foreign power that
+                             fits within these definitions, but which is not on the list it
+                             may do so. However, it must notify the AG and DNI within
+                             5 days of implementing such targeting. The notification
+                             must include a description of the factual basis for NSA’s
+                             determination that the additional government, faction, entity
+                             or political organization is a foreign power that fits within
+                             the specified definitions in FISA.
+
+
+                 TOP SECRET//COMINT//NOFORN//20320108                                    12
+
+
+                    TOP SECRET//COMINT//NOFORN//20320108
+
+
+           FAA Certification 2008-B - Counterterrorism
+
+          (Targeting Directed at Foreign Terrorist Groups)
+
+1. DIRNSA’s Affidavit        DIRNSA’s affidavit
+                             The only difference between this affidavit and the affidavit for
+                             2008-A is that it reflects that the certification concerns a different
+The only difference from     set of targets. The collection in this case will seek to acquire
+2008-A is the TARGET         foreign intelligence information concerning groups engaged in
+SET                          international terrorism. Similar to 2008-A, the certification for
+                             foreign governments and similar entities, it states that a list of the
+                             terrorist groups that will be targeted is included as “Exhibit F”
+                             (described below). It also states that if NSA wants to target a
+                             foreign terrorist group that is not on this list, it may do so, but it
+                             has to notify the AG and DNI within 5 days of implementing the
+                             targeting.
+
+2. Targeting Procedures      Targeting Procedures (Exhibit A)
+ (Exhibit A)                 These procedures are the same as those for 2008-A.
+3. Minimization Procedures   Minimization Procedures (Exhibit B)
+ (Exhibit B)
+                             These procedures are the same as those for 2008-A.
+4. Target List
+ (Exhibit F)
+                             The foreign terrorist groups that are the subject
+                             of Certification 2008-B (Exhibit F)
+
+                             In 2008-B, the DNI and AG state that the foreign intelligence
+                             information to be acquired pursuant to the certification concerns
+                             terrorist groups that are foreign powers as defined in a specific
+The only difference from     part of FISA. They also state that the groups listed in Exhibit F
+2008-A is the TARGET         fit within this definition. This means that NSA can target
+SET                          individuals reasonably believed to be non-US persons located
+                             outside the United States to acquire information concerning these
+                             groups. If NSA wants to target an individual who is reasonably
+                             believed to be a non-US person located outside the United States
+                             in order to obtain information concerning a foreign terrorist group
+                             that fits within this definition, but which is not on the list it may
+                             do so. However, it must notify the AG and DNI within 5 days of
+                             implementing such targeting. The notification must include a
+                             description of the factual basis for NSA’s determination that the
+                             additional foreign terrorist group is a foreign power that fits
+                             within the specified definition in FISA.
+
+
+                  TOP SECRET//COMINT//NOFORN//20320108                                       13
+
+
+                           TOP SECRET//COMINT//NOFORN//20320108
+
+
+               FAA Certification 2009-C – WMD/Proliferation
+(Targeting Directed at Persons, Groups and Entities Involved in the Proliferation
+of Weapons of Mass Destruction, Advanced Conventional Weapons, Disruptive
+                   Technologies and their Deliver Systems)
+
+   1. DIRNSA’s Affidavit
+                                 DIRNSA’s affidavit
+                                 DIRNSA’s affidavit for 2009-C is quite different from those for
+   2009-C has no Exhibit F       2008-A and 2008-B. 2008-A and 2008-B contained lists of
+                                 specific targets, in an “Exhibit F” attached to the certifications.
+   Instead of identifying        2009-C does not contain a similar list. Instead, DIRNSA’s
+   target affiliations, 2009-C   affidavit describes the entities that can be targeted pursuant to
+   describes activities          this certification by giving examples of groups or persons that
+      1. Proliferating WMD       possess and/or are likely to communicate information
+                                 concerning one or more of the following activities: (1)
+     2. Supply of WMD parts      proliferating weapons of mass destruction (WMD), to include
+                                 nuclear, radiological biological or chemical weapons, their
+     3. Sales of disruptive      deliver means, and related materials or technology by state or
+        technologies             non-state actors (2) operating supplier networks used by state
+                                 and non-state actors to acquire WMD capabilities, delivery
+     4. Sales of advanced        means or related materials or technology, (3) developing, selling
+        conventional             or purchasing emerging and disruptive technologies that pose a
+        weapons                  threat to the United States, its people or its allies, or (4)
+                                 developing selling or purchasing advanced conventional
+                                 weapons that pose a threat to the United State, its people or its
+                                 allies.
+
+                                 The examples that are included in the affidavit are not the only
+                                 types of entities that may be targeted, but should be reviewed by
+                                 analysts who are interested in conducting targeting pursuant to
+                                 this certification. If a potential target falls clearly within one of
+                                 the descriptions, it is clearly suitable for tasking. However, the
+                                 key determinations are that the potential targets are reasonably
+                                 believed to be non-US persons located outside the United States
+                                 and that they possess and/or are likely to communicate
+                                 information concerning the 4 categories of activities listed
+   2. Targeting Procedures       above.
+      (Exhibit A)
+                                 Targeting Procedures (Exhibit A)
+                                 These procedures are the same as those for 2008-A.
+
+
+                         TOP SECRET//COMINT//NOFORN//20320108                                       14
+
+
+                     TOP SECRET//COMINT//NOFORN//20320108
+
+
+3. Minimization Procedures
+                              Minimization Procedures (Exhibit B)
+   (Exhibit B)
+                              These procedures differ in two relatively minor ways from the
+                              minimization procedures for 2008-A and 2008-B. Both of
+   Focus on Section 8         these differences appear in section 8. First, they make it clear
+   1. NSA may                 that NSA may disseminate intelligence reports that contain
+      dissemination           properly minimized US person information to foreign
+      instruction             governments, and that any dissemination of US person
+                              information to a foreign government must be done in a manner
+                              consistent with subsections 6(b) and 7 of the minimization
+                              procedures…essentially the same rules that govern
+                              dissemination of US person information to other federal
+                              agencies. Because NSA always interpreted this portion of the
+   2. Expanded NSA            minimization procedures in this manner, this “clarification”
+      capability to obtain    has no meaningful practical consequences. Second, they
+      technical and           expand NSA’s capability to obtain technical and linguistic
+      linguistic assistance   assistance from foreign governments beyond the Second
+                              Parties. The conditions and limitations under which such
+                              assistance may be sought/provided remain unchanged, but as
+                              long as they are met, NSA may obtain the assistance from
+                              other foreign governments as well.
+
+
+                   TOP SECRET//COMINT//NOFORN//20320108                                    15
+
+
+                    TOP SECRET//COMINT//NOFORN//20320108
+
+
+     FAA Certification 2009-A - Foreign Governments
+
+(Targeting Directed at Foreign Governments and Similar Entities)
+
+ Changes from 2008-A:        This certification replaced certification 2008-A. The list of
+                             governments/entities in Exhibit F is slightly different from
+    Exhibit F is updated     that which was included in the 2008 version. As always, if
+                             an analyst wants to target a selector pursuant to this
+                             certification, he should make sure that the targeting concerns
+                             a listed entity. NSA may modify the list by notification to
+    New method to update     the Attorney General and Director of National Intelligence
+    Exhibit F target list    within 5 business days of implementing collection directed at
+                             an entity that does not appear on the list, but that is not a
+                             decision that can be made by an individual analyst.
+                             Questions about modifying the list should be addressed to the
+                             OGC.
+
+                             The only other somewhat significant difference between
+                             2008-A and 2009-A is a change in the calculation of some
+    Some notifications are   requirements for notification. In 2008-A, NSA was required
+    changed from             to notify the AG and DNI of additions to the list in Exhibit F
+    “7 days” to              within “7 days”. NSA was also required to inform DOJ and
+    “5 business days”        the ODNI of certain incidents of noncompliance with the
+                             targeting procedures as well as inadvertent targeting of
+                             persons located inside the US within “7 days.” All of these
+                             requirements have been changed to “5 business days” in
+                             2009-A to ensure consistent calculation of the timeframes for
+                             notification.
+
+
+                   TOP SECRET//COMINT//NOFORN//20320108                                 16
+
+
+                  TOP SECRET//COMINT//NOFORN//20320108
+
+
+        FAA Certification 2009-B - Counterterrorism
+      (Targeting Directed at Foreign Terrorist Groups)
+Changes from 2008-B:
+                            This certification replaced certification 2008-B. The list of
+   Exhibit F is updated     terrorist groups in Exhibit F is slightly different from that
+                            which was included in the 2008 version. As always, if an
+                            analyst wants to target a selector pursuant to this
+                            certification, he should make sure that the targeting
+   New method to update     concerns a listed terrorist group. NSA may modify the list
+   Exhibit F target list    by notification to the Attorney General and Director of
+                            National Intelligence within 5 business days of
+                            implementing collection directed at a group that does not
+                            appear on the list, but that is not a decision that can be made
+                            by an individual analyst. Questions about modifying the list
+                            should be addressed to the OGC.
+
+                            The only other somewhat significant difference between
+   Some notifications are   2008-B and 2009-B is a change in the calculation of some
+   changed from             requirements for notification which mirrors the change
+   “7 days” to              made in 2009-A (discussed above). In 2008-B, NSA was
+   “5 business days”        required to notify the AG and DNI of additions to the list in
+                            Exhibit F within “7 days”. NSA was also required to
+                            inform DOJ and the ODNI of certain incidents of
+                            noncompliance with the targeting procedures as well as
+                            inadvertent targeting of persons located inside the US
+                            within “7 days.” All of these requirements have been
+                            changed to “5 business days” in 2009-B to ensure consistent
+                            calculation of the timeframes for notification.
+
+
+                TOP SECRET//COMINT//NOFORN//20320108                                    17
+
+

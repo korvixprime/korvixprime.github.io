@@ -1,0 +1,367 @@
+ing the event.
+
+       (U//FOUO) The team received invaluable assistance from the Joint Personnel
+Recovery Agency (JPRA) which played a primary role in repatriating the crew. JPRA
+personnel provided unique insight on the Hawaii debriefings and trained assessment team
+members on interview techniques and processes. The JPRA psychologist who
+accompanied the crew in Hawaii was also present with the team and the crew throughout
+the Maryland re-interviews.
+
+        (C) Further examination of returned EP-3E systems and other carry-on materials
+may yield additional insight into the PRC's success in exploiting this compromise. The
+Commander, Naval Security Group, is responsible for coordinating analysis and reporting
+of any subsequent findings developed from examination of the recovered EP-3E. Also,
+continued vigilance by the Intelligence Community for signals, human, and imagery
+intelligence that might indicate that the PRC is using data gleaned from this compromise
+is prudent.
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    3
+
+
+TOP SECRET//COMINT//NOFORN//X1
+
+
+TOP SECRET//COMINT//NOFORN//X1
+              4
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+3.0    (U) Collision Incident Summary
+        (S//SI) At 1947Z on 31 March 2001, an EP-3E aircraft (Bureau Number 156511)
+departed Kadena Air Base, Okinawa, Japan, with 24 crew members onboard for a
+scheduled CINCPACFLT-tasked Sensitive Reconnaissance Operations (SRO) mission in
+the South China Sea. The crew's primary tasking was to monitor the signals environment
+of the People's Republic of China (PRC), with emphasis on PRC South Sea Fleet tactical
+communications, radars, and weapons systems.
+
+        (S//NF) The mission aircraft proceeded southwest from Okinawa to SRO track
+5Q2002 (Figure 1), flying west between Taiwan and the Philippines before following the
+coastline of the PRC past Hong Kong toward Hainan Island. The mission aircraft then
+flew steadily in a southwesterly direction approximately 60 nautical miles (nm) off the
+coast of Hainan Island in international airspace. Activity was light, with only Early
+Warning and Air Traffic Control radars and routine military communications checks
+intercepted. The EP-3E was steady on course 220 at 22,500 feet, flying at an airspeed of
+185 knots. Weather was clear with seven-mile visibility and a broken cloud layer at
+15,000 feet.
+
+        (S//SI) Beginning at approximately 0043Z, Chinese linguists aboard the EP-3E
+and operators at the Kunia Regional Security Operations Center (KRSOC) intercepted
+activity on Lingshui Airfield's primary frequency. The activity included ground
+controller and pilot communications checks, fighter pre-flight activities, takeoff
+
+
+                                         Figure 1
+                                (S//NF) SRO Track 5Q2002
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    5
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+sequence, and ground-controlled intercept. At this time the EP-3E was approximately 70
+nm due east of Lingshui near the end of its outbound leg and approaching its turnpoint to
+return to base. Between 0048Z-0049Z both the mission aircraft and KRSOC issued
+advisories on the PRC reaction to the presence of the EP-3E. At 0051Z, the mission
+aircraft acknowledged receipt of the KRSOC advisory via secure satellite
+communications.
+
+        (C) The EP-3E reported visual contact with two F-8 II fighters at 0055Z. The
+Mission Commander and Senior Evaluator decided to make the last turn to the northeast
+early, before the fighters moved closer to the EP-3E. The Mission Commander initiated
+a slow left turn, steadying on course 070 by 0100Z. During the turn, the PRC fighters
+maintained a distance of approximately one mile from the EP-3E.
+
+        (C) At approximately 0102Z, one fighter commenced the first of three distinct
+approaches to the mission aircraft from its left rear quarter while the other fighter
+maintained station approximately one half-mile behind, below, and to the left of the
+mission aircraft. On the first approach, the fighter closed to within ten feet of the mission
+aircraft. The PRC pilot rendered a salute and fell back to approximately 100 feet off the
+left wing of the EP-3E. At 0103Z, the same fighter approached the mission aircraft a
+second time, closing to within five feet. While in close formation with the mission
+aircraft, the PRC pilot was observed with his oxygen mask unfastened, gesturing to the
+EP-3E. The fighter then fell back to approximately 100 feet off the left wing.
+
+        (S//SI) At 0104Z, the PRC fighter closed on the mission aircraft again, exhibiting
+a much greater closure rate than in the previous two approaches. In an apparent
+maneuver to decrease his closure rate, the PRC pilot increased his angle of attack.
+Although the maneuver did decrease the closure rate, it placed the fighter directly below,
+and in very close proximity to, the EP-3E's left wing. At 0105Z, the PRC pilot reported
+that he was unable to maneuver and was being sucked in by the EP-3E.
+
+        (C) At 0105Z, the F-8 II impacted the EP-3E's left outboard propeller just forward
+of the F-8 II's vertical stabilizer. The resulting structural damage caused the F-8 II to
+break in half and lose controlled flight. At the time of the collision, the EP-3E was flying
+on autopilot, straight and level. Debris from the PRC fighter impact destroyed the
+EP-3E’s nose cone and damaged the number 1 and number 3 propellers and the number 1
+engine. This damage caused the EP-3E to roll left nearly inverted and descend
+uncontrolled more than 8000 feet before the pilot recovered partial control. Unable to
+maintain altitude or cabin pressurization, the EP-3E continued to descend another 6000
+feet before full control was regained. The collision of the two aircraft occurred near
+position 1735N 11055E, approximately 70 nm southeast of Hainan Island.
+
+        (C) While still in the dive, the Mission Commander ordered the crew to prepare to
+bail out. Then, with partial control restored but the aircraft still losing altitude, the
+Mission Commander gave the order to prepare to ditch. At 0113Z, the aircraft issued a
+MAYDAY call via its secure satellite communications and indicated a mission abort, on
+course 300 degrees at 240 knots. Once the flight crew was able to maintain altitude at
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     6
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+8000 feet, they weighed their bail out and ditching options. Given the uncertainty of the
+crew's chance of surviving a bailout and the low likelihood of the damaged and difficult-
+to-control EP-3E surviving a ditching attempt, the Mission Commander elected to try to
+land the aircraft.
+
+        (C) The nature of the damage to the number 1 engine and the unknown extent of
+damage to the rest of the aircraft dictated that a landing take place as soon as possible,
+before the aircraft's condition further deteriorated. The navigator directed a course to
+Lingshui Airfield, where the pilot made a successful no-flap landing at 0134Z. No crew
+was injured during the incident. At 0141Z, the mission aircraft reported, "On deck at
+Lingshui," via secure satellite communications.
+
+        (C) Prior to landing, repeated EP-3E MAYDAY calls and requests for assistance
+on an international distress frequency (243.0 MHz) went unanswered by PRC controllers
+at Lingshui. Continuing attempts to contact the tower without success, the EP-3E
+conducted a clearing pass over the airfield at Lingshui before landing. Upon landing, the
+aircraft taxied under truck escort, parked off the edge of the runway and continued
+running engines for approximately ten minutes before shutting down. Approximately
+20-24 PRC military personnel were in the vicinity of the EP-3E, six to eight of whom
+were armed with bolt-action weapons. The PRC military personnel did not point
+weapons at the aircrew, but the Mission Commander assessed that they were getting
+impatient. At approximately 0200Z, the Mission Commander ordered the crew to
+deplane, placing the crew and the aircraft in PRC control.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     7
+
+
+TOP SECRET//COMINT//NOFORN//X1
+
+
+TOP SECRET//COMINT//NOFORN//X1
+              8
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+4.0     (U) SIGINT Review and Assessment
+4.1     (U) Key Findings
+
+           (S) Potential damage to tactical U.S. SIGINT capabilities against the PRC
+            from the compromise of tactical sources and methods is assessed to be
+            medium.
+           (S) Potential damage to overall U.S. SIGINT capabilities against the PRC as a
+            result of materials compromised is assessed to be low.
+           (S//SI) The greatest potential for PRC intelligence gains is in the area of
+            analyzing and potentially emulating U.S. COMINT signals analysis
+            equipment and methodology, especially the LUNCHBOX PROFORMA
+            processor and MARTES analysis tools.
+           (S//SI) The fact of the U.S. ability to acquire and locate signals associated
+            with PRC submarines was compromised.
+           (S//SI) National-level U.S. SIGINT (e.g., Special Collection Service,
+            Overhead, Clandestine SIGINT) sources and methods were not compromised.
+           (S//SI) As of July 2001, the U.S. Cryptologic System has not detected any
+            changes to PRC or other countries' communications resulting from the EP-3E
+            compromise.
+           (S//SI) Compromised signals processing capabilities will not allow the PRC to
+            make any advances in exploiting U.S. encryption systems, nor will it allow the
+            PRC to discover any flaws in the protection of its own communications.
+           (U//FOUO) There was no configuration management process in place for
+            control and inventory of deployed SIGINT materials and equipments.
+
+4.1.1          (U) Introduction
+
+        (S//SI) The EP-3E carried a complete complement of SIGINT materials and
+equipments necessary to conduct its SRO mission against the PRC. In addition to
+installed equipment, six carry-on computers were onboard. The most potentially
+damaging compromised items were the carry-on LUNCHBOX PROFORMA processor
+and a laptop computer with MARTES software tools for collecting, analyzing, and
+processing signals. The aircraft also had an extensive inventory of SIGINT
+documentation in both hardcopy and electronic media. All SIGINT materials believed
+compromised are listed in Appendix B.
+
+       (S//SI) Damage to tactical U.S. SIGINT efforts against the PRC as a result of
+materials compromised is assessed to be medium. Tactical collection –those missions
+conducted by mobile collection platforms such as the EP-3E– represents only one facet of
+the overall cryptologic system sources and methods. Information on national-level U.S.
+SIGINT collection sources and methods, such as the Special Collection Service,
+Overhead, or Clandestine SIGINT, was not compromised. Additionally, SIGINT sources
+and methods of Second and Third Party foreign partner nations were not compromised.
+Overall damage, therefore, to U.S. SIGINT efforts against the PRC as a result of
+materials compromised is assessed to be low.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     9
+
+
+                         TOP SECRET//COMINT//NOFORN//X1
+
+
+      (S) This section reviews potential damage to the U.S. SIGINT system by first
+examining Communications Intelligence (COMINT), and then Electronic Intelligence
+(ELINT). Both equipment (e.g., carry-on computers, installed equipment) and
+documentation (e.g., technical data, working aids, crew notes) are discussed.
+
+4.2       (U) COMINT Equipment and Documentation
+
+        (U//FOUO) This section focuses on COMINT, including PROFORMA. The two
+most sensitive systems onboard, LUNCHBOX and MARTES, are discussed in this
+section.
+
+4.2.1            (U) Findings
+
+             (C) All data and software on both the SCARAB computer containing the
+              LUNCHBOX PROFORMA processor and the laptop containing MARTES
+              signals analysis tools were compromised.
+             (S) Overall, compromised PROFORMA-related material could provide the
+              PRC with an understanding of U.S. PROFORMA exploitation capabilities.
+             (S//SI) Compromised working aids and PROFORMA-related USSIDs provide
+              detail about Russian-designed PROFORMA signals used in North Korea,
+              Russia, Vietnam, and possibly the PRC.
+             (S//SI) A tape containing enciphered and unenciphered PRC Navy
+              communications was compromised.
+             (S//SI) SIGINT technical information, such as Signals Operating Instructions
+              (e.g., frequencies, call signs, and target identification data) and information
+              from 23 USSIDs or excerpt of USSIDs were compromised.
+             (S) Compromised COMINT documentation included collection tasking
+              instructions, working aids, and notes focused on Far East Asian targets, as
+              well as detailed crew member Job Qualification Requirements (JQR).
+             (S//SI) The most sensitive documentation compromised was collection
+              requirement tasking against specific PRC military datalink and microwave
+              signals. This material provides insight into U.S. exploitation of these signals.
+             (S//SI) Compromised tasking instructions revealed that the U.S. has acquired
+              data on an advanced PRC communications system still under development.
+             (S//SI) U.S. knowledge, at the SECRET//COMINT level, of the PRC
+              Submarine Launched Ballistic Missile program was compromised.
+             (S) Compromised SIGINT equipment and material may prompt the PRC to
+              initiate or expedite COMSEC enhancements.
+
+4.2.2            (U) COMINT Equipment
+
+       (U//FOUO) COMINT equipment onboard consisted of three carry-on computers
+(the SCARAB computer and two laptops) and installed COMINT equipment.
+
+4.2.2.1          (U) LUNCHBOX PROFORMA Processor
+
+                         TOP SECRET//COMINT//NOFORN//X1
+                                       10
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+        (S) PROFORMA signals are digital command and control data communications
+that relay information and instructions to and from radar systems, weapon systems (e.g.,
+surface-to-air missiles, anti-aircraft artillery, fighter aircraft), and control centers.
+Exploitation of this information provides U.S. and allied warfighters nearly instantaneous
+situational awareness data from a target country's radar systems. This information
+supplements U.S. sensor systems while providing insight into the target country’s
+decision process.
+
+       (S//SI) For this particular mission, the Science and Technology (S&T) Operator
+was tasked to collect and process PROFORMA signals possibly associated with PRC
+SA-10 surface-to-air missiles and PRC short-range air navigation. The SCARAB
+portable computer loaded with the LUNCHBOX PROFORMA processor (Figure 2) was
+used for this task. The LUNCHBOX processor provides unique capabilities to process
+worldwide PROFORMA signals and contains electronic media documentation pertaining
+to many of those signals.
+
+
+                                        Figure 2
+                      (C) Recovered LUNCHBOX PROFORMA processor
+
+        (S//SI) The LUNCHBOX processor's capabilities are substantial. Its software can
+process 40 worldwide PROFORMA signals; some teleprinter and pager signals; U.S.
+unmanned aerial vehicle datalink signals (for the HUNTER and PREDATOR UAVs);
+and the Joint Air to Surface Stand Off Missile (JASSM) datalink. The PRC is known to
+use two of the signals resident in LUNCHBOX. Additionally, LUNCHBOX contained
+detailed working aids for 29 of the 40 PROFORMA signals.
+
+       (S//SI) Two PROFORMA-related USSIDs (212 and 342) –stored on electronic
+media that was possibly compromised– and several working aids provided detail about
+Russian-designed PROFORMA signals used by North Korea, Russia, Vietnam, and
+possibly the PRC. This material detailed the association of signals to specific weapon
+systems.
+
+4.2.2.2        (U) MARTES
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    11
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+        (S) MARTES is the name of a set of software tools for collecting, analyzing, and
+processing signals and was loaded on a laptop computer. A new version of MARTES is
+released approximately every six months, and it is generally divided into COMINT,
+FISINT, and ELINT tools. The COMINT version (1999.0.2) of MARTES was used for
+this deployment and was classified TOP SECRET//COMINT. It contained source code,
+executable, help, signal parameter files, tutorials, and sample signals. Some of the
+sample signals were simulated data while others were real-world intercept.
+
+       (S) The MARTES laptop also included a Radio Signals Notation (RASIN)
+Manual, RASIN Working Aid, and associated materials. Together, the RASIN manual
+and the aforementioned files provided a comprehensive overview of how the U.S.
+Cryptologic System exploits an adversary’s signal environment.
+
+        (S//SI) A portable, digital player/recorder used to collect the signals analyzed by
+MARTES contained a tape of 45 minutes of enciphered and unenciphered PRC Navy
+communications. The unenciphered portions carried speech segments that identified
+PRC communicants. When emergency destruction procedures caused the recorder to lose
+power, the tape was locked in the recorder’s drive. The digital recorder was returned on
+the recovered EP-3E; however, the tape had been removed.
+
+4.2.2.3        (U) Other COMINT Equipment
+
+     (C) In addition to the carry-on SCARAB computer and MARTES laptop, other
+COMINT equipment included the integrated COMINT collection system and the
+COMINT Supervisor's laptop computer.
+
+        (S) The integrated COMINT collection system onboard the EP-3E consisted of
+antiquated HF, VHF, and UHF receivers, a rudimentary signal distribution network, and
+narrowband cassette recorders. The COMINT collection system used the ALD-9 antenna
+and processor package. System display and control terminals did not have the capacity to
+store classified COMINT information. This equipment suite contained no sensitive
+technologies, and presents no compromise concern. The COMINT Supervisor's laptop
+contained technical data, USSIDs, and other COMINT documentation.
+
+4.2.3          (U) Documentation
+
+4.2.3.1        (U) USSIDs
+
+        (C) Twenty-three United States Signals Intelligence Directives (USSIDs) or
+excerpts of USSIDs were onboard the EP-3E, either in hardcopy or on electronic media
+(see Appendix B for a complete listing). USSIDs are directives issued by DIRNSA as
+official policy documents governing SIGINT activities and resources. Separate series of
+USSIDs cover basic SIGINT guidance; collection; processing of raw intercept data;
+requirements, reporting and distribution; and tasking for specific cryptologic activities.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     12
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+4.2.3.2        (U) COMINT Documentation
+
+        (S//SI) EP-3E cryptologic technicians had a variety of technical aids, tasking
+documents, and SIGINT governing documents to assist them in collecting PRC tactical
+communications from coastal and inland units in the South China Sea. This
+documentation outlined specific PRC units of interest to the U.S. and provided detailed
+information on Signals Operating Instructions (e.g., target frequencies, call signs), order
+of battle,

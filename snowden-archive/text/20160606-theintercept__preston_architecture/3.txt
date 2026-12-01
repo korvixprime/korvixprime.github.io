@@ -1,0 +1,360 @@
+ch gain SECRET accreditation for their interception services may
+connect directly to the LI network, while those that cannot be accredited are
+connected using a diode. A number of mobile operators are connected the collection
+domain. No common handover agreement has been made with mobile providers, so
+each provider connects to the collection domain via a HMGCC managed mediation
+unit.
+The NHIS 1.1, NHIS 1.5 and NHIS 2 handovers are approved for delivery of intercept
+on this network.
+                                                          23 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                 SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+6.3       Supplementary domain
+The LOCHNVAR project is intending to migrate circuit-switched intercept from
+existing (circuit-switched) handover to an NHIS 2 handover.
+                                                                                                            Point of delivery for
+                                                                                                             converted legacy
+                                                                                                                 intercept
+
+
+                                   Media
+ Legacy voice                                                          LI network
+                                 conversion
+    CSPs                                                        supplementary domain
+                                    unit
+
+
+The supplementary domain is intended for this purpose. A separate domain is used
+for security reasons.
+
+6.4      Delivery domain
+
+
+                                                      LI network
+                                                   collection domain
+                                                                             NTAC offer an intercept
+                                                                              processing service for
+                                                                                   agencies.
+
+
+                     Active LI
+                                                        NTAC
+                      CSPs
+
+                                                                                         Point of delivery for
+                                                                                         processed intercept
+
+
+                 Active LI CSPs cannot
+                  be delivered “raw”.                 LI network
+                 They are delivered to              delivery domain
+                    agencies via the
+                  processing centre.
+
+
+The processed domain allows delivery of processed data to agencies. NTAC offer a
+processing service for agencies, capable of processing raw data from the collection
+domain, and delivering it on the delivery domain. The delivery domain is also used for
+Active LI sources which are delivered to NTAC in processed form. Such sources
+have no raw form, and so cannot be presented in accordance with an NHIS
+handover.
+
+
+                                                       24 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                 SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+6.5      Other sources
+The interception of a leased line under RIPA 8(1) is a more complex warrantry
+scenario. There is no standard LI handover for a leased line2, and so delivery would
+not take place via NTAC-managed interception processes. Typically, a leased line is
+delivered on a bespoke network, or copied through the MONACO delivery networks
+to the narrowband processing systems. There are no specific PRESTON features to
+this processing scenario, and no new capabilities are required as a result.
+GCHQ has, as an option, the ability to use RIPA section 11 to deploy an intercept
+probe outside of NTAC’s management. A bespoke delivery network would be needed
+to get the data to us.
+
+6.6      Application layer handover
+There is presently no support for a number of application layer handovers for which
+requirements exist. For example, in certain CSPs, email or HTTP proxy interception
+is performed, however there is no defined handover for this form of intercept: NHIS
+1.1 is used currently.
+The definition of a handover standard achieves two key things: Firstly, there is an
+agreed mechanism to present the intercept data to the LEMF from the CSP.
+Secondly, there is a clear set of requirements on the CSP which specify what must
+be intercepted.
+As there is no defined handover for e.g. an HTTP proxy interception, there is no way
+to be certain that the intercept will be correctly presented, or that the intercept will be
+derived in a useful way.
+Consider an application layer probe deployed on a network which is removed from
+the target.
+                                                                 service
+
+
+                           access network                  service network
+
+
+                                               probe
+                                                                                    LI delivery
+                             target
+                                                                                     network
+
+
+The probe is likely not integrated with the ISP network, and so must deduce the
+presence of a target’s communications by studying the protocols which make up the
+
+2
+ ETSI TS 102 815 defines a layer 2 handover mechanism which may be appropriate for a leased line,
+but this is not a standard handover in the UK.
+                                                       25 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                            SECRET STRAP 1
+                                               UK EYES
+
+
+                                        SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                     Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                 5 July 2007
+target communications e.g. by studying the application layer protocols.
+Consider a typical protocol stack.
+                       physical             link   network   transport    session           presentation   application
+
+
+The application layer protocols may be at the top of stack of complex protocols, and
+so a number of packet decoding steps may be required to get from network packets
+to application layer PDUs.
+In practice, this means that a target’s communications may be dispersed across a
+number of network packets, and that the target’s communications may be
+interspersed with communications which are not from the target.
+                   some packets contain data
+                  belonging to innocent parties
+
+
+                                                                    target data is contained in a
+                                                                       number of IP packets
+
+
+The typical LI handover is at the network packet layer (i.e. IP packets), and yet this
+handover may not offer the correct precision required to exactly capture a target’s
+communication.
+I must conclude that, with the increasing use of application layer probes, that we
+need to work with NTAC and the other agencies to ensure handover mechanisms are
+defined which allow capture of target communications with application layer probes.
+
+
+                                                              26 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                   SECRET STRAP 1
+                                                      UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                 Sigmod/00007CPO/4502/SIG011000/05
+                                                                                             5 July 2007
+7         LOGICAL VIEW: PROCESSING
+
+7.1       Processing
+The PRESTON processing system consists of two subsystems: PRESTON stream
+and PRESTON processed data.
+
+                                                            <<system>>
+                                                             PRESTON
+                                                             processing
+                                                       (fro m De sign Model)
+
+
+                                         <<subsystem>>                      <<subsystem>>
+                                        PRESTON stream                        PRESTON
+                                      (from Desi gn Model)                  processe d data
+                                                                         (from Design Model)
+
+
+PRESTON stream is the primary system: it realises the bulk of the use cases, and
+meets the majority of the system requirements. PRESTON processed data is used to
+handle the cases where intercept cannot be delivered in a stream, perhaps because
+a file or message-based interception is used, in which case it is not possible to
+intercept the target’s raw IP streams. The processed data subsystem exists to
+receive data from NTAC’s PDO (Processed Data Output) service. The PDO service
+supplied by NTAC is positioned by NTAC to be the primary mechanism for delivery of
+intercept to NTAC’s agency customers.
+For this purpose, NTAC makes available to its customers a specification for the
+service interface. The output format is referred to as MIME/CCDF, and is derived
+from the GDR ICD used internally within GCHQ. MIME/CCDF carries CCDF 4.1
+payloads to describe meta-data.
+While NTAC positions PDO as the primary service available to agencies, GCHQ’s
+needs are such that it primarily intends to use NTAC’s raw data service, where raw
+data is delivered to the agency directly from the point of intercept.
+Our justification for using the raw service is that:
+         We have more advanced processing facilities, which are necessary for us to
+          use, since our PRESTON targets typically require more complex processing
+          than that required for other UK targets.
+         We use (broadly) the same GCHQ-developed processing equipment to that in
+          use by NTAC, so our use of the raw service doesn’t undermine NTAC’s
+          investment in our products, as the majority of the developments we produce in
+          support of the raw processing will be made available for NTAC to use.
+         Our need to analyse the data using SD techniques requires that raw data be
+          made available to the SD community. GCHQ regularly performs collection or
+                                                             27 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ o
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                 SECRET STRAP 1 UK EYES
+PRESTON Architecture                                               Sigmod/00007CPO/4502/SIG011000/05
+                                                                                           5 July 2007
+          survey development activities on behalf of other agencies, and this is only
+          possible by having a dedicated processing system.
+
+7.2       Stream Subsystem
+
+7.2.1 Overview
+The purpose of the stream subsystem is to accept raw unprocessed data from the LI
+network Collection Domain (CD), apply processing, and deliver the processed data to
+Offline Processing.
+
+                                                      <<subsystem>>
+                                                     PRESTON stream
+                                                    (from Design Model )
+
+
+                   <<subsyste m>>                       <<subsystem>>                      <<subsystem>>
+                    Stream router                        Stre am di ode                 Intercept processing
+                 (from Design Model)                 (from Desig n Mode l)              (from Design Model)
+
+
+The stream subsystem consists of three components:
+         The stream diode, which provides the security protection between the LI
+          network, and GCHQ’s internal networks.
+         The stream router, which routes the LI, streams to the various processing
+          elements.
+         The intercept processing system (TERRAIN) which processes the LI stream to
+          resulting intercept items.
+The stream input diode interfaces directly with the LI network. The stream output
+diode interfaces directly with the NHIS router via GCNet. The two nodes are
+connected via an optical one-way interface allowing communication in one direction
+only. The one-way network is managed using the NHIS diode software developed by
+TPS.
+
+
+                                                        28 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                           SECRET STRAP 1
+                                              UK EYES
+
+
+                                              SECRET STRAP 1 UK EYES
+PRESTON Architecture                                                                              Sigmod/00007CPO/4502/SIG011000/05
+                                                                                                                          5 July 2007
+
+                                                                                                                                         NHIS router
+                                                                                                                                            (SD)
+
+
+                                    LI network                                                                                           NHIS router
+                            supplementary domain                                                                                          (CESG)
+
+
+                                                                                                          NHIS router
+                                                                                                                                           TERRAIN
+                                                                                                                                            TERRAIN
+                                    LI network                                                           (operational)
+                                  collection domain
+
+
+7.2.2 The stream diode
+The stream diode, is a managed interface which permits NHIS intercept streams to
+be delivered from a lower-security to a higher-security network. Intercept is allowed
+to pass to the higher security network, but data may not pass in the other direction.
+Thus, the security of the higher security network is not compromised.
+
+
+    Low security                                                                                                                    High security
+                                                                         Diode
+      network                                                                                                                         network
+
+
+The components of the stream diode are shown below:
+
+                                                                                      <<subsystem>>
+                                                                                       Stream d iode
+                                                                                   (from Design Model)
+
+
+           NHIS 1.1 input proxy       NHIS 1.1 output proxy                                              NHIS 2 input proxy    NHIS 2 output proxy    NHIS diode status
+
+
+                                                                                                                                                     Diode status interface
+
+                        NHIS 1.1 receiver                                                                             NHIS 2 receiver
+
+
+                                                       NHIS 1.5 input proxy         NHIS 1.5 output proxy
+
+
+                                                                    NHIS 1.5 receiver
+
+
+                                                                                   29 of 47
+ This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+other UK information legislation. Refer disclosure requests to GCHQ on
+
+                                                              SECRET STRAP 1
+                                                                 UK EYES
+
+
+                                SECRET STRAP 1 UK EYES
+PRESTON Architecture                                             Sigmod/00007CPO/4502/SIG011000/05
+                                                                                         5 July 2007
+
+
+The stream diode software consists of a set of proxies, which allow NHIS streams to
+transit over a one-way optical network. There is a set of proxies (input and output) for
+each NHIS protocol variant. The input proxies convert the NHIS streams to a private
+protocol form which can pass over the one-way network. The output proxies convert
+the private protocol back to the correct NHIS stream format.
+The input and output proxies communicate with a monitoring process which tracks
+the state of all processes. The status monitor can thus report on the failure of a
+process on the input and output sides of the diode, or the failure of the one-way
+optical link.
+
+
+                                     input side                           output side
+
+                                    NHIS 1.1 input                          NHIS 1.1
+                                       proxy                               output proxy
+
+
+                                    NHIS 1.5 input                          NHIS 1.5
+   Low security                        proxy                               output proxy                   High security
+     network                                                                                                network
+                                     NHIS 2 input                          NHIS 2 output
+                                        proxy                                 proxy
+
+
+                                                                          Status monitor
+      transmitter                                           

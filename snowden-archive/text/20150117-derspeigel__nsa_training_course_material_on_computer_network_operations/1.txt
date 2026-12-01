@@ -1,0 +1,421 @@
+       208 100.00%      2588 100.00%             Iran
+CIV              70    33.65%    1059   40.92%
+                                                          Afghanistan
+NAVY             52    25.00%     674   26.04%
+AF               44    21.15%     343   13.25%            Pakistan
+ARMY             29    13.94%     376   14.53%            India
+USMC             11     5.29%     108    4.17%            Iraq
+USCG              2     0.96%      28    1.08%
+                                                          Counterterrorism
+                       NAVY                               Cyber
+                Operators       Ops Conducted             Counterintelligence   (CCI)
+NAVY             52 100.00%       674  100.00%
+NIOC-M           28    53.85%     292   43.32%             Supporting Roles
+NIOC-T           10    19.23%     133   19.73%            ROC Senior Watch
+NIOC-G            8    15.38%     107   15.88%
+                                                          Officers
+NIOC-H            6    11.54%     142   21.07%
+                                                          Development
+                       TOP SECRET//SI//REL   TO USA r AUS, CAN, GBR,   NZL
+
+
+"1
+
+      - MAC: Mission Aligned Cell - puts analysts and operators together to increase target familiarity and
+        efficiency of operations
+nAm        • Joint military and civilian entity
+
+
+                     Z.
+      IrtMtHJMuFhKArtdMUJ'
+                                _     Directo
+                      Target Example:
+Current TAO Targets
+-   Political
+          ^^^^^leadership        to include Ministry of
+           Interior, Parliament Members, and
+           Presidential Palace
+-   Military
+      •   Former Commander of |         Common Border
+          Force
+      •   Col.                         IT Directorate
+      •   Gen.                        Medical Commanc
+      •   G e n . ^ ( a f f i l i a t i o n unknown)
+      •   Col.                  Instructor, Army Staff
+          and Command College
+      •   Lt.                         Defense Ministry
+
+
+Recent Reporting
+-             Armed Forces Reviewed
+    Personnel Issues Regarding Retirement,
+    Communications, and Health Care
+
+
+I , AUS, CAN, GBR, NZL
+
+
+                                                         SECRET//COMINT//REL            TO USA, AUS, CAN, GBR, NZL
+                                                                 I I l l U l IliciLI
+
+
+            FLEET FOCUS                                                                                                                     JOINT FOCUS
+
+      Framework and                                                                                                                 Navy support to joint
+      support for Navy                                                                                                              priorities
+      requirements
+
+
+Provides structure                to
+                                                                                                                                            A Structure supports
+develop holistic            Navy                                                                                                                manning requirements
+      capability                                                 Support five (5) Combined Task Elements                                           levied on Navy
+                                 Fl      -
+                                               CTE
+                                             1060.1.1.1
+                                                             L
+                                                                     CTE
+                                                                  1060.1.1.2   -
+                                                                                      CTE
+                                                                                   1060.1.1.3
+                                                                                                   CTE
+                                                                                                1060.1.1.4
+                                                                                                             v
+                                                                                                                    CTE
+                                                                                                                            ]1
+
+                                                                                                                 1060.1.1.5 1
+                                                                                                                                 CND-RA
+                                                                                                                                 1020.6.1
+                                                                                                                                             N
+          CTE Manning                                                                        CTE                                   Mission Alignment
+                                                                                            Mission
+      r                                                      \                            Commander
+          Unix and Windows Operators:                                                                                             NCAT
+                       Exploiter Qualified
+                    (Minimum Requirement)
+                                                                                                                                  Service-led JC AT
+          Router and Firewall Operators:
+            M a y shift between C T E ' s depending on
+                                                                                                                                  JCAT Support
+          operator specialty and m i s s i o n requirement
+                                                                                                                                  ServiceCNE Support
+
+
+JCAT Concept of                             Current Navy               Participation:
+  Operations:
+                                            •   Mission          Commanders:
+• Assembled for Title 10                         •   LTJG
+  execution support                                  Qualification based on JQS     administered
+• Mission Commanders and                             by the Cyber Operations    Branch
+
+  Operators provide full-                            Five (5) additional   officers   in    training
+                                                Operators:
+  time support to CNE
+                                                     Working to certify all  qualified
+  operations outside of                              Interactive Operators for JCAT
+  JCAT                                               Requires   LOAC/ROE Briefing          and Tool
+                                                     Training
+
+Requirements:
+• CAUI Support
+   •   1 Mission       Commander
+   • 2 CNA         Operators
+• TASKORD            11-0335
+   • 3 Mission         Commanders
+   •   ID ri\IA    D n n n f n r c
+                    TOP SECRET//SI//REL   TO USA r AUS, CAN, GBR,   NZL
+
+
+    MfWYHIUM »CIMMeftK
+                         Information Technology
+        Oa*t tor Jilt
+                                        (,TD;
+              /»float                             ranons
+
+AUTEC testing with USS Annapolis. 18 NOV 2011
+Interactive Operations                 • Man On the Side
+-       Connection via:                  Operations
+        NEPTUNETHUNDER,
+                                          - Inject using:
+        BLINDOA TE/HA PP YHO UR
+                                            BLINDDA TE/NITES TA ND
+-       Successful exploits at 4, 6,
+        and 8 NM with 4 watt             - Successful inject at 4 NM to
+        Access Point (AP).                 100 mw client computer.
+-       Predict max connection
+        distance to standard 100
+        mwAP to be 4 NM.
+
+
+                                                     Directorate (ITD,
+                          CYPHER   TEXT
+
+
+                                                                                                                                        ACTIVÉ SEGMENT |
+                                                                                                                                           WIRELESS
+                                                                                                                                           ADAPTOR
+
+
+                                                                                                                             GIV:
+                                                                                                                             NETMASK;
+                                                                                                                             YLAB:
+
+
+                                                                                                ENCRYPTED NETWCffiK
+                                                                                                UNENCRYPTED NETWORK
+                                                                                                REGËIVÈONLr
+                                                                                                TRANSMIT AND RECEIVE
+
+
+NOCE"   sdcnil   TITLE:                                         NAVV B L I N D I A T E SYSTEM
+
+
+                                          TOP SECRET//SI//REL   TO USA r AUS, CAN, GBR,                                NZL
+
+
+                              Questions?
+
+
+NAVIOCOM Maryland                          Center of Excellence for Non-Kinetic Options —
+               TOP SECRET//SI//REL   TO USA, AUS, CAN, GBR,   NZL                    28
+
+
+  SECRET//REL   TO USA, AUS, CAN, GBR,   NZL
+
+
+   Network Operations - Overview
+
+
+   Overall classification of this brief is:
+                                          Derived From; NSA/CSSM 1 52
+                                           Derived   F r o ^ ^ A ^ ^ J ^ ,
+                                               DeclassifP&td2ê99ëQê$
+                                                 B   1    r   a        1   «
+
+
+SECRET//REL TO USA, AUS, CAN, GBR, NZL
+
+
+                         SECRET//REL    TO USA, AUS, CAN, GBR,        NZL
+
+
+                      Networking Fundamentals
+
+ Describe the following network            component/terms:
+
+  -   Proxy Server:
+        •   An intermediary computer that completes application network requests on behalf of a
+            host.
+  -   Router
+        •   A layer 3 device used to route traffic between networks
+  -   File Server
+        •   A server dedicated to the hosting and sharing of files.
+  -   Perimeter Network
+        •   The network segment located between LAN and Internet, used to place Internet facing
+            services like Web and Mail Servers.
+  -   Internet
+        •   The aggregate of publicly connected networks implementing the IP addresses
+
+
+NAVIOCOM Maryland                                   Center of Excellence for Non-Kinetic Options —
+                         SECRET//REL    TO USA, AUS, CAN, GBR,        NZL                         53
+
+
+                          SECRET//REL    TO USA, AUS, CAN, GBR,       NZL
+
+
+                     Networking Fundamentals
+
+ Describe the following network             component/terms:
+
+  -   Intranet
+        •   A private network not normally accessible through the internet.
+  -   Firewall
+        •   A mechanism to filter network traffic using rules based on attributes like source,
+            destination, packet type, port, and session status.
+  -   IDS (Intrusion Detection System):
+        •   Network traffic analyzer that uses patterns to detect malicious activity.
+  -   TAC ACS (Terminal Access Controller Access Control System).
+        •   Provides authentication, authorization, and accounting control to network devices via
+            central server.
+  -   RADIUS (Remote Authentication Dial In User Service)
+        •   Authentication protocol for remote users to access network resources via network
+            access methods like Dial-in, VPN, DSL, and WAP.
+
+
+NAVIOCOM Maryland                                    Center of Excellence for Non-Kinetic Options —
+                          SECRET//REL    TO USA, AUS, CAN, GBR,       NZL                           53
+
+
+                          SECRET//REL    TO USA, AUS, CAN, GBR,      NZL
+
+
+                     Networking Fundamentals
+
+ Define the following cross domain solutions:
+
+  -   High Assurance    Guards
+        •   Connects networks operating within different security domains. Filters traffic like a
+            firewall but operates on all levels of the TCP/IP stack.
+  -   SABI (Secret and Below     Interoperability)
+        •   Connection of Secret Security Domain to Security Domains of lesser      classification
+            levels.
+  -   TSABI (Top Secret and Below       Interoperability)
+        •   Connection of Top Secret Security Domain to domains of lesser classification     levels.
+  -   Bastion Host
+        •   A host on an internal network that is also publicly exposed to the Internet or another
+            public network. Usually used for service hosting (web, email, etc) or as part of a
+            firewall solution.
+
+
+NAVIOCOM Maryland                                      Center of Excellence for Non-Kinetic Options —
+                          SECRET//REL    TO USA, AUS, CAN, GBR,      NZL                               53
+
+
+                      SECRET//REL   TO USA, AUS, CAN, GBR,   NZL
+
+
+                    Networking Fundamentals
+
+ Describe the location of the following components in a simple networked
+ environment:
+
+  a. Proxy Server
+  b. Router                              DM2 Segment
+  c. Firewall
+  d. Workstation
+  e. DMZ
+  f.   Switch
+
+
+NAVIOCOM Maryland                             Center of Excellence for Non-Kinetic Options —
+                      SECRET//REL   TO USA, AUS, CAN, GBR,   NZL                      53
+
+
+                             SECRET//REL   TO USA, AUS, CAN, GBR,    NZL
+
+
+                             Wireless Networking
+
+ Define wireless networking to include the following aspects:
+
+  -   Wireless Access Point
+        •   Wired to Wireless bridging.
+
+
+      802.11 Protocols
+        •   The set of layer 1 & 2 protocols defining the RF physical layer and media access
+            control.
+                  STANDARD           Frequency Range   Modulation Method   Bit Rate .
+              -    802.11a           5.0 GHz            OFDM        54 Mbps
+              -    802.11b           2.4 GHz            DSSS        11 Mbps
+              -    802.11g           2.4 GHz            OFDM        54 Mbps
+              -   802. Un           2.4 or 5 GHz         SDM        600 Mbps
+            Other wireless technologies in the 2.4 GHz range include Bluetooth (802.15), cordless
+            phones, microwaves, baby monitors, etc...
+
+
+      MAC Filtering
+        •   Only defined hardware addresses can connect to network
+
+
+NAVIOCOM Maryland                                      Center of Excellence for Non-Kinetic Options —
+                             SECRET//REL   TO USA, AUS, CAN, GBR,    NZL                            53
+
+
+                         SECRET//REL    TO USA, AUS, CAN, GBR,   NZL
+
+
+                    Networking Fundamentals
+
+ Define the following application protocols/services and identify their port
+ numbers:
+
+  -   Telnet: TCP 23
+  -   NTP (Network Time Protocol):      TCP/UDP123
+  -   NetBEUI (NetBIOS Extended User Interface): Non routable transport protocol used in pre-
+      WinXP LAN's.
+  -   Net BIOS (Network Basic Input/Output System):     TCP/UDP 139
+  -   FTP (File Transfer Protocol):   TCP 21
+  -   POP3 (Post Office Protocol 3): TCP 110
+  -   RPC (Remote Procedure Call):
+        •   SUN/UNIX:   TCP 111, 32771
+        •   WIN: TCP/UDP 135
+  -   HTTP (Hypertext Transfer Protocol):      TCP 80
+
+
+NAVIOCOM Maryland                                   Center of Excellence for Non-Kinetic Options —
+                         SECRET//REL    TO USA, AUS, CAN, GBR,   NZL                            53
+
+
+                        SECRET//REL    TO USA, AUS, CAN, GBR,     NZL
+
+
+                   Networking Fundamentals
+
+ Define the following application protocols/services and identify their port
+ numbers (continued...) :
+
+  -   SMTP (Simple Mail Transfer Protocol):   TCP 25
+  -   DNS (Domain Name System):       TCP/UDP 53
+  -   SNMP (Simple Network Management Protocol):         UDP161
+  -   SSL (Secure Socket Layer): Presentation Layer protocol for use by applications to secure
+      communications
+  -   SSH (Secure Shell): TCP 22
+  -   TFTP (Trivial FTP): UDP 69
+  -   HTTPS (HTTP Secure):    TCP 443
+  -   FTPS ():
+  -   DHCP (Dynamic Host Configuration Protocol):      UDP 67
+
+
+NAVIOCOM Maryland                                  Center of Excellence for Non-Kinetic Options —
+                        SECRET//REL    TO USA, AUS, CAN, GBR,     NZL                            53
+
+
+                            SECRET//REL    TO USA, AUS, CAN, GBR,       NZL
+
+
+                         Network Layer Protocols
+
+ Define the following network layer protocols to include their relationship to
+ TCP/IP:
+  -   IP
+           •   Layer 3 (Network) used for network addressing and routing
+  -   TCP
+           •   Layer 4 (Transport) used for application session and reliable delivery
+  -   UDP
+           •   Layer 4 (Transport) used for application    communication.
+  -   ARP
+           •   Layer 2 (Link) used for Mapping IP addresses to MAC Addresses
+  -   RARP
+           •   Layer 2 (Link) used for Mapping MAC addressees to IP Addresses
+  -   ICMP
+           •   Layer 3 (Network) used for Network    Diagnostics
+
+
+NAVIOCOM Maryland                                         Center of Excellence for Non-Kinetic Options —
+                            SECRET//REL    TO USA, AUS, CAN, GBR,       NZL                        53
+
+
+                                       SECRET//REL      TO USA, AUS, CAN, GBR,                                      NZL
+
+
+                                                 OSI Model
+
+         List and describe the 7 layers of the OSI Model:
+
+                                Laver H»me              í-aver N&.                     Function                                   EKamplea
+
+                                Application             laygr 7      UEer kittrfacs                                                   telnet
+                                                                                                                                      HTTP
+
+                                                        Layer fi Eni:r^nMf>n :ind QLhnr ProçosKinq                                   JPEG
+                                                                                                                                     ASCIF7
+                rj
+                                                                                                                                          OS
+                                                                                                                                                            A
+      Frvcapsutetion                                    Laynr 5      M.nm-yns ML±IEIpl-I; A^ipi-iicalInhi                                                Da-Encapsulation
+                                                                                                                                  fi-i:r-iMÌi,Fli i-L]
+
+                                                        Layer 4   

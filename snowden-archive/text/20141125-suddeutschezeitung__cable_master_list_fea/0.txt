@@ -1,0 +1,16 @@
+     Cable Master List
+                    Cable     Flag EA
+                  Owners      Reliance Globalcom
+      Landing Partner SRT     GERONTIC (Backhaul EA -FA)
+              Non_ Partner    Reliance
+                 RFS Year
+         UK Landing Point     Porthcurno
+   UK Landing Point Group     Porthcurno
+                 Landings     UK,Asia
+Foreign Landing Categories    Europe, Middle East, Asia
+                         Ge   10Mbps- 1GbE
+               Fibre Pairs    2
+        Potential Capacity    Potential: 2fp*40*1OG
+            I Lit Capacity
+
+

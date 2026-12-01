@@ -1,0 +1,948 @@
+Change:
+
+Reason for Change:
+
+Mission Impact:
+
+Additional Info:
+
+Last CCB Entry:
+
+Programs Affected:
+
+New ECP Lead:
+Update Software on all Cisco ONS Nodes.
+Approval Priority: C-Routine
+APPLE1: CLEVERDEVICE Project(s): No Project(s) Entered
+: HOMEMAKER : DOGHUT
+: QUARTERPOUNDER
+QUEENSLAND : SCALLION
+: SPORTCOAT :
+
+SUBSTRATUM : TITAN
+POINTE : SUBSTRATUM :
+BIRCHWOOD : MAYTAG :
+
+EAGLE : EDEN :
+Comms/Network SubSystem(s): No Subsystem(s) Entered
+Comms/Network
+Comms/Network
+Comms/Network
+
+Udate software on all Cisco Optical Network Switches.
+
+All of our Cisco ONS SONET multiplexers are experiencing a software bug
+that causes them to intermittently drop out.
+
+The mission impact is unknown. While the existing bug doesn't appear to
+affect traffic, applying the new software update could. Unfortunately, there is
+now way to be sure. We can't simulate the bug in our lab and so it's
+impossible to predict exactly what will happen when we apply the software
+update. We propose to update one of the nodes in NBP-320 first to determine
+if the update goes smoothly.
+
+Recently we tried to reset the standby manager card in the HOMEMAKER
+node. When that failed, we attempted to physically reseat it. Since it was the
+standby card, we did not expect that would cause any problems. However,
+upon reseating the card, the entire ONS crashed and we lost all traffic through
+the box. It took more than an hour to recover from this failure.
+
+The worst case scenario is that we have to blow away the entire configuration
+and start from scratch. Prior to starting our upgrade, we will save the
+configuration so that if we have to configure the box from scratch, we can
+simply uploade the saved configuration. We estimate that we will be down for
+no more than an hour for each node in the system.
+
+3/26/2013 8:16:13 AM
+
+We have tested the upgrade in our lab and it works well. However, we can't
+repeat the bug in our lab, so we don't know if we will encounter problems when
+we attempt to upgrade a node that is affected by the bug.
+
+04/10/13 16:08:11
+09 Apr Blarney CCB - Blarney ECP board approved
+ECP lead, [ MME REDACTED |
+Blarney Fairview Oakstar Stormbrew
+No Related Work Tasks
+
+
+Page 151
+
+TOP SECRETHCOMINTI/REL TO USA, FVEY
+
+The Challenge
+
+Collection is outpacing our ability to ingest, process and
+store to the “norms” to which we have become
+accustomed.
+
+
+Page 152
+
+SECRET//COMINT//REL TO USA, FVEY//20320108
+
+G9) Large Scale Expansion of NSA Metadata Sharing
+
+(S//SI//REL) Increases NSA communications metadata sharing
+from 50 billion records to 850+ billion records (grows by 1-2 billion
+
+records per day)
+
+600
+
+™ Yearly Growth
+
+400
+O Projected DNI
+
+@DNI
+O Projected PSTN
+@ PSTN
+
+300
+
+Billions
+
+200
+
+100
+
+0
+N > 2 ny
+s ss s oe s se s os s
+
+*(C//REL) Includes Call Events from 2"¢ Party SIGINT Partners (est. 126 Billion
+records)
+
+SECRET//COMINT//REL TO USA, FVEY//20320108
+
+
+Page 152
+
+(S/INF) Call Events in PROTON* (©
+
+*Total Call Events in NSA PROTON’ _ est. 149 Billion
+Of those:
+*Total Call Events Non-NSA est. 101 Billion
+
+*Total Call Events Non-NSA, est. 92,000
+Non-NOFORN, Non-HCS
+
+DB Non-NSA Events NOT Shareable
+with 5 Eyes (NOFORN / HCS)
+
+BNon-NSA Events Shareable with
+5 Eyes (Non-NOFORN / Non-HCS)
+
+* For date range 2000-2006, as of early July 2006; some
+data has been aged off system SECRET//NOFORN//20320108
+
+
+Page 154
+
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+What XKS does with the Session
+oo
+
+Plug-ins extract and index metadata into
+tables
+
+[sessions] ———> [processing engine] ———> (database) <—> (user queries)
+
+email addresses
+
+log ins
+
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+Page 154
+
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+DESCRIPTION
+
+=
+=
+=
+=
+
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+Page 155
+
+DESCRIPTION
+
+
+Page 155
+
+Why are we interested in HTTP?
+
+facebook Gedissar
+
+ig MySpace.com.
+
+a place for friends
+
+Because nearly everything a typical user
+does on the Internet uses HTTP
+
+CNN com!
+
+@mail.rv"
+
+
+Page 156
+
+Why are we interested in HTTP?
+
+* Almost all web-browsing uses HTTP:
+= Internet surfing
+= Webmail (Yahoo/Hotmail/Gmail/etc.)
+= OSN (Facebook/MySpace/etc.)
+= Internet Searching (Google/Bing/etc.)
+= Online Mapping (Google Maps/Mapquest/etc.)
+
+
+Page 156
+
+XKS HTTP Activity Search
+
+Another common query. is analysts who
+want to see all traffic from a given IP
+address (or IP addresses) to a specific
+website.
+
+
+Page 156
+
+XKS HTTP Activity Search
+
+* For example let’s say we want to see
+all traffic from IP Address 1.2.3.4 to
+the website: www website:com
+
+* While we can just put the IP address
+and the “host” into the search form,
+remember what we saw before about
+the various host names for a given
+website
+
+
+Page 157
+
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+Creating Email Address Queries
+
+a 7 -
+
+«= Enter usernames and domains into query
+
+Search: Email Addresses
+
+Query Name:
+
+Justification:
+
+Additional Justification:
+
+Miranda Number:
+
+Datetime:
+
+@Domain:
+
+Subject:
+
+|krnkeith_2
+
+aqi in iran sample
+
+1 Day ¥) Start: 2009-06-23 [3
+
+00:00 $ Stop: 4
+
+Email Usefname: lbadguy or baddudel or bacguysemail _p
+
+lyahoo.com
+
+Mulitiple usernames from
+SAME domain can be OR’ d
+
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL
+
+
+Page 158
+
+TOP SECRET//COMINT//REL TO USA, AUS, CAN, GBR, NZL//20320108
+
+Email Addresses Query:
+
+One of the most common queries is (you guessed it) an Email Address Query searching
+for an email address. To create a query for a specific email address, you have to fill in the
+name of the query, justify it and set a date range then you simply fill in the email
+address(es) you want to search on and submit.
+
+That would look something like this...
+
+Fields + Advanced Features + Show Hidden Search Fields Clear Search Values Reload Last Search Values
+
+Search: Email Addresses
+
+Query Name: = jabujihad
+
+Justification: — |cttargetin n africa
+Additional Justification: Pd
+
+Miranda Number:
+
+Datetime: 1Month | Start: 20ne-12-24 \3) 00:00 |=) ¢
+
+Vv
+
+Email Username: jabujihad
+
+@Domain: yahoo.com
+
+
+Page 158
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+What intelligence do OSN’s
+provide to the IC?
+
+* (S//SI//REL TO USA, FVEY) Insight into the personal
+lives of targets MAY include:
+= (U) Communications
+= (U) Day to Day activities
+
+= (U) Contacts and social networks
+= (U) Photographs
+= (U) Videos
+
+= (U) Personnel information (e.g. Addresses,
+Phone, Email addresses)
+
+= (U) Location and Travel Information
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Page 159
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+(TS//SI//REL TO USA, FVEY)
+User Activity Possible Queries
+
+User Activity
+
+Datetime: 1 Day v Start; 2009-09-21 | 5 oo:00 = 2009-09-22 | 9
+
+Search For: username
+Search Value: 12345676910
+
+Realm: facebook
+
+Datetime: — 1 Day Start; 2009-09-21 7 = 2009-09-22 [9
+
+Search For: = username
+Search Value: My Username
+
+Realm:  netlog
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+SSO - Last 30 Days
+
+5,000,000,000 +
+
+4,000,000,000 +
+1210
+
+3,000,000,000 4
+
+wo
+
+2,000,000,000 4
+
+1,000,000,000 4
+
+Dec 10
+
+© Signal Profile
+
+vo ans Mas
+
+1216
+
+yas ae es
+
+rail
+| 4242
+i |
+
+%] Pcs
+INMAR
+
+Wy
+
+¥ MoIP
+©] PCR
+©] VSAT
+
+PSTN
+DNI
+
+1217
+
+i
+|
+i |
+i
+i
+i
+i
+
+Dec 17
+
+Page 159
+
+424 Sc es
+118 soa9 1226
+1280
+1a
+iaar
+1219 1225
+
+we ctr:
+
+20 122+ owt
+
+onor
+
+waa 1224p 1225
+1003,
+1228
+i 1291 1
+128
+| ina 1209
+|
+| | |
+| | on k
+| i 1280 il
+ia a
+
+Dec 24
+
+‘oH08
+108
+
+Jan
+
+Most Volume
+
+%
+
+ords
+
+XKEYSCORE:
+1,996 304,149
+Records
+
+124 Records
+
+9,119 Records
+
+(FARVEW cots: 5,962,942,049 Records
+
+160,192 Records
+
+
+Page 160
+
+Meta-data from a subset
+of tasked strong-selectors
+
+Content selected from
+dictionary tasked terms
+
+/
+
+“User Activity” meta-data with front end full
+take feeds and back-end selected feeds MARINA
+
+L
+
+fl
+Unique data beyond user activity from XKeyscore
+front end full take feeds
+
+\
+
+TOP SECRET//COMINT//ORCON,REL TO USA, AUS, CAN, GBR and NZL//20291123
+
+v
+
+
+Page 160
+
+(TS//SI//NF) BLARNEY Exploits the Social Network via
+Expanded Facebook Collection
+
+By | NAmereoacreo | On 2011-03-14 0737
+
+(TS//SI//NF) SSO HIGHLIGHT - BLARNEY Exploits the Social
+Network via Expanded Facebook Collection
+
+(TS//SI//NF) On 11 March 2011, BLARNEY began delivery of
+substantially improved and more complete Facebook content.
+This is a major leap forward in NSA’s ability to exploit
+Facebook using FISA and FAA authorities. This effort was
+initiated in partnership with the FBI six months ago to
+address an unreliable and incomplete Facebook collection
+system. NSA is now able to access a broad range of Facebook
+data via surveillance and search activities. OPIs are
+excited about receiving many content fields, such as chat,
+on a sustained basis that had previously only been
+occasionally available. Some content will be completely new
+including subscriber videos. Taken together, the new
+Facebook collection will provide a robust SIGINT
+opportunity against our targets — from geolocation based on
+their IP addresses and user agent, to collection of all of
+their private messages and profile information. Multiple
+elements across NSA partnered to ensure the successful
+delivery of this data. An NSA representative at FBI
+coordinated the rapid development of the collection system;
+SSO’s PRINTAURA team wrote new software and made
+configuration changes; CES modified their protocol
+exploitation systems and the Technology Directorate fast-
+tracked upgrades to their data presentation tools so that
+OPIs could view the data properly.
+
+
+Page 161
+
+TOP SECRET//SI//REL FVEY
+
+IGHES
+
+Exploiting Facebook traffic in the
+passive environment to obtain
+specific information
+
+Capability Developer
+
+Global Telecommunications Exploitation (GTE)
+GCHQ
+
+TOP SECRET//SI//REL FVEY
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+Se Ee ese enna LEI CONTACT INFORMATION REDACTED
+
+
+Page 161
+
+TOP SECRET//SI//REL FVEY
+
+IGHE®
+
+¢ Targets increasing usage of Facebook,
+BEBO, MySpace etc.
+
+e A very rich source of information on targets:
+
+¢ Personal details
+
+¢ ‘Pattern of Life’
+
+¢ Connections to associates
+¢ Media
+
+TOP SECRET//SI//REL FVEY
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+ee ae ee nneee enatene ate we eee CONTACT INFORMATION REDACTED
+
+
+Page 162
+
+TOP SECRET//SI//REL FVEY
+
+IGHES
+
+e Many targets on Facebook lock down
+their profiles, so it is not possible to view
+all of their information...
+
+But passive offers the opportunity to
+collect this information by exploiting
+inherent weaknesses in Facebook’s
+security model.
+
+TOP SECRET//SI//REL FVEY
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+silence CONTACT INFORMATION REDACTED
+
+
+Page 162
+
+TOP SECRET//SI//REL FVEY
+
+Core Facebook Servers
+
+HTTP Request for Image
+
+Mobile/Desktop Web-
+browser or Facebook
+
+Client Facebook Content Delivery Network (CDN)
+Servers
+
+Profile images, album images...
+
+TOP SECRET//SI//REL FVEY
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+Rmnetion lagleaetion. Fistor caeccaore: naga Me SCHR on CONTACT INFORMATION REDACTED
+
+
+Page 163
+
+TOP SECRET//SI//REL FVEY
+
+IGHES
+
+« Weaknesses
+¢ Assumed Authentication
+¢ Security through obscurity
+
+It is possible to dissect the CDN URL’s generated by Facebook in order to extract the
+Facebook User ID of the user whose picture the file pertains to. For example, below is a
+typical profile image URL:
+
+profile.ak.fbcdn.net
+
+| REDACTED
+
+The text highlighted in green specifically relates to the specific server within Facebooks CDN.
+And the text highlighted in yellow is the users Facebook User ID.
+
+TOP SECRET//SI//REL FVEY
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+information legislation. Refer disclosure requests to GCHQ on
+NFORMATION REDACTED
+
+
+Page 163
+
+TOP SECRET//SI//REL FVEY
+
+Target HTTP GET Request for Profile
+
+Facebook Content Delivery Network
+(CDN) Servers
+
+Mobile/Desktop Web- Profile images, album images...
+
+browser or Facebook
+Client
+
+Passive Collection
+
+Request Profile Profile Image of
+
+=) Image Target
+
+URL pointing to
+| targets Facebook
+
+BISHOP
+
+TOP SECRET//SI/IREL FVEY
+
+Analyst
+
+SY TRIG
+
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+
+information legislation. Refer disclosure requests to GCHQ on CONTACT INFORMATION REDACTED
+
+
+Page 164
+
+NAME & CONTACT INFORMATION
+REDACTED
+
+TOP SECRET//COMINT//REL TO USA, FVEY STRAP1
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+
+information legislation. Refer disclosure requests to GCHQ on CONTACT INFORMATION REDACTED
+
+
+Page 164
+
+Caste?
+
+¢Many airlines are offering on-board mobile
+phone services, particularly for long haul and
+business class (list is growing)
+
+eAt least British Airways are restricting the
+service to data and SMS only — no voice
+
+TOP SECRET//COMINT//REL TO USA, FVEY STRAP1
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+
+information legislation. Refer disclosure requests to GCHQ on CONTACT INFORMATION REDACTED
+
+
+Page 165
+
+REDACTED
+
+¢Global coverage via SOUTHWINDS is
+planned in the next year
+
+TOP SECRET//COMINT//REL TO USA, FVEY STRAP1
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+information legislation. Refer disclosure requests to GCHQ on | CONTACT INFORMATION REDACTED
+
+
+Page 165
+
+eCurrently able to produce events for at least
+Blackberry phones in flight
+eAble to identify Blackberry PIN and
+
+associated Email addresses
+°Tasked content into datastores, unselected to
+
+Xkeyscore, further details of usage available
+
+TOP SECRET//COMINT//REL TO USA, FVEY STRAP1
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+
+information legislation. Refer disclosure requests to GCHQ on CONTACT INFORMATION REDACTED
+
+
+Page 165
+
+eWe can confirm that targets selectors are on board
+specific flights in near real time, enabling
+surveillance or arrest teams to be put in place in
+advance
+
+eIf they use data, we can also recover email
+address’s, Facebook Ids, Skype addresses etc
+*Specific aircraft can be tracked approximately every
+2 minutes whilst in flight
+
+TOP SECRET//COMINT//REL TO USA, FVEY STRAP1
+This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under other UK
+
+information legislation. Refer disclosure requests to GCHQ on CONTACT INFORMATION REDACTED
+
+
+Page 166
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+(U) ANALYTIC DRIVER (CONT.)
+
+LJ(S//SI//REL FVEY) Analytic Question
+
+Given a GSM handset detected on a known
+aircraft flight, what is the likely identity (or
+identities) of the handset subscriber (and vice-
+versa)?
+
+L)(TS//SI//REL FVEY) Proposed Process
+
+Auto correlation of GSM handsets to subscribers
+observed on two or more flights.
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Page 166
+
+iS
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+(U) GOING FORWARD
+
+LI (TS//SI//REL FVEY) SATC will complete development
+once a reliable THIEVING MAGPIE data feed has been
+
+established
+
+LI (TS//SI//REL FVEY) Once the QFD is complete, it will
+be available to FVEY users as a RESTful web service,
+JEMA component, and a light weight web page
+
+L) (TS//S1//REL FVEY) If the S2 QFD Review Panel elects
+to ask for HOMING PIGEON to be made persistent,
+
+its natural home would be incorporation into
+FASTSCOPE
+
+TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Page 167
+
+U/IFOUO
+
+Oh Yeah...
+
+= Put Money, National Interest, and
+Ego together, and now you re talking
+about shaping the world writ large.
+
+What country doesn’t want to make
+the world a better place... for
+itself?
+
+U/IFOUO
+
+
+Page 167
+
+SECRET//REL TO USA, FVEY
+
+What’ s the Threat?
+
+= Let's be blunt — the Western World
+(especially the US) gained influence and
+made a lot of money via the drafting of
+earlier standards.
+
+The US was the major player in shaping
+today’s Internet. This resulted in pervasive
+exportation of American culture as well as
+technology. It also resulted in a lot of money
+being made by US entities.
+
+
+Hackers
+
+Insiders
+
+Traditional Fo
+
+UNCLASSIFIED
+
+Intelligena
+
+Page 168
+
+Internet
+Wireless
+
+High-Speed
+Circuits
+
+Pagers
+
+Facsimile
+
+Satellite
+
+UNCLASSIFIED
+
+Criminal
+Elements
+
+
+Page 187
+
+BACKGROUND (UV)
+
+(TS//SI//REL TO USA, FVEY) A previous SIGINT assessment report on
+radicalization indicated that radicalizers appear to be particularly vulnerable in the area
+of authority when their private and public behaviors are not consistent. (A) Some of the
+vulnerabilities, if exposed, would likely call into question a radicalizer's devotion to the
+jihadist cause, leading to the degradation or loss of his authority. Examples of some of
+these vulnerabilities include:
+
+e Viewing sexually explicit material online or using sexually explicit persuasive
+language when communicating with inexperienced young girls;
+
+e Using a portion of the donations they are receiving from the susceptible pool to
+defray their own personal expenses;
+
+e Charging an exorbitant amount of money for their speaking fees and being
+singularly attracted by opportunities to increase their stature; or
+
+e Being known to base their public messaging on questionable sources or using
+language that is contradictory in nature, leaving them open to credibility
+challenges.
+
+(TS//SI//REL TO USA, FVEY) Issues of trust and reputation are important when
+considering the validity and appeal of the message. It stands to reason that exploiting
+vulnerabilities of character, credibility, or both, of the radicalizer and his message could
+be enhanced by an understanding of the vehicles he uses to disseminate his message to
+the susceptible pool of people and where he is vulnerable in terms of access.
+
+
+Page 188
+
+(U) Manhunting Timeline 2010
+
+TOP SECRET//SI/TK//NOFORN
+Jump to: navigation, search
+Main article: Manhunting
+
+See also: Manhunting Timeline 201]
+See also: Manhunting Timeline 2009
+See also: Manhunting Timeline 2008
+
+(U) The following manhunting operations took place in Calendar Year 2010:
+
+[edit] (U) November
+Contents
+
+[edit] (U) United States, Australia, Great Britain, Germany, Iceland
+
+(U) The United States on 10 August urged other nations with forces in Afghanistan, including Australia, United
+Kingdom, and Germany, to consider filing criminal charges against Julian Assange, founder of the rogue Wikileaks
+Internet website and responsible for the unauthorized publication of over 70,000 classified documents covering the war
+in Afghanistan. The documents may have been provided to Wikileaks by Army Private First Class Bradley Manning. The
+appeal exemplifies the start of an international effort to focus the legal element of national power upon non-state actor
+
+Assange, and the human network that supports Wikileaks 1®
+
+
+Page 189
+
+[edit] (TS//SI//REL) Malicious foreign actor == disseminator of US data?
+
+Can we treat a foreign server who stores, or potentially disseminates leaked or stolen US data on it's server
+as a 'malicious foreign actor' for the purpose of targeting with no defeats? Examples: WikiLeaks,
+thepiratebay.org, etc.
+
+NOC/OGC RESPONSE: Let us get back to you. (Source #001)
+
+[edit] (TS//SI//REL) Unknowingly targeting a US person
+
+I screwed up...the selector had a strong indication of being foreign, but it turned out to be US...now
+what?
+
+NOC/OGC RESPONSE: With all querying, if you discover it actually is US, then it must be submitted and
+go in the OGC quarterly report...'but it's nothing to worry about'. (Source #001)
+
+
+Page 190
+
+“Using online techniques to make something
+happen in the real or cyber world”
+
+Two broad categories:
+- Information Ops (influence or disruption)
+- Technical disrupt

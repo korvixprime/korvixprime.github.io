@@ -1,0 +1,185 @@
+                  Defense Cyber Crime Center           15,459      17,935      19,328        1,393
+                                           Education & Training                 39,072      37,821      36,159       -1,662
+                                           Joint Terrorism Task Force           14,867      14,765      14,553         -212
+                                           Mission Activities and Support      233,254     216,835     223,734        6,899
+                                           Mission IT                           38,354      37,322      36,364         -958
+                                           Research & Technology Protection      6,424       6,454      20,513       14,059
+            Counterintelligence Total                                          444,391     422,747     445,517       22,770
+            Enterprise IT Systems          Platforms                            12,774      15,578      16,183         605
+            Enterprise IT Systems Total                                         12,774      15,578      16,183         605
+            Enterprise Management          HQ Management                        24,199      21,382      20,613         -769
+                                           Human Resources                       2,052       1,906       2,003          97
+            Enterprise Management Total                                         26,251      23,288      22,616         -672
+            Facilities & Logistics         Facilities                               21       6,308       6,482         174
+            Facilities & Logistics Total                                            21       6,308       6,482         174
+DoD-FCIP Total                                                                 517,720     505,895     528,960       23,065
+DOJ         Analysis                       Computer Intrusions                 114,083     116,434          —      -116,434
+                                           Transnational                       759,564     771,582     849,037       77,455
+            Analysis Total                                                     873,647     888,016     849,037      -38,979
+            Analysis Enabling              Linguists/Translators               147,022     148,427     149,263         836
+            Analysis Enabling Total                                            147,022     148,427     149,263         836
+            Counterintelligence            CI Operations                       562,345     367,383     489,821     122,438
+            Counterintelligence Total                                          562,345     367,383     489,821     122,438
+            Enterprise IT Systems          Platforms                            54,670      40,960      40,034         -926
+            Enterprise IT Systems Total                                         54,670      40,960      40,034         -926
+            Enterprise Management          Education & Training                 41,029      46,429      45,945         -484
+                                           HQ Management                       471,434     520,945      25,038     -495,907
+            Enterprise Management Total                                        512,463     567,374      70,983     -496,391
+            Facilities & Logistics         Facilities                           60,311      43,480      43,256         -224
+            Facilities & Logistics Total                                        60,311      43,480      43,256         -224
+            HUMINT Operations              Traditional                         471,449     663,226     919,798     256,572
+            HUMINT Operations Total                                            471,449     663,226     919,798     256,572
+            Technical Operations           Computer Intrusions                      —           —      168,146     168,146
+                                           Technical Services                  296,422     291,929     289,620       -2,309
+            Technical Operations Total                                         296,422     291,929     457,766     165,837
+DOJ Total                                                                     2,978,329   3,010,795   3,019,958       9,163
+Energy      Analysis                       Transnational                       105,862     126,288     142,771       16,483
+            Analysis Total                                                     105,862     126,288     142,771       16,483
+
+
+                                           TOP SECRET//SI/TK//NOFORN                                                  163
+
+
+                                              TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 13 (continued)                                                                 (Dollars in Thousands)
+National Intelligence Program
+Budget Authority by Program, Expenditure Center, and Project
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                                                    FY 2012 -
+                                                                                                                     FY 2013
+Program        Expenditure Center             Project                                FY 2011   FY 2012   FY 2013     Change
+               Counterintelligence            CI Operations                           57,838    60,411     45,848     -14,563
+               Counterintelligence Total                                              57,838    60,411     45,848     -14,563
+Energy Total                                                                         163,700   186,699    188,619       1,920
+GDIP           Analysis                       Analytic Integrity & Standards           1,081     1,592        —        -1,592
+                                              C4ISR Analysis                          98,071   100,670    133,051      32,381
+                                              Medical                                 19,791    21,689     20,218      -1,471
+                                              Military Forces & Weapons Analysis     136,704   126,135    127,647       1,512
+                                              Regional                               164,595   170,533    154,064     -16,469
+                                              S&T Analysis                           303,337   273,389    272,155      -1,234
+                                              Transnational                          228,118   247,175    210,191     -36,984
+                                              Warning                                 15,319    17,725     17,370        -355
+               Analysis Total                                                        967,016   958,908    934,696     -24,212
+               Analysis Enabling              Analytic Tools                          86,927   130,671    154,132      23,461
+                                              Education & Training                    12,423    14,292     19,654       5,362
+                                              Mission Support                         72,624    83,894     74,228      -9,666
+               Analysis Enabling Total                                               171,974   228,857    248,014      19,157
+               Enterprise IT Systems          Connectivity                           253,578   246,141    212,087     -34,054
+                                              Enterprise Architecture & Planning      40,793    44,046     44,594        548
+                                              Information Assurance                   22,943    42,238     44,184       1,946
+                                              Management & Support                   189,018   169,135    147,293     -21,842
+                                              Platforms                              458,876   428,516    385,254     -43,262
+               Enterprise IT Systems Total                                           965,208   930,076    833,412     -96,664
+               Enterprise Management          Acquisition Management                  16,755    18,590     18,594          4
+                                              COOP                                     4,683     4,926      5,438        512
+                                              Education & Training                    62,849    66,190     74,278       8,088
+                                              Finance                                 60,478    66,589     74,315       7,726
+                                              Foreign Relations & Liaison              9,232    10,316        —       -10,316
+                                              HQ Management                           52,128    53,609     52,095      -1,514
+                                              Human Resources                         59,347    52,720     68,170      15,450
+                                              Security                                86,005    87,659    108,791      21,132
+               Enterprise Management Total                                           351,477   360,599    401,681      41,082
+               Facilities & Logistics         Facilities                             287,110   311,386    181,221    -130,165
+                                              Logistics                              164,068   126,974     93,699     -33,275
+               Facilities & Logistics Total                                          451,178   438,360    274,920    -163,440
+               HUMINT Enabling                Cover Services                          30,453    32,460     41,932       9,472
+                                              Education & Training                    50,450    45,519     46,034        515
+                                              Mission IT                              19,679     8,490      8,936        446
+                                              Mission Support                        258,833   303,126    310,263       7,137
+               HUMINT Enabling Total                                                 359,415   389,595    407,165      17,570
+               HUMINT Operations              Non-Traditional                        208,226   214,606    175,599     -39,007
+                                              Special Mission Unit                    76,180    72,683        —       -72,683
+                                              Traditional                            109,835   114,395    129,037      14,642
+               HUMINT Operations Total                                               394,241   401,684    304,636     -97,048
+               MASINT                         Close Access/Persistent Surveillance    41,265    42,523     31,961     -10,562
+                                              Directed Energy Weapons                  6,263     6,369      6,417         48
+                                              Education & Training                     1,942     1,996      2,035         39
+
+
+164                                           TOP SECRET//SI/TK//NOFORN
+
+
+                                                    TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 13 (continued)                                                                             (Dollars in Thousands)
+National Intelligence Program
+Budget Authority by Program, Expenditure Center, and Project
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                                                                 FY 2012 -
+                                                                                                                                  FY 2013
+Program      Expenditure Center                     Project                                  FY 2011     FY 2012     FY 2013      Change
+                                                    Missiles                                  201,268     224,609     171,822      -52,787
+                                                    Mission IT                                  6,930       6,905       8,712        1,807
+                                                    Mission Support                            37,654      47,113      38,208       -8,905
+                                                    National Signatures Program                10,930       6,463       1,270       -5,193
+                                                    WMD                                       268,164     285,611     275,425      -10,186
+             MASINT Total                                                                     574,416     621,589     535,850      -85,739
+             Mission Management / Tasking           Collection Management                      34,775      49,873      63,573       13,700
+                                                    Foreign Relations & Liaison                    —           —       10,147       10,147
+                                                    Mission Management Centers                 31,466          —           —           —
+             Mission Management / Tasking Total                                                66,241      49,873      73,720       23,847
+             Open Source                            Media Exploitation and Open Source        238,768     212,548     210,685       -1,863
+                                                    Mission IT                                 13,611      17,604      16,893         -711
+             Open Source Total                                                                252,379     230,152     227,578       -2,574
+             Research & Technology                  Analysis Development                        6,840       5,904       4,659       -1,245
+                                                    IT Technology Insertion                    28,951      21,909      12,372       -9,537
+                                                    MASINT Technology Development &
+                                                                                               90,292      87,441      83,260       -4,181
+                                                    Demonstration
+             Research & Technology Total                                                      126,083     115,254     100,291      -14,963
+             Sensitive Technical Collection         Maritime Surveillance                      87,381      90,636      88,179       -2,457
+             Sensitive Technical Collection Total                                              87,381      90,636      88,179       -2,457
+GDIP Total                                                                                   4,767,009   4,815,583   4,430,142    -385,441
+NGP          Analysis                               AGI Analysis                              175,731     178,199     172,741       -5,458
+                                                    Analytic Integrity & Standards                601         554         580          26
+                                                    Deployed Operations                        75,611      88,723     101,935       13,212
+                                                    Homeland Security                          47,060      47,139      16,439      -30,700
+                                                    Integrated Operations Center - Special
+                                                                                               81,502      83,464      86,180        2,716
+                                                    Projects (IOC-SP)
+                                                    International Operations                   31,291      40,677          —       -40,677
+                                                    Regional                                  331,943     336,689     269,649      -67,040
+                                                    Transnational                             328,597     318,580     287,344      -31,236
+                                                    Warning                                    42,909      42,310      37,887       -4,423
+             Analysis Total                                                                  1,115,245   1,136,335    972,755     -163,580
+             Commercial Remote Sensing              Mission Support                            15,956      15,251          —       -15,251
+                                                    Purchases                                 220,718     205,670          —      -205,670
+             Commercial Remote Sensing Total                                                  236,674     220,921          —      -220,921
+             Enterprise IT Systems                  Connectivity                              164,499     179,223     184,835        5,612
+                                                    Data Handling & End-User
+                                                                                              212,535     213,359     186,702      -26,657
+                                                    Functionality
+                                                    Information Assurance                      46,490      46,375      42,365       -4,010
+                                                    Management & Support                       50,594      85,521      94,056        8,535
+                                                    Platforms                                  49,728      66,141      78,485       12,344
+                                                    Systems Maintenance                       374,975     454,458     429,214      -25,244
+             Enterprise IT Systems Total                                                      898,821    1,045,077   1,015,657     -29,420
+             Enterprise Management                  Acquisition Management                     42,003      39,937      38,142       -1,795
+                                                    COOP                                        7,166       6,062       6,053           -9
+                                                    Education & Training                       88,052      75,835      78,985        3,150
+
+
+                                                    TOP SECRET//SI/TK//NOFORN                                                        165
+
+
+                                                 TOP SECRET//SI/TK//NOFORN
+
+
+Resource Exhibit No. 13 (continued)                                                                        (Dollars in Thousands)
+National Intelligence Program
+Budget Authority by Program, Expenditure Center, and Project
+FY 2011 - FY 2013
+This Exhibit is SECRET//NOFORN
+                                                                                                                            FY 2012 -
+                                                                                                                             FY 2013
+Program     Expenditure Center                   Project                                FY 2011     FY 2012     FY 2013      Change
+                                                 Finance                                  44,988      61,809      50,159      -11,650
+                                                 GEOINT Functional Management             24,074      21,841          —       -21,841
+                                                 HQ Management                            54,788      45,778      48,032        2,254
+                                                 Human Resources                          46,966      41,118      43,340        2,222
+                                                 Security                                143,161     123,726     147,391       

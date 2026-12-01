@@ -1,0 +1,383 @@
+eement exists between the U.S. and the PRC.
+
+
+8.2.3          (U) Recommendations
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     44
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+           (C) Establish written guidance for aircrew actions in the event of hazardous
+            maneuvers by reacting fighters.
+           (C) Provide detailed guidance for Mission Commander and crew actions in
+            the event of a forced landing of the mission aircraft in countries within range
+            of the mission track.
+           (U//FOUO) Require peacetime detention training for all reconnaissance
+            personnel and personnel engaged in other sensitive operations where there is a
+            risk of detention.
+           (U//FOUO) Explore pursuing an agreement with the PRC to establish joint
+            procedures to prevent dangerous military activities.
+
+8.3     (U) Radio Communications
+
+8.3.1          (U) Findings
+
+           (C) The flight crew defaulted to U.S. military emergency communications
+            procedures that were ineffective in establishing contact with the PRC.
+           (C) The flight crew was unfamiliar with PRC aeronautical frequency usage
+            and did not attempt contact with Lingshui on local airfield frequencies.
+           (C) Emergency destruction efforts directed at communications equipment
+            placed the aircrew out of radio contact until after landing. At that time, the
+            aircrew briefly restored secure communications with PACROC until
+            terminating connectivity prior to deplaning.
+
+8.3.2          (U) Radio Equipment and Networks
+
+       (U//FOUO) The EP-3E has numerous radios onboard and is a participant on a
+wide variety of radio networks. Line-of-sight communications are conducted using both
+plain voice and secure VHF and UHF radios. On SRO missions, long-range
+communications with controlling authorities are conducted via HF radio and over a
+number of secure UHF satellite networks. For a listing of EP-3E radio equipment and
+networks, see Appendix E.
+
+8.3.3          (U) Emergency Communications
+
+        (U) United States and allied military aviation communications take place almost
+entirely within the frequency band from 225.0 MHz to 399.9 MHz. U.S. military pilots
+receive the majority of their training in this band, including the use of the 243.0 MHz
+emergency frequency. EP-3E flight station radios have an emergency setting that tunes
+directly to 243.0 MHz.
+
+         (C) DoD Flight Information Publications carried onboard the EP-3E list several
+international emergency frequencies, including both 121.5 MHz and 243.0 MHz, and
+state in general that any may be used. No guidance is provided specific to emergency
+contact with the PRC.
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     45
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+
+8.3.4          (U) Procedures Used During Incident
+
+        (S) At the time of the incident, secure communications via satellite had been
+established with KRSOC and the Special Support Activity (SSA) in NSOC on the Pacific
+Tributary Network (PTN), and with KRSOC on the SENSOR PACER network. HF
+reception and connectivity using the Global High Frequency System (GHFS) was poor.
+
+       (S) In the first moments after the collision, the secure communications operator
+attempted repeatedly to transmit the two-word message "GOING DOWN" on the
+SENSOR PACER network. This message was never received. Further transmissions
+were precluded by the emergency destruction of secure communications equipment.
+
+       (S) The navigator transmitted MAYDAY calls on PTN. At least one transmission
+was received by both KRSOC and SSA, initiating CRITIC reporting. The navigator also
+transmitted MAYDAY calls on the GHFS frequency of 13200 kHz. These calls were
+never received.
+
+         (S//SI) The aircrew transmitted repeated MAYDAY calls on the UHF emergency
+frequency 243.0 MHz. At no time did the aircrew transmit on the VHF emergency
+frequency of 121.5 MHz or any frequency associated with Lingshui Airfield. Training of
+flight station personnel did not address either the PRC usage of the VHF band for
+military aircraft communications or PRC emergency communications procedures.
+Efforts to locate Lingshui Airfield frequencies in DoD flight information publications
+were unsuccessful, since PRC military airfields are not listed. COMINT operators on the
+aircraft were familiar with the Lingshui Airfield frequency (128.5 MHz) and PRC-wide
+military aviation frequencies (126.0 and 130.0 MHz), but the flight station did not engage
+the COMINT operators on this issue.
+
+        (S) Power was removed from the PTN satellite voice radio during the emergency
+destruction process, erasing all frequencies from the radio's memory. Although the crew
+destroyed the radio's cryptographic keying material and PTN frequency documentation, it
+did not zeroize the radio's encryption device.
+
+        (S) After landing, the SEVAL was able to recall the PTN frequency and retune
+the radio, enabling the crew to re-establish secure two-way communications with the
+Pacific Reconnaissance Operations Center (PACROC), KRSOC, and Special Support
+Activity (SSA). The crew then transmitted the final message from the aircraft before
+zeroizing the PTN radio's encryption device.
+
+
+8.3.5          (U) Recommendations
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    46
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+
+           (U//FOUO) Incorporate guidance in emergency destruction procedures
+            identifying communication equipment that should not be zeroized or
+            destroyed until no longer needed.
+           (U//FOUO) Train flight crew personnel in the emergency communication
+            procedures used by countries in their areas of operations.
+           (U//FOUO) Provide guidance in the DoD Flight Information Handbook
+            specific to emergency communications with the PRC and other target nations.
+
+8.4     (U) Internal Communications
+
+8.4.1          (U) Findings
+
+           (C) A breakdown in communications and situational awareness occurred
+            throughout the aircraft immediately following the collision.
+           (C) Public address (PA) announcements were nearly unintelligible in the noisy
+            environment after the collision; many crew members reported an inability to
+            clearly understand PA commands once they had donned helmets.
+           (C) The inability to effectively communicate orders and intentions contributed
+            significantly to the incomplete destruction effort.
+           (C) The decision to land instead of ditching the aircraft was not communicated
+            to the entire crew.
+
+8.4.2          (U) Internal Communication System
+
+        (C) The EP-3E's internal communications system is the Digital Communications
+Management System (DCMS). All operational crew positions have access to the DCMS
+with headsets, with the exception of personnel in the galley and observers in the flight
+station. Communication paths between crew members are divided into various audio
+networks. The primary network is the ALL net (available at all crew stations). An
+internal PA system, consisting of small loudspeakers distributed throughout the aircraft
+cabin, is available for internal announcements. PA system announcements override
+DCMS traffic at every crew station. Helmets can be connected to the DCMS using the
+same cable that connects headsets. Helmets are tight-fitting and acoustically isolate the
+wearer from his or her surroundings.
+
+8.4.3          (U) Normal Mission Communications
+
+        (S) There is no specific written guidance on DCMS net configuration or
+employment. During periods of heightened activity, such as when the aircraft is being
+intercepted, the entire crew usually switches to the ALL net to maximize their situational
+awareness. In the case of an intercept, this allows all personnel to hear observer reports
+on the intercepting aircraft. As an exception to this practice, the COMINT operators
+monitoring target nation communications may deselect the ALL net to minimize
+distraction and interference.
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     47
+
+
+                      TOP SECRET//COMINT//NOFORN//X1
+
+        (U//FOUO) During emergencies, the SEVAL serves as the point of contact
+between the Aircraft Commander in the flight station and the crew, orchestrating the safe
+completion of emergency procedures. The flight station also communicates to the crew
+aft using the PA system.
+
+      (U//FOUO) It was not a procedural requirement for all EP-3E crew members to
+monitor DCMS during landings.
+
+8.4.4         (U) Procedures Used During Incident
+
+         (S) At the time of the intercept, several crew members were not connected to the
+DCMS. These included a third pilot and second flight engineer acting as observers in the
+flight station, a roving photographer, and an ELINT operator trainee. All other crew
+members were monitoring the ALL net with the exception of COMINT operators
+engaged in collection.
+
+        (C) After the collision, the first command issued by the Mission Commander was
+to prepare to bail out. This command was issued via the PA. All crew members removed
+their headsets in order to don their parachutes, survival vests and helmets.
+
+        (C) High noise levels resulting from aircraft damage gave crew members wearing
+helmets great difficulty hearing each other, even when shouting at close range. PA
+announcements were also difficult to hear. At this point, communication of orders and
+instructions to the crew became unreliable.
+
+       (C) Acting as jumpmaster, the SEVAL connected his helmet to a DCMS interface
+but was unable to communicate with the flight station due to a failed microphone.
+Consequently, he sent a runner to the cockpit to inform the Mission Commander that the
+crew was prepared to bail out.
+
+        (C) After issuing the command to prepare to bail out, the Mission Commander
+regained control of the aircraft, negating the need to bail out. The Mission Commander
+then issued a PA announcement notifying the crew to prepare to ditch and to commence
+emergency destruction.
+
+        (C) As emergency destruction began, crew members aft of the navigation station
+did not connect their helmets to the DCMS in order to have free movement for
+destruction activity. As a result, no one heard flight station discussions on the ALL net
+concerning landing at Lingshui. Although the Mission Commander did not make a PA
+announcement regarding the decision to attempt landing at Lingshui, the SEVAL did
+learn of the intention through face-to-face communication with the Mission Commander.
+However, he did not communicate this information to the rest of the crew.
+
+       (C) Only after strapping themselves in for the expected ditching did some
+personnel connect their helmets to the DCMS. Some crew members cited difficulty
+doing so due to tangled cords or unfamiliarity with the helmet DCMS cable connection.
+
+                      TOP SECRET//COMINT//NOFORN//X1
+                                    48
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+Others had taken assigned ditching stations in the galley, and had no DCMS access. As a
+result, many crew members did not realize the aircraft was landing instead of ditching
+until they either saw land out a window or heard the landing gear deploy.
+
+8.4.5          (U) Recommendations
+
+           (U//FOUO) Improve the performance and intelligibility of the EP-3E PA
+            system to operate better in all environments.
+           (U//FOUO) Increase training using helmets during drills so that crew
+            members are proficient at communicating while wearing helmets.
+           (U//FOUO) Reemphasize the critical role of clear communications between
+            the flight station and aircrew cabin during emergency procedure and Aircrew
+            Coordination Training.
+           (U//FOUO) Drill emergency crew communications procedures in-flight on a
+            routine basis, practicing alternate communication methods for all
+            combinations of emergencies.
+           (U//FOUO) As a required part of pre-mission briefings, identify by name key
+            personnel and alternates responsible for leading crew actions and making
+            status reports during emergency destruction.
+           (U//FOUO) Design and implement improved emergency communications
+            procedures and hardware on the EP-3E to enable reliable communications at
+            all times, especially during abnormal flight conditions. Investigate wireless
+            communications systems.
+
+8.5     (U) Classified and Sensitive Material Handling
+
+8.5.1          (U) Findings
+
+           (C//SI) Standard operating procedures did not restrict the amount of classified
+            information that could be brought onboard the EP-3E.
+           (C//SI) The Mission Commander was unaware of and did not specifically
+            approve any Category III COMINT materials carried onboard.
+           (C) The inventory left by the mission aircraft prior to departing on the mission
+            was not accurate, detailed, or verified.
+           (C) Operational information such as radio call signs and networks was
+            compromised.
+
+8.5.2          (U) Policy Directives
+
+       (U//FOUO) Basic guidance for security procedures for COMINT materials for
+airborne SIGINT platforms is set forth in USSID 3, Cryptologic Security Procedures.
+
+      (C//SI) USSID 3 details COMINT restrictions for airborne SIGINT platforms.
+The USSID specifies that material up to and including Category III (Top Secret)
+COMINT may be brought onboard, but a designee must review the material to determine
+whether it applies to the specific mission. USSID 3 further requires that ground
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     49
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+personnel conduct an inventory of all COMINT material prior to its being placed onboard
+the platform, and that ground personnel retain a copy of the inventory.
+
+8.5.3          (U) EP-3E Procedures
+
+       (C) Standard operating procedures did not restrict the amount of classified
+information that could be brought onboard the aircraft.
+
+        (C) Considerable operator training takes place airborne during missions. Such
+training is conducted on a not-to-interfere basis, usually during transit to and from the
+operational area. Material carried onboard to support training included classified
+publications and individualized study guides containing target nation orders of battle,
+notes on signal and weapons systems employment, and SIGINT reporting procedures.
+
+        (C) Mission classified material inventories contain a list of publications and
+positional technical working aids by title, individual study guides, electronic media and
+portable equipments. This inventory does not include a complete listing of files stored on
+disks or computer hard drives, or detailed information on contents, sources, and extracts
+contained in the positional working aids.
+
+8.5.4          (U) Pre-flight Procedures
+
+        (C) The aircrew produced a classified material inventory and left it with ground
+support personnel in Okinawa. However, the inventory was incomplete and not of
+sufficient detail to allow a detailed reconstruction of materials carried onboard. Some
+classified materials were not known to have been onboard until the aircraft was
+recovered.
+
+        (C) The aircrew did not limit classified material to that necessary for the conduct
+of the mission. Technical working aids contained material covering Russia, North Korea,
+India, and the Persian Gulf, as well as intelligence on the PRC not relevant to the
+mission. Additionally, the crew carried substantial training materials and study aids not
+required for the mission.
+
+       (C) Portable computers contained extensive classified material that was neither
+inventoried nor necessary for the mission. Some such material was included in classified
+software distributions, some was loaded for in-flight reference, and some was
+unintentionally and unknowingly loaded onto hard drives. Still more material had been
+generated during or in support of previous missions, but not removed. For material that
+had been removed but was not overwritten, recoverable fragments of deleted files likely
+remained. In most cases, the detail and scope of classified material stored on portable
+computers was unknown to both the aircrew and ground support personnel.
+
+       (C) Personnel most responsible for classified material handling had an insufficient
+understanding of their responsibilities. In particular, the Mission Commander, SEVAL,
+and COMEVAL had incomplete knowledge of the nature, content and amount of
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     50
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+classified material on the aircraft. Additionally, individual operators were not
+knowledgeable of the scope and contents of files contained on electronic media, or the
+detailed contents of study guides.
+
+8.5.5          (U) Compromised Operational Information
+
+        (C) Several radio call signs and networks and other operational information were
+compromised by documentation left onboard the aircraft. Information included network
+names, employment, frequencies; cryptographic keying material assignments; and SRO
+track coordinates. Damage from this compromise is low.
+
+       (C) Additionally, extensive personnel information was carried onboard by the
+crew (see Section 6.5, Counterintelligence Issues).
+
+8.5.6          (U) Recommendations
+
+           (C) Ensure the Mission Commander and other personnel responsible for
+            emergency destruction are fully cognizant of the scope and nature of all
+            classified materials onboard the aircraft and are in compliance with USSID 3.
+           (C) Review USSID 3 requirements for the protection of COMINT systems
+            and data at all classification levels.
+           (U//FOUO) Issue policy to increase the detail in material inventories to
+            support a rapid and accurate page-for-page reconstruction of all sensitive and
+            classified materials, including all files on hard disks, CD ROMs, and floppy
+            disks.
+           (U//FOUO) Maintain exact backup copies of all electronic media at a ground
+            support facility for every mission.
+           (U/FOUO) Establish written procedures designating specific ground support
+            personnel who will verify aircraft inventories and electronic media backups
+            prior to every mission.
+           (C) Review and change, as required, compromised operational information
+            such as radio call signs and frequencies.
+
+8.6     (U) Emergency Destruction Policy, Procedures, and Training
+
+8.6.1          (U) Findings
+
+           (C) No specific guidance regarding emergency destruction techniques was
+            provided by SSO Navy or NSA.
+           (C) An inventory of destroyed materials and equipments was not kept.
+
+8.6.2          (U) Policy
+
+        (U//FOUO) Basic policy for emergency destruction of cryptologic materials is set
+forth in USSID 3, Cryptologic Security Procedures, USSID 702, Automated Information
+Systems Security, NSA/CSS Manual 130-2, Media Declassification and Destruction
+
+                       TOP SECRET//COMINT//NOFORN//X1
+                                     51
+
+
+                       TOP SECRET//COMINT//NOFORN//X1
+
+Manual, and DCID 1/21, Physical Security Standards for Sensitive Compartmented
+Information Facilities.
+
+        (C//SI) USSID 3 states that an

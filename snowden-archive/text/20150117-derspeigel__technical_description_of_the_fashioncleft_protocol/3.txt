@@ -1,0 +1,295 @@
+ng acknowledgement feedback from the LP.
+
+                (C//SI) Transmission of data packets would be similar to raw IP packet by its nature, but only the
+                destination IP address is predetermined, all TCP/UDP ports and ICMP packets are allowed.
+
+                (C//SI) Selection of method and parameters would be subject to the security posture imposed by a
+                target environment.
+
+    2.5.        (U//FOUO) Constraints and Tinning Issues
+                 (U//FOUO) The FASHIONCLEFT protocol is designed to operate over an unreliable
+                network protocol where only communication from the sender is possible. Unless the
+                Session Announcement could occur using a reliable network protocol, and even a
+                bidirectional protocol, the data packets are clearly unreliable. To synchronize
+                FASHIONCLEFT communications between the sender and receiver entities under all
+                conditions, certain constraints and timing issues must be observed. Basically, the
+                FASHIONCLEFT sender (implant) has an active role for maintaining proper
+                synchronization, while the receiver (LP) has a passive role. What follows is a list of
+                conditions; follow by a discussion of each.
+                     • Sending of the Session Announcements
+                     • New or Continuation of a terminated Session
+                     • Termination of Session
+                     • Sending Data Packets to Session Announcement ports
+                     • Duplicate Data Packets
+                     • Simultaneous Exfil of Multiple Sessions
+                     • Early Termination
+
+                SENDING OF THE SESSION ANNOUCEMNETS
+
+                (U//FOUO) Generally the Session Announcement (SA) would be send prior to data
+                packets be sent. If the SA data is sent using an unreliable network transport, it may be lost
+                in transit. To overcome this, the SA data should be sent more than once. Since data
+                packets may arrive prior to SA data, the receiver will buffer all received IP packets for
+                fifteen (15) minutes. Once a valid SA arrives, the buffer will be scanned for possible data
+                packets. To insure at least one SA arrives, more than three should be sent within the 15-
+                minute time window, unless the SA is sent using a reliable protocol. In addition, for cases
+                where the duration of exfiltration of data packets is short and the SA path is unreliable, the
+                sender should also make at least three (3) attempts to send the SA.
+
+                TERMINATION OF SESSION
+
+                (U//FOUO) Once the session is established, the LP will terminate the session and stop
+                looking for and forward data packets to the backend when the following two conditions are
+                met:
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                                 DRV FM: NSA/CSSM 123-2
+                                                                                                                          Dated: 24 Feb 98
+                                                                                                                             DECLON: X I
+           c.
+          CLJ1    „.in     ,_„      „       .      „      ~       7       r-c      Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                                Page   17 Of 2 6         Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                 Classification: Top Secret // COMINT // X I
+
+
+            1. No data packet has arrived for ten (10) minutes.
+            2. No SA has arrived for ten (10) minutes.
+
+            NEW OR CONTINUATION OF A TERMINATED SESSION
+
+            (U//FOUO) When an authenticated SA arrives, the packet selection criteria, as well as the
+            FOGYNULL Identification fields will be used to determine if the packet is new or existing
+            collection. If new the FASHIONCLEFT receptor will begin data packet collection. If it is
+            redundant, the SA is ignored.
+
+            (U//FOUO) If the SA that arrives is in actuality for a session that has been terminated, the
+            FASHIONCLEF receptor will be tasked to start data packet collection as if it was a new
+            session. The inner portion of the CDR will rejoin these disjoint captures of the same
+            session, by using the EXFILJD Meta-datatag and FOGYNULL identifiers, provided that
+            no more than fifteen (15) minutes between termination of the last session and the start of
+            the next session with the same EXFIL-ID from the implant.
+
+            (U//FOUO) To insure separate session are not inadvertently joined by the CDR, Implants
+            should allow at least sixty (60) minutes, between the reuse of EXIL-ID values.
+
+            SENDING DATA PACKETS TO SESSION ANNOUNCEMENT PORTS
+
+            (U//FOUO) To minimize testing every packet, for session announcements, being sent to
+            the FASHIONCLEFT receptor, only certain destination ports will be monitored for session
+            Announcements. These ports can be arbitrarily configured to address the needs of specific
+            deployed implants. If an implant chooses, or is required to by conditions imposed by the
+            target environment, it may send data packets to these ports as well. Packets that match a
+            data packet selection criterion are not checked for session announcements. Therefore,
+            implants that desire to send announcements to the same port as data packets, must
+            choose packet selection criteria carefully.
+
+            DUPLICATE DATA PACKETS
+
+            (U//FOUO) Implants that desire to send duplicate data packets are permitted, and may be
+            desirable in some cases to insure that critical portions of the session are received by the
+            FASHIOINCLEFT receptor. Duplicate data packets will occur as an artifact of packet
+            sniffing by default. Data packets that are either duplicated by design or by coincidence
+            generally will be removed by post processing during session reconstruction.
+
+            SIMULTANEOUS EXFIL OF MULTIPLE SESSIONS
+
+            (U///FOUO) Implants that desire to exfiltrate multiple disjoint sessions simultaneously, or
+            even sessions back-to-back must utilize the EXFIL-ID in conjunction with the packet
+            selection criteria. The EXFIL-ID is used to identify disjoint sessions, while a packet
+            selection criterion is used to associate data packets to a particular session. Implants must
+            choose both such that both are unique per session, and the above conditions are met.
+
+            EARLY TERMINATION
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                       DRV FM: NSA/CSSM 123-2
+                                                                                                                Dated: 24 Feb 98
+                                                                                                                   DECLON: X I
+  r.eL,ir,,... ,-,-,- „      .             „            .. Of 2 6     Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                        Page   18              Las[ p m t e ( j & 3 S S ( m 02:15:00   p M
+
+
+                                  Classification: Top Secret // COMINT // X I
+
+
+            (U//FOUO) If an implant sends a session announcement that has a new EXFIL-ID but has
+            a packet selection criterion that is identical to an existing criterion, the previous session will
+            be terminated, and all new data packets that satisfy the criterion will be associated to the
+            new EXFIL-ID.
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                         DRV FM: NSA/CSSM 123-2
+                                                                                                             Dated: 24 Feb 98
+                                                                                                                D E C L ON: X I
+cAeuiAMr-i   D                                                              Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                          Page   19 Of 2 6        Lasf p   M   6/15/200g 02:15:00   p M
+
+
+                                         Classification: Top Secret // COMINT // X I
+
+
+3. (U//FOUO) Packet Selection A l g o r i t h m s
+
+
+    3.1.    (U//FOUO) Description
+            (S//SI) This section describes the methods used to associate meta-data with non-
+            encapsulated egress packets that are transmitted independently from the data that is
+            desired to be exfiltrated. Specifically, it addresses allowable contents for the "Packet-I/F-
+            Selector" and "Packet-I/F-Data" fields of the FOGYNULL Infrastructure Header (INF-HDR).
+            The following table identifies the specific values for the "Packet-I/F-Selector" field to
+            select which algorithm to be used to do an association. This indicates whether the
+            "Packet-I/F-Data" field is used to convey parameters for the selected algorithm. The
+            "Packet-I/F-Data" field can be up to 32 bytes in length.
+
+                  • Table 3.1-1. Packet Interface Algorithm Interpretation
+
+                Value                    Algorithm                  Contents of Data
+
+                0x00                       None                           Not used
+
+                0x01          Generic Pattern Matching                Matching rules
+
+                0x02          Fixed IP4 Field Matching                Matching rules
+
+            (U//FOUO) All methods other than the null case contain associated "Packet-I/F-Data".
+            The number and format of the bytes comprising the "Packet-I/F-Data" vary based on the
+            value of "Packet-I/F-Selector". However, to allow for cases in which a data receptor may
+            not understand a particular "Packet-I/F-Selector" value, the "Packet-I/F-Data" field will
+            always begin with a 1-byte field indicating the number of bytes in the "Packet-I/F-Data" field
+            (excluding this 1-byte length field). So, for the non-null types specified above, the
+            corresponding "Packet-I/F-Data" fields are as follows:
+
+                     • Table 3.1-2. Packet-I/F Data
+
+            Length (1 byte)         Data (1-31 bytes)
+
+
+            (S//SI) Otherwise the contents of "Packet-I/F-Data" should be left as random data.
+    3.2.    (U) Algorithms
+        3.2.1    (U) None, [ 0 x 0 0 ]
+
+            (S//SI) This represents the null case, i.e. the case in which there is no defined mapping association.
+            Hence no packets will be collected; only the metadata is forwarded. The content of "Packet-I/F-
+            Data" is unused.
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                          DRV FM: NSA/CSSM 123-2
+                                                                                                            Dated: 24 Feb 98
+                                                                                                               DECLON: X I
+                                                                               Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                             Page 20 Of 26           Last Printed 6/15/2009 02:15:00 PM
+
+
+                                    Classification: Top Secret // COMINT // X I
+
+
+        3.2.2   (U) Generic Pattern Matching, [0x01]
+            (S//SI) This method implements a generic static pattern matching against specified bytes within
+            the received packets. The content of "Packet-l/F-Data" contains a finite number of matching rules.
+            These matching rules allow a pattern match against specified bytes following the start of an IP
+            header; thus, they can Include checks against bytes In the IP/TCP/UDP headers. (The rules could
+            include checks against other bytes, but the header checks would probably be the norm.) Thus, this
+            selector would allow checks against the IP Identifier field as well as elements such as IP addresses,
+            TCP window size, TCP urgent data size, ports, etc. This method Is fairly general and should be able
+            to cover any case in which portions of these headers contain fixed bytes.
+
+            The purpose of the data field is to specify the particular byte offsets and patterns to be used for
+            matching against received packets. A non-zero number of "pattern blocks" must thus follow the
+            length field (which specifies the number of bytes In the "pattern blocks"). Each "pattern block"
+            consists of three bytes as described below. For this method, a received packet must match the
+            criteria specified within ALL of the pattern blocks. Using a 1-byte length and 3 bytes/block implies
+            there can be at most 10 "pattern blocks" within the 32-byte "Packet-l/F-Data" field. In addition, using
+            a 7-bit offset implies that the largest offset (from the start of the IP header) is 127 bytes. The format
+            of this field Is:
+
+                •    <l-byte length> <pattern block l>...<pattern block n>
+
+                •    A pattern block has the following format:
+
+                     •   <l-byte offset> - offset from start of IP header or Transport Protocol header,
+                                       o   Bit 0: (LSbit) indicates start position, if 0 use start of IP header, if 1 use
+                                           the start of Transport Protocol header.
+                                       o   Bit 1-7: offset value (multiply desired offset by 2 to shift into bits 1-7)
+
+                     •   <l-byte mask>      - mask to be used with pattern
+
+                     •   <l-byte pattern> - pattern to be matched
+
+            Thus, to perform a pattern block check, verify the following equality:
+
+                     Packet [I R Header_Offset + <offset>] & <mask> = <pattern> & <mask>
+
+            (The above assumes that enough packet bytes are available. For error checking purposes, the
+            length field should always be a multiple of the pattern block size, I.e. 3, and a pattern byte blt-wlsed
+            and-ed      with the mask byte should always yield the pattern byte.)
+
+            As an example, suppose one wants to match any packet having an IP ID field of 0x1234. (The IP ID
+            field Is 2 bytes long, occurring at offsets 4 and 5 bytes from the start of the IP Header.) Then, the
+            following data field would be used:
+
+                     •    <l-byte length>:                   6
+                     •      // Pattern block: 1
+                     •      <l-byte offset>:                 8 = (2*4+0)
+                     •      <l-byte mask>:                   GxFF
+                     •      <l-byte pattern>:                0x12
+                     •      // Pattern block 2
+
+
+    CLASSIFICATION: TOP SECRET // COMINT // X I                                              DRV FM: NSA/CSSM 123-2
+                                                                                                                  Dated: 24 Feb 98
+                                                                                                                     DECLON: X I
+                                                                                  Last Saved 4/17/2013 09:08:00 PM
+FASHIONCLEFT_Protocol.doc                             Page       21 Of 2 6
+                                                                                 Last Printed 6/15/2009 02:15:00 PM
+
+
+                                       Classification: Top Secret // COM I NT // X I
+
+
+                              <l-byte offset>:               10 = (2*5+0)
+                              < l - b y t e mask>:           OxFF
+                              <l-byte pattern>:              0x34
+
+
+             3.2.3   (U) Fixed IP4 Field Matching, [0x02]
+
+                (S//SI) This method implements a static pattern matching against a specified subset of
+                IP4/TCP/UDP header fields. This method is geared toward the use of the typical 5-tuple of
+                fields used by IP and TCP (or UDP). In addition, it has the capability to handle both sides
+                of the traffic, i.e. it allows the source/destination address and port fields to be toggled.
+                (S//SI) Note: The two-sided source/destination toggling described below should normally
+                not be used. Normally only a single sided pattern should be specified. If togging is used,
+                there will be no way for the SHELLGREY reconstruction tags to correctly reconstruct the IP
+                or Transport Header, since the same reconstruction tags would be applied for both
+                directions (i.e. A-B and B      would be received as A-X and B .X, but would
+                reconstructed using the same value for X). The toggling mode can only be used if the IP
+                and Transport headers will be dropped.
+                (S//SI) The contents of the data field are used to specify the subset of fields and
+                associated patterns for matching against received packets. The rationale for having this
+                method is the belief that it may often be the case that collection can be done based on the
+                standard 5-tuple used for IP/TCP/UDP uniqueness. For this selector, the data field will
+                always contain the following 24 bytes:
+                     •   <l-byte length> - number of bytes following this field (23)
+                     •   <l-byte mask> - indicates fields/toggles to be used
+                         •   Bit 0: (<mask> & 0x01) if set, match on protocol field
+                         •   Bit 1: (<mask> & 0x02) if set, match on destination IP address [Note: there is
+                             only one destination IP address, and this match is not useful when the
+                             destination IP address must be overwritten with a particular forwarding IP
+                             address]
+
+                         •   Bit 2: (<mask> & 0x04) if set, match on source IP address field, use first source
+                             IP field if bit 5 of mask is unset; use both source IP fields if bit 5 of mask is set
+                         •   Bit 3: (<mask> & 0x08) if set, match on destination port field(s) ~ only use first
+                             destination port field if bit 6 of mask is unset; use both destination port fields if
+                             bit 6 of mask is set; [Note: if set, then there's an implied match of either UDP or
+                             TCP on IP protocol field.]
+                         •   Bit 4: (<mask> & 0x10) if set, match on source port field(s) -only use first
+                             source port field if bit 7 of mask is unset; use both source port fields if bit 7 of
+                             mask is set [Note: if set, then there's an implied match of either UDP or TCP
+                             on IP protocol field.]
+                         •   Bit 5: (<mask> & 0x20) if set, then allow source IP address to toggle between
+                             the two alternatives
+       CLASSIFICATION: TOP SECRET // COMINT // X I                                          DRV FM: NSA/CSSM 123-2
+                                                                                                                  Dated: 24 Feb 98
+                                                                                                                     DECLON: X I
+c.CLJ1„.in,_

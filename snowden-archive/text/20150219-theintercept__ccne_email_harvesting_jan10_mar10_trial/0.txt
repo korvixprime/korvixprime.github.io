@@ -1,0 +1,30 @@
+                                                                          TOP SECRET STRAP 1
+
+          UDAQ item referenced from automated results
+
+
+                              wrote:<br>&gt" , "Dear ^ H " , "<br>&gt" , "Yes after encrpytion i can find like this<br>&gt" , "IMSI                  =&nbsp" , "Kl :
+                                                              , "still there is authentication problem",".. we experienced like this problem when IMSI&nbsp", "are
+
+not match with correct KI.<br>&gt", "<br>&gt",
+
+ "Subject: Re: OUTPUT FILE FOR 8 PCS SAMPLES-URGENT!!!
+"Hello M r ^ ^ B " , "<br>&gt", "<br>&gr , "Just 1 thing to confirm", "since you say IMSI and Kl does not match but<br>&gt", "over here I have rechecked
+and rechecked eveiything. I need to confirm<br>&gt", "with you what is the K l t h a t you get after decryption in your backend<br>&gt", "system (after
+loading output file). So for example", "<br>&gt", "<br>&gt",
+"1. IMSI:                                             ,
+
+"2. K l ( r a n d o m l y generated b y us) - Clear v a l u e N O T e n c r y p t e d : < b r > & g t " ,                                                       ,
+
+"3. K l ( e n c r y p t e d b y t r a n s p o r t key u s i n g DES C B C ) : < b r > & g t " ,   " I ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ H c b o & g t " ,
+
+"<br>&gt", " S o " , "when&nbsp", "you load output file and then the back end system&nbsp", "decrypts", "<br>&gt", "is the value the same as above??
+<br>&gt", "<br>&gt", "Best Regards", "<br>&gt",
+
+
+                                                  CCNE "We penetrate targets' defences.
+                                    This information is exempt from disclosure under the Freedom of Information Act 2000 and may be subject to exemption under
+                                    other UK information legislation. Refer disclosure requests to GCHQ on                      (non-sec) or email
+    GCHQ                            © C r o w n Copyright. All rights reserved.
+
+

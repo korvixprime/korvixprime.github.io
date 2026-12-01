@@ -1,0 +1,102 @@
+             CNE                                                                    S T A R G A T E (Endpoint Data Characterisation)
+Refine       Viewer   2   View.33 H c l i c k o n email account to see other computers this account                S T A R G A T E (Endpoint Data Characterisation)
+                                  | h a s been seen on in this particular network / other C N E                    S T A R G A T E (Network visualisation)
+Experiment   Viewer   2   View.34 B f f i t f f f i g S f S icff$S r ftififl§rks - different operations (eg NSA,   S T A R G A T E (Network visualisation)
+                                  H E R E P O , R U F F L E ) may have access at different points of a             S T A R G A T E (Network s u m m a r y pluqin)
+                                  Hnetwork                                                                         S T A R G A T E (Endpoint Data Characterisation)
+Refine       Viewer   2   View.35        Connecting my network internal to external / C N E to Passive             GLOBAL SURGE
+
+
+Refine       Viewer   2   View.36       Connection Logs to the network/internet, by type as well as                S T A R G A T E (Endpoint Data Characterisation)
+                                        time for machine & target (eg POP3 logon times, dialup
+                                        connection times wifi ssids)
+Refine       Viewer   2   View.37        Display address b o o k a n d signature values from apps on               S T A R G A T E (E-mail visualisation)
+                                         machine (eg outlook)
+Refine       Viewer   2   View.38        Display m e s s a g i n g activity from IM clients                        S T A R G A T E (Endpoint Data Characterisation)
+                                                                                                                   LOOKING G L A S S
+Refine       Viewer   2   View.39        Compare machines across a project/CNE - files
+                                         sent/received
+Experiment   Viewer   2   View.40       find w h e r e the s a m e values are present elsewhere (in                S T A R G A T E (Graphical query enqine)
+                                        metadata/content/other accesses)                                           S T A R G A T E (Endpoint Data Characterisation)
+
+
+Refine       Viewer   2   View.42      highlight where specific application/app type files are stored         S T A R G A T E (Endpoint Data Characterisation)
+                                       (e.g. push out all Skype/Paltalk/MSN/Outlook
+                                       files/communications files)
+
+Refine       Viewer   2   View.43      Implant type, installed plugins, a n d potential plugins               EKB information
+                                       (machine level view)
+Refine       Viewer   2   View.44      Latencies (traceroutes)                                                HIGH N O T E ( C N E TD tools)
+                                                                                                              S T A R G A T E (Network visualisation)
+                                                                                                              NAC Network Visualisation work
+Refine       Viewer   2   View.45      list files on desktop
+Refine       Viewer   2   View.46      list of any identifiers found and w h e r e they were pulled from      S T A R G A T E (Machine s u r v e y / s u m m a r y c o m p o n e n t )
+                                       on the machine (eg. Rasphone.pbk)                                      S T A R G A T E (Endpoint Data Characterisation)
+Refine       Viewer   2   View.47      list of the Nethood Folder
+Refine       Viewer   2   View.48      list profiles/accounts on box
+Refine       Viewer   2   View.49    |Loq of implant callbacks                                                JACKPOT
+Experiment   Viewer   2   View.50 • m o d e l contact data fbest m e r o e d with other accesses - see        S T A R G A T E (Endpoint Data Characterisation)
+                                  ^convergence)                                                               LOOKING G L A S S
+Experiment   Viewer   2   View.52 • m o d e l internet activitv - cookie exchanaes and other content          S T A R G A T E (Endpoint Data Characterisation)
+
+
+                                    •
+                                  H a s well as a metadata s u m m a r y                                      User centric v i e w
+                                                                                                              Activity modelling
+Experiment   Viewer   2   View.53 • M o d e l indexing of collected files on/across machines                  Entity extraction
+Refine       Viewer   2   View.54    msinfo c o m m a n d properties a n d similar.                           SLIPSTREAM
+                                                                                                              Forensics Implant
+Refine       Viewer   2   View.55 • o D t i o n to view only retrieved files a n d their location
+Experiment   Viewer   2   View.56     play back / visualise user/machine/network activity (temporal           S T A R G A T E (Network visualisation)
+                                      modelling)                                                              S T A R G A T E (Machine survey/summary component)
+                                                                                                              LOOKING GLASS
+Experiment   Viewer   2   V i e w . 5 7 B registry viewer analysis                                            S T A R G A T E (reqistry viewer)
+                                                                                                              S T A R G A T E (Daredevil remote forensics pluqin)
+Refine       Viewer   2   View.58 • s e e a model of w h e r e value has been aained from similar             S T A R G A T E (collaboration components)
+                                  H m a c h i n e s { A m a z o n shopping model) - trend analysis            S T A R G A T E (Endpoint Data Characterisation)
+Refine       Viewer   2   View.59       See project lead a n d analysts who have registered an                S T A R G A T E (Endpoint Data Characterisation)
+                                        interest. Register an interest for self/section                       S T A R G A T E (Alertinq Components)
+Refine       Viewer   2   View.60       show machines accessed from other machines                            S T A R G A T E (machine s u r v e y / s u m m a r y component)
+Refine       Viewer   2   View.61       S h o w w h e r e files have c h a n g e d since beinq viewed.        S T A R G A T E (Chequerboard)
+Refine       Viewer   2   View.62       show w h e r e recently opened/created d o c u m e n t s are stored   S T A R G A T E R O A D M A P iteration 2
+                                        (color coding if file has changed since last accessed)                S T A R G A T E (Graphical query enqine)
+Refine       Viewer   2   View.64       Machine properties: Type                                              S T A R G A T E (Machine survey/summary component)
+                                        (Desktop/router/server/switch/wireless bridge/firewall/VSAT           S T A R G A T E (Network visualisation)
+                                        m o d e m etc)                                                        S T A R G A T E (Endpoint Data Characterisation)
+                                                                                                              NAC Network Visualisation work
+Refine       Viewer   2   View.65       user logs (who logged on w h e n )                                    S T A R G A T E (machine s u r v e y / s u m m a r y component)
+                                                                                                              S T A R G A T E (Endpoint Data Characterisation)
+                                                                                                              Activity profiling
+
+
+Experiment   Viewer   2   View.67     Visualise the status of CNE operations, based on information       STARGATE (Cheguerboard)
+                                      held within the End Point System.
+Experiment   Viewer   3   View.68     ability to display 'pattern of life' based on presence data,       LOOKING GLASS
+                                      'social' networks to overlay the physical and logical network.
+
+
+Refine       Viewer   3   View.69     ability to synchronise data - ability to convert times on target
+                                      data to Zulu/correct time if settings on target box/network are
+                                      wrong.
+Experiment   Viewer   3   View.70     Ability to view collected items that have been reported and to     LOOKING GLASS
+                                      label items as reported.
+Refine       Viewer   3   View.71     click on email account / Instant Messaging account to see list     STARGATE (E-mail visualisation)
+                                      of buddies                                                         STARGATE (Endpoint Data Characterisation)
+Refine       Viewer   3   View.72     click on email account to see list of emails received / Subject    STARGATE (E-mail visualisation)
+                                      / From:                                                            STARGATE (Endpoint Data Characterisation)
+Experiment   Viewer   3   View.73     highlight files in suspicious places, eg This is supposed to be    STARGATE (Machine survey/summary component)
+                                      a system file but is in the wrong place.                           STARGATE (Endpoint Data Characterisation)
+Experiment   Viewer   3   View.74^Hhighlight whether this is a valid 'system* file. Helpful in telling   STARGATE (Endpoint Data Characterisation)
+                                  H a n a l y s t what is worth tasking.
+Refine       Viewer   3   View.75     How access was gained (MITM, content based -with email             STARGATE (Machine survey/summary component)
+                                      used, QUANTUM etc)
+Refine       Viewer   3   View.76     links to glossary of CNE/TAO/other glossary, breakdown of          D1.3 (support provision of STARGATE training)
+                                      plugin options and definitions                                     LOOKING GLASS
+Refine       Viewer   3   View.77     list of email accounts to passwords                                STARGATE (E-mail visualisation)
+                                                                                                         STARGATE (Endpoint Data Characterisation)
+Refine       Viewer   3   View.78     MAC/serial numbers & Eguipment description - e.g. what is          STARGATE (Machine survey/summary component)
+                                      "box"? provide information on capability / what are OS
+                                      properties
+Refine       Viewer   3   View.79     Radio properties of box (eg wifi or vsat modem)                    STARGATE (Machine survey/summary component)
+
+

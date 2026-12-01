@@ -1,0 +1,66 @@
+                     TOP SECRET CONÏÏNT'7<OFORN 720291123
+
+
+                                                 IO Sep 2010
+
+
+                                 CLOSE ACCESS SIGADS
+
+Close Access SIGADs
+
+All Close Access domestic collection uses the US-3136 SIGAD with a unique two-letter
+suffix for each target location and mission Close Access overseas GENIE collection has
+been assigned the US-3137 SIGAD with a two-letter suffix
+
+         (Note: Targets marked with an * have either been dropped or are slated to
+          be dropped in the near future. Please check with TAO RTD RO S
+                      regarding authorities status.)
+
+SIGAD           US-3136
+Suffix          Taraer/Countrv        Location      Coven erm             Mission
+
+
+OF              France UN            New York       BLACKFOOT             HIGHLANDS
+VC              Fraiice UN           New York       BLACKFOOT             VAGRANT
+UC              France Emb           Wash, DC       WABASH                HIGHLANDS
+LO              France Emb           Wash, DC       WABASH                PBX
+
+
+General Term Descriptions
+
+HIGHLANDS;             Collection from Implants
+VAGRANT                Collection of Computer Screens
+MAGNETIC:              Sensor Collection of Magnetic Emanations
+MINERALIZE:            Collection from LAN Implant
+OCEAN:                 Optical Collection System for Raster Based Computer Screens
+LIFESAVER :            Imaging of the Hard Drive
+GENIE.                 Multi-stage operation, jumping the airgap etc.
+BLACKHEART             Collection from an FBI Implant
+PBX                    Public Branch Exchange Switch
+
+                                             Derived From. N S A CSSM 1-52
+                                                            Dated: 20041123
+                                                    Declassify On: 20291123
+                     TOP SECRET COMINT NOFORN 20291123
+
+
+                     T O P S E C R E T C O M I N T / N O F O R N '20291123
+
+
+C R Y P T O E N A B L E D Collection derived from A O ' s efforts to enable crypto
+DROPMIRE:                passive collection of emanations using an antenna
+CUSTOMS                   Customs opportunities (not L I F E S A V E R )
+DROPMIRE                  Laser printer collection, purely proximal access (**NOT**
+implanted)
+DEWS WEEPER               U S B (Universal Serial Bus) hardware host tap that provides
+                                  C O V E R T link over U S B link into a target network.
+                                  Operates w.RF relay subsystem to provide wireless
+                                  Bridge into target network
+RADON                     Bi-directional hos: tap that can inject Ethernet packets onto the
+                               same target. Allows bi-directional exploitation of
+                               Denied n « w o r k s using standard on-net tools.
+
+
+                     T O P SECRET/ C O M I N T N O F O R N 2 0 2 9 1 1 2 3
+
+

@@ -1,0 +1,229 @@
+                                                                                                                                                                                                             my talk       my preferences      my watchlist      my contributions
+                                    | page      | | discussion         |      | edit | | history           | | delete      | | move        |       | watch          | ^additional statistics |
+                                    TOP SECRET STRAP1 COMINT
+                                    T h e m a x i m u m c l a s s i f i c a t i o n a l l o w e d on G C W i k i is T O P S E C R E T S T R A P 1 C O M I N T . C l i c k t o r e p o r t i n a p p r o p r i a t e c o n t e n t .
+                                                                                                                        For G C W i k i h e l p                                                             page
+
+
+                                    JTRIG tools and techniques
+                                      (Redirected from JTRIG CITD - Covert Internet Technical Development)
+
+navigation
+
+   Main Page
+   Help Pages
+   Wikipedia Mirror
+                                                                                                                                                      J T R I G Capabilities
+   Ask Me About...
+   Random page
+   Recent changes
+   Report a Problem
+   Contacts
+   GCWeb
+
+search
+                                     [edit]   JTRIG tools
+
+     Go          Search
+
+
+toolbox
+
+   What links here
+                                                               Contents
+   Related changes
+   Upload file                          1 JTRIG t o o l s
+   Special pages                              1 . 1 U n d e r s t a n d i n g this p a g e
+   Printable version                          1.2 Current Priorities
+   Permanent link                                     1.2.1 E n g i n e e r i n g
+                                                      1.2.2 C o l l e c t i o n
+
+              Ii«     MedioWiki                       1.2.3 Effects Capability
+                                                      1.2.4 Work F l o w M a n a g e m e n t
+          This page w a s last
+                                                      1.2.5 A n a l y s i s T o o l s
+   modified on 5 July 2012, at
+  13:05.            This page has                     1.2.6 D a t a b a s e s
+
+    been accessed 19,579                              1.2.7 Forensic Exploitation
+           times.                                     1.2.8 T e c h n i q u e s
+          All material is UK                          1.2.9 S h a p i n g a n d H o n e y p o t s
+
+
+                                     W e d o n t u p d a t e t h i s p a g e a n y m o r e , it b e c a m e s o m e w h a t of a C h i n e s e m e n u for e f f e c t s o p e r a t i o n s . I n f o r m a t i o n is n o w available for J T R I G staff at [ [ 1 ] ^ ]
+
+
+                                     [edit]    Understanding this page
+                                     T o o l s a n d t e c h n i q u e s are d e v e l o p e d b y v a r i o u s t e a m s w i t h i n J T R I G . W e like t o let p e o p l e k n o w w h e n w e have s o m e t h i n g t h a t w e c a n t h i n k w e c a n u s e ,
+                                     b u t w e a l s o d o n t w a n t t o oversell our c a p a b i l i t y .
+
+                                     For t h i s r e a s o n , e a c h t o o l i n d i c a t e s its c u r r e n t s t a t u s . W e m a y p u t up e x p e r i m e n t a l t o o l s or o n e s t h a t are still in d e v e l o p m e n t so y o u k n o w w h a t w e are
+                                     w o r k i n g o n , a n d c a n a p p r o a c h J T R I G w i t h a n y n e w i d e a s . B u t e x p e r i m e n t a l t o o l s b y t h e i r n a t u r e will be u n r e l i a b l e , if y o u raise e x p e c t a t i o n s or m a k e
+                                     e x t e r n a l c o m m i t m e n t s before s p e a k i n g t o us y o u will p r o b a b l y e n d up l o o k i n g s t u p i d .
+
+                                     M o s t of our t o o l s are f u l l y o p e r a t i o n a l , t e s t e d a n d r e l i a b l e . W e will i n d i c a t e w h e n t h i s is t h e c a s e ; h o w e v e r t h e r e c a n be r e a s o n s w h y our t o o l s w o n t w o r k
+                                     for s o m e o p e r a t i o n a l r e q u i r e m e n t s (eg if it e x p l o i t s a provider s p e c i f i c v u l n e r a b i l i t y ) . T h e r e m a y a l s o be legal r e s t r i c t i o n s .
+
+                                     S o p l e a s e c o m e a n d s p e a k t o J T R I G o p e r a t i o n a l staff e a r l y in y o u r o p e r a t i o n a l p l a n n i n g p r o c e s s .
+
+
+                                     [edit]    Current Priorities
+                                     C a p a b i l i t y D e v e l o p m e n t P r i o r i t i e s c a n be f o n d b y f o l l o w i n g t h e l i n k b e l o w
+
+                                       •   CapDev Priorities (Discover)
+
+
+  [edit]        Engineering
+Tool/System               Description                                                                                                               Status                         Contacts
+
+                          Collects on-going usage information about how m a n y users utilise
+Cerberus
+                          J T R I G ' s U I A c a p a b i l i t y , w h a t s i t e s are t h e m o s t f r e q u e n t l y v i s i t e d e t c .
+Statistics                                                                                                                                          OPERATIONAL                   J T R I G S o f t w a r e D e v e l o p e r s H3
+                          T h i s is in order t o provide J T R I G i n f r a s t u c t u r e a n d I T S e r v i c e s
+Collection
+                          m a n a g e m e n t information statistics.
+
+JTRIG
+RADIANT                   is a ' D a t a D i o d e ' c o n n e c t i n g t h e C E R B E R U S n e t w o r k w i t h G C N E T                      OPERATIONAL                   J T R I G S o f t w a r e D e v e l o p e r s H3
+SPLENDOUR
+
+ALLIUM ARCH               J T R I G U I A via t h e T o r n e t w o r k .                                                                           OPERATIONAL                   J T R I G I nf r a s t r u c t u re Te a m H3
+
+ASTRAL
+                                                                                                                                                    OPERATIONAL                   J T R I G I nf r a s t r u c t u re Te a m H3
+PROJECTION                R e m o t e G S M secure covert internet p r o x y u s i n g T O R hidden sen/ices.
+
+TWILIGHT
+                                                                                                                                                    OPERATIONAL                   J T R I G I nf r a s t r u c t u re Te a m H3
+ARROW                     R e m o t e G S M secure covert internet p r o x y u s i n g V P N services.
+
+                          JTRIG's new Infrastructure. F O R E S T W A R R I O R , FRUIT B O W L , JAZZ
+SPICE ISLAND              F U S I O N a n d o t h e r J T R I G s y s t e m s w i l l f o r m p a r t of t h e S P I C E I S L A N D                DEV                           J T R I G I n f r a s t r u c t u r e T e a m 113
+                          infrastructure
+
+POISON
+                          Safe Malware download capability.                                                                                         DESIGN                        J T R I G I n f r a s t r u c t u r e T e a m 113
+ARROW
+
+                          C E R B E R U S UIA R e p l a c e m e n t and new tools infrastructure -                                   Primary
+FRUIT       BOWL          D o m a i n for G e n e r i c U s e r / T o o l s A c c e s s a n d T O R s p l i t into 3 s u b -                        DESIGN                        JTRIG Infrastructure T e a m i 3
+                          systems.
+
+                          J T R I G T o r w e b b r o w s e r - S a n d b o x IE r e p l a c e m e n t a n d F R U I T B O W L
+NUT ALLERGY                                                                                                                                         PILOT                         JTRIG Infrastructure T e a m i 3
+                          sub-system
+
+BERRY
+                          A s u b - s y s t e m of F R U I T B O W L                                                                                PILOT                         JTRIG Infrastructure T e a m i 3
+TWISTER
+
+BERRY
+                          A s u b - s y s t e m of F R U I T B O W L                                                                                PILOT                         JTRIG Infrastructure T e a m E 3 m ]
+TWISTER+
+
+BRANDY          S N A P J T R I G U I A c o n t i n g e n c y at S c a r b o r o u g h .                                                            I M P L E M E N T A T I O N J T R I G I n f r a s t r u c t u r e T e a m H3
+
+WIND        FARM          R & D offsite f a c i l i t y .                                                                                           DESIGN                         JTRIG Infrastructure T e a m i 3
+
+                          J T R I G ' s l e g a c y U I A d e s k t o p , s o o n t o be r e p l a c e d w i t h F O R E S T
+CERBERUS                                                                                                                                            OPERATIONAL                    JTRIG Infrastructure T e a m i 3
+                          WARRIOR.
+
+BOMBAYROLL                JTRIG's legacy UIA standalone capability.                                                                                 OPERATIONAL                    JTRIG Infrastructure T e a m i 3
+
+                          B O M B A Y R O L L R e p l a c e m e n t which will also incorporate n e w collectors
+JAZZ FUSION                                                                                                                                         I M P L E M E N T A T I O N JTRIG Infrastructure T e a m i 3
+                          - P r i m a r y D o m a i n for D e d i c a t e d C o n n e c t i o n s split into 3 s u b - s y s t e m s .
+
+COUNTRY           F I L E A s u b - s y s t e m of J A Z Z F U S I O N                                                                              OPERATIONAL                    J T R I G I n f r a s t r u c t u r e T e a m H3
+
+TECHNO
+                          A s u b - s y s t e m of J A Z Z F U S I O N                                                                              DESIGN                         JTRIG Infrastructure T e a m i 3
+VIKING
+
+JAZZ       F U S I O N + A s u b - s y s t e m of J A Z Z F U S I O N                                                                               DESIGN                         JTRIG Infrastructure T e a m i 3
+
+BUMBLEBEE
+                          JTRIG Operational V M / T O R                    architecture                                                             OPERATIONAL                    JTRIG Infrastructure T e a m i 3
+DANCE
+
+AIR BAG                   J T R I G L a p t o p c a p a b i l i t y for field o p e r a t i o n s .                                                 OPERATIONAL                    JTRIG Infrastructure T e a m i 3
+
+EXPOW                     G C H Q ' s UIA c a p a b i l i t y provided b y JTRIG.                                                                   OPERATIONAL                    JTRIG Infrastructure T e a m i 3
+
+AXLE       G R E A S E T h e c o v e r t b a n k i n g l i n k for C P G                                                                            OPERATIONAL                    JTRIG Infrastructure T e a m i 3
+
+P O D RACE                JTRIG'S M S update farm                                                                                                   DESIGN                         JTRIG Infrastructure T e a m i 3
+
+W A T C H T O W E R G C N E T -> C E R B E R U S E x p o r t G a t e w a y I n t e r f a c e S y s t e m                                            OPERATIONAL                    J T R I G S o f t w a r e D e v e l o p e r s H3
+
+REAPER                    C E R B E R U S -> G C N E T I m p o r t G a t e w a y I n t e r f a c e S y s t e m                                      OPERATIONAL                    J T R I G S o f t w a r e D e v e l o p e r s H3
+
+DIALd                     External Internet Redial and Monitor D a e m o n                                                                          OPERATIONAL                    J T R I G S o f t w a r e D e v e l o p e r s H3
+
+FOREST
+                          D e s k t o p r e p l a c e m e n t for C E R B E R U S                                                                   DESIGN                        JTRIG Infrastructure T e a m H 3
+WARRIOR
+
+DOG     H A N D L E R JTRIG's development network                                                                                                   DESIGN                        JTRIG Infrastructure T e a m H 3
+
+                                                                                                                                                                                  JTRIG Infrastructure               TeamS
+DIRTY DEVIL               J T R I G ' S research network                                                                                            DESIGN
+
+
+ [edit]   Collection
+Tool         Description                                                                                                                                         Contacts                  Status
+
+AIRWOLF      Y o u T u b e profile, c o m m e n t and video c o l l e c t i o n .                                                                                                          Beta release.
+
+                                                                                                                                                                 JTRIG Software            Fully
+ANCESTRY     Tool for d i s c o v e r i n g t h e c r e a t i o n date of y a h o o s e l e c t o r s .
+                                                                                                                                                                 Developers ü 3            Operational.
+
+                                                                                                                                                                 JTRIG Software            Fully
+BEARTRAP     B u l k retrieval of public B E B O profiles f r o m m e m b e r or group ID.
+                                                                                                                                                                 Developers H3             Operational.
+
+                                                                                                                                                                                           Decomissioned
+                                                                                                                                                                 JTRIG Software
+BIRDSONG     A u t o m a t e d p o s t i n g of T w i t t e r u p d a t e s .                                                                                                              Replaced by
+                                                                                                                                                                 Developers H3
+                                                                                                                                                                                           SYLVESTER.
+
+                                                                                                                                                                 JTRIG Software            Fully
+BIRDSTRIKE   T w i t t e r m o n i t o r i n g and profile c o l l e c t i o n . C l i c k here for t h e U s e r G u i d e .
+                                                                                                                                                                 Developers H3             Operational.
+
+                                                                                                                                                                 Tech Leads            |In e a r l y
+BUGSY        G o o g l e + c o l l e c t i o n ( c i r c l e s , profiles etc.)
+                                                                                                                                                                                       ¡development.
+
+                                                                                                                                                                 [Tech L e a d : J
+DANCING                                                                                                                                                               HExpert              Fully
+             o b t a i n s t h e l o c a t i o n s of W i F i a c c e s s p o i n t s .
+BEAR                                                                                                                                                             User:    J            I Operational.
+
+
+                                                                                                                                                                 (Tech L e a d : ^ _ _ |
+DEVILS                                                                                                                                                                    Expert           Fully
+             ECI D a t a T e c h n i q u e .
+HANDSHAKE                                                                                                                                                        User:                     Operational.
+
+
+DRAGON'S
+             Paltalk group chat collection.                                                                                                                                                Beta release.
+SNOUT
+
+
+                                                                                                                                                                                           Fully
+                                                                                                                                                                 JTRIG Software            operational
+EXCALIBUR    a c q u i r e s a P a l t a l k UID and/or e m a i l a d d r e s s f r o m a S c r e e n N a m e .
+                                                                                                                                                                 Developers I O            (against current
+                                                                                                                                                                                           P a l t a l k version)
+
+                                                                                                                                                                 [Tech Lead:
+FATYAK       Public d a t a collection from Linkedln.                                                                                                                                      In d e v e l o p m e n t
+
+
+             Provides 2 4 / 7 m o n i t o r i n g of V b u l l i t e n f

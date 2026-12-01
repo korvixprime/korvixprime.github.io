@@ -1,0 +1,334 @@
+    (U//FOUO) Net Defense
+from Encrypted Communications
+            C k ri i   r» / *") f~\ T
+
+
+               TOP SECRET//SI//REL TO USA, FVEY
+
+
+         Increment 3 Requirement
+
+
+SYSREQ10322.2
+(S//REL) TURMOIL shall reinject decrypted
+IP traffic into BLUESNORT for malicious
+network activity detection.
+
+
+2
+               TOP SECRET//SI//REL TO USA, FVEY
+
+
+                                      TOP SECRET//SI//REL TO USA, FVEY
+
+
+                     Three-Feather Solution
+    GALLANTWAVE     application
+    - Same module supports NetDef and SIGINT
+    - Supports dynamic update of targeting via UTT
+    - Supports static target updates
+
+
+    GALLANTWAVE Reinjection       application
+    - Same module supports NetDef and SIGINT
+    - Supports re-injection of decrypt into TURMOIL for detection by BLUESNORT
+
+
+    BLUESNORT in Stage 1 Prime application
+     Emits events off decrypted, re-packetized,    reinjected data
+
+
+3
+                                     TOP SECRET//SI//REL TO USA, FVEY
+
+
+      SECRET//SI//REL TO USA, FVEY
+
+
+ HIGH Level Data Flow
+Net Defense and SIGINT sites
+
+
+  TIPS (Bluesriort Events)
+     SECRET//SI//REL TO USA, FVEY
+
+
+               SECRET//SI//REL TO USA, FVEY
+
+
+                 Status
+• Running on MHS DEV ESO T5 and T22
+• Transform, Reinjection, Signature Hits
+  confirmed
+• Signatures need further development
+  to produce true hits vs. false positives
+• NTOC POC reviewing XKS hits to
+  generate new signatures.
+
+
+               SECRET//SI//REL TO USA, FVEY
+
+
+TOP                                                  SECRET//SI//REL TO USA, FVEY
+
+
+                                                     Issues/Risks
+1. CA Servers at Net Defense                 Sites
+    a, ITx Connectivity        to LONGHAUL
+    v    NTOC requires stand-up of separate dev and live ITx fabric
+                   i.   - H/W funding may be needed
+                  //. - Need paperwork for update to firewall - submission expected by 25 Feb
+    o    Expected completion was 29 Feb; now delayed to TBD
+         SSH    connectivity
+    a    Short term: via BLUEBOX CA Servers at Pentagon - done
+    i)   Longer term: via deployment of servers within the NTOC enclave that connect to CA Servers in the field
+2. GALLANTWAVE             Targeting        Challenges
+         MAILORDER/Ni-FI       not yet   available
+    w    Mitigation: Manually load static targeting files
+
+
+6
+                                                     TOP SECRET//SI//REL TO USA, FVEY
+
+
+                 SECRET//SI//REL TO USA, FVEY
+
+
+CA Capabilities Planned for NCC-3 Test
+                Events
+                 DT/OA 2 (June 2012) DT/OA 3 (June 2013
+                                                            )
+   Capability
+                  Defensive          SIGINT     Defensive       SIGINT
+                   Sensor            Sensor      Sensor         Sensor
+CA Reinjection         No              DGO       TTENT           DGO
+
+
+                 SECRET//SI//REL TO USA, FVEY
+
+
+                  SECRET//SI//REL TO USA, FVEY
+
+
+        Near-term Schedule
+
+            Capability                                 Date
+
+GW-R Gate 2                                      Done (15 Feb)
+GW-R Gate 3                                      Done (29 Feb)
+GW-R Gate 5                                            31 Mar
+GW-R Deploy to U sites                                  May
+ITx Dev Fabric at NetDef sites                     29 Feb +
+CA Server ssh connectivity                         Done via
+                                                   Bluebox
+Initial Live Dev Test TURTLEZOO                        -May
+GW-R Core 4.0                                           May
+GW Core 4.0                                             May
+ITx Live Fabric                                  TBD
+
+
+                  SECRET//SI//REL TO USA, FVEY
+
+
+SECRET//COMINT//REL TO USA, FVEY
+
+
+     Players
+
+
+BACKUP SLIDES
+
+
+                                    SECRET//SI//REL TO USA, FVEY
+
+
+CCA Capabilities Planned for NCC-3 Test
+                 Events
+                                     DT/OA 2 (June 2012) DT/OA 3 (June 2013)
+           Capability                Defensive       SIGINT        Defensive       SIGINT
+                                      Sensor         Sensor         Sensor         Sensor
+NETFLOW                               Full Netflow   Pretty Good    Full Netflow   Full Netflow
+                                                       Netflow
+
+BLUESNORT (updates)                       Yes            No             Yes            Yes
+
+FULL SNORT                                Yes        No (Core 4)       Yes             Yes
+
+POPQUIZ                                   No             No             Yes            Yes
+
+Performance Testing                       Yes            No             Yes            Yes
+
+Wireless reinjection                      N/A           Yes             N/A            Yes
+
+CA Reinjection                            No            Yes             Yes            Yes
+
+Cyber Tasking                             Yes          Partial          Yes          Partial
+
+Updated Cloudshield Interface           Partial         N/A             Yes            Yes
+
+Metrics and Monitoring                    Yes            No             Yes            Yes
+
+
+             Orange items are being revisited. Requirements without explicit TML Core 4        dependency
+             need mission documentation to justify not being covered in DT/OA 2.
+
+
+                                    SECRET//SI//REL TO USA, FVEY
+
+
+(S//REL) Dynamic Defense Logical Diagram
+        C3
+             INTERNET                                                  (S//REL)
+
+
+                       Network              Normalized
+                       Interface            Packets                    Detect
+Active Response
+      Block,
+                                                   L
+      Reroute,                                                        TURMOIL
+      Alter                                                            Stage 1
+                             CommariQ-                                            Alert
+                             I                           Action
+                                      COMMAND                     BUSINESS
+                                     DISTRIBUTION                   LOGIC
+
+                                                                       Decide
+
+                                     Legend:
+
+        Protected Internal Network       TUMULT    TURMOIL TUTELAGE      NTOC
+                                          (T113)    (T112)   (Till)     (VSPO)
+
+   12
+
+
+                           TOP SECRET//COMINT//REL TO
+                                     SAH ¥E* - ,
+
+                                                                           Core SSC
+
+
+                                                                     — >    TargetManager
+                                                                            /1 r i i i -
+
+
+                  SessionFilte
+                       IB(Appld)
+                                                CoreSSC gets UTT updates, trig|4AriiAffifii§ets |
+                                                GW-TargetManager responds to IoadTargets re quest
+                                                from CoreSSC, pulls the GW IP addresses from the
+                                                Targeting database; issues control-flow messages
+                          ^w-                   for each IP:Port combination and sends periodic
+                   FragmentFilte                 updates for those.
+                                                 FCP responds to control-flow messages by
+                       (io    64)                promoting all packets to/from the targeted IP:port
+   D FA Proxy         G -Ml                     combinations, and PacketRouter ensures these
+                  (Metadatalnjecto               packets are sent to GW-FIP for sessionization. GW-
+                                                 FIP outputs 'raw' S 0 T F session-fragments to the
+                                                TE-GW service on the same host.
+                           GW-
+                    LoadManager  I              GW-SessionFilter identifies sessions containing
+                                                target technology-of-interest by applying an
+TE-STAGE1-                                      appropriate appld tag to each session-fragment.
+                  # { G ALLANTWAV               GW-FragmentFilter removes session-fragments not
+GALLANTWAVE.xxx      E-SERVICE}                 containing an appropriate appld for the target
+                                                technology-of-interest. Additionally, as a work-
+                                                around for an issue in FIP 3.1.10, erroneous
+                                                session-fragments missing a specific metadata
+                   CAServer                     filed are removed. GW-MI applies SRI obtained
+                                                from Dfid Allocator.
+                   X CEYSQ2 SECRET//COMINT//fRE(EWGMI applies SRI obtained from the DFID
+                          RE USA, FVEY           allocator.
+                                                           I IV /i         _i . I :. .   i_ . .£.£. —
+
+
+                             SECRET//COMINT//REL TO USA, FVEY
+
+
+                   Delivery to both XKEYSCORE and
+                       Stage 1 Prime Reinjection
+
+
+                                               TURMOIL                                i
+                                               SessionReinjection                     i
+                                                                     D FA Proxy       ,
+            GW-SessionMa nager
+                                                                                          S f a n p 1 Fyipi<
+
+
+                                                                                      H
+                                                Desessioniz
+                                                    er
+                                                                    Packet Injector
+
+
+                        GW-
+^ZAServer        îessionDistributor
+
+
+                                               XKS-Sessions
+
+
+                                                    XKSSessionlnterface                   XKEYSCORE
+
+
+ SECRET//COMINT//REL TO USA, FVEY
+
+
+        TURMOIL
+Stage 1 Prime Reinjection
+
+
+                                        SECRET//COMINT//REL TO USA, FVEY
+
+                                 NTOC
+
+                                         Proposed Tasking Flow
+                                             for TUTELAGE
+           CES
+                                         Cryptanalytic Capability
+                                                                                                                   Key e x c h a n g ^ - ITX
+            A.
+
+
+       UTT
+Network Technology                                                                                       CA Server
+ IP t a s k i n g file /                                                                                  GALLANTWAVE
+ response - SSL
+
+
+       N i Fi
+Corporate Instance
+                                                                                           IPs
+                                                                                       promoted
+                                                                                                         \TURMOIL
+                                                                                       for                             Decrypted data
+                           1k                                                          decryption
+                                                                        «ASDF - SFTf
+                                                                                                 u
+                                                                                                 «        u
+
+                                                                  I
+                                                                            Collert                       l/l
+
+                                                                                          =<5
+                                                                                              a. UJ <z    l/l
+                 NTOC FIREWALL                                              Events           £m Qa s       o
+                                                                                                           L_
+                                                                                                           O
+                                                                                       VJ
+ IP t a s k i n g file /                                          ILI
+                                                                  o¿                         l/l           u
+ response - SSL
+                           r                                                                         m
+                                                                  u
+                                                                  O
+                                                                  I-                                            TUIC
+         Ni Fi                                                                                   5SDM
+
+     NTOC Instance                      IP t a s k i n g file /
+                                                                                  -H         NiFi local
+                                        response - SSL                                 X
+
+

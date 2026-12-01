@@ -1,0 +1,348 @@
+       TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+(S//REL TO USA, FVEY )   IR.21 – A Technology
+                          Warning Mechanism
+
+                                              SDC2010
+
+
+                         SSG4/T3C Technical Director
+                                                Derived From: NSA/CSSM 1-52
+                                                     Dated: 20070108
+                                                Declassify On: 20341201
+
+       TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+            TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+Classification
+
+
+            This briefing is classified:
+   TOP SECRET//COMINT//REL TO USA, FVEY//
+
+
+            TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                       TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+      (U//FOUO)   Today’s Agenda
+ . (U) Emerging Operating Model for Trends and Forecasting
+ . (U) Wireless Evolution Paths
+
+
+ . (S//REL TO USA, FVEY) Analytic Framework
+ …and Process
+
+
+ . (S//REL TO USA, FVEY) Meet AURORAGOLD
+
+
+ . (U) An Invitation to Join – Your Use Cases…
+      Includes Home Work Assignments …
+
+
+                       TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                                   TOP SECRET//COMINT//REL TO USA, FVEY
+
+                     Effective Forecasting:
+                 (U//FOUO)
+
+                 Geopolitical Regions and Targets
+                                                                                               What geographies are of national interest to our
+                    Discovery                                                                   customers?
+                         also                                                                  What organizations and individuals must we
+                        critical                                                                target to answer our customers’ questions?
+                                                                                               How does those targets communicate?
+                                                                  Regions &
+   How should discovery inform                                    Targets
+    what targets/geographies we                                                                                                     How is technology evolving?
+    focus on next?                                                                                                                  How are technology and
+   How do we discover target                                                                                                        telecoms evolving in regions of
+    adoption of a technology?                                                                                                        interest?
+                                                                                                                                     How do we expect targets to
+                                        Discovery                                                    Technology                  
+                                                                                                                                     use emerging technologies?
+                                                                                                       Trends                       What is the SIGINT threat of
+                                                                                                                                     these emerging technologies?
+                                                                       SIGINT
+                                                                     PLANNING
+                                                                       CYCLE
+                                                                                                                                What vulnerabilities are critical to
+   What products/services do we
+                                                                                                                                 current success (i.e. where are our
+    produce for which customers?
+                                        Delivery                                                    Vulnerabilities              risk areas)?
+   What is workforce makeup
+                                                                                                                                How do we discover vulnerabilities?
+    and how are they distributed?
+                                                                                                                                How do we introduce vulnerabilities
+   What role do partners play?
+                                                                                                                                 where they do not yet exist?
+
+
+                                                                     Capabilities
+
+                                         What capabilities do we need to develop to take advantage of technology
+                                          vulnerabilities?
+                                         What techniques to do we deploy to take advantage of those vulnerabilities (e.g.
+                                          CNE, supply chain, mid-point, etc.)
+                                         What roleTOPdoes SECRET//COMINT//REL
+                                                           enabling, cooperative access, HUMINT, 2nd parties,
+                                                                                            TO USA,    FVEY   etc. play in
+                                          building those capabilities?
+
+
+                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+      (U)   Two Types of Investigations
+ . (S//REL TO USA, FVEY) Horizon Scanning
+       Objective: Initial identification and assessment
+       All source research
+       Answer the question: Does this technology appear to be a large risk
+        to the SIGINT system? Why or why not?
+
+
+ . (S//REL TO USA, FVEY) Deep Dive
+       Objective: Cause a funding decision(s)
+       All source research; emphasis on geographic uptake trends; target
+        uptake plans or vignettes.
+       Answer the question: Are SIGINT targets taking up this technology?
+        How fast?
+       Implicitly contrast the above with the cost and time needed to
+        remediate any SIGINT system shortfalls.
+                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                 TOP SECRET//COMINT//REL TO USA, FVEY
+
+       Trends and Forecasts: A
+      (U)
+
+      Geo-temporal Tracking Problem
+ . (U) Forecast:
+   “An estimation of a Future Condition” …
+   “To calculate or predict some future event or condition usually
+    as a result of the analysis of available pertinent data” -- Merriam Webster
+
+ . (U) Trend:
+     “To extend in a general direction; follow a general course”
+            -- Merriam Webster
+
+
+ . (U) By necessity, a trend-line requires measurement of
+  understood variables across time.
+
+
+                                 TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+      (U)   Roaming Agreements
+ . (U) Allow a mobile subscriber to use resources on a visited
+  network
+     Each carrier’s IR.21 is a technical document that:
+         Describes the operator itself in various ways
+                Location, business codes, etc.
+         Describes access to the IP network of the operator
+                DNS, IP addresses, ASN, etc.
+         Describes:
+              Radio Access Network: technology(ies) type(s)
+              Frequency(ies)
+
+              Telephony routing information (MSISDN ranges; E.212)
+
+              SCCP gateways (Point codes)
+
+              Mobile Application Part protocol in use
+
+              Hardware, software versions of certain network elements…
+
+
+ . (S//REL TO USA, FVEY) Hypothesis: We can identify and track a carrier’s
+  technical evolution with IR.21 and other data.
+                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+                    3G Wireless Standards
+                   (U)
+
+                   Evolution – Overview
+          1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011
+                                                                                                   UMB        OFDM
+                                                                  Opt.
+   3GPP2                                                          VoIP
+                                                                                                   Rev. 0 (FDD)
+                                                                                                   Rev. A (TDD)
+                                                                                                                 IS-856 Rev C
+   IS-2000                                                  IS-856 Rev A
+                         IS-856 Rev 0                                               IS-856 Rev B                 (MIMO/SDMA,
+   (CDMA                                                    (Optimized UL
+                         (1xEV-DO)                                                  (MC, 64QAM)                  DO Enhancements)
+   2000 1x)                                                 & VoIP)
+                                                                                                                 1x-adv (IS-2000)
+         Mobility
+                                                                                   OFDM
+                                                            IS-1006      IS-1006-A                           eHRPD
+Primarily FDD w/                                             (BCMCS)      (EBCMCS)
+TDD options                                                                                                  EPC
+                                                                            Init.                  Opt.
+   3GPP                                                                     VoIP                   VoIP
+
+                                                                            Rel-6                Rel-7              Rel-8    Rel-9
+   R-99                                       Rel-5                                                                                    Rel-10
+                                                                            (E-DCH,              (Enhanced          (LTE     (more LTE
+   (UMTS)                                     (HSDPA)                                                                                  (LTE-adv)
+                                                                            MBMS)                HSDPA)             DC HSPA) features)
+         Mobility
+                                                                                                                     OFDM
+                                                                                      Mobility
+            IEEE/WiMAX Forum
+                                    802.16                                     802.16e                           16e Rev. 2         802.16m
+    Primarily TDD                                 802.16a        802.16d
+                                    (WiMAX)                                    Wave1&2                           Rel 1.5            Rel 2.0
+    w/ FDD options
+                               OFDM                                                    Init.                        Opt.
+                                                                                       VoIP                         VoIP
+      Note:
+      • Dates shown are standards completion dates (or expected completion dates.)
+      • “Initial VoIP” not as spectrally efficient as “Optimized VoIP”.
+      • “Mobility” indicates when each particular standard supports mobility inter-operability between the terminal and BTS.
+                                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+            (U)   And What About 4G?
+ . (U) IMT-adv is an ITU led effort to set requirements for next gen. mobile
+  networks
+            Just as ITU’s IMT-2000 defined 3G, ITU’s IMT-adv will define 4G
+
+
+                               TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                              TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+    (U)   Framework for Analysis…
+ . (U) 3GPP: Defines technology migration paths.
+     “Releases” – A Clear Technology Roadmap
+       3G begins with Release 99
+
+       Other releases: 04, 05, 06, 07, 08, 09, ….10, 11 (future)
+         See: www.3gpp.org/ftp/Information/WORK_PLAN/Description_Releases/
+
+         Releases cover:
+             Access: GSM, EDGE, HSPA, LTE, LTE-Advanced, etc.
+             Core: GSM Core, Enhanced Packet Core…
+             Services: MS, etc.
+
+
+ . (U) GSMA: Defines carrier information exchange required
+  to enable roaming
+           Changes to IR.21 format warn of imminent technology roll-out
+           An IR.21 is a GSMA-mandated document. IR.21 are exchanged between Wireless
+            operators with roaming agreements, to the GSMA, and to certain clearing house
+            operations.
+
+
+                              TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                  TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+        (U)   Analytic Process
+   . (S//REL TO USA, FVEY) Data analysis process is to match information in
+    IR.21, or elsewhere, against Releases in the Technology
+    Roadmap
+              Example: CAMEL Phase 4 (aka CAMEL4) as proxy for Release 5 deployment
+
+
+   . (S//REL TO USA, FVEY) Analytic goals:
+       Establish a date-time for a release deployment
+       Track releases at the per network level
+       Display status at the national, regional, hemispheric or global scale
+       Measure speed of adoption at each scale
+       Identify early and late adopter tendencies by network
+
+
+   . (S//REL TO USA, FVEY) Deliverables:
+       Adoption trends over time
+       Forecasts derived from trends and framework changes
+       Formal reporting ofTOP
+                            data and conclusionsTO
+                               SECRET//COMINT//REL – USA,
+                                                     as a FVEY
+                                                           dataset
+
+
+                                                         TOP SECRET//COMINT//REL TO USA, FVEY
+
+                                Data Flow
+                  (TS//SI//REL TO USA, FVEY)
+
+                  and Process Overview                                       4
+                                                                                                                                                File
+                                                                                                                                               Output
+       1
+                                                           AURORAGOLD Repository                                                         Querying
+    WCIS
+                                                                         ENTITY            4c
+  (Unclassified                         Raw Data Sets                                                Analyzed
+                                                                      NORMALIZATION
+  Data Source)                               –                                                      Data Sets –
+                                        Unclassified                     Analysis By                Unclassified
+                                                                4d        Exception;
+                                                                                                                                                      5
+   ITU Ops                                                              Some Analytic
+                                               4a                                                                                       All
+    Bulletin                                                              Decisions
+                                                                                                                                       Users
+  (Unclassified                                                                                        4g
+  Data Source)
+                                                               4e
+                                                                      Exception Decision                                      VISUALIZATIO
+                                                                         Information
+                                                                                                                         6               N
+    Other                                                                                                                                                         9
+  (Unclassified                                     4f                                                                     SIGINT
+  Data Source)                                                                                                           Production
+                                                                                                                                                     All
+                                                                                                                            Chain
+                                                                                                                                                Appropriately
+                                                                      Exception Decision                                                        Cleared Users
+                            3                                            Information
+                                                                                                       4h
+     IR.21
+   (Classified                            4b
+                                                                         Analysis By
+      Data                                                                Exception;                 Analyzed
+    Source)                             Raw Data                        Some Analytic
+                                                                                                    Data Sets –
+                                                                          Decisions
+    Other                                 Sets –                                                     Classified                        SCORPIOFORE;
+   (Classified                          Classified
+                                                                         ENTITY                                                       SIGINT Reporting
+     Data                                                             NORMALIZATION
+    Source)
+                                                                                                                                                              8
+      2
+                                                                  Supplementary Outputs:                                          “AUTO”-
+                                                                  1. Strong Selector and Tasking Management                    MINIMIZATION
+Numbers in red are for reference only                             2. Some selectors back to AGR inputs for tasking
+                                                           10     

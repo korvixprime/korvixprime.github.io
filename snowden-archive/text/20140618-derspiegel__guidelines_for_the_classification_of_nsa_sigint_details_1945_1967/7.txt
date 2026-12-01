@@ -1,0 +1,120 @@
+of, and details
+                             regarding, U.S. and South
+                             Vietnamese use of radio
+                             fingerprinting during the
+                             V letnam Confiiet (1J an uary
+                             1960-31 December 1975), as
+                             outlined in the Vietnam is
+                             UNCLASSIFIED.
+                             (U) Serious damage to
+                             national security can be
+                             expected if this material were
+                             to be declassified.
+
+
+TOP SECRLT//SI/TK//N OFORN
+
+
+                                               I OP SECRL I//SI/Ï KÏÏNOFORN
+
+
+45. ( S//S ly'/RL L "I O U S A, K V HY ) S ECRET//S1//RH L                50X3              *75 years      (S//S1//REL TO USA,
+    Information regarding                                                 50X6              from date      FVEY) Fundamental targets
+    NS A/CSS ability to collect and                                                         of material    have not ehan^jxi over time
+    process International                                                                                  and they continue to use the
+    Commercial (ILC), non-Second                                                                           same basic method of
+    Party government agencies,                                                                             communication. If the fact
+    non-government organizations,                                                                          that NSA targeted these
+    and proprietary                                                                                        entities is released, the
+    communications in the radio                                                                            commercial providers,
+    frequency spectrum via                                                                                 government, non-
+    PORN SAT or Terrestrial means                                                                          government, and proprietary
+                                                                                                           entities can implement
+                                                                                                           eountermeasures that would
+                                                                                                           degrade NSA/CSS*s ability to
+                                                                                                           collect and process these
+                                                                                                           communications.
+                                                                                                           (U) Serious damage to
+                                                                                                           national security can be
+                                                                                                           expected if this material were
+                                                                                                           to be declassified.
+
+              *75 years from dale of iiuitcrhil or event, as indicated: (U) This indicates that the information is
+              classified for *75 years from date a document is created or until the end of the specified event.
+                                             ACRQNVMSTOEF INITIONS:
+  Acoustic - (U) Signals related to the production and transmission of sound. Sound is not restricted to audio range
+  signals
+  Alphabet Generator - (U) A cipher machine that generates a multiplicity of cipher alphabets from the interaction of
+  two or more components. Compare to hey generator, below.
+  BRUS A - (U) The 1946 agreement, now known as UKUSA. In Appendix B (of the 26 February 1946 version) the
+  section on standardization describes the functional system to be used for the nomenclature of foreign cryptographic
+  systems. This common system of nomenclature is now cal led UKUSA system titles.
+ Close Access - (S//REL TO USA, FVE Y) Refers to the targeting, col lection, and/or processing of un intent ional
+ emanations from information processing equipment, as well as a program to develop special unique sensors and systems
+ to collect unintentional (compromising) emanations and/or signals from information processing equipment to exploit
+ TEMPEST vulnerabilities. Keywords that could identify dose access equities include (but are not limited to)
+                                              TOP S L C R L TV/SI /TK//N OFORN
+
+
+                                               TOP SECRET//SI/TK//N OFORN
+transducer, radiation, conductance, BOOKLET, magnetic probe, acoustic probe, magnetometer, accelerometer,
+microphone, transmitted over copper wire, emanations, and unintentional emanations.
+Cryptologie Information - (U) Information that describes the target's use of cryptographic techniques and processes or
+of cryptographic systems, equipment, and software and their functions and capabilities, and all cryptographic material.
+Cryptanalytie Worksheets - (U) Any records that show methods of analysis of encrypted and/or enciphered
+information/data. This includes reports, working aids and papers, instructions, informal technical notes, manuals,
+technical exchange letters, handbooks, listings, collateral documents, procedure files, evaluation plans, specific
+documentation or records portraying steps, processes, tables, devices, and/or others means employed in cryptanalysis of
+target communications.
+Depth - (U) Texts are said to be in a depth relationship when the texts were produced by encrypting two or more
+different sequences of plain text with the same sequence of key. Related terms include depth reading/stripping, flush
+depth, near depth, offset depth, partial depth, and slid depth.
+Depth Reading/Stripping - (U) Recovery of plain text and key from messages in depth.
+Eleetromagnetie - (U) Signals that are produced as a result of the use of electrical power
+Emanations - (U) Unintentional signals, that, if intercepted and analyzed could disclose the information transmitted,
+received, handled, or otherwise processed by information systems equipment. These signals may be acoustic,
+electromagnetic, or optical in nature
+Generie - (U) Describes emanations and sensors in broad general categories e.g. magnetic, acoustic, power line/signal
+line conductance, electric field emissions or other naturally occurring phenomena. Sensors are transducers which
+convert physical or electromechanical signals into an electrical signal which can be collected and analyzed.
+Indigenous Algorithm, Deviee, Logie, or System - (U//FOUO) Non-commercial cryptographic information security
+system, device or component developed by a SIGINT target for their use. Indigenous will include target modifications
+to commercial products and algorithms. If a target-developed version of a commercially available product is
+cryptographically indistinguishable from the commercial product, it will be considered commercial.
+Key Generator - (U) A cipher machine that generates key from the interaction of two or more components. Compare to
+alphabet generator, above.
+Listening Post - (U) Physical locations that are close to the target facility and serves as a collection point for the signals
+of interest
+Low-Grade - (U) Pertaining to a cryptosystem which offers only slight resistance to cryptanalysis; for example:
+  (1) Playfair ciphers,
+  (2) Single transposition,
+  (3) Unenciphered one-part codes
+Medium-Grade - (U) Pertaining to a cryptosystem which offers considerable resistance to cryptanalysis; for example:
+  (1) Strip ciphers,
+  (2) Double transposition,
+  (3) Unenciphered two-part codes
+RASIN - (U) Radio Signal Notation (RASIN) - A notation assigned permanently and jointly by DIRNSA and second
+Party headquarters to a signal after basic signal characteristics have been verified by NSA/CSS or Second Party signals
+analysts
+Soviet Bloe - (U) Cold War adversaries (Soviet Bloc) up to and including 1950:
+Albania, Bulgaria, Czechoslovakia (after February 1948), East Germany (though the German Democratic Republic was
+                                               TOP SECRLT//SI/TK//N OFORN
+
+
+                                            TOP SECRET//SI/TK//N OFORN
+only established on October 1949, any prior German activities in the Soviet Zone should be considered as East German
+and within this definition), Hungary, Poland, Romania, USSR, Yugoslavia
+System Title - (U//FOUO) Cryptographic system titles are short identification labels used to create a logical reference
+mechanism for all cryptographic systems and which identifies the users. Cryptographic system titles are assigned on the
+basis of cryptography, target country, and entity.
+TEXSIG - (U//FOUO) Technical Extracts of SIGnals (TEXSIG) - A unique designator assigned to a new signal by
+a SIGINT field element (USSS or Second Party) or to a signal under analysis or cryptanalytic development by the
+headquarters of NSA/CSS and Second Parties (jointly assigned)
+TICOM - (U) Target Intelligence Committee (TICOM) - TICOM was formed in London in October 1944 as a joint
+U.S./UK activity to interrogate captured enemy COMINT personnel and to acquire enemy COMINT records and
+equipment.
+
+
+                                            TOP SECRLT//SI/TK//N OFORN
+
+

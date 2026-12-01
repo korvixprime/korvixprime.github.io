@@ -1,0 +1,373 @@
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                             Site Profile G – (U) RAINFALL
+                 (U) This site profile is to be used in conjunction with USSID SE5330,
+   “SIGINT Mission of the NSA/CSS Enterprise Radio Frequency Collection Sites,” dated 14 March 2012.
+
+
+                                   ISSUE DATE: 23 August 2012
+
+                                          REVISED DATE:
+
+
+                                    (U) TABLE OF CONTENTS
+
+
+(U) Sections         Section 1 – (U) TASKED ACTIVITY
+
+                     Section 2 – (U) MISSION
+
+                     Section 3 – (U) CONTROL
+
+                     Section 4 – (U) SIGINT PRODUCTION AND MANAGEMENT
+                     STRUCTURE
+
+                     Section 5 – (U) SIGINT OPERATIONAL RELATIONSHIPS
+
+                     Section 6 – (U) TRAINING
+
+                     Section 7 – (U) COMMUNICATIONS
+
+                     Section 8 – (U) CONTINGENCY AND READINESS PLANNING
+
+                     Section 9 – (U) SECURITY
+
+                     Section 10 – (U) REFERENCES
+
+
+                              SECTION 1 - (U) TASKED ACTIVITY
+
+
+(U) Tasked Activity 1.1. (S//TK//REL) USJ-599 is the Signals Intelligence (SIGINT) Activity Designator
+
+                                                              Derived From: NSA/CSSM 1-52
+                                                                             Dated: 20070108
+                                                                     Declassify On: 20370801
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+ TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+(SIGAD) assigned to the National Security Agency/Central Security Service (NSA/CSS)
+activity at Joint Defence Facility Pine Gap (JDFPG), unclassified coverterm
+RAINFALL, located in Alice Springs, Australia. The unclassified coverterm RAINFALL
+is used in this site profile for solely NSA/CSS activities at JDFPG. The abbreviation
+JDFPG is used for all activities taking place at the JDFPG facility to include NSA/CSS
+activities and non-NSA/CSS activities, such as logistical support, research and
+development, and spacecraft operations controlled by the National Reconnaissance
+Office (NRO) and the Government of Australia (GOA). JDFPG is also known as
+Australia Mission Ground Station (AMGS). The site is governed by the Implementing
+Arrangement between the United States Central Intelligence Agency (CIA) and the
+Australian Department of Defence on behalf of the Government of Australia (GOA)
+(1966, 1988) as well as the Implementing Agreement between the Director, National
+Security Agency/Chief, Central Security Service (DIRNSA/CHCSS); Director, National
+Reconnaissance Office (NRO); and Deputy Director for Science and Technology, CIA
+for Assignment of NSA/CSS Personnel to RAINFALL (dated 23 December 1997).
+
+1.2. (S//REL) JDFPG is a unique facility that is jointly staffed by both U.S. and
+Australian personnel. The U.S. contingent comprises NSA/CSS civilian, contractor, and
+Service Cryptologic Component (SCC) personnel from the U.S. Army, Navy, and Air
+Force, as well as civilian, military, and contractor personnel from the CIA and NRO.
+GOA personnel include both civilian and military personnel from the Defence Signals
+Directorate (DSD) and the Australian Defence Forces (ADF). The GOA personnel are
+assigned to RAINFALL under agreement between the U.S. and Australian Governments.
+Employees of other FIVE EYES SIGINT agencies may be assigned to RAINFALL on a
+case-by-case basis.
+
+1.3. (S//SI/TK//REL) RAINFALL is responsible for SIGINT collection, processing,
+analysis, forwarding, and reporting derived from the Mission 7600 and Mission 8300
+(M7600/M8300) (US-903) Radio Frequency (RF) collection systems.
+
+   a. (U) Location: Alice Springs, Australia
+
+   b. (U) Security Classification: TOP SECRET//SI/TK
+
+   c. (U) Cryptologic Risk Assessment: Minimal
+
+   d. (U//FOUO) Producer Designator Digraph (PDDG): ZZ (Zulu Zulu)
+
+   e. (U//FOUO) Integrated Broadcast System (IBS) Simplex Digraph:
+
+       •   JW (Juliett Whiskey) for COMINT and ELINT
+       •   JZ (Juliett Zulu) for Interactive ELINT Processor
+
+   f. (S//TK//REL) The following Satellite Designators are associated with
+   M7600/M8300 and assigned to RAINFALL:
+
+       •   Mission 7605 - US-903D
+       •   Mission 7606 - US-903E
+
+ TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                    TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+                          •   Mission 7607 - US-903F
+                          •   Mission 8301 - US-903H
+                          •   Mission 8303 - US-903J
+
+                      g. (U//FOUO) NSA/CSS Organizational Designator: F78.
+
+
+                                  SECTION 2 - (U) MISSION
+
+
+(U) Mission        2.1. (S//SI//REL) The major RAINFALL mission components are:
+
+                      •   (U) Foreign Instrumentation Signals Intelligence (FISINT)
+                      •   (U) Electronic Intelligence (ELINT)
+                      •   (U) PROFORMA
+                      •   (U) Communications Intelligence (COMINT)
+                      •   (U) SIGINT Development (SIGDEV)/Search and Survey
+                      •   (U) Support to Military Operations (SMO)
+
+                   2.2. (U//FOUO) With assigned resources, RAINFALL will:
+
+                      a. (U//FOUO) Conduct cryptologic activities in support of U.S. and Second Parties,
+                      departments, agencies, commands, and activities. Provide cryptologic service and
+                      support to authorized recipients in response to their requirements.
+
+                      b. (C//REL) Conduct COMINT, ELINT, FISINT, and PROFORMA collection,
+                      analysis, and reporting against assigned targets in accordance with (IAW) applicable
+                      USSIDs and other tasking directives in response to the guidance and tasking of the
+                      Overhead Collection Management Center (OCMC).
+
+                      c. (C//SI//REL)
+
+
+                      d. (C//REL) Perform SIGDEV on all nature of signals in support of customer needs
+                      and requirements.
+
+                      e. (S//REL) Collect data exfiltration signals IAW tasking.
+
+                      f. (TS//REL)
+
+
+                      g. (U//FOUO) Participate in the planning for and deployment of new collection and
+                      processing systems to be installed and tested at USJ-599.
+
+
+(U) Unclassified   2.3. (U//FOUO) The following unclassified mission statement, without further expansion
+                    TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                       TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+Mission Statement     or explanation, may be released orally by the Chief of Operations:
+
+                         (U) "The JOINT DEFENCE FACILITY PINE GAP (JDFPG) is a joint
+                         U.S./Australian defense facility whose function is to support the national security of
+                         both the U.S. and Australia."
+
+                         NOTE: (U) Avoid any implication that this statement is only a sanitized portion of a
+                                larger classified effort.
+
+
+                                     SECTION 3 - (U) CONTROL
+
+
+(U) Control           3.1. (U) RAINFALL is subject to the control outlined in Section 3 of USSID SE5330.
+
+
+(U) Oversight and     3.2. (C//REL) In addition to U.S. Intelligence Oversight and Compliance restrictions,
+Compliance            (USSID SE5330, Section 3, paragraph 3.12), RAINFALL must comply with both the
+Australian            Australian Intelligence Services Act 2001 (ISA) and the Telecommunications
+Restrictions          (Interception and Access) Act 1979 (TIA Act), as well as other applicable DSD
+                      Compliance policies in all operations involving the production and handling of SIGINT.
+                      These provisions take precedence over any existing collection, processing, or reporting
+                      guidance.
+
+
+      SECTION 4 - (U) SIGINT PRODUCTION AND MANAGEMENT STRUCTURE
+
+
+(U) Information       4.1. (U//FOUO) RAINFALL responds to national Information Needs (INs) under the
+Needs (INs)           National SIGINT Requirements Process (NSRP).
+
+
+(U) Collection        4.2. (C//REL) RAINFALL will conduct collection operations, including sustained
+                      collection and search and geolocation, IAW formal mission tasking as issued by the
+                      OCMC.
+
+
+(U) Signals Analysis 4.3. (C//REL) RAINFALL will perform on-line and off-line signals analysis on collected
+                     signals. On-line signals that remain unresolved for 24 hours may be sent to the off-line
+                     area. Off-line signals that remain unresolved for 7 days may be sent to NSA/CSS for
+                     further analysis.
+
+
+(U) Cryptanalysis     4.4. (S//REL) RAINFALL may perform limited cryptanalysis, cryptanalytic research,
+                      and development of enciphered signals of interest to NSA/CSS Signals Intelligence
+                      Directorate (SID) and DSD.
+
+
+(U) Data              4.5. (S//SI//REL) Using SIGINT systems and techniques, RAINFALL conducts data
+
+                       TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                    TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+Exfiltration       exfiltration operations to provide a communications path for special customers.
+
+
+                   4.6. (S//REL)
+
+
+(U) Foreign        4.7. (S//REL) RAINFALL will detect, collect, demodulate, decommutate, and analyze
+Instrumentation    FIS associated with missile, target, unmanned aerial vehicle, aircraft, and space vehicle
+Signals (FIS)      activity.
+Analysis
+                   4.8. (S//REL) RAINFALL is occasionally tasked with support to selective U.S. space
+                   launches and programs, and additional processing instructions may be included in
+                   OCMC tasking.
+
+                   4.9. (S//REL) RAINFALL was selected as a test site for development supporting the
+                   concept of a consolidated FIS Operations Center. The site will support the concept
+                   through development of the associated Test Plan, Concept of Operations (CONOP),
+                   bandwidth requirements, and distributed processes supporting this mission area.
+
+
+(U) Electronic     4.10. (S//REL) RAINFALL detects, identifies, geolocates, and reports ELINT signals of
+Intelligence       interest IAW tasking and by utilizing targets of opportunity. Technical ELINT
+(ELINT) Analysis   (TECHELINT) is performed with the Interactive ELINT Processor (IEP) system, which
+                   generates digitized files containing Pulse Descriptor Words (PDWs) and Continually
+                   Digitized Intermediate Frequencies (CDIFs). These files are used by site to perform data
+                   analysis, selection, and reporting IAW specific tasking and technical guidance.
+                   Operational ELINT (OPELINT) is performed with the SIGINT Processing Emitter
+                   Mapping Architecture (SPECTRE) system, which allows site to aggressively pursue
+                   cross-site geolocations and reporting.
+
+
+(U) PROFORMA       4.11. (S//REL) RAINFALL detects, collects, records, processes, analyzes, and reports on
+Analysis           PROFORMA signals collected from tasked target entities. The focus of the PROFORMA
+                   mission at USJ-599 is search and discovery of new signals or new use of known signals.
+
+
+(U) Geolocation    4.12. (S//REL) One of RAINFALL’s primary mission areas is the detection and
+                   geolocation of COMINT, ELINT and FISINT signals. The site has a number of tools
+                   available for performing geolocations, providing a broad range of geolocation
+                   capabilities either with USJ-599 resources or in conjunction with other overhead, tactical,
+                   and fixed site systems.
+
+
+(U) Reporting -    4.13. (U) RAINFALL is authorized to issue:
+SIGINT Products
+                      a. (U//FOUO) CRITIC Reports IAW USSID CR1501, “Handling of Critical
+                      Information,” dated 13 August 2009, revised 23 March 2012.
+
+                      b. (U) KLIEGLIGHTS and Tactical Reports (TACREP) IAW USSID CR1500,
+
+                    TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+                        “Time-Sensitive SIGINT Reporting,” dated 7 June 1996.
+
+                        c. (U//FOUO) Distress Signal Reports IAW USSID CR1521, “Reporting of Distress
+                        Signals,” dated 20 December 2010, as required.
+
+
+(U) Reporting -      4.14. (U//FOUO) RAINFALL is authorized to forward unevaluated and unminimized
+Technical Reports    (raw) SIGINT data and issue a number of technical reports. RAINFALL may also issue
+                     reports in support of the Developmental Signals Collection and Analysis (DSCA)
+                     Program. (See USSID DA3495, “Developmental Signals Collection and Analysis
+                     (DSCA) Program,” dated 4 March 2010.)
+
+                     4.15. (U//FOUO) The Collection Management Authority requires all Signals Analysis
+                     resources to produce standardized reporting vehicles (e.g., USSID DA3611, “Standard
+                     Technical Report Using Modules (STRUM),” dated 6 April 2006), and serialized
+                     technical documentation (e.g., monthly notes, Informal Technical Notes (ITNs),
+                     Telecommunications Information Reports (TELIRs), web-based technical reports, and
+                     signals analysis narratives).
+
+
+(U) SIGDEV           4.16. (C//REL) The scope of SIGDEV encompasses not only traditional target and
+                     technology development, but also discovery of points of vulnerability and identification
+                     of best points of access to guide United States SIGINT System (USSS) investment
+                     choices in anticipation of target technology trends. Using primarily Overhead assets,
+                     RAINFALL’s SIGDEV efforts will follow guidelines set forth in USSID SD4000,
+                     “Signals Intelligence Development,” dated 6 April 2011, and USSID DA3495.
+                     RAINFALL will concentrate on search and survey, signals analysis, signals
+                     development, and network knowledge, which is information pertaining to
+                     telecommunications media networks/infrastructures to include logical and physical
+                     networks. RAINFALL will also share information and assist in identifying access points
+                     with other elements/sites.
+
+
+(U) Discovery        4.17. (S//REL) RAINFALL maintains close continuity on all site collection resources to
+                     optimize planning, collecting, processing, and forwarding of all signals of interest in the
+                     site's collection environment. Serving as a forward-deployed NSA/CSS and DSD
+                     Operations element, signals analysts work closely with mission planners, collection
+                     operators, intelligence analysts, and off-line signals analysts to coordinate and satisfy
+                     developmental tasks and to resolve unidentified signals in concert with the Overhead
+                     Collection Manager (OCM) and the Office of Primary Interest (OPI) elements at the
+                     respective Headquarters. Special emphasis is also given to assisting these offices in
+                     isolating new and more sophisticated signals via focused search tasks implemented by
+                     SIGINT Development analysts against an ever-growing global target set.
+
+
+(U) Organizational   4.18. (U//FOUO) JDFPG consists of three divisions: Support, Engineering, and
+Structure            Operations (RAINFALL).
+
+
+(U) JDFPG Senior     4.19. (S//TK//REL) The Chief of Facility (COF) exercises on-site responsibility for
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+Leadership           overall management, operations, and administration of JDFPG. The COF is accountable
+                     to Director, National Reconnaissance Office (DNRO).
+
+                     4.20. (U//FOUO) The Deputy Chief of Facility (DCOF) is the senior DSD official
+                     assigned to the JDFPG in order to advise, assist, and support the COF in managing
+                     JDFPG and its activities, and acts as the COF during the absence of the COF.
+
+
+(U) Engineering    4.21. (S//REL) The COE is an NRO official who exercises responsibility for operation
+Division, Chief of and maintenance of the operational baseline, as it is delivered and documented, in
+Engineering (COE) support of the site's SIGINT mission. The COE is also responsible for interacting with
+                   and assisting the NRO development community to ensure timely integration of new
+                   capabilities required by the site. The COE is accountable to the COF for engineering-
+                   related matters at site.
+
+
+(U) Support          4.22. (S//TK//REL) The COS is an NRO official who is responsible for logistics and
+Division, Chief of   building maintenance in support of JDFPG’s mission. This includes JDFPG’s
+Support (COS)        powerhouse, water supply, and other critical elements necessary to perform the mission.
+
+
+(U) Operations       4.23. (C//REL) The COP, an NSA/CSS official, exercises on-site responsibility for the
+Division, Chief of   SIGINT collection, processing, exploitation, forwarding and dissemination of signals
+Operations (COP)     collected at RAINFALL. The COP receives normal supervision and support from the
+                     COF and operational direction from the NSA/CSS SIGINT Director. The COP is
+                     responsible to DIRNSA/CHCSS for all RAINFALL SIGINT operations and to the COF
+                     for matters such as the management of the Operations Department. The COP is the senior
+                     NSA/CSS representative at RAINFALL. As such, this individual will be the principal
+                     advisor to the COF and the JDFPG chain of command on all NSA/CSS and SIGINT
+                     issues. As the senior NSA/CSS representative, the COP will be afforded the opportunity
+                     to provide comments to performance evaluations for all U.S. Department of Defense
+                     personnel assigned.
+
+
+(U) Mission Director 4.24. (C//REL) The MD, the senior on-watch manager, is responsible for on-going watch
+(MD)                 operations and acts in the capacity of the COF, DCOF, and COP during non-business
+                     hours. The MD serves as the senior facilities, engineering, and support representative
+                     after normal duty hours and coordinates with appropriate senior management for
+                     availability of mission critical support during unforeseen and/or emergency
+                     circumstances.
+
+
+                 SECTION 5 - (U) SIGINT OPERATIONAL RELATIONSHIPS
+
+
+(U) SIGINT           5.1. (U//FOUO) In addition to the SIGINT operational relationships outlined in Section 5
+Operational          of USSID SE5330, RAINFALL has the following relationships:
+Relationships
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+
+
+                      TOP SECRET//SI/TALENT KEYHOLE//REL TO USA, FVEY
+(U) Cryptologic      5.2. (S//TK//REL) Coordination of collection resources with CCCPs is predominantly
+Centers/             handled via the Integrated Overhead Space Architecture Remote Collection Coordinator
+Cryptologic Center   (IRCC), who is located at USJ-751 (Colorado) for r

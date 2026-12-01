@@ -1,0 +1,48 @@
+(S//SI//REL) Testing the New Technique on a UAV
+
+(TS//SI//REL) As part of the G ILG A M ESH (PREDATOR-based active
+geolocation) effort, this team used some advanced m athem atics to develop a
+new geolocation algorithm intended for operational use on unm anned aerial
+vehicle (UAV) flights.
+
+
+(TS//SI//NF) The VICTORYDANCE mission was a great experience. It was
+truly a joint interagency effort between CIA and NSA. Flights and targets were
+coordinated with both CIAers and NSAers. The mission lasted 6 months,
+during which 43 flights were flown.
+
+
+Our mission (VICTORYDANCE) m apped the Wi-Fi fingerprint of nearly
+every m ajor town in Y em en
+
+
+(U) The Death of Anwar Nasser Aulaqi
+
+(TS//NF) Anwar Nasser Aulaqi, a dual U.S./Yemeni citizen, regional
+com m ander for AQAP, and w ell-known extremist lecturer who preached at two
+U.S. mosques attended by some of the Septem ber 2001 hijackers, was killed in
+Y em en on 30 Septem ber 2011. The CIA tracked Aulaqi for three weeks before
+a joint operation with the U.S. military killed Aulaqi. The special operation
+killed four operatives, including Sam ir Khan, another A m erican who played a
+key role in inspiring attacks against the U.S. Aulaqi's death represents another
+integrated CIA and military success in the counterterrorism fight.
+
+
+ (S) New Tactical Collection System Joins the W ar on Terrorism (repost)
+FROM: name redacted
+Technical Advisor, Target Reconnaissance and Survey (S316)
+Run Date: 03/03/2005
+
+
+DISTANTFOCUS pod is new system for tactical SIG IN T and precision
+geolocation... first deployed in December (S)
+
+(U//FOUO) W hat resem bles "LITTLE BOY" (one of the atomic bombs
+dropped on Japan during W orld W ar II) and as LITTLE BOY did, represents
+the dawn of a new era (at least in SIGINT and precision geolocation)?
+
+(S) If you answered a pod m ounted on an U nm anned Aerial Vehicle (UAV)
+that is currently flying missions in support of the Global W ar on Terrorism,
+you would be correct.
+
+

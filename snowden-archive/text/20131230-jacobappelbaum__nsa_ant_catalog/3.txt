@@ -1,0 +1,368 @@
+                                                                                                              D e rive d Prom : NSA/CSSM 1-52
+       POC:                                               S3223,                                             a tc cio\                                D ated: 20070108
+       ALT POC:                                         S3223.                                    [dpnsa. ic.gov                         D e c la s s ify O n: 20320108
+
+
+                                                                TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                                     TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                    MAESTRO-II
+                                                                                          ANT Product Data
+
+(TS//SI//REL) MAESTRO-II Is a miniaturized digital core packaged in a Multi-Chip Module
+                                                                                                                         08/05/08
+(MCM) to be used in implants with size constraining concealments.
+
+                          aiMtCCM
+
+
+(TS//SI//REL) MAESTRO-II uses the TAO standard implant architecture. The architecture
+provides a robust, reconfigurable. standard digital platform resulting in a dramatic
+performance improvement over the obsolete HC12 microcontroller based designs A
+development Printed Circuit Board (PCB) using packaged parts has been developed and is
+available as the standard platform. The MAESTRO-II Multi-Chip-Module (MCM) contains an
+ARM7 microcontroller. FPGA. Flash and SDRAM memories.                                                                                  I
+              uController                Flash                SDRAM            FPGA
+
+                ARM 7                 AT 49BV322A           MT48LC2M32       XC2V500
+                66 M h/                 4 MBytes             8 MBytes       500k gales
+                                                                                                                                       I
+                                             ARM7                        FLASH
+                                            ? M K 8 SRAW
+                                                                           2M * ie
+                                                                         A T4»D V M 2A
+                          u a r ti
+                                                 MUHt
+                          UART2
+                                            ATS 1R40 00 8
+                                                                             3 T /k » ! * V
+                                                                              TPS7W11
+
+
+                                                 r« UUM KO
+
+
+Status: Available - On The Shelf                                  U nit Cost: $3-4K
+                                                                                              D e rive d F ro m : NSA/CSSM 1-S2
+POC:                           S3223.                                                                              O ared 20070108
+ALT POC:                     S3223,                                                                   D e c la s s ify O n: 20320108
+
+
+                                     TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                 TOP SECRET//COMINT//REL FVEY
+
+
+                                                    SOMBERKNAVE
+                                                                        ANT Product Data
+
+
+(TS //S I//R E L) S O M B E R K N A V E is W indow s XP w ireless softw are im plant                    08/05/08
+that provides covert internet con nectivity for isolated targets.
+
+
+(TS //S I//R E L) S O M B E R K N A V E is a softw are im plant that surreptitiously routes
+TC P traffic from a designated process to a secondary netw ork via an unused
+em bedded 802.11 netw ork device. If an Internet-connected w ireless A ccess
+Point is present, S O M B E R K N A V E can be used to allow O LY M P U S or
+V A LID A TO R to “call hom e" via 802.11 from an air-gapped target com puter. If
+the 802.11 interface is in use by the target. S O M B E R K N A V E w ill not attem pt
+to transm it.
+
+
+(TS //S I//R E L)    O perationally.   V A LID A TO R initiates   a   call   hom e.
+S O M B E R K N A V E triggers from the nam ed event and tries to associate w ith an
+access point. If connection is successful, data is sent over 802.11 to the ROC.
+V A LID A TO R receives instructions, dow nloads O LYM PU S, then disassociates
+                                                                                                                        I
+and gives up control o f the 802.11 hardware. O LY M P U S w ill then be able to
+com m unicate w ith the ROC via S O M B E R K N A V E. as long a s there is an
+available access point.
+                                                                                                                        I
+           im    3 3
+                ROC
+
+
+                                        i- i
+                                    EXX3
+                WWW          R andom A c c e s s P oint
+                                                                  SOMBERKNAVE
+
+
+Status: Available - Fall 2008                                     U nit Cost: $50k
+
+                                                                              D e rive d P ro m : NSA/CSSM 1 5 2
+                                                              C (10 V
+                                                                                                   O afcd 20070108
+ALT                                                                                   D e c la s s ify O n : 20320108
+
+
+                                 TOP SECRET//COMINT//REL FVEY
+
+
+                         TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                    SWAP
+                                                                  ANT Product Data
+
+(TS//SI//REL) SWAP provides software application persistence by exploiting the
+motherboard BIOS and the hard drive s Host Protected Area to gain periodic                      06 / 20/08
+execution before the Operating System loads.
+
+
+                                                                                                                I
+                                                                                                                I
+(TS//SI//REL) This technique supports single or multi-processor systems running
+Windows. Linux, FreeBSD, or Solans with the following file systems: FAT32, NTFS,
+EXT2. EXT3, or UFS 1.0.
+(TS//SI//REL) Through remote access or interdiction. ARKSTREAM is used to re­
+flash the BIOS and TWISTEDKILT to write the Host Protected Area on the hard
+drive on a target machine in order to implant SWAP and its payload (the implant
+installer). Once implanted. SWAP's frequency of execution (dropping the payload) is
+configurable and will occur when the target machine powers on.
+
+Status: Released / Deployed. Ready for              U nit C ost: $0
+Immediate Delivery
+
+POC:                  S32221.                       )nsa.ic.oov             D e rive d f r o m : NSAJCSSM 1-S2
+                                                                                                 D ated: 20070108
+                                                                                    D e c la s s ify O n : 20320108
+
+
+                         TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                       TRINITY
+                                                                            ANT Product Data
+
+ (TS//SI//REL) TRINITY is a miniaturized digital core packaged in a Multi-Chip Module
+                                                                                                              08/05/08
+ (MCM) to be used in implants with size constraining concealments.
+
+
+(TS//SI//REL) TRINITY uses the TAO standard implant architecture. The architecture
+provides a robust, reconligurable. standard digital platform resulting in a dramatic
+performance improvement over the obsolete HC12 microcontroller based designs. A
+development Printed Circuit Board (PCB) using packaged parts has been developed and is
+available as the standard platform. The TRINITY Multi-Chip-Module (MCM) contains an
+ARM9 microcontroller. FPGA. Flash and SDRAM memories.
+
+                uController         Flash            SDRAM (3)          FPGA
+                                                                                                                            I
+                  ARM 9         AT49BV322A         MT48LC8M32          XC2V1000
+
+
+                                                                                                                            I
+                 180 Mh*         4 MBytes            96 MBytes          1M gates
+
+                                            TRINITY MCM Arc hAK lure
+
+
+S tatus: Special Order due vendor selected.                 U nit Cost: 100 units: S625K
+                                                                                   D e rive d F ro m : NSA/CSSM 1-52
+ POC:                      S3223.                                                                       O aied: 20070108
+ ALT POC:              . S3223,                                                            D e c la s s ify O n: 20320108
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                     TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                                    WISTFULTOLL
+                                                                                                  ANT Product Data
+
+(TS//SI//REL) WISTFULTOLL is a UNITEDRAKE and STRAITBIZZARE plug-in
+used for harvesting and returning forensic information from a target using Windows                                                06 / 20/08
+Management Instrumentation (WMI) calls and Registry extractions.
+
+
+                                                                     V ttS T F U lT O U .
+
+
+R 8T A n#yH
+              R O C T c*« *S
+
+
+                                                                                                                 Target
+                                                                                                                Systems
+                                                                                                                                                  I
+                               U N ITE D R A K E Server
+
+
+                    (TS //S I//R E L) W IS T F U LT O L L E x te n d e d C o n c e p t o f O p e ra tio n s
+                                                                                                                                                  I
+(TS//SI//REL) This plug-in supports systems running Microsoft Windows 2000.
+2003. and XP.
+(TS//SI//REL) Through remote access or interdiction. WISTFULLTOLL is executed
+as either a UNITEDRAKE or STRAITBAZZARE plug-in or as a stand-alone
+executable. If used remotely, the extracted information is sent back to NSA through
+UNITEDRAKE or STRAITBAZZARE. Execution via interdiction may be
+accomplished by non-technical operator though use of a USB thumb drive, where
+extracted information will be saved to that thumb drive.
+
+Status: Released / Deployed. Ready for                                          U nit C ost: $0
+Immediate Delivery
+
+POC:                           . S32221.                                    @ nsaiC Q ov                      D e rive d F ro m : NSAJCSSM 1-S2
+                                                                                                                                   D ated: 20070108
+                                                                                                                      D e c la s s ify O n : 20320108
+
+
+                                     TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                          TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                     SURLYSPAWN
+                                                                    ANT Product Data
+
+(TS//SI//R EL TO U S A .FV E Y ) Data RF retro-reflector. Provides return
+m odulated w ith target data (keyboard, low data rate digital device) w hen                     07 A pr 2009
+illum inated w ith radar.
+(U) C a p a b ilitie s
+(TS //S I//R E L TO U S A .FV E Y ) SU RLYSPAW N                         32NDS
+has the capability to gather keystrokes w ithout
+requiring any softw are running on the targeted
+system . It also only requires that the targeted
+system be touched once. The retro-reflector is
+com patible w ith both USB and PS/2 keyboards.
+The sim plicity of the design allow s the form
+factor to be tailored for specific operational
+requirem ents. Future cap abilities w ill include
+laptop keyboards.
+
+(U ) C o n c e p t o f O p e ra tio n
+(TS //S I//R E L T O U S A .FV E Y ) The board taps into the data line from the
+keyboard to the processor. The board generates a square w ave oscillating at
+                                                                                                               I
+a preset frequency. The data-line signal is used to shift the square wave
+frequency higher or low er, depending on the level of the data-line signal. The
+square w ave, in essence, becom es frequency shift keyed (FSK). W hen the
+unit is illum inated by a C W signal from a nearby radar, the illum inating signal                             I
+is am plitude-m odulated (AM ) w ith this square w ave. The signal is re-radiated,
+w here it is received by the radar, dem odulated, and the dem odulated signal is
+processed to recover the keystrokes. S U R LY S P A W N is part of the
+A N G R Y N E IG H B O R fam ily o f radar retro-reflectors.
+
+
+U nit Cost: S30
+
+Status: End processing still in development
+
+POC:                    S32243.               I     la nsa.ic gov
+                                                                            O e five d £com : NSA/CSSM 1-S2
+                                                                                                D ated: 20070108
+                                                                                    O e c la * s .fy O i* 20320108
+
+
+                          TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                              TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                                                    DROPOUTJEEP
+                                                                                          ANT Product Data
+(TS//SI//REL) DROPOUTJEEP is a STRAITBIZARRE based software implant for
+the Apple iPhone operating system and uses the CHIMNEYPOOL framework.
+DROPOUTJEEP is compliant with the FREEFLOW project, therefore it is supported                                      10/01/08
+in the TURBULENCE architecture.
+
+
+                    (U //FO U O ) D R O P O U T JE E P - O p e ra tio n a l S c h e m a tic
+                                                                                                                                  I
+(TS//SI//REL) DROPOUTJEEP is a software implant for the Apple iPhone that
+utilizes modular mission applications to provide specific SIGINT functionality. This
+functionality includes the ability to remotely push/pull files from the device. SMS
+                                                                                                                                  I
+retrieval, contact list retrieval, voicemail, geolocation, hot mic. camera capture, cell
+tower location, etc. Command, control, and data exfiltration can occur over SMS
+messaging or a GPRS data connection. All communications with the implant will be
+covert and encrypted.
+(TS//SI//REL) The initial release of DROPOUTJEEP will focus on installing the
+implant via close access methods. A remote installation capability will be pursued
+for a future release.
+
+
+U nit Cost: S 0
+
+Status: (U) In development
+
+POC: U//FOUO |                 | . S32222. I
+                                                                                               O e five d £com : NSA/CSSM 1-52
+                                                                                                                   D ated: 20070108
+                                                                                                       O e c la * s .fy O i* 20320108
+
+
+                              TOP SECRET//COMINT//REL TO USA, FVEY
+
+
+                             TOP SECRET//COMINT//REL TO USA. FVEY
+   stCU#/
+
+
+                                                                               GOPHERSET
+                                                                                          ANT Product Data
+(TS//SI//REL) GOPHERSET is a software implant for GSM (Global System for
+Mobile communication) subscriber identify module (SIM) cards. This implant pulls
+Phonebook. SMS. and call log information from a target handset and exfiltrates it to                               10/01/08
+a user-defined phone number via short message service (SMS).
+
+
+                     (U //FO U O ) G O P H ER SE T - O p e ra tio n a l S c h e m a tic
+                                                                                                                                   I
+(TS//SI//REL) Modern SIM cards (Phase 2+) have an application program interface
+known as the SIM Toolkit (STK). The STK has a suite of proactive commands that
+allow the SIM card to issue commands and make requests to the handset.
+                                                                                                                                   I
+GOPHERSET uses STK commands to retrieve the requested information and to
+exfiltrate data via SMS. After the GOPHERSET file is compiled, the program is
+loaded onto the SIM card using either a Universal Serial Bus (USB) smartcard
+reader or via over-the-air provisioning. In both cases, keys to the card may be
+required to install the application depending on the service provider’s security
+configuration.
+
+
+U nit Cost: SO
+
+Status: (U//FOUO) Released. Has not been deployed.
+
+POC: U//FOUOI                 ■ . S32222,
+                                                                                               D ef ive d f r o m : NSAJCSSM 1-52
+                                                                                                                    Bailed: 20070108
+                                                                                                       D e c la s s ify O n : 20320108
+
+
+                             TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                TOP SECRET//COMINT//REL TO USA. FVEY
+
+
+                                             MONKEYCALENDAR
+                                                                                               ANT Product Data
+(TS//SI//REL) MONKEYCALENDAR is a software implant for GSM (Global System
+for Mobile communication) subscriber identify module (SIM) cards. This implant
+pulls geolocation information from a target handset and exfiltrates it to a user-                                            10 / 01/08
+defined phone number via short message service (SMS).
+
+   TOP SECRET/ICOMINT
+
+
+           Handset with                  MONKEYCALENDAR                         MONKEYCALENDAR
+          implanted SIM                issues G et Location Info                encrypts location info
+           card starts up                command to handset                             data
+
+
+                     

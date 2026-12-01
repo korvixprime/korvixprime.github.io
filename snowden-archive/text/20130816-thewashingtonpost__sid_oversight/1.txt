@@ -1,0 +1,228 @@
+                                                                Operator | Human Error       (85)
+
+                        11%                                            Operator | Due Diligence (13)
+                                                                       Operator | Resources   (7)
+                                                                       Operator | Training    (9)
+
+                                                  74%                  System | Disruptions   (1)
+
+
+                                   Total: 115
+
+(TS//SI//REL TO USA, FVEY) Of the 115 database query incidents reported for 1QCY12, Figure 6 identifies
+the database involved and the associated percentage of the total. Databases considered to be Source Systems of
+Record (SSR) have been labeled as such.
+
+    (TS//SI//REL TO USA, FVEY) Note that the total number of databases involved in the database query
+incidents in Figure 6 does not equal the number of database query incidents reflected in Figure 5 or in the
+1QCY12 SID IO Quarterly Report because a database query incident may occur in more than one database.
+
+
+                                                                                                           Page 7 of 13
+
+                                     TOP SECRET//COMINT//NOFORN
+
+
+                                      TOP SECRET//COMINT//NOFORN
+
+               (U//FOUO) Figure 6: 1QCY11 Database Query Incidents – Database(s) Involved
+  U//FOUO
+                                               1%
+                                                                                 CLOUD/ABR                 (8)
+                                                                                 DISHFIRE                 (16)
+                                                    7%                           FASTSCOPE                 (1)
+                                                                   1%
+                                      20%                                        MARINA (SSR)             (24)
+                                                           13%
+                                                                                 OCTAVE                    (1)
+                            1%                                                   PINWALE (SSR)           (34)
+                          2%   3%                                                SIGINT NAVIGATOR          (1)
+                         2%                                                      TRACFIN                   (2)
+                            1%                                   20%             TRANSX                    (2)
+                                                                                 TUNINGFORK                (4)
+                                                                                 UTT                       (1)
+                                        28%                                      XKEYSCORE               (24)
+                                                           1%                    Unknown                  (1)
+                                            Total: 119
+                                                                                                U//FOUO
+
+                       (U//FOUO) NSAW SID-reported Incidents – Method of Discovery
+
+    (U//FOUO) Figure 7 depicts the most prominent method(s) of discovery for incidents reported by NSAW
+SID elements for 1QCY12. As SV’s assessment of root causes matures, and as corrective measures are
+implemented, identification of how incidents are discovered will provide additional insight into the
+effectiveness of those methods.
+
+                           (U//FOUO) Figure 7: 1QCY12 Incidents – How Discovered
+             U//FOUO
+       600         553
+       500
+       400
+       300
+       200
+              83                                                        77                         67
+       100                       36                        12
+                            0           7     1      6             10        5     3   2    3
+        0
+
+
+                                                    Total: 865                                  U//FOUO
+
+                                                                                                        Page 8 of 13
+
+                                      TOP SECRET//COMINT//NOFORN
+
+
+                                     TOP SECRET//COMINT//NOFORN
+
+
+   (U//FOUO) For 1QCY12, of the 865 reported incidents, 553 (64%) were discovered by automated alert.
+444, (80%) of the 553 incidents that were discovered by automated alert occurred via the VLR and other
+analytic tools, such as SPYDER, CHALKFUN, and TransX.
+
+           c. (U//FOUO) NSAW SID-reported Incidents by Organization
+
+   (U//FOUO) Figure 8 illustrates the total 1QCY12 NSAW SID-reported incidents by primary SID Deputy
+Directorate (DD) level organization. S2, having the largest NSAW SID contingent of reported incidents,
+accounted for 89% of the total incidents for the quarter, a proportion consistent with the overall size of the S2
+organization. As compared to 4QCY11, S2 experienced an overall 8% reduction in incidents occurrences.
+
+                     (U//FOUO) Figure 8: 1QCY12 Incidents by NSAW SID Organization
+                    U//FOUO
+                                      2%    2%
+                              7%
+                                                                    S1   1
+                                                                    S2 772
+                                                                    S3 56
+                                                                    F74 MOC 4
+                                                                    SSG 14
+                                            89%                     ST    1
+                                                                    2nd Party /Various 17
+
+
+                                                    Total: 865
+                                                                                     U//FOUO
+
+
+        (U//FOUO) Figure 9 provides a look into S2 (by Product Line) as the NSAW SID organization with the
+largest number of reported incidents. For 1QCY12, three Product Lines accounted for 72% of S2’s reported
+incidents. These Product Lines were: the and Korea Division (S2B) with 28% of the reported incidents, the
+International Security Issues Division (S2C) with 23% of the reported incidents, and the China, and the Office
+of Middle East & Africa (S2E) with 21% of the incidents. As compared to 4QCY11, this resulted in an increase
+of 16% for S2B, a reduction of 35% for S2C, and an increase of 9% for S2E. The number of incidents reported
+by the remaining seven Product Lines held relatively steady from 4QCY11 to 1QCY12.
+
+
+                                                                                                          Page 9 of 13
+
+                                     TOP SECRET//COMINT//NOFORN
+
+
+                                         TOP SECRET//COMINT//NOFORN
+
+                            (U//FOUO) Figure 9: 1QCY12 S2 Incidents by Product Line
+                       (U//FOUO)
+                                                4%
+                                   4%                                  S2A     32
+                              3%                                       S2B    213
+                            2%             8%
+                                                                       S2C    174
+
+                                                  28%                  S2D      61
+                                                                       S2E    159
+                                   21%
+                                                                       S2F     17
+                                                                       S2G     25
+                                         8%
+                                                23%                    S2H     29
+                                                                       S2I     60
+
+                                                Total: 772             S2J       2
+                                                                                     (U//FOUO)
+
+
+        (U//FOUO) Figures 10a-b illustrates the operator related (Figure 10a) and system related (Figure 10b)
+root causes associated with the 772 incidents reported by S2. 30% of the incidents were due to operator related
+errors that resulted in an incident. 70% of the incidents were due to system related issues that resulted in an
+incident.
+                  (U//FOUO) Figure 10a: 1QCY12 S2 Incidents – Operator Related Root Causes
+           (U//FOUO)
+
+
+                                                         4%
+                                                  1%                       Human Error 71
+
+                                                                           Information Resources 80
+                                                               31%
+                                     30%          29%                      Lack of Due Diligence 68
+                        70%
+                                                                           Personnel Resources 2
+                                                         35%
+
+                                                                           Training&Guidance 9
+
+                                                       Total: 230
+                                                                                            (U//FOUO)
+
+
+    (U//FOUO) 30% of the S2-reported incidents during 1QCY12 are attributed to Operator Error as the root
+cause, and involved:
+
+       •   Resources (i.e., inaccurate or insufficient research information and/or workload issues, and
+           personnel resource issues) (82);
+
+                                                                                                        Page 10 of 13
+
+                                         TOP SECRET//COMINT//NOFORN
+
+
+                                       TOP SECRET//COMINT//NOFORN
+
+          •   Human error (i.e., selector mistypes, incorrect realm, or improper query) (71);
+          •   Lack of due diligence (i.e., failure to follow standard operating procedures) (68); and
+          •   Training and guidance (i.e., training issues) (9).
+
+   (U//FOUO) Analysis found that analysts could reduce the number of incidents if there was more
+comprehensive research information available at the time of tasking as well as through better use of defeats,
+more careful review of data entry to avoid typographical errors and omissions, and by following SOPs more
+consistently.
+
+                    (U//FOUO) Figure 10b: 1QCY12 S2 Incidents – System Related Root Causes
+              (U//FOUO)
+
+                                                             < 1%
+
+
+                                                                                  System Engineering 1
+                                    30%                                           System Limitations 541
+
+                          70%                                99%
+
+
+                                                                     Total: 542
+                                                                                                 (U//FOUO)
+
+   (U//FOUO) 70% of the S2-reported incidents during 1QCY12 are attributed to system issues as the root
+cause, and involved:
+        • System limitations (i.e., system lacks the capability to ‘push’ real-time travel data out to analysts,
+           system/device unable to detect changes in user) (541); and
+        • System engineering (i.e., data tagging, configuration, design flaws, etc.) (1).
+
+    (TS//SI//REL TO USA, FVEY) System Limitations, the largest percentage of System Error root cause, can
+be attributed to situations where a valid foreign target is found roaming in the United States without indication
+in raw traffic.
+
+
+   III.       (U) Significant Incidents of Non-compliance
+
+(TS//SI//NF) Business Record (BR) FISA. As of 16 February 2012, NSA determined that approximately
+3,032 files containing call detail records potentially collected pursuant to prior BR Orders were retained on a
+server and been collected more than five years ago in violation of the 5-year retention period established for
+BR collection. Specifically, these files were retained on a server used by technical personnel working with
+the Business Records metadata to maintain documentation of provider feed data formats and performed
+background analysis to document why certain contain chaining rules were created. In addition to the BR
+                                                                                                             Page 11 of 13
+
+                                       TOP SECRET//COMINT//NOFORN
+
+

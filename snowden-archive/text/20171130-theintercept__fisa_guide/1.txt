@@ -1,0 +1,290 @@
+       NOFORN.
+ government, terrorist
+ group, organization, or
+ individual.
+ 2.16. (TSiISIIINF) The fact     TOP SECRETIISIII   1.4(c)*    25 Years*   (TSIISIIINF) The
+ that NSA seeks FISA             NOFORN                                    classification level is
+ authority to obtain business                                              TOP SECRETIISIII
+ records (BR) for terrorist                                                NOFORN regardless
+ groups.                                                                   of whether the
+                                                                           terrorist group is
+                                                                           specified for which
+                                                                           NSA is seeking or
+                                                                           obtaining FISA BR
+                                                                           authority.
+ 2.17. (TSIISI/INF) The fact     TOP SECRETIISIII   1.4(c)*    25 Years*   (TSIISIIINF) The
+ that NSA receives or            NOFORN                                    classification level is
+ requests from FBI Pen                                                     TOP SECRETIISVI
+ Register Trap Trace                                                       NOFORN regardless
+ (PRfIT) FISA warrants in                                                  of whether the
+ order to get data about                                                   terrorist group is
+ terrorist groups.                                                         specified for which
+                                                                           NSA is seekinp" or
+
+
+                                     TOP SECRETIISII/NOFORN
+
+
+                                 TOP SECRETIISIIINOFORN
+
+
+                                                                          obtainingFISA
+                                                                          PRITT authority.
+2.18. (SIISVIREL TO USA,         SECRETI/SIII       1.4(c)*   25 Years*   (U) Classify at the
+FVEY) The identification         REL TO USA, FVEY                         same level as the
+of specific sele<:tors (e.g.,                                             classification
+specific phone numbers;          at a minimum                             assigned to the
+specific e-mail addresses)                                                target (e.g., selectors
+targeted in FISA warrants                                                 for a target classified
+or PAA certifications.                                                    as TS/ISI/INF per
+                                                                          section 2.2, would
+                                                                          also be classified
+                                                                          TSIISIIINF).
+2.19. (D) The identification     TOP SECRETI/SVI    1.4(c)*   25 Years*   (U) Refer to
+of, or relationships with,       NOFORN                                   appropriate Eel
+providers.                                                                classification guides
+                                 at a minimum                             for additional
+                                                                          instructioQs.
+2.20. (U) The identification     SECRET/!           1.4(c)*   25 Years*   (D) Handle at the
+of specific communications       REL TO USA, FVEY                         same classification
+methods! technologies                                                     level as required for
+targeted! collected!             at a minimum                             the specific
+processed under FISA or                                                   communications
+PAA.                                                                      methods or
+                                                                          teclmologies
+                                                                          targeted/collected!
+                                                                          processed. Certain
+                                                                          facts about
+                                                                          teclmologies
+                                                                          collected under
+                                                                          FISA or P AA may
+                                                                          be determined to be
+                                                                          UNCLASSIFIED,
+                                                                          while other facts
+                                                                          may be higher than
+                                                                          SECRET//
+                                                                          REL TO USA,
+                                                                          FVEY.
+
+                                                                          (UI/FOUO) If the
+                                                                          FISA or P AA target
+                                                                          entity is specified,
+                                                                          refer to the
+                                                                          classification
+                                                                          guidance throughout
+                                                                          Section 2.
+2.21. (S/ISIIIREL TO USA,        TOP SECRET/lSI/!   1.4(c)*   25 Years*
+FVEY) Statistics or              NOFORN
+statistical trends relating to
+NSA FISA targets,
+including numbers of court
+orders, IRP policy
+approvals, targets,
+facilities, or selectors, or
+
+
+                                     TOP SECRETIISIIINOFORN
+
+
+                                  TOP SECRET//SI/INOFORN
+
+combinations or
+subcategories thereof,
+without mention of
+techniques involved.
+2.22. (S/IREL TO USA,             SECRETI!           1.4(c)*   25 Years*    (TSI/SIIINF) For
+FVEY) Statistics or               REL TO USA, FVEY                          FBI Pen Register
+statistical trends relating to                                              Trap Trace (PRrIT),
+FBI FISA targets,                                                           the classification is
+including numbers of court                                                  TOP SECRETI/SIII
+orders, targets, facilities, or                                             NOFORN.
+selectors, or combinations
+or subcategories thereof,
+without mention of
+techniques involved.
+2.23. (S/IREL TO USA,             SECRET/ISIII       1.4(c)*   25 Years*
+FVEY) Statistics or               REL TO USA, FVEY
+statistical trends relating to
+PAA targets, including            at a minimum
+number of certifications,
+targets, facilities, selectors,
+or combinations of
+subcategories thereof,
+without mention of
+teclmiques involved.
+3. (lJ) DATA HANDLING
+3.1. (TSIISIIINF)                 TOP SECRET//SV!    1.4(c)*   25 Years'"   (UI/FOUO) Within
+Unminimized                       NOFORN                                    NSAlCSS, the data
+unevaluated NSA FISA                                                        must be labeled
+data (e.g., BR, large             (U) See Remarks                           with appropriate
+content, FAA) encrypted or                                                  RAGTIME-series
+unencrypted.                                                                markings.
+
+                                                                            (UlIFODO) Traffic
+                                                                            remains subject to
+                                                                            FISA minimization
+                                                                            procedures
+                                                                            described in USSID
+                                                                            SP0018, Annex A,
+                                                                            plus supplemental
+                                                                            minimization
+                                                                            procedures as
+                                                                            required.
+
+                                                                            (U/IFODO) Data
+                                                                            may only be
+                                                                            released to foreign
+                                                                            partners when
+                                                                            specifically
+                                                                            approved by an
+                                                                            appropriate authority
+                                                                            on a case-by-case
+                                                                            basis.
+
+
+                                      TOP SECRET//SI/INOFORN
+
+
+                            TOP SECRETIISIIINOFORN
+
+3.2. (U/iFOUO)              TOP SECRETIISI!J   1.4(c)*   25 Years'"   (UI/FOUO) Within
+Unminimized                 NOFORN                                    NSA/CSS, the data
+"Devaluated PAA data,                                                 must be labeled
+encrypted or unencrypted.   (U) See Remarks                           with appropriate
+                                                                      RAGTIME~series
+                                                                      markings.
+
+                                                                      (U//FOUO) Traffic
+                                                                      remains subject to
+                                                                      minimization
+                                                                      procedures
+                                                                      described in USSID
+                                                                      SPOOlS, Annex A,
+                                                                      and those prescribed
+                                                                      under the respective
+                                                                      PAA certifications.
+
+                                                                      (U/iFOUO) Data
+                                                                      may only be
+                                                                      released to foreign
+                                                                      partners when
+                                                                      specifically
+                                                                      approved by an
+                                                                      appropriate authority
+                                                                      on a case-by-case
+                                                                      basis.
+3.3. (U/iFOUO)              SECRET/ISII/       IA(e)*    25 Years*    (UI/FOUO) Within
+Unminimized                 NOFORN                                    NSA/CSS, the data
+unevaluated FBI FISA                                                  must be labeled
+data, encrypted or          at a minimum                              with appropriate
+unencrypted.                                                          RA.GTJJ\.iE~series
+                            (U) See Remarks                           markings.
+
+                                                                      (UIIFOUO) Traffic
+                                                                      remains subject to
+                                                                      FISA minimization
+                                                                      procedures,
+                                                                      described in USSID
+                                                                      SPOOI8, Annex A,
+                                                                      plus supplemental
+                                                                      minimization
+                                                                      procedures as
+                                                                      required.
+
+                                                                      (UlIFOUO) Target
+                                                                      offices will also add
+                                                                      the additional caveat
+                                                                      statement required
+                                                                      for FISC reporting.
+
+                                                                      (UI/FOUO) Data
+                                                                      may only be
+                                                                      released to foreign
+
+
+                                TOP SECRETIISIIINOFORN
+
+
+                                TOP SECRETIISII/NOFORN
+
+
+                                                                         partners when
+                                                                         specifically
+                                                                         approved by an
+                                                                         appropriate authority
+                                                                         on a case-by-case
+                                                                         basis.
+3.4 (TS/ISIIINF)                TOP SECRETllSl/I   1.4(c)*   25 Years*   (U/IFOUO) \Vitbill
+Unminimized                     NOFORN                                   NSA/CSS. the data
+unevaluated FBI PRITT                                                    must be labeled
+FISA data, encrypted or         (ll) See Remarks                         with appmpl'iate
+unencrypted.                                                             RAGTIl\'lE-series
+                                                                         markings.
+
+                                                                         (UlIFODO) Traffic
+                                                                         remains subject to
+                                                                         FISA minimization
+                                                                         procedures,
+                                                                         described in USSID
+                                                                         SPOOlS, Annex A,
+                                                                         plus supplemental
+                                                                         minimization
+                                                                         procedures as
+                                                                         required.
+
+                                                                         (U/IFOUO) Data
+                                                                         may only be
+                                                                         released to foreign
+                                                                         partners when
+                                                                         specifically
+                                                                         approved by an
+                                                                         appropriate authority
+                                                                         on a case-by-case
+                                                                         basis.
+3.5. (TSI/SIIINF)               TOP SECRETIISII/   lACe)'"   25 Years*   (UliFOUO) Within
+Unminimized evaluated           NOFORN                                   NSAfCSS, the data
+NSA FISA data (e.g., BR,                                                 must be labeled
+large content, FAA) such        (U) See Remarks                          witb appropriate
+as a verbatim transcript or                                              :RAGTIM:l!>series
+gisted traffic, that does not                                            markings.
+disclose specific methods
+or techniques.                                                           (U/IFQUQ) Traffic
+                                                                         remains subject to
+                                                                         FISA minimization
+                                                                         procedures,
+                                                                         described in USSID
+                                                                         SPOOI8, Annex A,
+                                                                         plus supplemental
+                                                                         minimization
+                                                                         procedures as
+                                                                         required.
+
+                                                                         (U) Methods are
+                                                                         governed by the
+
+
+                                    TOP SECRETIISIIINOFORN
+
+
+                                TOP SECRETIIS[//NOFORN
+
+
+                                                                        classification guides
+                                                                        applicable to the
+                                                                        specific methods
+                                                                        involved.
+
+                                                                        (U//FODQ) Data
+                                                                        may only be
+                                                                        released to foreign
+                                                                        partners when
+                                                                        specifically
+                                                                        approved by an
+                                                                        appropriate authority
+                                                                        on a case-by-case
+                                                                        basis.
+3.6. (SIISIIIREL TO USA,        SECRETIISIII      1.4(c)*   25 Years*   (Ui!I<'OUO) Within
+FVEY) Unminimized               NOFORN                                  NSAfCSS, the data
+evaluated PAA data, such                                                must be labeled
+as a verbatim transcript or     ata minimum                             with appropriate
+gisted traf

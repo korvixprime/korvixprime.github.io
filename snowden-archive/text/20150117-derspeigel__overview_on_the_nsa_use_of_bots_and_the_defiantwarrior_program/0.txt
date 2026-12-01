@@ -1,0 +1,461 @@
+                         TOP SECRET//COMINT//REL USA, FVEY
+
+
+     DEFIANTWARRIOF?
+         /
+          and the
+             /   /   /    /   /   /     /   /   /   /   /   /   /   /   /   /   /   /
+
+
+      NSA's Use of Bots
+Overall Classification: TOP SECRET//COMINT//REL FVEY
+     Current As Of:                   24 May 2010
+
+                                                                            Derived From: NSA/CSSM 1-52
+                                                                                   Dated: 20070108
+                                                                            Declassify On: 20350401
+
+
+                     TOP SECRET//COMINT//REL USA, FVEY
+
+
+Unless otherwise noted/treat all contained items within
+slides as classified at the level of the containing slide
+as indicated at the top                            //////
+
+
+               SECRET//REL USA, FVEY
+
+
+BotNet Background / /        / / ////
+Bot Herding 101 ' / / / V/// / / ^
+NSA's Adventures in Bot Herding (FAIL)
+                           / / / /
+Successful Endeavors / v Z Z Z Z / v ^ .
+
+
+               SECRET//REL USA, FVEY
+
+
+                                                   UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                                                                                                            ^   Symantec..
+
+
+• Average of 63,912 active bot network computers per day, an 11% increase.
+  Worldwide total rose to just over 6,049,594 - a 29% increase.
+• 4,746 Command and Control servers were observed; 40% U.S. based
+• China has moved to the top - to 26% while the United States continues to
+  decline. EMEA countries, with the exception of the U.K., showed the largest
+  increase.
+
+
+                                                                  United
+                                                             Kingdom
+
+                                   Canada
+                                   (10)       2%
+
+
+                                   United      Ststes
+                                                                                        Ctiira
+                                        (2)   14%
+                                                                                      (1)   2S%
+                                                                                                  -Taiwan
+                                                                  (5) 5 %   (4} 6 %
+                                                                                                  [714%
+
+
+                                                         Brazil
+                                                        (9) 3 %
+             Key
+             (X) = R a n k
+             % = Current flrapitrtiôn
+
+
+                                                   UNCLASSIFIED//FOR OFFICIAL USE ONLY
+
+
+                  TOP SECRET//COMINT//REL USA, FVEY
+
+
+                                   - it s a
+Used Extensively for Illicit Means / / : / y / / / y / /
+ - Distributed Denial of Service (DDoS)/ y y y / y ^
+ - SPAM Operations       /// / /     V     / / /V/v//'
+X Financial Fraud/; y y y / y ^ / / / a v ^ ^ ^
+^ Intelligence Collection (Brazil, Russia, China, e t c ) / / /
+Three Modes of Control                   • yy'//^
+ -/l^hase 1 - IRC /     / / y y z ^
+ - Phase 2 - HTTP (OLYMPUS/UNITEDRAKE are Bots)
+ - Phase 3 - Peer-to-Peer
+
+
+                  TOP SECRET//COMINT//REL USA, FVEY
+
+
+                           SECRET//REL USA, FVEY
+
+
+Master Herder Controls /
+Subordinate Command &
+Control Nodes /      X /                                              Masten Herder'
+
+
+Each C2 Nodes Relays//
+Herder's Instructions to
+                         X
+Bots           /   y
+                                          Subordinate S 2 Node   Subordina e tì; Node   Subordii
+
+^ individuals / /    / /    / / /
+y^En-Mass /         / /         /
+
+BotNets Have Been      X
+Observed with Millions of
+
+
+                           SECRET//REL USA, FVEY
+
+
+                               SECRET//REL USA, FVEY
+
+
+Bot Herding 101 - Hostile Take Over
+
+BotNets are Regularly
+Exchanged, via /
+       R   e   n   t
+                                                                   i on
+/ /                    / / ^
+
+ ->Sale / y y y y /             Z
+•y Hostile Take Over / /
+/ / aka BotWar X    yy/y
+Sting Operations/
+ - Use Valid BotHerder V
+/ Credentials      •   /
+y     Take dontrol of the C2
+      Channel
+
+                                                  xlOO   xlO.OOO
+
+
+                               SECRET//REL USA, FVEY
+
+
+                           TOP SECRET//COMINT//REL USA, FVEY
+
+
+FBI Open BotNet Cas^s
+US Government Control / y y                                                GOV/.MIL - NTOC?
+
+
+Bots Directed to "Bot Prison"                                              US-FBI/OVA
+                                                               yuarentme
+
+^ C u s t o m IRC Server                                         Engins
+
+
+Bot IPs Processed Through
+Quarantine Engine         y
+ - .foreign - Directed to TAO IR
+   Server
+   jjov/.mil - NTOC Business
+   Logic
+ - . u è ^ r è i X i f f i c e of VictiM/
+   Résistance
+     y   FBI Goes Public - Avoid
+         BotWar
+
+                                                                           xlO.OOO
+
+
+                           TOP SECRET//COMINT//REL USA, FVEY
+
+
+/ V ^ O ^ A n All SIGHMT Approach /                   .    /
+Leverage FVEY SI Gl NT Systems to Identify
+and Target Foreign Bots V v x /            /
+Extensively Utilize GCHQ Mid-Point / ^ v /
+Collection Platforms (and Personnel)
+Heavy Integration with T U R B U L E N C E / ^
+Architecture (aka QUANTUMBOT) / / / /
+- T U R M O I L - Passive T i p p i n g ^ v x ^ ^
+- T U R B I N E - High/Low/High Interaction
+- Snipers - Man-on-the-Side I n j e c t i o n y / v y x / / /
+
+
+                  TOP SECRET//COMINT//REL USA, FVEY
+
+
+                  TOP SECRET//COMINT//REL USA, FVEY
+
+
+What the DW
+  "go broad" active CNE
+  Pervasive network analysis vantage points
+  Throw-away non-attributable CNA nodes
+
+
+Doreen
+  •
+         13 US
+           •
+                 ScriptK
+                    • I
+                             16 Rom
+                                 •
+                                              I33t    über
+
+
+                           Scale of L33t
+
+
+                  TOP SECRET//COMINT//REL USA, FVEY
+
+
+            TOP SECRET//COMINT//REL USA, FVEY
+
+
+     Bot
+Check XKEYSCORE for exploitable bots/
+Task TURMOIL to watch for such traffic / /
+Task TURBINE to generate MOTS packet
+
+
+            TOP SECRET//COMINT//REL USA, FVEY
+
+
+             TOP SECRET//COMINT//REL USA, FVEY
+
+
+          IRC Server                             m
+                        ping-pong for
+  commands
+                         commands
+    o —                                 On
+
+
+                          r
+                       TAO IRC
+                        Server
+                              I'm here
+
+                                     TAO Bot
+                                      Server
+                                                     Go download this
+                                                     executable: •
+
+
+TURMOIL
+
+
+             TOP SECRET//COMINT//REL USA, FVEY
+
+
+             TOP SECRET//COMINT//REL USA, FVEY
+
+
+%QBOT tipping off of INCENSER
+•X-- but nowhere else     / /
+f;Have bots iir    and
+•    but nowhere else . / / / z Z
+^Channel health is highly diurnal
+
+
+             TOP SECRET//COMINT//REL USA, FVEY
+
+
+TOP SECRET//COMINT//REL USA, FVEY
+
+
+                                    Host?
+
+
+TOP SECRET//COMINT//REL USA, FVEY
+
+
+                       TOP SECRET//COMINT//REL USA, FVEY
+
+
+       If ^                                                    e^
+
+A botnex updn which the sun never sets ^
+QUANTUMBOT tipping diversification / / .
+ - STELLABLUE            /     /    / /    /    / /    / /       /
+^SMOKYSINK/V/                7 / / % /    / / / /      / / / /
+ ^ T U R M O I L S at Menwith, MSOC, YRS /                   / / /
+Technique diversification X                y ^ ^
+V ^ M a n In The Middle (vs Man On The Side)                 y y /
+    y Moré locations^
+      easier to exploit HTTP bots (nti race condition)
+ -r Throw exploits from our bots y / / / y v y y y y
+   y Exploit toe-holds on networks to get better penetration
+
+
+                       TOP SECRET//COMINT//REL USA, FVEY
+
+
+S T O V E P I P E S
+ T h r o u g h   e x t e n s i v e   c o o r d i n a t i o n ,   w e   w i l l   b u i l d   a   c o m   m   u n i t y   o f   c o m   p l e t e   i n c o m   p a t i b i l i t y .
+
+
+                   TOP SECRET//COMINT//REL USA, FVEY
+
+
+Rube Goldbergian Challenges
+QBOT tasking can* get stale (bots change)
+TURMOIL QBOT tasking can* break
+TURBINE QBOT tasking can* break             X
+ISLANDTRANSPORT can* break
+QUANTUM Diodes can* break
+Web sniper can* break      /   / /  /   A/y
+FESTIVEWRAPPER can* break
+TURBINE bot tasking can* break
+LPs can* break                              /,
+FREEFLOW diodes can* break / /        /A^
+TAO-homed post-processing can* break
+TURBINE-homed post-processing can* break
+Security Marking Service can* break    / / / /
+PRESSUREWAVE can* break
+
+                                                       * do / does
+                   TOP SECRET//COMINT//REL USA, FVEY
+
+
+IlllttTlK-!   MSAMet   TOP SECRET//COMINT//REL USA, FVEY
+
+
+           TOP SECRET//COMINT//REL USA, FVEY
+
+
+Glom onto every status feed you can
+Squeeze the possible problem region
+Know who can help you %/
+
+
+           TOP SECRET//COMINT//REL USA, FVEY
+
+
+                                                          TOP SECRET//COMINT//REL USA, FVEY
+
+
+                         y f    y /
+
+
+                   etr
+43DÜ1
+
+            Ti ps.' Hour
+
+            Shot    Requests.'Hour
+
+jKKi
+             K m   nfciadEV H o u r
+
+
+ÍCÍÍ1
+
+
+lEííi
+
+
+zooo
+
+
+1 K>0
+
+
+1000
+
+
+ K B
+                                                                                                                               IL*
+ v.ar 29 12:00     M i r 30c:oo       Mir »12:00   M i r 11 0:00   v . i r 31 12:00   Apr 1 0:00   Apr 1 12:00   Apr 20:00   Apr 2 i i : o c   Aprio:oo
+
+
+                                                          TOP SECRET//COMINT//REL USA, FVEY
+
+
+u1
+     Botlnstances: index - Mozilla Firefox
+                                                                                                                             TOP SEC RE T//C O MINT//REL USA, FVEY
+File    Edit      View         History    Bookmarks       Tools     Help
+
+£1 - c                                                                                                                                                                                                                                                                                VF "     | j*-.1! * . Google
+
+jTl Most Visited ^         Getting Started _ Latest Headlines
+
+       Botlnstances: ¡ndew                                 hi      ¡J] Botlnstances: show
+
+ iHerds! i B o t s l ["Connected Botsl iBot T v p e s l [Machines] flP Usages! ["Countries! iCommand Recurrences! ["Command T y p e s !                                                                                                                                                                                  L o g g e d in a s : ^ ^ H
+
+                                                                                                                                                                                                                                                                                                                     n   Refresh Every Miniit
+
+
+                                                                            For Botlnstances Located I n ^ | O f Type X T N Z ( Connected | [All] )
+                                                                                      Displaying B o t l n s t a n c e s i - 30 of 1593 in total
+                                                                                                                                                       ; Previous         2 4 ffipt fl I t , f j l B S W f f f
+                                                                                                                                                              P e r P a y e 25 < ¿ f l < 1QQ < AH
+
+                    ¡M                              Bot Instance                             Bat Type                          .Machine                          Last . O b s e r v e d IP        First C a l l b a c k T i m e            Last CcjIlbackTime *                                Lifetime
+
+          1                      TKtrjZl-jGIAWGLHYMiM'IAHVJIil'Bj                                  jjjfrwz.     JS&WCMYfTlBNIAkvJKIBI                                                        •dtHO-03^6             5&: 4aiJtTC          2010-C4-21 i ;                       7•
+
+          2            •                                                                     [+] XTNZ                                                                                        20IQh03-£2 07;49; j lS:©TC                  20.10-B4-2i, i :i9;                U.TC       i30d 1 th-^'lhrf s.ffs-
+
+          3
+                   o                                                                         50       wjjlm                                                                                                                                                                            5«0i Sh'Swelffk;
+
+          4            •         'FifTMi! -^DDiB.'HBkVOIGRFPAUZA.Btf                         [+] XTNZ            PDCi®H&KVIJIGRPPA(J2"A&D                                                    2Dl:0; r 03-ID DO: p2;.17 tJTC  ;:
+                                                                                                                                                                                                                                         2 p . i 0 - q 4 ^ c i l 9 : 2 0 : 54 U T c            l l h JfifniiJ.?"
+
+          S,           •                                                                     [+]      M B                                                                                                                                p l W I i f f ' i ' f l l w i lllllliMlWft
+
+          6         B            TXTM'il                                                     ri-.t#TNz          ":|f}ftiieEFULRO Ll^^ftifUF'ilfi:                                               l H           I 05: g g g ^ l S g        2010-04^21 19: 20: 4 5 ij.TC                   I42d j p g j ( | B B [
+
+          7
+                   o             YxTiia-ses^^vfasi^^iMiUPf                                   t ^ p m                                                                                                            io; ±£:34 tJTC           2G.:--C'i-s. i ; i c               ijre       :-31d' S f c i S y M t i ;
+
+          a            •         fgWt^iF^iN^cMffifteeiAcasaSsiSzp                            [+]                 INY D M W g g S S r i S ' S S S S i ^ P                                                                                                          S o s^.JjiR;-        S^Sli                os
+
+          3                      TsiTfilZl - H U T A & - a i u Q f i L c S t i i V ' E i .   [+] XTNZ           S 11+ A flSCBi&iiff.CZLXVEA                                                   1'iyl      1.! . ! flu: 54?M-:#TI:         a6io-d4T,21:i9:20:SS-ttK
+
+         ID            •         ^ri^-MKWMBkfNRUKitMsay^Mdc                                  [+] X-fNg           M K i ® R i e w ® ; ; v Hvs'oiMDrts                                         saiiS^SS            MMBI32
+         1.1 - f t               ' v-a T B S ^HoSilffivfeiiwaiffifeEriisMii-                 [+] XTNZ                                                                                                           ift^fciSsiSf'fe          mHdK^^iiliiilWBB
+
+         12         n                                                                                           - HSC S.W33 N M-lJKi: 61A LtpTH                                              2 0 H M 3 - 2 ; £ 10: P S ^ g T C           2010-04*21 19 :-20                 1. T :
+
+         13        o             TXTfjI'l-EK'sfilfelJURPIEli^PBDEt-                          [+j XTNZ            E+isfiiS'SIJ URPILY TPB'DO                                                  •301O-&4?.id ¿0:.S7:41 tiTC                 20io-diai-.i9:20 t S U i i                    &0d' 3h i ^ i n A f c
+
+          1. I.        •                                                                     [+] X-fNg                                                                                                          J i j f g o s u|f|S.'
+
+         15                       rMTfiZl-L^WMUi;iJDSHFEttfi.iPEC"                           gjtj fi'iTHZ                                                                                    •^••10-03-17 21:07: 41.-STC                 2010-04^2ii;i9: 20 :-±7: U-TC                 ;34d::2-Sfl>12fa-3B5
+
+         16            •                                                                     [+] X-*rN'Z                                                                                      •• ilri»          i f r j a s g g uffc;.                                                 SOS i l l J ^        53s
+
+         17
+                   0                                                                                                                                                                                                                     2 0 1 S - 0 4 - 2 1 i9;19;47: : JJ-TC         feliEh-^Kksite
+
+         IB            •                                                                     ESI XTNZ            FMtShlTULXSC^-SPCiiLAlJUh                                                      i'.. I I : . . 09: s & H ^ p j K         2 p l 0 - 0 4 l | £ l 9 : 19 !:3& U.TC
+
+         1ft           •                     -HWO^MYOsHWESffiSSMSNA                          [+]                 te^i^ffl®        S'HWEiiM&bOjalMA                                           « i S f e s s g S -tW: M d & i f r f e :
+
+         20         n                                                                                                                                                                        20ilih03-2'3 09: 42::;E":j11liTi:           2 p l 0 - 0 4 % i ^ i 9 : . 19     ij.tc
+
+         21        ;
+                    t£                                                                       [+] XTNZ            agexnmbbbqavsxjhi opa                                                                                                   » M d K ^ ^ c i a j W H H I                   iotf:               fiBW&
+
+         22         n            *TOto-MRSlBRS«l6#llM0BXVi«aet                                                                                                                                                                           2010-04*21.19 :• 19                 U.TC
+
+         23
+                   o                                                                         [+j XTNZ                                                                                         ••i'iv'i 1.!                               20io-diai-.i9:19:-at:UTt;                     'Sod Sh S - f e - i S s :
+
+         '.'•I.    •                                                                         [+] X-fNg           0 H A t e J M B STWfcSSk M          tfiiftA
+
+         25
+                   0              fxtMZl^FBFliteSMEMW'-ALTYARESZ,:                           gjtj ' f i f a z    FBFXHJGMtf«ALTTi;RE2"i;: :                                                  • 2 D Q 9 - l l - i i t3:-S0i 34 tiTC       20IO-O4^2i:;i9: 10x30 U-TC                     I b i d ri- l r :•'••.-
+
+         ••••li    •             T30CNZ1                                                 

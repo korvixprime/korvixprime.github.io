@@ -1,0 +1,220 @@
+S//SI//REL TO USA, FVEY
+
+
+                                               (U//FOUO)
+
+
+                          AURORAGOLD
+                          Target Technology Trends Center/T3C
+                                   support to WPMO
+
+                            Overall briefing classification: S//SI//REL TO USA, FVEY
+
+
+                                                                                       S//SI//REL TO USA, FVEY
+
+
+S//SI//REL TO USA, FVEY
+
+
+     (C//REL TO USA, FVEY)
+
+     Two synergistic efforts:
+             Trending and forecasting of global wireless and cellular networks
+
+
+             AURORAGOLD
+                    • Data gathering and analytics on GSM/UMTS networks
+
+             “Auto”-Minimization
+                    • Automated minimization capability to ensure compliance with NSA
+                    reporting policy
+
+
+                                                                                 S//SI//REL TO USA, FVEY
+
+
+                AURORAGOLD DATA FLOW & PROCESS OVERVIEW
+                                                  (U//FOUO)
+
+
+                                                                                                                                 File
+                                                                                                                               Outputs
+                                                                      4
+     1
+                                       AURORAGOLD Repository                                                                Querying
+   WCIS
+(Unclassified                                       ENTITY            4c
+Data Source)             Raw Data                NORMALIZATION                     Analyzed
+                          Sets –                                                  Data Sets –
+  ITU Ops                                           Analysis By
+                        Unclassified        4d                                    Unclassified
+                                                     Exception;
+  Bulletin                                                                                                                             5
+                                                   Some Analytic
+(Unclassified               4a                       Decisions                         4g                              All Users
+Data Source)
+
+                                                 Exception Decision
+                                            4e      Information
+                                                                                                        6
+                                                                                                                 VISUALIZATION
+                                                                                                                                                   9
+                                  4f                                                                      SIGINT
+                                                                                                        Production
+                                                                                                                                        All
+                                                                                                          Chain
+                                                                                                                                   Appropriately
+                                                 Exception Decision                                                                Cleared Users
+                    3                               Information
+
+
+                            4b                                                         4h
+                                                    Analysis By
+    IR.21                                            Exception;
+ (Classified             Raw Data                  Some Analytic                    Analyzed
+    Data                   Sets –                    Decisions                     Data Sets –
+                                                                                                                            SCORPIOFORE;
+  Source)                Classified                                                 Classified                                 SIGINT
+                                                    ENTITY
+     2                                           NORMALIZATION                                                                Reporting
+                                                                                                                                             8
+                                                                                                                 “AUTO”-
+                                                 Supplementary Outputs:                                        MINIMIZATION
+                                                 1. Strong Selector and Tasking Management                                             7
+                                                 2. Some selectors back to AGR inputs for tasking
+                                       10        3. Information outputs to other systems (i.e. RONIN)
+                                                 4. Other??
+                                                                                                                     S//SI//REL TO USA, FVEY
+
+
+           AURORAGOLD DATA FLOW & PROCESS OVERVIEW:
+                        PHASES 0 AND 1
+                                             (U//FOUO)
+                                                                                                                             File
+                                                                                                                           Outputs
+                                                                  4
+     1
+                                   AURORAGOLD Repository                                                                Querying
+   WCIS
+(Unclassified                                   ENTITY            4c
+Data Source)         Raw Data                NORMALIZATION                     Analyzed
+                      Sets –                                                  Data Sets –
+  ITU Ops                                       Analysis By
+                    Unclassified        4d                                    Unclassified
+                                                 Exception;
+  Bulletin                                                                                                                         5
+                                               Some Analytic
+(Unclassified           4a                       Decisions                         4g                              All Users
+Data Source)
+
+                                             Exception Decision
+                                        4e      Information
+                                                                                                    6
+                                                                                                             VISUALIZATION
+                                                                                                                                               9
+                              4f                                                                      SIGINT
+                                                                                                    Production
+                                                                                                                                    All
+                                                                                                      Chain
+                                                                                                                               Appropriately
+                                             Exception Decision                                                                Cleared Users
+                3                               Information
+
+
+                        4b                                                         4h
+                                                Analysis By
+    IR.21                                        Exception;
+ (Classified         Raw Data                  Some Analytic                    Analyzed
+    Data               Sets –                    Decisions                     Data Sets –
+                                                                                                                        SCORPIOFORE;
+  Source)            Classified                                                 Classified                                 SIGINT
+                                                ENTITY
+     2                                       NORMALIZATION                                                                Reporting
+                                                                                                                                         8
+                                                                                                             “AUTO”-
+                                             Supplementary Outputs:                                        MINIMIZATION
+                                             1. Strong Selector and Tasking Management                                             7
+                                             2. Some selectors back to AGR inputs for tasking
+                                   10        3. Information outputs to other systems (i.e. RONIN)
+                                             4. Other??
+                                                                                                                 S//SI//REL TO USA, FVEY
+
+
+                AURORAGOLD DATA FLOW & PROCESS OVERVIEW
+                                                  (U//FOUO)
+
+
+                                                                                                                                 File
+                                                                                                                               Outputs
+                                                                      4
+     1
+                                       AURORAGOLD Repository                                                                Querying
+   WCIS
+(Unclassified                                       ENTITY            4c
+Data Source)             Raw Data                NORMALIZATION                     Analyzed
+                          Sets –                                                  Data Sets –
+  ITU Ops                                           Analysis By
+                        Unclassified        4d                                    Unclassified
+                                                     Exception;
+  Bulletin                                                                                                                             5
+                                                   Some Analytic
+(Unclassified               4a                       Decisions                         4g                              All Users
+Data Source)
+
+                                                 Exception Decision
+                                            4e      Information
+                                                                                                        6
+                                                                                                                 VISUALIZATION
+                                                                                                                                                   9
+                                  4f                                                                      SIGINT
+                                                                                                        Production
+                                                                                                                                        All
+                                                                                                          Chain
+                                                                                                                                   Appropriately
+                                                 Exception Decision                                                                Cleared Users
+                    3                               Information
+
+
+                            4b                                                         4h
+                                                    Analysis By
+    IR.21                                            Exception;
+ (Classified             Raw Data                  Some Analytic                    Analyzed
+    Data                   Sets –                    Decisions                     Data Sets –
+                                                                                                                            SCORPIOFORE;
+  Source)                Classified                                                 Classified                                 SIGINT
+                                                    ENTITY
+     2                                           NORMALIZATION                                                                Reporting
+                                                                                                                                             8
+                                                                                                                 “AUTO”-
+                                                 Supplementary Outputs:                                        MINIMIZATION
+                                                 1. Strong Selector and Tasking Management                                             7
+                                                 2. Some selectors back to AGR inputs for tasking
+                                       10        3. Information outputs to other systems (i.e. RONIN)
+                                                 4. Other??
+                                                                                                                     S//SI//REL TO USA, FVEY
+
+
+S//SI//REL TO USA, FVEY
+
+
+                               AURORAGOLD
+     NOW:                                               FUTURE:
+     • GSM technology family from                       • Additional fields
+     unclassified data                                  • Additional sources
+     • Parsing IR.21 documents from SIGINT              • Entity normalization
+     • Basic analytics                                  • Complex analytics
+     • Basic auto-sourcing                              • Advanced auto-sourcing
+                                                        • “Auto”-Minimization
+                                                        • SCORPIOFORE reporting
+                                                        • Visualizations enabling time-series
+                                                        analyses
+                                                                             (C//SI//REL TO USA, FVEY)
+
+                                                RISKS:
+                          • Data sources and ingest
+                          • Expanding capability to other wireless technologies
+
+                                                                                  S//SI//REL TO USA, FVEY
+
+

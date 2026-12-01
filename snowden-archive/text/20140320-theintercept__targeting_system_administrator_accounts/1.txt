@@ -1,0 +1,182 @@
+background, I talked in this
+  post about why I target system administrators when I want CNE access to a network, and I talked
+  in this other post about how we can get sys admin's personal selectors (for targeting) based on
+  router configs that we passively collect through telnet sessions. This begs the obvious retort:
+
+  "Yeah, but that wouldn't work at all against any sys admin that uses SSH, because                              we would never
+  see the content of the config! It's  encrypted!"
+
+  (S//SI//REL) That is absolutely correct, however, Options Exist! I still think it's possible to identify a
+  sys admin's personal account (sometimes) e v e n if they use SSH. First off, if you're at all unfamiliar
+  with SSH, please feel free to check out the resource graciously posted by one of my favorite
+  high-side online personas,                 located here.
+
+  (S//SI//REL) Before we get into the methodology, let's talk about SSH for a minute, and some
+  assumptions that we're going to make (up front caveat: I'm assuming we're looking for SSH on
+  port 22. I'm sure there's ways to find it on non-standard ports, but just for the sake of clarity, I'll
+  refer to SSH sessions as defined by being on port 22). Let's assume that you try to use SSH to
+  connect to some seiver:
+
+
+  (U//FOUO) Assuming 1.2.3.4 actually has SSH listening on port 22, it'll go through the 3-way TCP
+  handshake, and the server will send you back some packets and something like this may pop up:
+
+
+      Warning!        T h i s i s a b a n n e r f o r some r o u t e r             owned by some company,
+      i f y o u ' r e not authorized to log i n to t h i s                         device, disconnect immediately!
+      Blah...blah...blah...
+
+      Enter     username:
+
+
+  (U//FOUO) Here's where you enter your username...we'll pretend you type 'admin' and press
+  Enter. Then you get this:
+
+
+  (U//FOUO) Okay, here's where the rubber meets the road. One of two options exist. Either you
+  have the right password, or you don't. Let's explore what would happen under each of the
+  circumstances. First off, let's pretend you do NOT have the right password. You try 'admin' for the
+  password and press enter:
+
+
+  (U//FOUO) If you're password guessing, you'll probably get about 3 tries before the server kills the
+  connection, and you have to reconnect and try again. However, if you do have the right
+  password, you'll log in, you can run your commands to do whatever you want to do, and the seiver
+  will spit back the output for all of the commands that you run.
+
+  (TS//SI//REL) I know, that sounds uber-simple, but here's why it matters. Think about what all of
+  this would look like if we were to observe this in our passive SIGINT system. We would probably see
+  encrypted traffic between two IPs, one of the ports would be on port 22 (we'll say that's the seiver
+  side). The traffic going TO PORT 22 (in the client-to-seiver direction) will consist of sending a
+  username, sending a password, and sending commands (assuming the client successfully logged
+  in). For traffic coming FROM PORT 22, well...that depends.
+
+  (S//SI//REL) If the client does not have the right credentials, we'd expect the seiver-to-client
+  direction to consist of:
+  1) sending the device's banner
+  2) sending the prompt for a username
+  3) sending the prompt for a password
+  4) sending another prompt for a password
+  5) sending ANOTHER prompt for a password
+  6) subsequently giving up, killing the connection, and forcing the client to restart and try again
+
+  (S//SI//REL) If the client d o e s have the right credentials, we might expect the seiver-to-client
+  direction to consist of:
+  1) sending the device's banner
+  2) sending the prompt for a username
+  3) sending the prompt for a password
+  4 thru ?) sending back the output for whatever commands the client runs
+
+  (S//SI//REL) So, purely based off of the above assessment, we would expect unsuccessful logins
+  to be consistently small (as in, the number of bytes) in the seiver-to-client direction. However,
+  successful logins will be of variable length, but probably consistently larger in size (in bytes)
+  when compared to unsuccessful logins. So, one assumption that I am suggesting is:
+
+    You can g u e s s t i m a t e w h e t h e r a n SSH session w a s successful or not *PURELY* b a s e d
+                 off of t h e size of t h e session in t h e server-to-client direction.
+
+
+  (S//SI//REL) So, imagine that you do some analysis, and determine that 1500 bytes is roughly a
+  good number to differentiate between successful/unsuccessful SSH login attempts. Any seiver-
+  to-client SSH session below that size is probably an unsuccessful attempt, and any seiver-
+  to-client SSH session over that size is probably a successful attempt. What could you do, armed
+  with information like that?
+
+  1) You could create lists of client IP addresses that consistently are unsuccessful in SSH
+  sessions to multiple servers. Then you could put these in a, "probably password
+  guessers/probably brute forcers" list.
+  2) You could also create lists of IP addresses that appear to be successful in having access to
+  other IPs. (ahhhh yeah, here's where we can have fun)
+
+  (S//SI//REL) I'm sure there are a plethora of other things you can do with that sort of data, but I'm
+  really interested in # 2 at the moment. Based purely off of:
+  * FROM port 22
+
+  * session size is greater t h a n 1500 bytes
+
+  t h e n I can infer that:
+
+  * To IP = admin
+  * The
+    Fromadmin
+          IP = server/router
+                appears to have successful access to the seiver
+
+  "Aaaaand?"
+
+  (TS//SI//REL) From here, all I have to do is recycle my methodology from last post! I can scour ALL
+  OF SIGINT for sessions that meet the above criteria, haivest a list of "admin IPs", use that as a
+  seed list to go back through all ASDF looking for any Active User login events within a time frame
+  of the SSH session, and now I have personal accounts for people that are probably admins to the
+  seiver IP. So if the seiver IP is ever in a network that I want access to, I don't have to decrypt the
+  admin's SSH session, all I have to do is hope he checked his facebook/webmail within a certain
+  timeframe of SSH'ing to the seiver. If he did, that selector is now tasked for QUANTUM, and we
+  wait to get access to his box.
+
+  (S//SI//REL) One of the reasons why I'd only look for Active User logins within a certain timeframe of
+  an SSH session, is that I want to make sure to find accounts that are actually associated with the
+  admin, and not some other random person who happened to receive that same IP via DHCP the
+  next day (or something like that).
+
+  (S//SI//REL) The previous few posts have gone into some fun ways that we can haivest the power
+  of the SIGINTs to target sys admins of foreign networks. My next post will go into an uber-simple
+  way that we can try to detect when people o t h e r t h a n the legitimate sys admin have access to a
+  router (oh yeah, find me somma that cyber!).
+
+  (S//SI//REL) I'm sure there are other fun and innovative ways to go about this, feel free to share
+  them if you think of any Also feel free to take any of the above thoughts/ideas and use them for
+  your own purposes (like IAD maintaining a list of IP's that we see password guessing in SIGINT?).
+  As always, if you have any questions, or want more info, feel free to drop me an e-mail or leave a
+  comment!
+C u r r e n t Mood:juche-licious
+
+21 c o m m e n t s :: Leave a comment
+
+
+                            TOP    S E C R E T   / / SI   / / R E   L   TO   O S A ,   P V E Y
+
+
+Copyright!     (S//S|//REL)   | h u n t people w h o hack routers (part 5)                           •        E    P
+                                                                                                         2012.12.14- 01:08 pm
+
+                                                                              Entry t a g s : cne. discoroute, router, sigdev
+
+
+(TS//SI//REL) Happy Friday my esteemed and valued Intelligence Community colleagues! There has
+been a topic of conversation t h a t has started t o rumble beneath t h e surface of t h e Cyber-scene
+lately, it's about router hacking(for this post, I'm not talking about your home ADSL router, I'm
+talking about bigger routers, such as Ciscos/Junipers/Huaweis used by ISPs for their
+infrastructure). Hacking routers has been good business for us and our 5-eyes partners for some
+time now, but it is becoming more apparent t h a t other nation states are honing their skillz and
+joining t h e scene. Before I get into it t o o much, let's go over some of t h e things t h a t someone
+could do if they hack a router:
+
+* You could add credentials, allowing yourself t o log in a n y t i m e you choose
+•You could add/change routing rules
+* You could set up a packet capture capability..imagine running Wireshark on an ISP's
+infrastructure router...like a local listening post for any credentials being passed over t h e wire(!)
+* You could weaken any VPN encryption capabilities on t h e router, forcing it t o create easily
+decryptable tunnels
+* You could install a dorked version of t h e Operating System with whatever functionality you want
+pre-built in
+
+(TS//SI//REL) There are a plethora of things you could do once you get CNE access t o a
+router...suffice it t o say, getting access t o a router is very g o o d for t h e actor, and very b a d for
+t h e victim. So, we would obviously LOVE t o know which countries/actors have access t o what other
+routers (especially if it's our routers). Then t h e question comes down to:
+
+"How would you identify    the fact that someone           has CNE access to a router?"
+
+(TS//SI//REL) There are a handful of ways t h a t you can tell if anyone has access t o y o u r router.
+Like, if you are free t o log into your own router, you could frequently log in, run diagnostic
+commands, pull t h e IOS (or, more generically, t h e operating system file), hash t h a t file, and
+compare t h a t t o a list of known-good hashes. But, how would you find out if someone has CNE
+access t o a router t h a t you don't own? How would you identify it if t h e Chinese had access t o a
+router in Zimbabwe? If all you have is passive network traffic t h a t we've collected in SIGINT, how
+would you do it?
+
+The rest of this post relates to NSA's methods to detect when countries hack routers. We
+have redacted it to prevent helping those countries improve their ability to hack foreign
+routers and spy on people undetected.
+
+

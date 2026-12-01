@@ -1,0 +1,62 @@
+Virtual Private Network Transform Engine Emulator - Wikilnfo
+
+        T h e a c c r e d i t e d s e c u r i t y Level of t h i s s y s t e m is: T O P SECRET//SI-GAMMA/TALENT KEYHOLE//ORCON
+                                                          / P R O P I N / R E L I D O / R E L TO USA, FVEY *
+                                                               TOP SECRETf/SI/fREL TO USA, FVEY
+
+
+       (U) Virtual Private Network Transform
+       Engine Emulator
+      From Wikilnfo
+       Redirected from TEe)
+                                                                                                  This application makes use of the
+
+        Contents                                                                                  Java programming language.
+
+
+           • 1 (TS//REL) Description
+           • 2 (TS//REL) Architecture
+           • 3 (TS//REL) NSA Usage
+           • 4 (U//FOUO) Contact Info
+
+
+       (TS//REL) Description
+      (TS//REL) The Transform E n g i n e Emulator (TEe) is an event driven integration of
+      VULCANDEATHGRIP (VDG) and POISONNUT. Its main focus is to emulate the VPN
+      Transform Engine of TURMOIL at NSAW. Most of the VPN traffic that comes to NSAW
+      will be processed by the TEe. Developed by the Technology Exploitation Solution's
+      VPN team.
+
+       (TS//REL) Architecture
+
+
+      (TS//REL) The TEe takes in CollectionSessions from VDG and sends all IKE and ESP to
+      POISONNUT. When a response comes back from POISONNUT, the associated File is
+
+
+                                                                                                                                      1 of 2
+
+
+Virtual Private Network Transform Engine Emulator - Wikilnfo
+
+                                   / P R O P I N / R E L I D O / R E L TO USA, FVEY *
+
+
+       (TS//REL) NSA Usage
+       (U//FOUO) Contact Info
+          • Email: S31243 VPN Team (mailto:
+
+      Retrieved from
+
+      Categories: Applications using Java | VPN exploitation | TechExp projects
+                                                                         Derived From: SI Classification Guide, 02-01, Dated: 20060711
+                                                                                               and NSA/CSSM 1-52. Dated: 2007010B
+                                                                                                              Declassify O r : 2032010B
+
+
+                                      TOP SECRET//SI//REL TO USA, FVEY
+
+
+                                                                                                                                          2 of 2
+
+

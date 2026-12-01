@@ -1,0 +1,211 @@
+                      Records FISA (BRF)-approved
+                                                           individuals, also known as BRF
+                                                           chainers, conduct contact chaining
+                                                                                   ^queries in
+                                                           order to obtain the contacts between a
+                                                           seed and other telephone identifiers
+                                                           (numbers in contact with the RAS-
+                                                           approved-Seed).
+
+                                                           (T0//0I//NO Under the BR FISA
+                                                           Order, a query always begins with a
+                                                           RAS-approved-Seed. In this case the
+                                                           RAS-approved-telephone identifier is
+                                                           called a 'Seed' because it is being
+                                                           used for chaining and analysis to
+                                                           create a 'tree' of contacts and identify
+                                                           new potential terrorist associations.
+        FISC authorizes third hop chaining,
+        CT Policy limits chaining through 2 hops           (T3//3I//NF) The BR FISC Order
+                                                           authorizes "3-hop chaining"; however
+                                                           it is CT'si.11 recommended practice to
+                                                           restrict chaining to two hops. This
+                                                           means that telephony identifiers up to
+                                                           two hops away from the Seed may be
+                                                           chained. Chaining reveals the
+                                                           contacts of the identifier.
+
+VV,                                                J   \
+
+
+                                                                                        Order allows NSA to obtain an
+                                                                                        immense amount of foreign and US
+                                                                                        metadata contained in the Business
+                                                                                        Records. The FISC Order contains
+                                                                                        strict guidelines on when this metadata
+                                                                                        is allowed to be accessed and when it
+                                                                                        is not. It must be associated with
+                                                                                        specific terrorist organizations named
+                                                                                        in the Order. It also must meet a
+                                                                                        standard that is referred to as the
+                                                                                         Reasonable Articulable Suspicion
+                                                                                        (RAS) Standard. In a nutshell, the
+                                                                                         RAS standard requires that an NSA
+                                                                                        analyst must be able to point to a
+Associations to establish a RAS nomination                                              single fact that points to the fact that a
+                                                                                         seed/telephone selector may be
+                                                                                         associated with a terrorist group listed
+Reasonable Articulable Suspicion (RAS) standard - requires that an NSA analyst           in the FISC Order before we are
+must be able to point to a single fact that points to the fact that a selector may be    authorized to conduct analysis on it.
+associated with a terrorist group listed in the FISC Order before we are
+authorized to conduct analysis on it.                                                   (TC//SI//NO We will address the RAS
+                                                                                        standard in detail in the next lesson,
+                                                                                        but for now, understand that the fact or
+RAS determination - should cause a reasonable person to suspect that the                facts which make up a RAS
+identifier is associated with one of the terrorist organizations named in the Order.    determination should cause a
+                                                                                        reasonable person to suspect that the
+                                                                                        identifier is associated with one of the
+                                                                                        terrorist organizations named in the
+                                                                                        Order.
+
+
+                                        U N C L A S S I F I E D / / !'ero.!"» A C H i M A l I       « H I \.JT
+                                                                      I v*r% WI r i v i r a . W ö c UI1L.I
+
+                                                                    Lesson 1 - Introduction to the Business
+                                                                    Records (BR) F - t S ^ ^ ^ ^ ^ "
+  Lesson 1 Slide 7 "Legal Disclaimer'
+                                                —                                                                                              mm
+                                                                                                                    (U//rOUO) This course is not
+                                                                                                                    designed to take the place of specific
+                                                                                                                    guidance from a Homeland Mission
+                                                                                                                    Coordinator (HMC), the Office of
+                                                                                                                    Oversight & Compliance (SV), or from
+                                                                                                                    the Office of General Counsel (OGC).
+                                                                                                                    The course is designed to enhance
+IS NOT designed to take the place of:        IS designed to enhance understanding of;                               your understanding of how to comply
+                                                                                                                    with the BR FISC Order and to
+Homeland Mission Coordinator (HMC)           BR FISC Order                                                          understand the RAS standards used in
+Office of Oversights Compliance (SV)         RAS standards                                                          concert with BR FISA.
+                                                                                                                    (U//rOUO) Because, the BR FISC
+Office of General Counsel (OGC)
+                                                                                                                    Order is renewed approximately every
+                                                                                                                    60-90 days, the FISC may change the
+                                                                                                                    authority or place new restrictions in a
+Renewed approximately every 60-90 days                                                                              new FISC Order. It is important to
+Contact your local HMC, SV, or OGC for case-specific guidance,                                                      understand that unique operational
+                                                                                                                    circumstances may result in a change
+                                                                                                                    in guidance from this course.
+                                                                                                                    Therefore, if you experience any
+                                                                                                                     uncertainty (delete) it is always sound
+                                                                                                                    advice to contact your local HMC, SV,
+                                                                                                                    or OGC for case-specific guidance.
+
+
+                                         U N C L A S S I F I E D / /fF
+                                                                     r vG/ rR» w
+                                                                               O iF Fs I¡Cv Ii A
+                                                                                               mL. Ö
+                                                                                                   w vSjE   OWLYi
+                                                                                                        i . wjmì.
+
+
+                              Lesson 1 - Introduction to the Business
+                            - Records (BR)
+
+
+Summary                                                (TS//SI//NO You should now be able
+                                                       to:
+You should now be able to                                    Identify the purpose of the BR
+                                                             FISA Order
+                                                          •  Recognize the I
+  • Identify the purpose of the BR FISA                                 groups covered by the
+                                                             BR FISA Order
+                                                             Define terms relevant to the BR
+    Recognize the |                                          FISA Order: telephony
+                                                             metadata, telephony identifier,     ii
+    groups covered by the BR FISA                            hops, and Seed
+    Order
+    Define terms relevant to the BR FISA
+    Order: telephony metadata, telephony
+    identifier, hops, and Seed
+
+
+                                                                                                  wm
+
+                                                  Jv                                            J I
+
+
+                                                  ^ ini   r vi
+
+                                             : Reasonable Articulable Suspicion (RAS)
+                                                                      (TS//SI//NF) This lesson provides an overview
+                                                                         of the Reasonable Articulable Suspicion
+                                                                         (RAS) Standard. RAS guidance is outlined
+                                                                         in an OGC memo. It provides definitions
+                                                                         and descriptions that will help you
+                                                                         u n d e rsta n
+
+                                                                                 identifiers under the BR Court Order.
+
+                                                                      (TS//SI//NF) Recall that the BR FISA Order lists
+                                                                         those specific terrorist groups that are
+                                                                         associatechMtl^itheiJi
+                                                                                      | You can access the most
+                                                                          current BR Order from the links on the Legal
+                                                                          Readings button in this course.
+B Lesson 2 - Summary of the Standard
+                                                                      (TS//S1//NO The BR FISA Order also states
+                                                                         that in order to access the BR FISA
+                                                                          metadata, NSA must establish RAS on each
+I    -Define the Reasonable Articulable Standard (RAS) used to            selector that it wishes to query within the
+                                                                          metadata. Only a Homeland Mission
+    justify a BR FISA metadata search                                     Coordinator (or named individual in the
+                                                                          Order) may make a RAS determination and
+    •Identify prohibitions against instinct and hunches in contrast       thus authorize a selector for querying.
+                                                                          However, you are responsible for ensuring
+                                                                          that a selector has been approved for RAS
+    to facts                                                              prior to querying the BR FISA metadata.
+                                                                          You may even be responsible for drafting
+    •Identify common sources of information used for justifying a         RAS requests outlining why a selector
+                                                                          should be RAS approved.
+
+                                                                      -(TG//GI//Nr)-This lesson will enable you to:
+    •List the common sources of information on which analysts                      Define the Reasonable Articulable
+    rely in making RAS determinations                                              Standard (RAS) used to justify a BR
+                                                                                   FISA metadata search
+                                                                                   Identify prohibitions against instinct
+                                                                                   and hunches in contrast to facts
+                                                                                   List the common sources of
+                                                                                   information on which analysts rely in
+                                                                                   making RAS determinations
+                                                                                   List the ten most typical sources of
+                                                                                   information on which analysts rely in
+                                                                                   making assessments of Reasonable
+                                                                                  Articulable Suspicion (RAS)
+
+
+                                                                         Derived From: NSA/CSSM 1-52
+                                                                                      Dated: 20070108                       /
+                                                                               Declassify On: 20341001
+
+
+         Lesson 2 Slide 2 "Summary of RAS Standard"
+WÊam                      li.'., .'.a. .   >..,-.••• . •'•-. •••• ••
+
+
+                                                                                                                     (TC//01//r»ir) You will recall from Lesson
+                                                                                                                     One that the BR FISA Order is authorized
+       Summary of RAS Standard                                                                                       because the FISC recognizes there is a
+                                                                                                                     counterterrorism interest in obtaining those
+                                                                                                                     business records. However, because NSA
+       BR FISC Order                                                                                                 is receiving a great deal of US person
+                                                                                                                     telephony records, we have strict
+       Government may requesttouse specific identifiers to                                                           guidelines on when NSA can access the
+                                                                                                                     metadata under this authority. One of the
+       query the metadataforpurposes of obtaining foreign                                                            requirements is that in order to access the
+       intelligence through contact chaining or|                                                                     metadata, NSA must establish RAS on
+                                                                                                                     each selector prior to querying the BR
+       •telephone numbers                                                                                            FISA repositories.
+
+
+                                                                                                                     (T3//3I//NF) The BR FISC Order states
+                                                                                                                     that NSA m ^ ^ ^ ^ j ^ g ^ k g ^ g r s
+
+                                                                                                                                |that satisfy the RAS standard for
+                                                                                                                     purposes of obtaining counterterrorism
+                                                  Lfticulabie          S u s p i c i o n   s t a n d a r d "
+                                                                                                                     intelligence.
+
+
+                                                                                   

@@ -1,0 +1,106 @@
+                   TOP SECRET//COMINT//REL TO USA, AUS//20320108
+
+
+Target User
+Target User IP Address [MINIMIZED US IP ADDRESS]
+Start Mar 16, 2012 13:31:17 GMT
+Stop Mar 16, 2012 13:34:26 GMT
+
+Other User IP Addresses
+
+
+Time (GMT) From To Messai
+Mar 16, 2012 13:31:17
+Mar 16, 2012 13:33:59
+Mar 16, 2012 13:33:59
+Mar 16, 2012 13:34:26
+
+
+PWYA20120761349340000783259
+
+SIGAD: US-984XN
+PDDG: AX
+CASEJMOTATION: P2BSQC110024003
+DTG: 16MR1340Z12
+
+Active User
+Active User I
+Target User
+Target User
+Start Mar 16, 2012 13:35:35 GMT
+Stop Mar 16, 2012 13:39:53 GMT
+
+Other User IP Addresses
+
+
+Time (GMT) From To Message
+Mar 16, 2012 13:37:51
+Mar 16, 2012 13:37:59                    [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:38:08                    [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:38:12                    [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:38:24                    [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:38:44
+Mar 16, 2012 13:38:57
+Mar 16, 2012 13:39:16
+Mar 16, 2012 13:39:23
+Mar 16, 2012 13:39:36
+Mar 16, 2012 13:39:53
+
+
+                   TOP SECRET//COMINT//REL TO USA, AUS//20320108
+
+
+                   TOP SECRET//COMINT//REL TO USA, AUS//20320108
+
+
+PWYA20120761354090000786404
+
+SIGAD: US-984XN
+PDDG: AX
+CASEJMOTATION: P2BSQC110024003
+DTG: 16MR1345Z12
+
+Active User
+Active User
+Target User
+Target User
+Start Mar 16, 2012 13:40:04 GMT
+Stop Mar 16, 2012 13:44:46 GMT
+
+Other User IP Addresses
+
+
+Time (GMT) From To Message
+Mar 16, 2012 13:40:04
+Mar 16, 2012 13:40:28
+Mar 16, 2012 13:40:36
+Mar 16, 2012 13:40:43
+Mar 16, 2012 13:41:42
+Mar 16, 2012 13:41:58                   [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:42:40                   [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:43:42                   [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:43:49                   [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:43:55                   [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:43:59                   [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:44:20                   [OC: No decrypt available for this OTR encrypted
+message.]
+Mar 16, 2012 13:44:46                   [OC: No decrypt available for this OTR encrypted
+message.]
+
+
+                      TOP SECRET//COMINT//REL TO USA, AUS//20320108
+
+
+                   TOP SECRET//COMINT//REL TO USA, AUS//20320108
+
+
