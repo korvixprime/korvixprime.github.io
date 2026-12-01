@@ -2,7 +2,7 @@
 (function(){
 'use strict';
 var K=window.KPSearch,esc=K.esc,$=function(i){return document.getElementById(i);};
-var NAMES={wargov:'War.gov PURSUE',usa:'United States',canada:'Canada',newzealand:'New Zealand'},PAGES={wargov:'wargov.html',usa:'usa.html',canada:'canada.html',newzealand:'newzealand.html'};
+var NAMES={australia:'Australia',brazil:'Brazil',canada:'Canada',denmark:'Denmark',france:'France',germany:'Germany',newzealand:'New Zealand',spain:'Spain',uk:'United Kingdom',usa:'United States',wargov:'War.gov PURSUE'},PAGES={australia:'australia.html',brazil:'brazil.html',canada:'canada.html',denmark:'denmark.html',france:'france.html',germany:'germany.html',newzealand:'newzealand.html',spain:'spain.html',uk:'uk.html',usa:'usa.html',wargov:'wargov.html'};
 var src=new K.Source({base:'data/',kind:'page'}),qs=new URLSearchParams(location.search),id=qs.get('id'),q=qs.get('q')||'',cur=Math.max(0,(+qs.get('p')||1)-1),d,di,n;
 function fmt(x){return Number(x).toLocaleString('en-US');}
 function size(b){return b>=1048576?(b/1048576).toFixed(1)+' MB':Math.round(b/1024)+' KB';}

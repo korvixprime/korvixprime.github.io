@@ -3,7 +3,7 @@
 'use strict';
 var K=window.KPSearch,esc=K.esc,$=function(i){return document.getElementById(i);};
 var UFO=new K.Source({base:'ufo-uap/data/',kind:'page'}),SNO=new K.Source({base:'snowden-archive/',kind:'chunk'});
-var UN={wargov:'War.gov PURSUE',usa:'UFO: United States',canada:'UFO: Canada',newzealand:'UFO: New Zealand'},UC={wargov:'#F55702',usa:'#5FD3EF',canada:'#FF6B8B',newzealand:'#7EE0A1'};
+var UN={australia:'UFO: Australia',brazil:'UFO: Brazil',canada:'UFO: Canada',denmark:'UFO: Denmark',france:'UFO: France',germany:'UFO: Germany',newzealand:'UFO: New Zealand',spain:'UFO: Spain',uk:'UFO: United Kingdom',usa:'UFO: United States',wargov:'War.gov PURSUE'},UC={australia:'#F5D76E',brazil:'#34D399',canada:'#FF6B8B',denmark:'#F0ABFC',france:'#FCA5A5',germany:'#D6D3D1',newzealand:'#7EE0A1',spain:'#FB923C',uk:'#818CF8',usa:'#5FD3EF',wargov:'#F55702'};
 var GROUPS=[{k:'ufo',name:'UFO/UAP Files',href:'ufo-uap.html',color:'#5FD3EF'},{k:'snowden',name:'Snowden Archive',href:'snowden-archive.html',color:'#C7B8FF'},
   {k:'usaid',name:'USAID Files',href:'usaid-files-graph.html',color:'#FFD166'},{k:'artex',name:'ARTEX graph',href:'artex-graph.html',color:'#FF9E6B'}];
 var graphs={};function g(k,u){return graphs[k]||(graphs[k]=K.getJSON(u).catch(function(){return {nodes:[]};}));}

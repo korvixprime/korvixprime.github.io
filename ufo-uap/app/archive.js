@@ -2,9 +2,10 @@
 (function(){
 'use strict';
 var K=window.KPSearch,esc=K.esc,B=document.body,BASE=B.getAttribute('data-base')||'',PRE=B.getAttribute('data-coll')||'';
-var COLORS={wargov:'#F55702',usa:'#5FD3EF',canada:'#FF6B8B',newzealand:'#7EE0A1'};
-var NAMES={wargov:'War.gov PURSUE',usa:'United States',canada:'Canada',newzealand:'New Zealand'};
-var PAGES={wargov:'wargov.html',usa:'usa.html',canada:'canada.html',newzealand:'newzealand.html'};
+var COLORS={australia:'#F5D76E',brazil:'#34D399',canada:'#FF6B8B',denmark:'#F0ABFC',france:'#FCA5A5',germany:'#D6D3D1',newzealand:'#7EE0A1',spain:'#FB923C',uk:'#818CF8',usa:'#5FD3EF',wargov:'#F55702'};
+var NAMES={australia:'Australia',brazil:'Brazil',canada:'Canada',denmark:'Denmark',france:'France',germany:'Germany',newzealand:'New Zealand',spain:'Spain',uk:'United Kingdom',usa:'United States',wargov:'War.gov PURSUE'};
+var PAGES={australia:'australia.html',brazil:'brazil.html',canada:'canada.html',denmark:'denmark.html',france:'france.html',germany:'germany.html',newzealand:'newzealand.html',spain:'spain.html',uk:'uk.html',usa:'usa.html',wargov:'wargov.html'};
+var ORDER=['australia','brazil','canada','denmark','france','germany','newzealand','spain','uk','usa','wargov'];
 var src=new K.Source({base:BASE+'data/',kind:'page'}),docs,meta,PER=20;
 var $=function(id){return document.getElementById(id);};
 var st={q:'',coll:{},ag:{},ty:{},se:{},y1:'',y2:'',sort:'rel',page:0};
@@ -53,7 +54,7 @@ function run(){
 }
 function render(r){
   var base=r.hits.map(function(h){return h.d;});
-  chips($('f-coll'),'coll',['wargov','usa','canada','newzealand'],base);chips($('f-ag'),'ag',null,base);chips($('f-ty'),'ty',null,base);chips($('f-se'),'se',null,base);
+  chips($('f-coll'),'coll',ORDER.filter(function(c){return meta.stats[c];}),base);chips($('f-ag'),'ag',null,base);chips($('f-ty'),'ty',null,base);chips($('f-se'),'se',null,base);
   var hits=r.hits.filter(function(h){return pass(docs[h.d]);});
   var srt=st.sort==='rel'&&r.all?'old':st.sort;
   hits.sort(srt==='new'?function(a,b){return (docs[b.d].y||0)-(docs[a.d].y||0)||b.s-a.s;}:srt==='old'?function(a,b){return (docs[a.d].y||9999)-(docs[b.d].y||9999)||b.s-a.s||a.d-b.d;}:function(a,b){return b.s-a.s;});
@@ -83,14 +84,14 @@ function hero(){var el=$('u-stats');if(!el)return;var S=meta.stats,ks=PRE?[PRE]:
   el.innerHTML='<div class="u-stat"><b>'+fmt(dc)+'</b><span>files</span></div><div class="u-stat"><b>'+fmt(pc)+'</b><span>pages of searchable text</span></div>'+
     (PRE?'':'<div class="u-stat"><b>'+ks.length+'</b><span>collections</span></div>')+(yrs.length?'<div class="u-stat"><b>'+Math.min.apply(null,yrs)+'–'+Math.max.apply(null,yrs)+'</b><span>years covered</span></div>':'');}
 function cards(){var el=$('u-cards');if(!el)return;var S=meta.stats;
-  el.innerHTML=['wargov','usa','canada','newzealand'].map(function(c){var s=S[c],th=docs.filter(function(d){return d.c===c&&d.th;});
+  el.innerHTML=ORDER.filter(function(c){return S[c];}).map(function(c){var s=S[c],th=docs.filter(function(d){return d.c===c&&d.th;});
     var pick=[th[Math.floor(th.length*.1)],th[Math.floor(th.length*.5)],th[Math.floor(th.length*.85)]].filter(Boolean);
     return '<a class="u-card" href="'+BASE+PAGES[c]+'" style="border-top:3px solid '+COLORS[c]+'"><div class="u-card-img">'+pick.map(function(d){return '<img loading="lazy" alt="" src="'+BASE+'thumbs/'+encodeURIComponent(d.id)+'.jpg">';}).join('')+
       '</div><span class="u-card-flag">'+(c==='wargov'?'OFFICIAL · 2026':esc(s.name.toUpperCase()))+'</span><div class="u-card-body"><h3>'+esc(s.name)+'</h3><span class="u-nums">'+fmt(s.docs)+' files · '+fmt(s.pages)+' pages'+(s.years[0]?' · '+s.years[0]+'–'+s.years[1]:'')+
       '</span><p>'+esc(s.blurb)+'</p><span class="u-go">Open collection →</span></div></a>';}).join('');}
 
 /* ---------- timeline ---------- */
-function timeline(){var box=$('u-tl');if(!box)return;var svg=box.querySelector('svg'),tip=box.querySelector('.u-tip'),cl=PRE?[PRE]:['wargov','usa','canada','newzealand'],off={};
+function timeline(){var box=$('u-tl');if(!box)return;var svg=box.querySelector('svg'),tip=box.querySelector('.u-tip'),cl=PRE?[PRE]:ORDER.filter(function(c){return docs.some(function(d){return d.c===c;});}),off={};
   var by={},mn=9999,mx=0;docs.forEach(function(d){if(!d.y||(PRE&&d.c!==PRE))return;var y=d.y;(by[y]=by[y]||{})[d.c]=(by[y][d.c]||0)+1;mn=Math.min(mn,y);mx=Math.max(mx,y);});
   if(mn>mx){box.style.display='none';return;}
   mn=Math.floor(mn/5)*5;var W=1000,H=230,pad=28,n=mx-mn+1,bw=(W-pad*2)/n,top=0;
@@ -113,7 +114,9 @@ function timeline(){var box=$('u-tl');if(!box)return;var svg=box.querySelector('
 
 /* ---------- map ---------- */
 function map(){var el=$('u-map');if(!el)return;if(!window.L){el.innerHTML='<p class="muted" style="padding:1rem">The map could not load.</p>';return;}
-  var m=L.map(el,{worldCopyJump:true,scrollWheelZoom:false}).setView(PRE==='newzealand'?[-41,173]:PRE==='canada'?[55,-95]:PRE==='usa'?[39,-97]:[30,-20],PRE==='newzealand'?5:PRE?3:2);
+  var VIEW={australia:[-25,134,4],brazil:[-14,-51,4],canada:[55,-95,3],denmark:[56,10,6],france:[46.5,2.5,5],germany:[51,10,5],newzealand:[-41,173,5],spain:[40.2,-3.7,5],uk:[54.5,-3,5],usa:[39,-97,3],wargov:[20,10,2]};
+  var vw=VIEW[PRE]||[20,10,2];
+  var m=L.map(el,{worldCopyJump:true,scrollWheelZoom:false}).setView([vw[0],vw[1]],vw[2]);
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors · places: <a href="https://www.geonames.org/">GeoNames</a>'}).addTo(m);
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(m);
   var pts={};docs.forEach(function(d,i){if(!d.geo||(PRE&&d.c!==PRE))return;d.geo.forEach(function(g){var k=d.c+'|'+g.lat.toFixed(2)+','+g.lon.toFixed(2);(pts[k]=pts[k]||{g:g,c:d.c,ds:[]}).ds.push(i);});});
