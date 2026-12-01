@@ -2,7 +2,7 @@
 'use strict';
 // Snowden Archive search. Plain JS, no dependencies. Data is prebuilt by tools/build_site.py:
 // docs.json (metadata), idx/<2-char prefix>.json (postings: token -> [[doc, tf, inTitle, [chunks]]]), text/<id>/<n>.txt
-var BASE='snowden-archive/',PER=25,meta,docs,shardCache={},textCache={},state={q:'',sort:'rel',page:0,year:{},cls:{},outlet:{}};
+var BASE='snowden-archive/',PER=25,meta,docs,shardCache={},textCache={},state={q:'',sort:'rel',page:0,year:{},cls:{},outlet:{},browse:''};
 var $=function(id){return document.getElementById(id);};
 var STOP={};'the a an and or of to in on for by with at from as is are was were be been this that these those it its not no but if then than into over under about after before can will would should could may might shall do does did has have had i we you he she they them our your their his her which who whom what when where why how all any each other such only own same so too very s t just also there here per via etc'.split(' ').forEach(function(w){STOP[w]=1;});
 function fold(s){return s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');}
@@ -72,6 +72,13 @@ function snippet(h,P){
   });
 }
 function size(b){return b>=1048576?(b/1048576).toFixed(1)+' MB':Math.round(b/1024)+' KB';}
+function updateHash(){var q=state.q.trim();
+  var h=[];if(q)h.push('q='+encodeURIComponent(q));if(state.sort!=='rel')h.push('sort='+state.sort);
+    ['year','outlet','cls'].forEach(function(k){var v=Object.keys(state[k]).filter(function(x){return state[k][x];});if(v.length)h.push(k+'='+v.map(encodeURIComponent).join(','));});
+    if(state.page)h.push('page='+(state.page+1));
+    if(state.browse)h.push('browse='+state.browse);
+    history.replaceState(null,'',h.length?'#'+h.join('&'):location.pathname);
+}
 var seq=0;
 function render(){
   var my=++seq,q=state.q.trim();
@@ -93,16 +100,36 @@ function render(){
     if(q)pg.forEach(function(h,i){snippet(h,P).then(function(s){var el=$('sn'+my+'_'+i);if(el)el.innerHTML=s;});});
     var pn='';for(var p=0;p<pages&&pages>1;p++)pn+='<button type="button" class="chip'+(p===state.page?' on':'')+'" data-p="'+p+'" aria-pressed="'+(p===state.page)+'">'+(p+1)+'</button>';
     $('pager').innerHTML=pn;
-    var h=[];if(q)h.push('q='+encodeURIComponent(q));if(state.sort!=='rel')h.push('sort='+state.sort);
-    ['year','outlet','cls'].forEach(function(k){var v=Object.keys(state[k]).filter(function(x){return state[k][x];});if(v.length)h.push(k+'='+v.map(encodeURIComponent).join(','));});
-    if(state.page)h.push('page='+(state.page+1));
-    history.replaceState(null,'',h.length?'#'+h.join('&'):location.pathname);
+    updateHash();
   }).catch(function(e){$('stats').textContent='Search failed to load: '+e.message;});
 }
 function chips(el,key,vals){
   el.innerHTML='';vals.forEach(function(v){var b=document.createElement('button');b.type='button';
     b.className='chip'+(state[key][v[0]]?' on':'');b.setAttribute('aria-pressed',!!state[key][v[0]]);b.innerHTML=esc(v[0])+' <span class="muted">'+v[1]+'</span>';
     b.onclick=function(){state[key][v[0]]=!state[key][v[0]];b.className='chip'+(state[key][v[0]]?' on':'');b.setAttribute('aria-pressed',!!state[key][v[0]]);state.page=0;render();};el.appendChild(b);});
+}
+
+// Browse view: year > outlet > documents, as nested <details> folders.
+function buildTree(){
+  var by={};docs.forEach(function(d,i){var y=by[d.year]||(by[d.year]={});(y[d.outlet]=y[d.outlet]||[]).push(i);});
+  var html=Object.keys(by).sort().map(function(y){
+    var outs=by[y],n=0;Object.keys(outs).forEach(function(o){n+=outs[o].length;});
+    return '<details class="arc-year" data-year="'+y+'"><summary><span class="arc-folder" aria-hidden="true"></span>'+y+' <span class="muted">'+n+' files</span></summary>'+
+      Object.keys(outs).sort(function(a,b){return outs[b].length-outs[a].length||a.localeCompare(b);}).map(function(o){
+        return '<details class="arc-outlet"><summary><span class="arc-folder" aria-hidden="true"></span>'+esc(o)+' <span class="muted">'+outs[o].length+'</span></summary><ul>'+
+          outs[o].map(function(i){var d=docs[i];return '<li><span class="muted">'+esc(d.pub_date||'')+'</span> <a href="'+BASE+'doc/'+encodeURIComponent(d.id)+'.html">'+esc(d.title)+'</a> <span class="muted">'+d.pages+' p</span> <a class="arc-pdfl" href="'+BASE+'pdfs/'+d.path.split('documents/')[1]+'">PDF</a></li>';}).join('')+'</ul></details>';
+      }).join('')+'</details>';}).join('');
+  $('browse').innerHTML=html;
+  $('browse').addEventListener('toggle',function(e){var t=e.target;if(!t.classList||!t.classList.contains('arc-year'))return;
+    var open=[].slice.call(document.querySelectorAll('.arc-year[open]')).map(function(x){return x.dataset.year;});
+    state.browse=open.length?open.join(','):'';updateHash();},true);
+  $('b-open').onclick=function(){document.querySelectorAll('.arc-year').forEach(function(x){x.open=true;});};
+  $('b-close').onclick=function(){document.querySelectorAll('.arc-year,.arc-outlet').forEach(function(x){x.open=false;});state.browse='';updateHash();};
+}
+function openBrowse(scroll){
+  if(!state.browse)return;var ys=state.browse.split(',');
+  document.querySelectorAll('.arc-year').forEach(function(x){if(ys.indexOf(x.dataset.year)>=0||state.browse==='all')x.open=true;});
+  if(scroll){var first=state.browse==='all'?$('browse-sec'):document.querySelector('.arc-year[open]')||$('browse-sec');first.scrollIntoView({block:'start'});}
 }
 function count(f){var c={};docs.forEach(function(d){var k=f(d);c[k]=(c[k]||0)+1;});return c;}
 getJSON(BASE+'docs.json').then(function(m){
@@ -111,6 +138,7 @@ getJSON(BASE+'docs.json').then(function(m){
   function fromHash(){var hs=new URLSearchParams(location.hash.slice(1));
     state.q=hs.get('q')||'';state.sort=hs.get('sort')||'rel';state.page=Math.max(0,(+hs.get('page')||1)-1);
     ['year','outlet','cls'].forEach(function(k){state[k]={};(hs.get(k)||'').split(',').filter(Boolean).forEach(function(v){state[k][v]=true;});});
+    state.browse=hs.get('browse')||'';
     $('q').value=state.q;$('sort').value=state.sort;}
   fromHash();
   var y=count(function(d){return d.year;}),o=count(function(d){return d.outlet;}),c=count(function(d){return d.highest_classification||'None detected';});
@@ -123,8 +151,9 @@ getJSON(BASE+'docs.json').then(function(m){
   $('clear').onclick=function(keep){if(keep!==true){state.year={};state.outlet={};state.cls={};}chips($('fy'),'year',Object.keys(y).sort().map(function(k){return [k,y[k]];}));
     chips($('fo'),'outlet',Object.keys(o).sort(function(a,b){return o[b]-o[a];}).map(function(k){return [k,o[k]];}));
     chips($('fc'),'cls',['TOP SECRET','SECRET','CONFIDENTIAL','UNCLASSIFIED','None detected'].filter(function(k){return c[k];}).map(function(k){return [k,c[k]];}));state.page=0;render();};
-  window.addEventListener('hashchange',function(){fromHash();$('clear').onclick.call(null,true);});
-  render();
+  buildTree();
+  window.addEventListener('hashchange',function(){fromHash();openBrowse(true);$('clear').onclick.call(null,true);});
+  render();openBrowse(true);
 }).catch(function(e){$('stats').textContent='Could not load the archive: '+e.message;});
 // exported for tests
 window.__arc={search:search,parse:parse,docs:function(){return docs;}};
