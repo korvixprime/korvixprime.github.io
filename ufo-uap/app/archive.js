@@ -49,7 +49,7 @@ var seq=0,last=null;
 function run(){
   if(!$('res'))return;var my=++seq;st.q=$('q').value;writeHash();
   var q=st.q.trim();$('count').textContent=q?'Searching…':'';
-  (q?src.search(q):Promise.resolve({hits:docs.map(function(d,i){return {d:i,s:0,ch:[]};}),P:K.parse(''),all:true})).then(function(r){
+  (q?src.search(q,function(){$('count').textContent='Searching… checking more pages';}):Promise.resolve({hits:docs.map(function(d,i){return {d:i,s:0,ch:[]};}),P:K.parse(''),all:true})).then(function(r){
     if(my!==seq)return;last=r;render(r);});
 }
 function render(r){
