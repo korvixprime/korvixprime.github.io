@@ -7,11 +7,15 @@ var STOP={};'the a an and or of to in on for by with at from as is are was were 
 function fold(s){return String(s||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');}
 function toks(s){return (fold(s).match(/[a-z0-9]+/g)||[]).filter(function(t){return t.length>=2&&t.length<=24&&!STOP[t];});}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-function getJSON(u){return fetch(u+'.gz').then(function(r){
-    if(!r.ok)return fetch(u).then(function(r2){if(!r2.ok)throw new Error(u+' '+r2.status);return r2.json();});
-    if(typeof DecompressionStream!=='function')throw new Error('gzip is required to read the archive index');
-    return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json();
-  });}
+function gzUrl(u){var i=u.indexOf('?');return i<0?u+'.gz':u.slice(0,i)+'.gz'+u.slice(i);}
+function getJSON(u){
+  function plain(){return fetch(u).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.json();});}
+  return fetch(gzUrl(u)).then(function(r){
+    if(!r.ok)return plain();
+    if(typeof DecompressionStream!=='function')return plain();
+    return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json().catch(function(){return plain();});
+  }, function(){return plain();});
+}
 function parse(q){
   var phrases=[],neg=[],words=[];
   q=q.replace(/"([^"]+)"/g,function(_,p){var t=toks(p);if(t.length)phrases.push({raw:p.trim(),t:t});return ' ';});
