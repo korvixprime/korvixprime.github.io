@@ -7,7 +7,11 @@ var STOP={};'the a an and or of to in on for by with at from as is are was were 
 function fold(s){return String(s||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');}
 function toks(s){return (fold(s).match(/[a-z0-9]+/g)||[]).filter(function(t){return t.length>=2&&t.length<=24&&!STOP[t];});}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-function getJSON(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.json();});}
+function getJSON(u){return fetch(u+'.gz').then(function(r){
+    if(!r.ok)return fetch(u).then(function(r2){if(!r2.ok)throw new Error(u+' '+r2.status);return r2.json();});
+    if(typeof DecompressionStream!=='function')throw new Error('gzip is required to read the archive index');
+    return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json();
+  });}
 function parse(q){
   var phrases=[],neg=[],words=[];
   q=q.replace(/"([^"]+)"/g,function(_,p){var t=toks(p);if(t.length)phrases.push({raw:p.trim(),t:t});return ' ';});
@@ -16,7 +20,7 @@ function parse(q){
 }
 function norm(s){return ' '+fold(s).replace(/[^a-z0-9]+/g,' ')+' ';}
 function Source(cfg){this.cfg=cfg;this.base=cfg.base;this.kind=cfg.kind||'page';this.shardCache={};this.textCache={};this.meta=null;}
-Source.prototype.load=function(){var me=this;return this._l||(this._l=getJSON(this.base+'docs.json?v=3.1').then(function(m){me.meta=m;me.docs=m.docs;me.sh={};m.shards.forEach(function(s){me.sh[s]=1;});return me;}));};
+Source.prototype.load=function(){var me=this;return this._l||(this._l=getJSON(this.base+'docs.json?v=4').then(function(m){me.meta=m;me.docs=m.docs;me.sh={};m.shards.forEach(function(s){me.sh[s]=1;});return me;}));};
 Source.prototype.shard=function(p){if(!this.sh[p])return Promise.resolve({});return this.shardCache[p]||(this.shardCache[p]=getJSON(this.base+'idx/'+p+'.json'));};
 // page (kind page) or chunk (kind chunk) text
 Source.prototype.unit=function(id,n){
