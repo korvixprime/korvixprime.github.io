@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hubble images · NASA · Korvix Prime</title>
+  <meta name="description" content="Hubble Space Telescope image files (full-size TIFF originals with previews).">
+  <meta name="theme-color" content="#02050E">
+  <meta property="og:title" content="Hubble images · NASA · Korvix Prime">
+  <meta property="og:description" content="Hubble Space Telescope image files (full-size TIFF originals with previews).">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../nasa/app/nasa.css?v=1.0">
+</head>
+<body class="page-graph page-ufo page-nasa" data-coll="hubble">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html" aria-label="Korvix Prime home">
+        <img src="../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html#cover">What we cover</a>
+        <a href="../index.html#latest">Latest</a>
+        <a href="../index.html#about">About</a>
+        <a href="../usaid-files-graph.html">USAID Files</a>
+        <a href="../snowden-archive.html">Snowden Archive</a>
+        <a href="../ufo-uap.html">UFO/UAP Files</a>
+        <a href="../nasa.html">NASA</a>
+        <a href="../search-all.html">Search all</a>
+        <span class="nav-actions">
+          <a class="btn nav-support" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support</a>
+          <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="h-title">
+      <div class="wrap">
+        <div class="u-hero">
+          <div class="u-radar" aria-hidden="true"></div>
+          <span class="section-label"><a href="../nasa.html">NASA</a> · Collection</span>
+          <h1 id="h-title">Hubble images</h1>
+          <p class="page-note">Hubble Space Telescope image files (full-size TIFF originals with previews).</p>
+          <p class="u-help">One more Hubble image in the source (potw1810a.tif, 106 MB) is not on the site yet.</p>
+          <div class="u-stats" id="u-stats"></div>
+          <p class="u-help" style="margin-top:1rem"><a href="#u-search">Search this collection</a> · <a href="#b-title">Browse the folders</a> · <a href="../nasa.html#u-search">Search all NASA files</a> · <a href="../search-all.html">Search all archives</a></p>
+        </div>
+
+        <section class="u-sec" id="u-search" aria-labelledby="s-title">
+          <span class="section-label">Search</span>
+          <h2 id="s-title">Search this collection</h2>
+          <form class="u-q" role="search" onsubmit="return false">
+            <label class="sr-only" for="q">Search the files</label>
+            <input id="q" type="search" placeholder="Try Orion, nebula" autocomplete="off">
+            <select id="sort" aria-label="Sort results"><option value="rel">Best match</option><option value="old">Oldest first</option><option value="new">Newest first</option></select>
+          </form>
+          <p class="muted u-help">Every page and transcript is searchable, including scanned pages read by OCR. Words match in any order; put a phrase in "quotes"; add a minus to exclude, e.g. <code>orbit -earth</code>. Leave the box empty to list every file and use the filters. Results open on the page where your words appear.</p>
+          <div class="u-try"><span class="muted">Try:</span><button type="button" class="chip" data-try="Orion">Orion</button><button type="button" class="chip" data-try="nebula">nebula</button><button type="button" class="chip" data-try="Ring Nebula">Ring Nebula</button><button type="button" class="chip" data-try="Hubble">Hubble</button></div>
+          <div class="u-wrap">
+            <aside class="u-filters" aria-label="Filters">
+              
+              <h4>Years</h4><div class="u-yr"><input class="u-in" id="y1" inputmode="numeric" placeholder="from" aria-label="From year"><span class="muted">to</span><input class="u-in" id="y2" inputmode="numeric" placeholder="to" aria-label="To year"></div>
+              <h4>Type</h4><div id="f-ty" class="u-chips"></div>
+              <h4>Series</h4><div id="f-se" class="u-chips"></div>
+              <p><button type="button" class="lnk" id="clear">Clear filters</button></p>
+            </aside>
+            <div>
+              <p class="u-count" id="count" aria-live="polite">Loading the archive…</p>
+              <ol class="u-res" id="res"></ol>
+              <nav class="u-pager" id="pager" aria-label="Result pages"></nav>
+            </div>
+          </div>
+        </section>
+
+        <section class="u-sec" aria-labelledby="b-title">
+          <span class="section-label">Browse</span>
+          <h2 id="b-title">Browse all files</h2>
+          <p class="u-try"><button type="button" class="chip" id="b-open">Open all</button> <button type="button" class="chip" id="b-close">Close all</button></p>
+          <div class="u-tree" id="u-browse"><p class="muted">Loading…</p></div>
+        </section>
+        <p class="u-note"><strong>About these files.</strong> NASA mission transcripts, audio, reports and images. Titles, dates and report numbers are copied from each file's cover or title page or its file name; where none is given, the date is shown as unknown. The Apollo 11 highlight audio and Word transcripts carry no date of their own, so they are dated to the mission year. Scanned pages were read by OCR, so the text can contain recognition errors; open the original to check. Files marked "Also in the UFO/UAP Files" are NASA papers that were already part of that archive and are linked to it. Downloads are mirrored copies of the files; the Word transcripts have their file properties (author fields) cleared and are otherwise unchanged.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../index.html">
+            <img src="../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+          <div class="footer-support">
+            <p>Like what we build?</p>
+            <a class="btn btn-sm footer-support-btn" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support Korvix Prime</a>
+          </div>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../index.html#cover">What we cover</a>
+          <a href="../index.html#latest">Latest</a>
+          <a href="../index.html#about">About</a>
+          <a href="../usaid-files-graph.html">USAID Files</a>
+          <a href="../snowden-archive.html">Snowden Archive</a>
+          <a href="../ufo-uap.html">UFO/UAP Files</a>
+          <a href="../nasa.html">NASA</a>
+          <a href="../search-all.html">Search all archives</a>
+          <a href="../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app/engine.js?v=1.0" defer></script>
+  <script src="app/archive.js?v=1.0" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
