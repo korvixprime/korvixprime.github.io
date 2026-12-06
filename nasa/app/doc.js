@@ -30,12 +30,14 @@ src.load().then(function(){
     ['Text',n&&d.ty==='Document'?(d.o?fmt(d.o)+' page'+(d.o>1?'s':'')+' read by OCR (scanned)':'Embedded text'):null],['File size',d.sz?size(d.sz):null],
     ['Original file name',d.fn],['Note',d.note],['Keywords',d.kw?d.kw.join(', '):null]];
   $('v-meta').innerHTML=rows.filter(function(r){return r[1]!=null&&r[1]!=='';}).map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>';}).join('');
-  var b=[];if(d.ou)b.push('<a class="btn btn-sm" href="'+esc(d.ou)+'" rel="noopener">'+(d.ty==='Audio'?'Download the MP3':d.ty==='Image'?'Download the full TIFF':'Download original')+' ('+esc(d.uu?'UFO/UAP Files mirror':(src.meta.host_label||'mirror'))+')</a>');
+  var b=[];if(d.ou)b.push('<a class="btn btn-sm" href="'+esc(d.ou)+'" rel="noopener">'+(d.ty==='Audio'?(d.fm==='wav'?'Download the WAV':'Download the MP3'):d.ty==='Image'?'Download the full TIFF':'Download original')+' ('+esc(d.uu?'UFO/UAP Files mirror':(src.meta.host_label||'mirror'))+')</a>');
   if(d.pr){var pd=src.docs.filter(function(x){return x.id===d.pr;})[0];if(pd)b.push('<a class="btn btn-sm btn-ghost" href="doc.html?id='+encodeURIComponent(pd.id)+'">'+(pd.ty==='Audio'?'Listen to the audio':'Read the transcript')+'</a>');}
+  if(d.al){var ad=src.docs.filter(function(x){return x.id===d.al;})[0];if(ad)b.push('<a class="btn btn-sm btn-ghost" href="doc.html?id='+encodeURIComponent(ad.id)+'">'+(ad.fm==='wav'?'WAV version (download)':'MP3 version (play here)')+'</a>');}
   if(d.uu)b.push('<a class="btn btn-sm btn-ghost" href="'+esc(d.uu)+'">Same file in the UFO/UAP Files</a>');
   $('v-btns').innerHTML=b.join('');
   var vd=$('v-desc'),h='';
-  if(d.ty==='Audio'&&d.ou)h+='<audio controls preload="none" style="width:100%;max-width:40rem" src="'+esc(d.ou)+'"></audio><p class="u-help">Streams from the mirror. Audio from the Apollo 11 folder; '+(d.pr?'the transcript of the same day is linked above.':'no transcript in the folder.')+'</p>';
+  if(d.ty==='Audio'&&d.ou&&d.fm==='wav')h+='<p style="margin:0">This is a WAV recording of mission day '+esc(d.t.replace(/^.*Day (\d+).*$/,'$1'))+', '+(d.sz?size(d.sz)+', ':'')+'so it is offered as a download only. Use the download button above; the MP3 version of the same day plays on its own page.</p><p class="u-help">Audio from the Apollo 11 folder; '+(d.pr?'the transcript of the same day is linked above.':'no transcript in the folder.')+'</p>';
+  else if(d.ty==='Audio'&&d.ou)h+='<audio controls preload="none" style="width:100%;max-width:40rem" src="'+esc(d.ou)+'"></audio><p class="u-help">Streams from the mirror. Audio from the Apollo 11 folder; '+(d.pr?'the transcript of the same day is linked above.':'no transcript in the folder.')+'</p>';
   if(d.ty==='Image'&&d.pv)h+='<a href="'+esc(d.pv)+'" target="_blank" rel="noopener"><img src="'+esc(d.pv)+'" alt="'+esc(d.t)+'" style="max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line-strong)"></a><p class="u-help">Reduced JPEG preview'+(d.wh?' of the '+esc(d.wh)+' original':'')+'. Use the download button for the full TIFF.</p>';
   if(d.desc)h+='<h2 style="margin:.8rem 0 .4rem;font-size:1.1rem">'+esc(d.dl||'Description')+'</h2><p style="white-space:pre-wrap;margin:0">'+esc(d.desc)+'</p>';
   if(h)vd.innerHTML=h;else vd.remove();
