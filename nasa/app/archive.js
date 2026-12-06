@@ -82,12 +82,12 @@ function render(r){
 function hero(){var el=$('u-stats');if(!el)return;var S=meta.stats,ks=PRE?[PRE]:Object.keys(S),dc=0,pc=0;ks.forEach(function(k){dc+=S[k].docs;pc+=S[k].pages;});
   var yrs=[];ks.forEach(function(k){if(S[k].years[0])yrs.push(S[k].years[0],S[k].years[1]);});
   el.innerHTML='<div class="u-stat"><b>'+fmt(dc)+'</b><span>files</span></div><div class="u-stat"><b>'+fmt(pc)+'</b><span>pages of searchable text</span></div>'+
-    (PRE?'':'<div class="u-stat"><b>'+ks.length+'</b><span>collections</span></div>')+(yrs.length?'<div class="u-stat"><b>'+Math.min.apply(null,yrs)+'–'+Math.max.apply(null,yrs)+'</b><span>years covered</span></div>':'');}
+    (PRE?'':'<div class="u-stat"><b>'+ks.length+'</b><span>collections</span></div>')+(yrs.length?'<div class="u-stat"><b>'+Math.min.apply(null,yrs)+(Math.max.apply(null,yrs)!==Math.min.apply(null,yrs)?'–'+Math.max.apply(null,yrs):'')+'</b><span>years covered</span></div>':'');}
 function cards(){var el=$('u-cards');if(!el)return;var S=meta.stats;
   el.innerHTML=ORDER.filter(function(c){return S[c];}).map(function(c){var s=S[c],th=docs.filter(function(d){return d.c===c&&d.th;});
     var pick=[th[Math.floor(th.length*.1)],th[Math.floor(th.length*.5)],th[Math.floor(th.length*.85)]].filter(Boolean);
     return '<a class="u-card" href="'+BASE+PAGES[c]+'" style="border-top:3px solid '+COLORS[c]+'"><div class="u-card-img">'+pick.map(function(d){return '<img loading="lazy" alt="" src="'+BASE+'thumbs/'+encodeURIComponent(d.id)+'.jpg">';}).join('')+
-      '</div><span class="u-card-flag">'+esc(s.flag||s.name.toUpperCase())+'</span><div class="u-card-body"><h3>'+esc(s.name)+'</h3><span class="u-nums">'+fmt(s.docs)+' files · '+fmt(s.pages)+' pages'+(s.years[0]?' · '+s.years[0]+'–'+s.years[1]:'')+
+      '</div><span class="u-card-flag">'+esc(s.flag||s.name.toUpperCase())+'</span><div class="u-card-body"><h3>'+esc(s.name)+'</h3><span class="u-nums">'+fmt(s.docs)+' files · '+fmt(s.pages)+' pages'+(s.years[0]?' · '+s.years[0]+(s.years[1]!==s.years[0]?'–'+s.years[1]:''):'')+
       '</span><p>'+esc(s.blurb)+'</p><span class="u-go">Open collection →</span></div></a>';}).join('');}
 
 /* ---------- timeline ---------- */
