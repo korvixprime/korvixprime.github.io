@@ -839,6 +839,206 @@
    "usaspending_name": "VENEZUELA",
    "code": "VEN",
    "note": null
+  },
+  "country:afghanistan": {
+   "kind": "country",
+   "amount": 3241118147.24,
+   "usaspending_name": "AFGHANISTAN",
+   "code": "AFG",
+   "note": null
+  },
+  "country:armenia": {
+   "kind": "country",
+   "amount": 185099474.92,
+   "usaspending_name": "ARMENIA",
+   "code": "ARM",
+   "note": null
+  },
+  "country:azerbaijan": {
+   "kind": "country",
+   "amount": 40774911.14,
+   "usaspending_name": "AZERBAIJAN",
+   "code": "AZE",
+   "note": null
+  },
+  "country:burkina-faso": {
+   "kind": "country",
+   "amount": 718300973.67,
+   "usaspending_name": "BURKINA FASO",
+   "code": "BFA",
+   "note": null
+  },
+  "country:canada": {
+   "kind": "country",
+   "amount": 7755813.0,
+   "usaspending_name": "CANADA",
+   "code": "CAN",
+   "note": null
+  },
+  "country:colombia": {
+   "kind": "country",
+   "amount": 1430335161.09,
+   "usaspending_name": "COLOMBIA",
+   "code": "COL",
+   "note": null
+  },
+  "country:denmark": {
+   "kind": "country",
+   "amount": 3473686.0,
+   "usaspending_name": "DENMARK",
+   "code": "DNK",
+   "note": null
+  },
+  "country:dominican-republic": {
+   "kind": "country",
+   "amount": 236240333.64,
+   "usaspending_name": "DOMINICAN REPUBLIC",
+   "code": "DOM",
+   "note": null
+  },
+  "country:gambia": {
+   "kind": "country",
+   "amount": 8766341.95,
+   "usaspending_name": "GAMBIA, THE",
+   "code": "GMB",
+   "note": "USAspending lists The Gambia as GAMBIA, THE."
+  },
+  "country:iraq": {
+   "kind": "country",
+   "amount": 766040720.28,
+   "usaspending_name": "IRAQ",
+   "code": "IRQ",
+   "note": null
+  },
+  "country:kazakhstan": {
+   "kind": "country",
+   "amount": 218178037.76,
+   "usaspending_name": "KAZAKHSTAN",
+   "code": "KAZ",
+   "note": null
+  },
+  "country:kosovo": {
+   "kind": "country",
+   "amount": 185431701.96,
+   "usaspending_name": "KOSOVO",
+   "code": "XKS",
+   "note": null
+  },
+  "country:kyrgyz-republic": {
+   "kind": "country",
+   "amount": 146111791.31,
+   "usaspending_name": "KYRGYZSTAN",
+   "code": "KGZ",
+   "note": "The files use Kyrgyz Republic; USAspending lists the same country as KYRGYZSTAN."
+  },
+  "country:mali": {
+   "kind": "country",
+   "amount": 907838333.36,
+   "usaspending_name": "MALI",
+   "code": "MLI",
+   "note": null
+  },
+  "country:nepal": {
+   "kind": "country",
+   "amount": 466438855.94,
+   "usaspending_name": "NEPAL",
+   "code": "NPL",
+   "note": null
+  },
+  "country:netherlands": {
+   "kind": "country",
+   "amount": -1004421.69,
+   "usaspending_name": "NETHERLANDS",
+   "code": "NLD",
+   "note": null
+  },
+  "country:niger": {
+   "kind": "country",
+   "amount": 745304852.06,
+   "usaspending_name": "NIGER",
+   "code": "NER",
+   "note": null
+  },
+  "country:nigeria": {
+   "kind": "country",
+   "amount": 4017526168.94,
+   "usaspending_name": "NIGERIA",
+   "code": "NGA",
+   "note": null
+  },
+  "country:papua-new-guinea": {
+   "kind": "country",
+   "amount": 132927800.15,
+   "usaspending_name": "PAPUA NEW GUINEA",
+   "code": "PNG",
+   "note": null
+  },
+  "country:south-africa": {
+   "kind": "country",
+   "amount": 2111408938.36,
+   "usaspending_name": "SOUTH AFRICA",
+   "code": "ZAF",
+   "note": null
+  },
+  "country:syria": {
+   "kind": "country",
+   "amount": 3483875505.46,
+   "usaspending_name": "SYRIA",
+   "code": "SYR",
+   "note": null
+  },
+  "country:tajikistan": {
+   "kind": "country",
+   "amount": 169352280.64,
+   "usaspending_name": "TAJIKISTAN",
+   "code": "TJK",
+   "note": null
+  },
+  "country:tanzania": {
+   "kind": "country",
+   "amount": 1609368162.86,
+   "usaspending_name": "TANZANIA",
+   "code": "TZA",
+   "note": null
+  },
+  "country:tunisia": {
+   "kind": "country",
+   "amount": 329369754.63,
+   "usaspending_name": "TUNISIA",
+   "code": "TUN",
+   "note": null
+  },
+  "country:uganda": {
+   "kind": "country",
+   "amount": 1947688556.34,
+   "usaspending_name": "UGANDA",
+   "code": "UGA",
+   "note": null
+  },
+  "country:uzbekistan": {
+   "kind": "country",
+   "amount": 117268550.82,
+   "usaspending_name": "UZBEKISTAN",
+   "code": "UZB",
+   "note": null
+  },
+  "country:zambia": {
+   "kind": "country",
+   "amount": 1051129722.7,
+   "usaspending_name": "ZAMBIA",
+   "code": "ZMB",
+   "note": null
+  },
+  "country:zimbabwe": {
+   "kind": "country",
+   "amount": 1149053423.28,
+   "usaspending_name": "ZIMBABWE",
+   "code": "ZWE",
+   "note": null
   }
+ },
+ "country_refresh": {
+  "fetched": "2026-12-06T15:53:53Z",
+  "note": "Existing recipient totals were fetched Nov 29, 2026. Country totals for entities added on Dec 6, 2026 use the same USAspending query (USAID prime awards, FY2020 to FY2024)."
  }
 }
