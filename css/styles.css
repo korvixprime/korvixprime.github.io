@@ -144,6 +144,15 @@ h1, h2, h3 { color: var(--white); font-family: var(--font-display); line-height:
   border-color: var(--signal-orange);
 }
 
+/* Ten nav links on wide screens: keep each on one line (Guides link added 2026-12). */
+@media (min-width: 1100px) {
+  .site-header .wrap { gap: 0.6rem; }
+  .nav { gap: 0.05rem; }
+  .nav a, .nav .nav-current { white-space: nowrap; padding: 0.45rem 0.42rem; font-size: 0.86rem; }
+  .nav-actions { margin-left: 0.3rem; }
+  .nav a.nav-cta, .nav a.nav-support { padding: 0.45rem 0.8rem; }
+}
+
 /* ---------- Buttons ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
