@@ -27,7 +27,7 @@ function onScroll(){
   if(ticking)return;ticking=true;
   requestAnimationFrame(function(){
     ticking=false;var cur=heads[0];
-    for(var i=0;i<heads.length;i++){if(heads[i].getBoundingClientRect().top<=120)cur=heads[i];else break;}
+    for(var i=0;i<heads.length;i++){if(heads[i].getBoundingClientRect().top<=(window.innerWidth<=760?210:130))cur=heads[i];else break;}
     if(cur)setOn(cur.id);
     var t=document.getElementById('gd-top');if(t)t.classList.toggle('show',window.scrollY>1200);
   });
