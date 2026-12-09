@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Technology Guidance &amp; Workflow · Korvix Prime</title>
+  <title>How-to guides · Korvix Prime</title>
   <meta name="description" content="Plain-English, hands-on guides to the tools and workflows behind modern AI and security work. Start-from-zero walkthroughs with real code you can run.">
   <meta name="theme-color" content="#02050E">
   <link rel="canonical" href="https://korvixprime.com/guides.html">
-  <meta property="og:title" content="Technology Guidance &amp; Workflow · Korvix Prime">
+  <meta property="og:title" content="How-to guides · Korvix Prime">
   <meta property="og:description" content="Plain-English, hands-on guides to the tools and workflows behind modern AI and security work. Start-from-zero walkthroughs with real code you can run.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://korvixprime.com/guides.html">
@@ -41,7 +41,7 @@
         <a href="snowden-archive.html">Snowden Archive</a>
         <a href="ufo-uap.html">UFO/UAP Files</a>
         <a href="nasa.html">NASA</a>
-        <span class="nav-current">Guides</span>
+        <span class="nav-current">How-to guides</span>
         <a href="search-all.html">Search all</a>
         <span class="nav-actions">
           <a class="btn nav-support" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support</a>
@@ -56,14 +56,20 @@
     <section class="team-section" aria-labelledby="g-title">
       <div class="wrap">
         <div class="g-hero">
-          <span class="section-label">Guides · Technology</span>
-          <h1 id="g-title">Technology Guidance &amp; Workflow</h1>
+          <span class="section-label">Korvix Prime · Guides</span>
+          <h1 id="g-title">How-to guides</h1>
           <p>Hands-on guides to the tools and workflows behind modern AI and security work. Each one starts from zero, shows every command and prompt, and keeps the code you can run yourself. New guides land here as we write them.</p>
           <p class="g-note" style="margin-bottom:0">Sample output in a guide is always labeled, and facts about prices, models and limits link to the official docs so you can check them.</p>
         </div>
         <section class="g-sec" aria-labelledby="gl-title">
           <span class="section-label">Guides</span>
           <h2 id="gl-title">All guides</h2>
+          <div class="g-search" style="margin:.4rem 0 1rem">
+            <label for="guide-q" class="g-note" style="display:block;margin-bottom:.3rem">Search the guides</label>
+            <input id="guide-q" type="search" placeholder="Search guides by topic, tool or word" autocomplete="off" style="width:100%;max-width:36rem;padding:.6rem .8rem;font:inherit;border:1px solid rgba(255,255,255,.25);border-radius:6px;background:rgba(0,0,0,.25);color:inherit">
+            <p id="guide-q-status" class="g-note" aria-live="polite" style="margin:.4rem 0 0"></p>
+            <ul id="guide-q-results" style="list-style:none;padding:0;margin:.4rem 0 0"></ul>
+          </div>
           <div class="g-cards">
             <a class="g-card" href="guides/grok-api-walkthrough.html">
               <span class="g-meta">GUIDE 1 · AI APIs · ABOUT 42 MIN READ</span>
@@ -114,7 +120,7 @@
           <a href="snowden-archive.html">Snowden Archive</a>
           <a href="ufo-uap.html">UFO/UAP Files</a>
           <a href="nasa.html">NASA</a>
-          <a href="guides.html">Technology Guidance &amp; Workflow</a>
+          <a href="guides.html">How-to guides</a>
           <a href="search-all.html">Search all archives</a>
           <a href="artex-graph.html">ARTEX</a>
         </nav>
@@ -134,5 +140,31 @@
   </footer>
   <script data-goatcounter="https://korvixprime.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+  <script>
+  (function(){
+    var q=document.getElementById('guide-q'), out=document.getElementById('guide-q-results'), st=document.getElementById('guide-q-status');
+    var cards=[].slice.call(document.querySelectorAll('.g-cards .g-card:not(.g-card-soon)'));
+    var idx=null;
+    fetch('guides/data/index.json').then(function(r){return r.json();}).then(function(d){idx=d;}).catch(function(){idx=[];});
+    function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+    function run(){
+      var v=q.value.trim().toLowerCase(), terms=v.split(/\s+/).filter(Boolean);
+      out.innerHTML='';
+      if(!terms.length){st.textContent='';cards.forEach(function(c){c.hidden=false;});return;}
+      var shown=0;
+      cards.forEach(function(c){var t=c.textContent.toLowerCase();var ok=terms.every(function(x){return t.indexOf(x)>-1;});c.hidden=!ok;if(ok)shown++;});
+      if(!idx){st.textContent=shown+' guide'+(shown===1?'':'s')+' match';return;}
+      var hits=idx.filter(function(e){var t=((e.t||'')+' '+(e.x||'')).toLowerCase();return terms.every(function(x){return t.indexOf(x)>-1;});});
+      st.textContent=hits.length+' matching section'+(hits.length===1?'':'s')+' inside the guides';
+      hits.slice(0,30).forEach(function(e){
+        var li=document.createElement('li');li.style.margin='.35rem 0';
+        var txt=(e.x||'').replace(/\s+/g,' ');var pos=txt.toLowerCase().indexOf(terms[0]);var snip=txt.slice(Math.max(0,pos-60),Math.max(0,pos-60)+180);
+        li.innerHTML='<a href="'+esc(e.u)+'">'+esc(e.t||e.c||'Section')+'</a> <span class="g-note">'+esc(snip)+(txt.length>180?'…':'')+'</span>';
+        out.appendChild(li);
+      });
+    }
+    q.addEventListener('input',run);
+  })();
+  </script>
 </body>
 </html>
