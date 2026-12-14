@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check a rescue USB image before you boot it · How-to guides · Korvix Prime</title>
+  <meta name="description" content="How to check the SHA-256 of a downloaded ISO, using Hiren&#x27;s BootCD PE x64 v2.0.0 as the example, and what the official download page lists.">
+  <meta name="theme-color" content="#02050E">
+  <link rel="canonical" href="https://korvixprime.com/guides/verify-rescue-usb-iso.html">
+  <meta property="og:title" content="Check a rescue USB image before you boot it · How-to guides · Korvix Prime">
+  <meta property="og:description" content="How to check the SHA-256 of a downloaded ISO, using Hiren&#x27;s BootCD PE x64 v2.0.0 as the example, and what the official download page lists.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://korvixprime.com/guides/verify-rescue-usb-iso.html">
+  <meta property="og:image" content="https://korvixprime.com/assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../guides/app/guides.css?v=1.1">
+</head>
+<body class="page-graph page-guides">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html" aria-label="Korvix Prime home">
+        <img src="../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html#cover">What we cover</a>
+        <a href="../index.html#latest">Latest</a>
+        <a href="../index.html#about">About</a>
+        <a href="../government-records.html">Government Records</a>
+        <span class="nav-current">How-to guides</span>
+        <a href="../search-all.html">Search all</a>
+        <a href="../premium.html">Premium</a>
+        <span class="nav-actions">
+          <a class="btn nav-support" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support</a>
+          <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+
+    <main id="main">
+    <section class="team-section" aria-labelledby="gd-title">
+      <div class="wrap">
+        <div class="g-hero">
+          <span class="section-label"><a href="../guides.html" style="color:inherit;text-decoration:none">How-to guides</a> · Guide 4 · How-to</span>
+          <h1 id="gd-title">Check a rescue USB image before you boot it</h1>
+          <p>A rescue USB is a bootable toolkit for fixing a PC that will not start. If the download is damaged or came from the wrong place, you can boot something you did not mean to. Checking the file hash takes one command.</p>
+          <div class="gd-meta"><span><b>Level</b> beginner</span><span><b>Reading time</b> about 3 min</span><span><b>Checked</b> Dec 14, 2026</span></div>
+          <div class="callout" style="margin-bottom:0"><p><strong>Example:</strong> Hiren's BootCD PE x64 v2.0.0. We did not download or run the ISO.</p></div>
+        </div>
+
+        <div class="gd-wrap">
+          <aside class="gd-toc" aria-label="Table of contents"><p class="gd-toc-h">On this page</p><ol><li class="l1"><a href="#why">1. Why check</a></li><li class="l1"><a href="#what-the-page-lists">2. What the official page lists</a></li><li class="l1"><a href="#windows">3. Check it on Windows</a></li><li class="l1"><a href="#other">4. Check it on Linux or macOS</a></li><li class="l1"><a href="#usb">5. Put it on a USB drive</a></li><li class="l1"><a href="#sources">6. Sources</a></li></ol></aside>
+          <div class="gd-main">
+            <details class="gd-toc-m"><summary>Contents</summary><nav aria-label="Table of contents (mobile)"><ol><li class="l1"><a href="#why">1. Why check</a></li><li class="l1"><a href="#what-the-page-lists">2. What the official page lists</a></li><li class="l1"><a href="#windows">3. Check it on Windows</a></li><li class="l1"><a href="#other">4. Check it on Linux or macOS</a></li><li class="l1"><a href="#usb">5. Put it on a USB drive</a></li><li class="l1"><a href="#sources">6. Sources</a></li></ol></nav></details>
+            <article class="gd-body">
+<h2 id="why">1. Why check<a aria-label="Link to this section" class="anchor" href="#why">#</a></h2>
+<p>The official download page itself suggests checking the file and says that if the hash differs, the download is incomplete or damaged and should be downloaded again. A matching hash tells you the file is the one the publisher listed. It does not tell you the software is safe.</p>
+<h2 id="what-the-page-lists">2. What the official page lists<a aria-label="Link to this section" class="anchor" href="#what-the-page-lists">#</a></h2>
+<ul><li>Hiren's BootCD PE x64 v2.0.0, Windows 11 PE x64, released 10 December 2026</li><li>File name <code>HBCD_PE_x64_v2.0.0.iso</code></li><li>Size 3.86 GB (4,146,921,472 bytes)</li><li>A SHA-256 value printed on the page</li><li>Requirements: 64-bit PC with 4 GB RAM or more, UEFI or BIOS, USB drive of 8 GB or more</li></ul><p>Copy the SHA-256 from the official page at the time you download. Do not trust a hash copied from a forum or a repost.</p>
+<h2 id="windows">3. Check it on Windows<a aria-label="Link to this section" class="anchor" href="#windows">#</a></h2>
+<p>Open PowerShell in the folder with the ISO and run:</p><div class="code"><div class="code-bar"><span>PowerShell</span></div><pre class="hl" tabindex="0"><code>Get-FileHash .\HBCD_PE_x64_v2.0.0.iso</code></pre></div><p>Compare the result with the SHA-256 on the official page. Upper or lower case does not matter. If they differ, delete the file and download it again from the official site.</p>
+<h2 id="other">4. Check it on Linux or macOS<a aria-label="Link to this section" class="anchor" href="#other">#</a></h2>
+<p>Linux: <code>sha256sum HBCD_PE_x64_v2.0.0.iso</code>. macOS: <code>shasum -a 256 HBCD_PE_x64_v2.0.0.iso</code>. Compare the same way.</p>
+<h2 id="usb">5. Put it on a USB drive<a aria-label="Link to this section" class="anchor" href="#usb">#</a></h2>
+<p>The official page says to put the ISO on a USB drive with Rufus. Writing an image erases the drive, so back up anything on it first. Use a spare machine or a spare drive if you can.</p>
+<h2 id="sources">6. Sources<a aria-label="Link to this section" class="anchor" href="#sources">#</a></h2>
+<ul><li><a href="https://www.hirensbootcd.org/download/" rel="noopener noreferrer" target="_blank">Hiren's BootCD PE: Download (checked Dec 14, 2026)</a></li><li><a href="https://x.com/hirensbootcd/status/2130903903797661901" rel="noopener noreferrer" target="_blank">Hiren's BootCD on X, Dec 10, 2026: v2.0.0 release post</a></li></ul>
+            </article>
+            <p class="g-note">Versions change. Check the official page for the current release and hash.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <a class="gd-top" id="gd-top" href="#gd-title">Top</a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../index.html">
+            <img src="../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+          <div class="footer-support">
+            <p>Like what we build?</p>
+            <a class="btn btn-sm footer-support-btn" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support Korvix Prime</a>
+          </div>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../index.html#cover">What we cover</a>
+          <a href="../index.html#latest">Latest</a>
+          <a href="../index.html#about">About</a>
+          <a href="../government-records.html">Government Records</a>
+          <a href="../usaid-files-graph.html">USAID Files</a>
+          <a href="../snowden-archive.html">Snowden Archive</a>
+          <a href="../ufo-uap.html">UFO/UAP Files</a>
+          <a href="../nasa.html">NASA</a>
+          <a href="../guides.html">How-to guides</a>
+          <a href="../search-all.html">Search all archives</a>
+          <a href="../premium.html">Premium</a>
+          <a href="../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app/guide.js?v=1.1" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

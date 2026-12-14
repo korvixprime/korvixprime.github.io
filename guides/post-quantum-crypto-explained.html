@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Post-quantum crypto, explained without the panic · How-to guides · Korvix Prime</title>
+  <meta name="description" content="What breaks when a large quantum computer arrives, which US standards replace RSA and elliptic curves, the NIST 2030 and 2035 dates, and why &quot;harvest now, decrypt later&quot; makes it urgent. Sourced from NIST.">
+  <meta name="theme-color" content="#02050E">
+  <link rel="canonical" href="https://korvixprime.com/guides/post-quantum-crypto-explained.html">
+  <meta property="og:title" content="Post-quantum crypto, explained without the panic · How-to guides · Korvix Prime">
+  <meta property="og:description" content="What breaks when a large quantum computer arrives, which US standards replace RSA and elliptic curves, the NIST 2030 and 2035 dates, and why &quot;harvest now, decrypt later&quot; makes it urgent. Sourced from NIST.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://korvixprime.com/guides/post-quantum-crypto-explained.html">
+  <meta property="og:image" content="https://korvixprime.com/assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../guides/app/guides.css?v=1.1">
+</head>
+<body class="page-graph page-guides">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html" aria-label="Korvix Prime home">
+        <img src="../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html#cover">What we cover</a>
+        <a href="../index.html#latest">Latest</a>
+        <a href="../index.html#about">About</a>
+        <a href="../government-records.html">Government Records</a>
+        <span class="nav-current">How-to guides</span>
+        <a href="../search-all.html">Search all</a>
+        <a href="../premium.html">Premium</a>
+        <span class="nav-actions">
+          <a class="btn nav-support" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support</a>
+          <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+
+    <main id="main">
+    <section class="team-section" aria-labelledby="gd-title">
+      <div class="wrap">
+        <div class="g-hero">
+          <span class="section-label"><a href="../guides.html" style="color:inherit;text-decoration:none">How-to guides</a> · Guide 3 · Explainer</span>
+          <h1 id="gd-title">Post-quantum crypto, explained without the panic</h1>
+          <p>Post-quantum cryptography keeps showing up in headlines. This page explains what is actually at risk, what replaces it, and what the dates mean. It is written from NIST documents and does not tell you to buy anything.</p>
+          <div class="gd-meta"><span><b>Level</b> beginner</span><span><b>Reading time</b> about 5 min</span><span><b>Checked</b> Dec 14, 2026</span></div>
+          <div class="callout" style="margin-bottom:0"><p><strong>Sources.</strong> Every date and name below is linked to its source at the bottom.</p></div>
+        </div>
+
+        <div class="gd-wrap">
+          <aside class="gd-toc" aria-label="Table of contents"><p class="gd-toc-h">On this page</p><ol><li class="l1"><a href="#what-breaks">1. What quantum breaks</a></li><li class="l1"><a href="#replacements">2. What replaces it</a></li><li class="l1"><a href="#dates">3. The dates</a></li><li class="l1"><a href="#why-now">4. Why people talk about it now</a></li><li class="l1"><a href="#what-to-do">5. What to do</a></li><li class="l1"><a href="#sources">6. Sources</a></li></ol></aside>
+          <div class="gd-main">
+            <details class="gd-toc-m"><summary>Contents</summary><nav aria-label="Table of contents (mobile)"><ol><li class="l1"><a href="#what-breaks">1. What quantum breaks</a></li><li class="l1"><a href="#replacements">2. What replaces it</a></li><li class="l1"><a href="#dates">3. The dates</a></li><li class="l1"><a href="#why-now">4. Why people talk about it now</a></li><li class="l1"><a href="#what-to-do">5. What to do</a></li><li class="l1"><a href="#sources">6. Sources</a></li></ol></nav></details>
+            <article class="gd-body">
+<h2 id="what-breaks">1. What quantum breaks<a aria-label="Link to this section" class="anchor" href="#what-breaks">#</a></h2>
+<p>Public-key cryptography such as RSA and elliptic curves protects the padlock in your browser, signed software updates and secure messaging. NIST says these algorithms are vulnerable to Shor's algorithm running on a cryptanalytically relevant quantum computer. Symmetric encryption such as AES is a different family and is not broken the same way; <a href="https://pqc101.com" rel="noopener noreferrer" target="_blank">pqc101.com</a> makes the same distinction.</p>
+<h2 id="replacements">2. What replaces it<a aria-label="Link to this section" class="anchor" href="#replacements">#</a></h2>
+<p>NIST approved three post-quantum standards on Aug 13, 2024: <strong>FIPS 203</strong> (ML-KEM, key encapsulation), <strong>FIPS 204</strong> (ML-DSA, digital signatures) and <strong>FIPS 205</strong> (SLH-DSA, hash-based signatures). They run on ordinary computers. They use math problems that quantum computers are not known to solve quickly.</p>
+<h2 id="dates">3. The dates<a aria-label="Link to this section" class="anchor" href="#dates">#</a></h2>
+<p>NIST IR 8547 (final, 2026) says NIST intends to <strong>deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards after 2035</strong>. It also notes that National Security Memorandum 10 set 2035 as the target for finishing the federal migration, and that OMB Memorandum M-26-15 directs agencies to mitigate as much quantum risk as feasible by Dec 31, 2030.</p>
+<h2 id="why-now">4. Why people talk about it now<a aria-label="Link to this section" class="anchor" href="#why-now">#</a></h2>
+<p>Two reasons show up in the sources. First, "harvest now, decrypt later": an attacker can record encrypted traffic today and try to decrypt it once a quantum computer exists. Second, new research keeps testing the replacement math. In November 2026 Anthropic published a paper on quasi-polynomial quantum algorithms for lattice problems. Its own title calls them "galactic", meaning the cost is far beyond any real machine, and Cloudflare and Trail of Bits both wrote that post-quantum cryptography is still safe. Treat that as a reason to keep algorithms swappable, not a reason to panic.</p>
+<h2 id="what-to-do">5. What to do<a aria-label="Link to this section" class="anchor" href="#what-to-do">#</a></h2>
+<ul><li>Keep devices and software updated, because updates are how post-quantum support arrives.</li><li>Ask vendors of anything that holds long-lived secrets about their post-quantum roadmap.</li><li>Prefer systems that can switch algorithms without a redesign.</li></ul><p>This page is general information, not advice for a specific system.</p>
+<h2 id="sources">6. Sources<a aria-label="Link to this section" class="anchor" href="#sources">#</a></h2>
+<ul><li><a href="https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips" rel="noopener noreferrer" target="_blank">NIST, Aug 13, 2024: approval of FIPS 203, 204 and 205</a></li><li><a href="https://csrc.nist.gov/pubs/ir/8547/final" rel="noopener noreferrer" target="_blank">NIST IR 8547, Transition to Post-Quantum Cryptography Standards</a></li><li><a href="https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf" rel="noopener noreferrer" target="_blank">Anthropic, Nov 2026: Galactic quasi-polynomial quantum algorithms for integral and module lattices</a></li><li><a href="https://blog.cloudflare.com/pq-is-still-safe/" rel="noopener noreferrer" target="_blank">Cloudflare: Post-quantum cryptography is still safe</a></li><li><a href="https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/" rel="noopener noreferrer" target="_blank">Trail of Bits, Dec 1, 2026: answering questions about the lattice results</a></li><li><a href="https://pqc101.com" rel="noopener noreferrer" target="_blank">pqc101.com, Post-Quantum Cryptography, Explained (the explainer that prompted this page)</a></li></ul>
+            </article>
+            <p class="g-note">Standards and dates change. Re-check the linked NIST pages before relying on anything here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <a class="gd-top" id="gd-top" href="#gd-title">Top</a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../index.html">
+            <img src="../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+          <div class="footer-support">
+            <p>Like what we build?</p>
+            <a class="btn btn-sm footer-support-btn" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support Korvix Prime</a>
+          </div>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../index.html#cover">What we cover</a>
+          <a href="../index.html#latest">Latest</a>
+          <a href="../index.html#about">About</a>
+          <a href="../government-records.html">Government Records</a>
+          <a href="../usaid-files-graph.html">USAID Files</a>
+          <a href="../snowden-archive.html">Snowden Archive</a>
+          <a href="../ufo-uap.html">UFO/UAP Files</a>
+          <a href="../nasa.html">NASA</a>
+          <a href="../guides.html">How-to guides</a>
+          <a href="../search-all.html">Search all archives</a>
+          <a href="../premium.html">Premium</a>
+          <a href="../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app/guide.js?v=1.1" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
