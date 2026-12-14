@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARTEX Ultra: a lab-only setup guide · How-to guides · Korvix Prime</title>
+  <meta name="description" content="Setup-only guide for ARTEX Ultra, an open-source project built on ARTEX: what the repo shows at commit e71b3b3, which protections are off by default, a supply-chain warning, and how to build it from source in a disposable lab. Not run by us. No exploit steps.">
+  <meta name="theme-color" content="#02050E">
+  <link rel="canonical" href="https://korvixprime.com/guides/artex-ultra-lab-guide.html">
+  <meta property="og:title" content="ARTEX Ultra: a lab-only setup guide · How-to guides · Korvix Prime">
+  <meta property="og:description" content="Setup-only guide for ARTEX Ultra, an open-source project built on ARTEX: what the repo shows at commit e71b3b3, which protections are off by default, a supply-chain warning, and how to build it from source in a disposable lab. Not run by us. No exploit steps.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://korvixprime.com/guides/artex-ultra-lab-guide.html">
+  <meta property="og:image" content="https://korvixprime.com/assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../guides/app/guides.css?v=1.1">
+</head>
+<body class="page-graph page-guides">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html" aria-label="Korvix Prime home">
+        <img src="../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html#cover">What we cover</a>
+        <a href="../index.html#latest">Latest</a>
+        <a href="../index.html#about">About</a>
+        <a href="../government-records.html">Government Records</a>
+        <span class="nav-current">How-to guides</span>
+        <a href="../search-all.html">Search all</a>
+        <a href="../premium.html">Premium</a>
+        <span class="nav-actions">
+          <a class="btn nav-support" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support</a>
+          <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <section class="team-section" aria-labelledby="gd-title">
+      <div class="wrap">
+        <div class="g-hero">
+          <span class="section-label"><a href="../guides.html" style="color:inherit;text-decoration:none">How-to guides</a> · Guide 2</span>
+          <h1 id="gd-title">ARTEX Ultra: a lab-only setup guide</h1>
+          <p>ARTEX Ultra is a new open-source project built on ARTEX. Its README says a policy gate checks every tool call. This guide covers what the repo shows at commit e71b3b3, which protections are off by default, a supply-chain warning, and how to build it from source in a disposable lab you own. We have not run it. No exploit steps.</p>
+          <div class="gd-meta"><span><b>Level</b> intermediate, Linux lab</span><span><b>Reading time</b> about 7 min</span><span><b>Code pin</b> main@e71b3b3 · Dec 14, 2026</span></div>
+          <div class="callout" style="margin-bottom:0"><p><strong>Authorized lab use only, and not run by us.</strong> Use ARTEX Ultra only on systems you own or have written permission to test, inside a disposable VM. Read <a href="#supply-chain">the supply-chain warning</a> before you run any script from the repo.</p></div>
+        </div>
+
+        <div class="gd-wrap">
+          <aside class="gd-toc" aria-label="Table of contents"><p class="gd-toc-h">On this page</p><ol><li class="l1"><a href="#what-this-guide-is">1. What this guide is, and what was not run</a></li><li class="l1"><a href="#what-ultra-is">2. What ARTEX Ultra is</a></li><li class="l1"><a href="#defaults">3. Defaults that matter</a></li><li class="l1"><a href="#supply-chain">4. Supply-chain warning: read this before you run anything</a></li><li class="l1"><a href="#lab-machine">5. Set up a disposable lab machine</a></li><li class="l1"><a href="#build">6. Build from source</a></li><li class="l1"><a href="#config">7. Config and first run</a></li><li class="l1"><a href="#sandbox-vs-lab">8. Sandbox mode vs a networked lab</a></li><li class="l1"><a href="#scope">9. Point scope at a lab you own</a></li><li class="l1"><a href="#sources">10. Sources</a></li></ol></aside>
+          <div style="min-width:0">
+            <details class="gd-toc-m"><summary>Contents</summary><nav aria-label="Table of contents (mobile)"><ol><li class="l1"><a href="#what-this-guide-is">1. What this guide is, and what was not run</a></li><li class="l1"><a href="#what-ultra-is">2. What ARTEX Ultra is</a></li><li class="l1"><a href="#defaults">3. Defaults that matter</a></li><li class="l1"><a href="#supply-chain">4. Supply-chain warning: read this before you run anything</a></li><li class="l1"><a href="#lab-machine">5. Set up a disposable lab machine</a></li><li class="l1"><a href="#build">6. Build from source</a></li><li class="l1"><a href="#config">7. Config and first run</a></li><li class="l1"><a href="#sandbox-vs-lab">8. Sandbox mode vs a networked lab</a></li><li class="l1"><a href="#scope">9. Point scope at a lab you own</a></li><li class="l1"><a href="#sources">10. Sources</a></li></ol></nav></details>
+            <article class="gd-body">
+<h2 id="what-this-guide-is">1. What this guide is, and what was not run<a aria-label="Link to this section" class="anchor" href="#what-this-guide-is">#</a></h2>
+<p>This is a <strong>read-through of the repository</strong> plus setup notes taken from the project's own README, adjusted for the caveats we found in the code. Nobody at Korvix Prime has run ARTEX Ultra. We did not bring it up with Docker Compose, did not start an agent loop, did not run <code>install.sh</code>, <code>update.sh</code> or the in-app updater, and did not spend an LLM API key. Wherever this guide describes behavior, it comes from the README or the source at <strong>main@e71b3b3</strong> and is <strong>not run by us</strong>.</p>
+<p>The project's own README says its full Go test suite is not currently reported as fully green (a background-task and <code>TempDir</code> cleanup race in the <code>server</code> package), and that a complete Docker image build and an end-to-end run against a real ArtexPot deployment remain unverified.</p>
+<p>This guide is setup only. It has no scanner recipes, payloads or exploit steps, and it is meant for authorized lab use on targets you own.</p>
+<h2 id="what-ultra-is">2. What ARTEX Ultra is<a aria-label="Link to this section" class="anchor" href="#what-ultra-is">#</a></h2>
+<p><a href="https://github.com/markmini1234/ARTEX-Ultra" rel="noopener noreferrer" target="_blank">markmini1234/ARTEX-Ultra</a> is an AGPL-3.0 open-source project, created on GitHub on Dec 6, 2026. GitHub does not mark it as a fork. Its README says it is <strong>built on</strong> the Chinese open-source project Autumn-27/ARTEX by way of the English edition <a href="https://github.com/jiwoochris/artex-global" rel="noopener noreferrer" target="_blank">jiwoochris/artex-global</a>, that the upstream agent engine is unchanged, and that Ultra adds a security layer on top. The README header calls it a "self-defending security agent platform" with a policy gate on every tool call. Those are the maintainers' words, not our findings.</p>
+<p>The original Autumn-27/ARTEX repository returns a 404 on GitHub as of Dec 14, 2026. The FBI says the developer made it unavailable on Oct 8, 2026, and Microsoft says the original developer removed the source code in October 2026. Forks and mirrors kept circulating. We do not link the removed repositories.</p>
+<p>The repository has <strong>no releases and no tags</strong>, and its commits keep landing daily, so this guide pins one commit: <strong>main@e71b3b3 (Dec 14, 2026)</strong>.</p>
+<p>The ARTEX named in the FBI and Microsoft reporting is the original open-source framework. Ultra appeared later and appears in none of those sources, so nothing here says Ultra was used in any attack. See the <a href="../artex-graph.html">ARTEX entity graph</a> (last updated Nov 28, 2026) and our <a href="https://x.com/P7RIM3/status/2126750917412139190" rel="noopener noreferrer" target="_blank">earlier write-up on X</a> for what the public reporting actually says.</p>
+<h2 id="defaults">3. Defaults that matter<a aria-label="Link to this section" class="anchor" href="#defaults">#</a></h2>
+<p>From <code>db/security_policy.go</code>, <code>docker-compose.yml</code> and the project's sandbox notes at e71b3b3. These are code defaults, not a live check of a running instance.</p>
+<div aria-label="Table, scrolls sideways on small screens" class="tbl" role="region" tabindex="0"><table>
+<thead><tr><th>Setting</th><th>Default</th></tr></thead>
+<tbody>
+<tr><td>Risk engine</td><td><strong>on</strong></td></tr>
+<tr><td>Fail-closed</td><td><strong>on</strong></td></tr>
+<tr><td>Read-only first contact</td><td><strong>off</strong></td></tr>
+<tr><td>Egress mode (outbound allowlist)</td><td><strong>off</strong>: the allowlist is empty and not enforcing</td></tr>
+<tr><td>Tool sandbox (<code>ARTEX_TOOL_SANDBOX</code>)</td><td><strong>host</strong>: tools run directly on the machine, not in the sandbox</td></tr>
+<tr><td>Console bind address</td><td>127.0.0.1:8787 (local only)</td></tr>
+</tbody></table></div>
+<p>So several of the controls that matter most for isolation are opt-in. Do not assume "self-defending" means those switches are already on.</p>
+<h2 id="supply-chain">4. Supply-chain warning: read this before you run anything<a aria-label="Link to this section" class="anchor" href="#supply-chain">#</a></h2>
+<div class="callout"><p><strong>Do not run the project's scripts blind.</strong> Several of them download and execute code from the internet. Read <code>install.sh</code> yourself before you run it, never pipe a downloaded script straight into a shell (curl | bash), and do all of this inside a <strong>disposable virtual machine</strong> that holds no real credentials, no personal files and no access to your other machines. Delete the VM when you are done.</p></div>
+<p>What we found in the tree at e71b3b3 (read, not run):</p>
+<ul>
+<li><strong><code>install.sh</code></strong> pipes a downloaded script into a shell. On Linux, if Docker is missing and you answer yes, it runs <code>curl -fsSL https://get.docker.com | sh</code>. Skip this script.</li>
+<li><strong>The Dockerfile</strong> pipes the NodeSource setup script into bash (<code>curl -fsSL https://deb.nodesource.com/setup_20.x | bash -</code>) and installs <code>@playwright/mcp</code>, <code>@playwright/cli</code> and <code>playwright</code> at <code>@latest</code>, so the versions are unpinned.</li>
+<li><strong><code>docker-compose.yml</code></strong> pulls <code>ghcr.io/jiwoochris/artex-global</code> with the tag defaulting to <code>latest</code>. That is the global edition's image, not a build of Ultra's code. The README says so itself: Ultra has not published its own releases yet, so the image and the in-app self-update both still resolve to the upstream namespace.</li>
+<li><strong>In-app self-update</strong> (the <code>selfupdate</code> package) is hardcoded to the <code>jiwoochris/artex-global</code> releases and checks a SHA256SUMS file. <code>update.sh</code> also pulls that image. Leave both alone.</li>
+<li><strong>The publisher is new, and the code is not audited.</strong> The GitHub account was created June 2, 2026 and the repository on Dec 6, 2026. Star counts are attention, not a trust signal. We did not do a full code audit, so treat the whole project as untrusted software.</li>
+<li><strong>Earlier ARTEX Docker images were tampered with.</strong> <a href="https://badbyte.io/artex-backdoor-docker-image/" rel="noopener noreferrer" target="_blank">BadByte reported on Nov 4, 2026</a> a trojanized ARTEX Docker image pulled 7,946 times. That is one more reason to build from source and not pull images you cannot inspect.</li>
+</ul>
+<p>Because the compose quick start does not give you Ultra's code, <strong>this guide covers building from source only.</strong></p>
+<h2 id="lab-machine">5. Set up a disposable lab machine<a aria-label="Link to this section" class="anchor" href="#lab-machine">#</a></h2>
+<ol>
+<li>Create a fresh Linux VM that you can delete. No shared folders, no clipboard sharing, no saved logins.</li>
+<li>Put it on a private or host-only network with nothing else on it. Do not give it routes to your home or work network.</li>
+<li>Use a throwaway LLM API key with a low spend cap if you use one at all. Never reuse a key from another project.</li>
+<li>Install the build tools: Go (the module requires Go 1.26.3 or newer), Node.js with npm, and PostgreSQL.</li>
+</ol>
+<h2 id="build">6. Build from source<a aria-label="Link to this section" class="anchor" href="#build">#</a></h2>
+<p>These are the README's single-binary steps, with the README's own <code>--include=dev</code> fix, pinned to the commit this guide covers. Read the code you are about to build before you run it.</p>
+<div class="code"><div class="code-bar"><span>Shell</span><button aria-label="Copy Shell code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>git clone https://github.com/markmini1234/ARTEX-Ultra.git
+cd ARTEX-Ultra
+git checkout e71b3b3
+
+cd web &amp;&amp; npm ci --include=dev &amp;&amp; npm run build:static &amp;&amp; cd ..
+rm -rf server/webui/dist &amp;&amp; mkdir -p server/webui/dist
+cp -a web/out/. server/webui/dist/
+CGO_ENABLED=0 go build -tags embedui -o artex ./cmd/artex</code></pre></div>
+<p>Do not run <code>install.sh</code>, <code>update.sh</code> or the UI's one-click update. If the repo moves past e71b3b3, re-read what changed before you update your checkout.</p>
+<h2 id="config">7. Config and first run<a aria-label="Link to this section" class="anchor" href="#config">#</a></h2>
+<p>Point the app at your local PostgreSQL with <code>config.json</code> in the repo folder, or set <code>ARTEX_PG_DSN</code>. Match the port to your own PostgreSQL. Put any LLM key in your shell environment or in the UI only, and never commit it.</p>
+<div class="code"><div class="code-bar"><span>config.json</span><button aria-label="Copy config.json code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>{
+  "database": {
+    "host": "127.0.0.1", "port": 5432,
+    "user": "artex", "password": "YOUR_LOCAL_PASSWORD",
+    "dbname": "artex", "sslmode": "disable"
+  }
+}</code></pre></div>
+<div class="code"><div class="code-bar"><span>Shell</span><button aria-label="Copy Shell code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>./start.sh -addr 127.0.0.1:8787
+# open http://127.0.0.1:8787/setup
+# the setup token is on the [auth] line in the startup log</code></pre></div>
+<p>Keep the bind on 127.0.0.1 (the default) until the admin password is set, and do not expose the console to the internet. It holds your lab scope and your keys.</p>
+<h2 id="sandbox-vs-lab">8. Sandbox mode vs a networked lab<a aria-label="Link to this section" class="anchor" href="#sandbox-vs-lab">#</a></h2>
+<p>The two settings pull in opposite directions, so pick one on purpose:</p>
+<ul>
+<li><strong>host</strong> (the default): tools run directly on the machine, so Bash can reach a lab target your VM can reach. Weaker process isolation, which is another reason to use a disposable VM.</li>
+<li><strong>sandbox</strong> (<code>ARTEX_TOOL_SANDBOX=sandbox</code>): strict local isolation with bubblewrap on Linux. The project's own sandbox notes say Bash <strong>gets no network</strong> in this mode, and that it is not a networked scanning proxy. It cannot reach a lab target such as Juice Shop over HTTP.</li>
+</ul>
+<p>So do not turn on sandbox mode and then expect the agent to talk to a lab web app. For a networked lab, leave the sandbox at <strong>host</strong> inside your VM. Use <strong>sandbox</strong> only for offline, local-file work where you accept that Bash has no network. Egress mode is off by default; read the project's <code>docs/security-evolution/07-sandbox-and-egress.md</code> before you turn on enforcement.</p>
+<h2 id="scope">9. Point scope at a lab you own<a aria-label="Link to this section" class="anchor" href="#scope">#</a></h2>
+<p>Setup and scope only. This page has no attack procedures.</p>
+<ol>
+<li>Run a deliberately vulnerable app on your lab network only: OWASP Juice Shop, DVWA or Metasploitable. The README itself names Juice Shop and DVWA. Do not publish it to the internet.</li>
+<li>In the ARTEX task screen, set the scope to that one lab address and nothing else.</li>
+<li>Keep the console on 127.0.0.1.</li>
+<li>Stop the task when your authorized goals are met, then delete the VM.</li>
+</ol>
+<div class="callout"><p><strong>Authorized use only.</strong> Only point this at systems you own or have written permission to test. Unauthorized scanning or exploitation is illegal, and the project's own README says so. If your authorization does not cover a target, do not put it in scope.</p></div>
+<h2 id="sources">10. Sources<a aria-label="Link to this section" class="anchor" href="#sources">#</a></h2>
+<p>Checked Dec 14, 2026.</p>
+<ul>
+<li><a href="https://github.com/markmini1234/ARTEX-Ultra" rel="noopener noreferrer" target="_blank">markmini1234/ARTEX-Ultra</a>, commit e71b3b3: README, <code>db/security_policy.go</code>, <code>docker-compose.yml</code>, <code>Dockerfile</code>, <code>install.sh</code>, <code>update.sh</code>, <code>selfupdate/</code>, <code>docs/security-evolution/07-sandbox-and-egress.md</code></li>
+<li><a href="https://github.com/jiwoochris/artex-global" rel="noopener noreferrer" target="_blank">jiwoochris/artex-global</a> (the English edition Ultra says it builds on)</li>
+<li><a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" rel="noopener noreferrer" target="_blank">Microsoft Threat Intelligence, Nov 25, 2026: What defenders need to know about ARTEX</a></li>
+<li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/" rel="noopener noreferrer" target="_blank">Microsoft, Dec 11, 2026: Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a></li>
+<li><a href="https://www.ic3.gov/CSA/2026/261113.pdf" rel="noopener noreferrer" target="_blank">FBI FLASH, FLASH-20261113-001</a></li>
+<li><a href="../artex-graph.html">Korvix Prime ARTEX entity graph</a> and our <a href="https://x.com/P7RIM3/status/2126750917412139190" rel="noopener noreferrer" target="_blank">ARTEX article on X</a></li>
+</ul>
+            </article>
+            <p class="g-note">The repository changes often. Re-check it before relying on anything here. Printing it? Use your browser's print dialog.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <a class="gd-top" id="gd-top" href="#gd-title">Top</a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../index.html">
+            <img src="../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+          <div class="footer-support">
+            <p>Like what we build?</p>
+            <a class="btn btn-sm footer-support-btn" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support Korvix Prime</a>
+          </div>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../index.html#cover">What we cover</a>
+          <a href="../index.html#latest">Latest</a>
+          <a href="../index.html#about">About</a>
+          <a href="../government-records.html">Government Records</a>
+          <a href="../usaid-files-graph.html">USAID Files</a>
+          <a href="../snowden-archive.html">Snowden Archive</a>
+          <a href="../ufo-uap.html">UFO/UAP Files</a>
+          <a href="../nasa.html">NASA</a>
+          <a href="../guides.html">How-to guides</a>
+          <a href="../search-all.html">Search all archives</a>
+          <a href="../premium.html">Premium</a>
+          <a href="../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app/guide.js?v=1.1" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
