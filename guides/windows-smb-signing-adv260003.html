@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Windows SMB signing flaw (ADV260003): what to do until the patch · How-to guides · Korvix Prime</title>
+  <meta name="description" content="Microsoft Security Advisory ADV260003 covers CVE-2026-126983, an unpatched Windows SMB 3.1.1 signing flaw. What is broken, the three official workarounds with Microsoft&#x27;s exact commands, the SMB over RDMA caveat, and why locking TCP 445 helps but does not fix it.">
+  <meta name="theme-color" content="#02050E">
+  <link rel="canonical" href="https://korvixprime.com/guides/windows-smb-signing-adv260003.html">
+  <meta property="og:title" content="Windows SMB signing flaw (ADV260003): what to do until the patch · How-to guides · Korvix Prime">
+  <meta property="og:description" content="Microsoft Security Advisory ADV260003 covers CVE-2026-126983, an unpatched Windows SMB 3.1.1 signing flaw. What is broken, the three official workarounds with Microsoft&#x27;s exact commands, the SMB over RDMA caveat, and why locking TCP 445 helps but does not fix it.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://korvixprime.com/guides/windows-smb-signing-adv260003.html">
+  <meta property="og:image" content="https://korvixprime.com/assets/logo-wordmark.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@P7RIM3">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/logo-icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../guides/app/guides.css?v=1.1">
+</head>
+<body class="page-graph page-guides">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html" aria-label="Korvix Prime home">
+        <img src="../assets/logo-icon.png" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="name">Korvix <span>Prime</span></span>
+          <span class="handle">@P7RIM3</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html#cover">What we cover</a>
+        <a href="../index.html#latest">Latest</a>
+        <a href="../index.html#about">About</a>
+        <a href="../government-records.html">Government Records</a>
+        <span class="nav-current">How-to guides</span>
+        <a href="../search-all.html">Search all</a>
+        <a href="../premium.html">Premium</a>
+        <span class="nav-actions">
+          <a class="btn nav-support" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support</a>
+          <a class="nav-cta btn btn-ghost" href="https://x.com/P7RIM3" rel="noopener noreferrer">Follow on X</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+
+    <main id="main">
+    <section class="team-section" aria-labelledby="gd-title">
+      <div class="wrap">
+        <div class="g-hero">
+          <span class="section-label"><a href="../guides.html" style="color:inherit;text-decoration:none">How-to guides</a> · Guide 6 · Explainer</span>
+          <h1 id="gd-title">Windows SMB signing flaw (ADV260003): what to do until the patch</h1>
+          <p>Microsoft's ADV260003 covers an unpatched Windows SMB signing flaw. This page covers what is broken, the three workarounds Microsoft lists, the SMB over RDMA caveat, and what locking down TCP 445 does and does not do. It sticks to what Microsoft's advisory says.</p>
+          <div class="gd-meta"><span><b>Level</b> admin</span><span><b>Reading time</b> about 4 min</span><span><b>Checked</b> Dec 28, 2026</span></div>
+          <div class="callout" style="margin-bottom:0"><p><strong>Primary source.</strong> <a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003" rel="noopener noreferrer" target="_blank">Microsoft Security Advisory ADV260003</a>, as of Dec 28, 2026. Commands below are copied from that advisory.</p></div>
+        </div>
+
+        <div class="gd-wrap">
+          <aside class="gd-toc" aria-label="Table of contents"><p class="gd-toc-h">On this page</p><ol><li class="l1"><a href="#broken">1. What's broken</a></li><li class="l1"><a href="#workarounds">2. The three official workarounds</a></li><li class="l2"><a href="#opt1">Option 1: Enforce SMB encryption</a></li><li class="l2"><a href="#opt2">Option 2: Remove AES-GMAC from the signing order</a></li><li class="l2"><a href="#opt3">Option 3: Disable SMB Multichannel</a></li><li class="l1"><a href="#rdma">3. The SMB over RDMA caveat</a></li><li class="l1"><a href="#tcp445">4. Why locking TCP 445 helps but doesn't fix it</a></li><li class="l1"><a href="#sources">5. Sources</a></li></ol></aside>
+          <div class="gd-main">
+            <details class="gd-toc-m"><summary>Contents</summary><nav aria-label="Table of contents (mobile)"><ol><li class="l1"><a href="#broken">1. What's broken</a></li><li class="l1"><a href="#workarounds">2. The three official workarounds</a></li><li class="l2"><a href="#opt1">Option 1: Enforce SMB encryption</a></li><li class="l2"><a href="#opt2">Option 2: Remove AES-GMAC from the signing order</a></li><li class="l2"><a href="#opt3">Option 3: Disable SMB Multichannel</a></li><li class="l1"><a href="#rdma">3. The SMB over RDMA caveat</a></li><li class="l1"><a href="#tcp445">4. Why locking TCP 445 helps but doesn't fix it</a></li><li class="l1"><a href="#sources">5. Sources</a></li></ol></nav></details>
+            <article class="gd-body">
+<h2 id="broken">1. What's broken<a aria-label="Link to this section" class="anchor" href="#broken">#</a></h2>
+<p>Microsoft published Security Advisory <a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003" rel="noopener noreferrer" target="_blank">ADV260003</a> on Dec 23, 2026, for <strong>CVE-2026-126983</strong>, which it titles "SMB AES-GMAC Signing Nonce Reuse." Microsoft rates it <strong>Important</strong>, with a CVSS base score of <strong>7.4</strong> (impact: Spoofing). As of Dec 28, 2026, the advisory still says "Microsoft is developing a security update," and its revision history shows only the original Dec 23 entry. There is no patch yet.</p>
+<p>The flaw is in SMB 3.1.1 signing when a session negotiates the AES-GMAC signing algorithm. Microsoft says AES-GMAC depends on never using the same nonce twice with the same key. In SMB 3.1.1 the GMAC signing nonce is built from the SMB message ID. Message IDs are unique on one connection, but they start again when a session is bound to a new connection, and the binding exchange stays on the existing session's signing key.</p>
+<p>An attacker who can intercept the victim's SMB traffic (a man-in-the-middle position) can capture two signatures that share a key and nonce. Microsoft says that reuse can reveal the authentication subkey, after which the attacker can produce valid signatures. Forged requests are processed as the signed-in user, so the attacker could read files that user can read and modify or delete files that user can change. The attacker does not need an account on the server. Systems that do not negotiate AES-GMAC signing are not exposed.</p>
+<p>Microsoft lists the issue as publicly disclosed and <strong>not exploited</strong>, with an exploitability assessment of "Exploitation Less Likely." Microsoft also notes the same flaw may affect third-party SMB implementations, including on other platforms, and says to contact those vendors for guidance.</p>
+<div class="callout"><p><strong>At a glance.</strong> ADV260003 · CVE-2026-126983 · Important · CVSS 7.4 · <code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N</code> · Exploited: No · No security update as of Dec 28, 2026.</p></div>
+<h2 id="workarounds">2. The three official workarounds<a aria-label="Link to this section" class="anchor" href="#workarounds">#</a></h2>
+<p>Until the fix ships, Microsoft lists three workarounds that remove the vulnerable code path, each at the cost of some performance or functionality. The commands below are copied from ADV260003. Run them as an administrator, and test on a small set of systems first.</p>
+<div aria-label="Table, scrolls sideways on small screens" class="tbl" role="region" tabindex="0"><table><thead><tr><th>Option</th><th>What it does</th><th>Takes effect</th><th>Main trade-off</th><th>OK for SMB over RDMA</th></tr></thead><tbody><tr><td>1. Enforce SMB encryption</td><td>Protects encrypted traffic against forged signatures</td><td>Immediately; reboot recommended</td><td>Clients without SMB 3.0 or later cannot connect</td><td>Yes</td></tr><tr><td>2. Remove AES-GMAC from the signing algorithm order</td><td>Negotiates AES-CMAC instead of AES-GMAC</td><td>After reboot</td><td>Reduced signing throughput</td><td>No</td></tr><tr><td>3. Disable SMB Multichannel</td><td>Prevents session binding entirely</td><td>Immediately; reboot recommended</td><td>Significant performance loss in multi-NIC and RDMA environments; disables SMB Direct</td><td>No</td></tr></tbody></table></div>
+<p>Microsoft's recommended actions say to first identify systems that negotiate AES-GMAC signing and, separately, systems that use SMB over RDMA. For RDMA systems, apply Option 1 only. For other systems, apply Option 1 or Option 2, depending on the deployment.</p>
+<h3 id="opt1">Option 1: Enforce SMB encryption</h3>
+<p>Requiring SMB encryption protects encrypted traffic against forged SMB signatures. This is the only mitigation Microsoft supports on systems that use SMB over RDMA.</p>
+<p><strong>SMB server</strong> (require encryption for all shares). Registry: set <code>HKLM\SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters\EncryptData</code> (DWORD) to 1.</p>
+<div class="code"><div class="code-bar"><span>PowerShell / Command prompt, SMB server</span><button aria-label="Copy PowerShell / Command prompt, SMB server code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>Set-SmbServerConfiguration -EncryptData $true -Force
+reg add "HKLM\SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters" /v EncryptData /t REG_DWORD /d 1 /f</code></pre></div>
+<p><strong>SMB client</strong> (reject unencrypted connections). Registry: set <code>HKLM\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters\RequireEncryption</code> (DWORD) to 1.</p>
+<div class="code"><div class="code-bar"><span>PowerShell / Command prompt, SMB client</span><button aria-label="Copy PowerShell / Command prompt, SMB client code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>Set-SmbClientConfiguration -RequireEncryption $true -Force
+reg add "HKLM\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters" /v RequireEncryption /t REG_DWORD /d 1 /f</code></pre></div>
+<p>The change takes effect immediately, but Microsoft recommends a reboot to protect sessions established before the change. Pre-existing sessions can be listed on the SMB server with <code>Get-SmbSession</code>.</p>
+<p><strong>Impact:</strong> enforcing encryption requires SMB 3.0 or later on both sides. Legacy SMB1 or SMB 2.x clients that do not support encryption will be unable to connect to encrypted shares. See <a href="https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-security" rel="noopener noreferrer" target="_blank">SMB security enhancements</a> on Microsoft Learn.</p>
+<h3 id="opt2">Option 2: Remove AES-GMAC from the signing algorithm order</h3>
+<p>Removing AES-GMAC from the signing negotiation order stops it from being selected during SMB2 NEGOTIATE. The connection then uses AES-CMAC, the next preferred algorithm, which Microsoft says is not vulnerable to nonce reuse because it is a PRF-based MAC. <strong>Do not apply this option to systems using SMB over RDMA.</strong></p>
+<p>Set it through Group Policy or the equivalent registry value:</p><ul><li>Client policy path: <code>HKLM\SOFTWARE\Policies\Microsoft\Windows\LanmanWorkstation</code></li><li>Server policy path: <code>HKLM\SOFTWARE\Policies\Microsoft\Windows\LanmanServer</code></li><li>Value: <code>SigningAlgorithmOrder</code> (REG_MULTI_SZ)</li><li>Data: <code>AES_CMAC</code> and <code>HMAC_SHA_256</code>, one per line (AES_GMAC omitted)</li></ul>
+<div class="code"><div class="code-bar"><span>PowerShell, SMB client</span><button aria-label="Copy PowerShell, SMB client code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>[Microsoft.Win32.Registry]::SetValue(
+    'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\LanmanWorkstation',
+    'SigningAlgorithmOrder',
+    [string[]]@('AES_CMAC', 'HMAC_SHA_256'),
+    [Microsoft.Win32.RegistryValueKind]::MultiString)</code></pre></div>
+<div class="code"><div class="code-bar"><span>PowerShell, SMB server</span><button aria-label="Copy PowerShell, SMB server code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>[Microsoft.Win32.Registry]::SetValue(
+    'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\LanmanServer',
+    'SigningAlgorithmOrder',
+    [string[]]@('AES_CMAC', 'HMAC_SHA_256'),
+    [Microsoft.Win32.RegistryValueKind]::MultiString)</code></pre></div>
+<div class="code"><div class="code-bar"><span>Command prompt, SMB client</span><button aria-label="Copy Command prompt, SMB client code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>reg.exe add "HKLM\SOFTWARE\Policies\Microsoft\Windows\LanmanWorkstation" /v SigningAlgorithmOrder /t REG_MULTI_SZ /d "AES_CMAC\0HMAC_SHA_256" /f</code></pre></div>
+<div class="code"><div class="code-bar"><span>Command prompt, SMB server</span><button aria-label="Copy Command prompt, SMB server code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>reg.exe add "HKLM\SOFTWARE\Policies\Microsoft\Windows\LanmanServer" /v SigningAlgorithmOrder /t REG_MULTI_SZ /d "AES_CMAC\0HMAC_SHA_256" /f</code></pre></div>
+<p>A reboot is required for the change to take effect.</p>
+<p><strong>Impact:</strong> the performance hit is limited to signing throughput. AES-CMAC is slower than AES-GMAC for large payloads, but Microsoft says the difference is modest for typical SMB workloads.</p>
+<h3 id="opt3">Option 3: Disable SMB Multichannel</h3>
+<p>Disabling Multichannel prevents session binding entirely, which removes the session-binding nonce reuse path.</p>
+<p><strong>SMB client</strong> (redirector). Registry: set <code>HKLM\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters\DisableMultiChannel</code> (DWORD) to 1.</p>
+<div class="code"><div class="code-bar"><span>PowerShell / Command prompt, SMB client</span><button aria-label="Copy PowerShell / Command prompt, SMB client code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>Set-SmbClientConfiguration -EnableMultichannel $false -Force
+reg add "HKLM\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters" /v DisableMultiChannel /t REG_DWORD /d 1 /f</code></pre></div>
+<p><strong>SMB server.</strong> Registry: set <code>HKLM\SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters\DisableMultiChannel</code> (DWORD) to 1.</p>
+<div class="code"><div class="code-bar"><span>PowerShell / Command prompt, SMB server</span><button aria-label="Copy PowerShell / Command prompt, SMB server code to clipboard" class="code-copy" type="button">Copy</button></div><pre class="hl" tabindex="0"><code>Set-SmbServerConfiguration -EnableMultichannel $false -Force
+reg add "HKLM\SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters" /v DisableMultiChannel /t REG_DWORD /d 1 /f</code></pre></div>
+<p>The change takes effect immediately, but Microsoft recommends a reboot to protect sessions established before the change. Pre-existing sessions can be listed on the SMB server with <code>Get-SmbSession</code>.</p>
+<p><strong>Impact:</strong> this significantly reduces performance in multi-NIC and RDMA environments, because SMB is limited to a single TCP connection per session. It also disables SMB Direct, since RDMA requires Multichannel. It is not suitable for SMB over RDMA.</p>
+<p>Microsoft's FAQ says Options 1 and 2 have separate client and server settings.</p>
+<h2 id="rdma">3. The SMB over RDMA caveat<a aria-label="Link to this section" class="anchor" href="#rdma">#</a></h2>
+<div class="callout"><p><strong>If you run SMB over RDMA, use only Option 1 (enforce SMB encryption).</strong> Microsoft says a pre-existing issue in RDMA payload signing causes a system bug check (Bug Check 0x27: RDR_FILE_SYSTEM) when a signing algorithm other than AES-GMAC is used. Microsoft says it will release a fix for that issue, but until then RDMA systems should use only SMB encryption.</p></div>
+<p>Option 3 is also marked not suitable for SMB over RDMA, because disabling Multichannel disables SMB Direct.</p>
+<h2 id="tcp445">4. Why locking TCP 445 helps but doesn't fix it<a aria-label="Link to this section" class="anchor" href="#tcp445">#</a></h2>
+<p>Microsoft's recommended actions include restricting SMB traffic (TCP 445) to trusted network segments to make interception harder. Because the attack needs a position where the attacker can intercept SMB traffic, shrinking who can sit on that path reduces exposure. Microsoft is explicit that this <strong>reduces exposure but does not eliminate the vulnerability</strong>. It is an extra layer, not a replacement for one of the three workarounds, and not a replacement for the security update once Microsoft releases it. After installing that update, Microsoft says to review whether each mitigation should stay in place.</p>
+<h2 id="sources">5. Sources<a aria-label="Link to this section" class="anchor" href="#sources">#</a></h2>
+<ul><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003" rel="noopener noreferrer" target="_blank">Microsoft Security Response Center: ADV260003, SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)</a>, published Dec 23, 2026. Checked as of Dec 28, 2026.</li><li><a href="https://www.cve.org/CVERecord?id=CVE-2026-126983" rel="noopener noreferrer" target="_blank">CVE Record: CVE-2026-126983</a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-security" rel="noopener noreferrer" target="_blank">Microsoft Learn: SMB security enhancements</a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing?tabs=group-policy#verify-smb-signing-status" rel="noopener noreferrer" target="_blank">Microsoft Learn: SMB signing (verify SMB signing status)</a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/manage-smb-multichannel" rel="noopener noreferrer" target="_blank">Microsoft Learn: Manage SMB Multichannel</a></li></ul>
+            </article>
+            <p class="g-note">Microsoft says it is still developing a security update. Re-check ADV260003 before relying on anything here. This page is general information, not advice for a specific system.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <a class="gd-top" id="gd-top" href="#gd-title">Top</a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col footer-about">
+          <a class="footer-brand" href="../index.html">
+            <img src="../assets/logo-icon-192.png" width="28" height="28" alt="">
+            Korvix <span>Prime</span>
+          </a>
+          <p class="footer-tag">Rabbit holes, but with sources.</p>
+          <div class="footer-support">
+            <p>Like what we build?</p>
+            <a class="btn btn-sm footer-support-btn" href="https://buymeacoffee.com/korvixprime" target="_blank" rel="noopener">Support Korvix Prime</a>
+          </div>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <span class="footer-h">Explore</span>
+          <a href="../index.html#cover">What we cover</a>
+          <a href="../index.html#latest">Latest</a>
+          <a href="../index.html#about">About</a>
+          <a href="../government-records.html">Government Records</a>
+          <a href="../usaid-files-graph.html">USAID Files</a>
+          <a href="../snowden-archive.html">Snowden Archive</a>
+          <a href="../ufo-uap.html">UFO/UAP Files</a>
+          <a href="../nasa.html">NASA</a>
+          <a href="../guides.html">How-to guides</a>
+          <a href="../search-all.html">Search all archives</a>
+          <a href="../premium.html">Premium</a>
+          <a href="../artex-graph.html">ARTEX</a>
+        </nav>
+        <div class="footer-col">
+          <span class="footer-h">Follow</span>
+          <p class="footer-meta">
+            <a href="https://x.com/P7RIM3" rel="noopener noreferrer">@P7RIM3 on X</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Korvix Prime</span>
+        <span>Cyber · AI · Big tech · Space</span>
+        <span class="footer-privacy">we count visits with goatcounter, which uses no cookies and collects no personal data.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app/guide.js?v=1.1" defer></script>
+  <script data-goatcounter="https://korvixprime.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
